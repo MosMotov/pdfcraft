@@ -10,6 +10,7 @@ import { Button } from '@/components/ui/Button';
 import { Card } from '@/components/ui/Card';
 import { processBookmarks, parseBookmarkDestination, BookmarkItem, BookmarkOptions } from '@/lib/pdf/processors/bookmark';
 import type { ProcessOutput } from '@/types/pdf';
+import { ArrowUpDown, Check, ChevronDown, ChevronLeft, ChevronRight, Import, MapPin, Pencil, Plus, X } from 'lucide-react';
 
 // Store pdfjs module reference
 let pdfjsModule: typeof import('pdfjs-dist') | null = null;
@@ -592,14 +593,14 @@ export function BookmarkTool({ className = '' }: BookmarkToolProps) {
           onDragOver={(e) => handleDragOver(e, bookmark.id)}
           onDrop={(e) => handleDrop(e, bookmark.id)}
           onDragEnd={handleDragEnd}
-          className={`group flex items-center gap-2 p-2 rounded cursor-pointer transition-all border ${
-            isSelected ? 'bg-blue-100 border-blue-300' : 'border-transparent hover:bg-gray-50'
+          className={`group flex items-center gap-2 p-2 rounded-lg cursor-pointer transition-colors border ${
+            isSelected ? 'bg-[hsl(var(--color-primary)/0.1)] border-[hsl(var(--color-primary)/0.4)]' : 'border-transparent hover:bg-[hsl(var(--color-muted))]'
           } ${
-            dragOverNodeId === bookmark.id && dropPosition === 'inside' ? 'bg-blue-50 border-blue-300 border-dashed' : ''
+            dragOverNodeId === bookmark.id && dropPosition === 'inside' ? 'bg-[hsl(var(--color-primary)/0.05)] border-[hsl(var(--color-primary)/0.4)] border-dashed' : ''
           } ${
-            dragOverNodeId === bookmark.id && dropPosition === 'before' ? 'border-t-blue-500' : ''
+            dragOverNodeId === bookmark.id && dropPosition === 'before' ? 'border-t-[hsl(var(--color-primary))]' : ''
           } ${
-            dragOverNodeId === bookmark.id && dropPosition === 'after' ? 'border-b-blue-500' : ''
+            dragOverNodeId === bookmark.id && dropPosition === 'after' ? 'border-b-[hsl(var(--color-primary))]' : ''
           } ${
             draggedNodeId && draggedIdsRef.current.has(bookmark.id) ? 'opacity-30' : ''
           }`}
@@ -618,12 +619,12 @@ export function BookmarkTool({ className = '' }: BookmarkToolProps) {
             checked={checkedIds.has(bookmark.id)}
             readOnly
             onClick={(e) => { e.stopPropagation(); handleToggleChecked(bookmark.id, e.shiftKey); }}
-            className="flex-shrink-0 w-4 h-4 cursor-pointer accent-blue-600"
+            className="flex-shrink-0 w-4 h-4 cursor-pointer accent-[hsl(var(--color-primary))]"
             aria-label={tTools('bookmark.selectForRemoval', { title: bookmark.title }) || `Select ${bookmark.title}`}
           />
 
           {/* Drag Handle */}
-          <div className="flex-shrink-0 text-gray-400 cursor-grab active:cursor-grabbing">
+          <div className="flex-shrink-0 text-[hsl(var(--color-muted-foreground))] cursor-grab active:cursor-grabbing">
             <svg className="w-4 h-4" viewBox="0 0 24 24" fill="currentColor">
               <circle cx="9" cy="8" r="1.5" /><circle cx="15" cy="8" r="1.5" />
               <circle cx="9" cy="12" r="1.5" /><circle cx="15" cy="12" r="1.5" />
@@ -635,30 +636,30 @@ export function BookmarkTool({ className = '' }: BookmarkToolProps) {
           {bookmark.children.length > 0 && (
             <button
               onClick={(e) => { e.stopPropagation(); handleToggleExpand(bookmark.id); }}
-              className="w-5 h-5 flex items-center justify-center text-gray-500 hover:text-gray-700"
+              className="w-5 h-5 flex items-center justify-center text-[hsl(var(--color-muted-foreground))] hover:text-[hsl(var(--color-foreground))]"
             >
-              {bookmark.isExpanded ? '▼' : '▶'}
+              {bookmark.isExpanded ? <ChevronDown className="w-4 h-4" /> : <ChevronRight className="w-4 h-4" />}
             </button>
           )}
           {bookmark.children.length === 0 && <span className="w-5" />}
 
           {/* Bookmark content */}
           {isEditing ? (
-            <div className="flex-1 flex flex-col gap-2 p-2 bg-gray-50 rounded border border-blue-200" onClick={(e) => e.stopPropagation()}>
+            <div className="flex-1 flex flex-col gap-2 p-2 bg-[hsl(var(--color-muted))] rounded-lg border border-[hsl(var(--color-border))]" onClick={(e) => e.stopPropagation()}>
               <div className="flex gap-2">
                 <div className="flex-1">
-                  <label className="block text-[10px] text-gray-500 uppercase font-bold mb-1">{tTools('bookmark.title') || 'Title'}</label>
+                  <label className="block text-xs text-[hsl(var(--color-muted-foreground))] font-medium mb-1">{tTools('bookmark.title') || 'Title'}</label>
                   <input
                     type="text"
                     value={editingBookmark.title}
                     onChange={(e) => setEditingBookmark({ ...editingBookmark, title: e.target.value })}
-                    className="w-full px-2 py-1 border rounded text-sm"
+                    className="w-full px-2 py-1 border border-[hsl(var(--color-border))] bg-[hsl(var(--color-card))] rounded-lg text-sm"
                     placeholder={tTools('bookmark.title') || 'Title'}
                     autoFocus
                   />
                 </div>
                 <div>
-                  <label className="block text-[10px] text-gray-500 uppercase font-bold mb-1">{tTools('bookmark.page') || 'Page'}</label>
+                  <label className="block text-xs text-[hsl(var(--color-muted-foreground))] font-medium mb-1">{tTools('bookmark.page') || 'Page'}</label>
                   <div className="flex items-center gap-1">
                     <input
                       type="text"
@@ -673,37 +674,37 @@ export function BookmarkTool({ className = '' }: BookmarkToolProps) {
                           } as any);
                         }
                       }}
-                      className="w-14 px-2 py-1 border rounded text-sm h-8"
+                      className="w-14 px-2 py-1 border border-[hsl(var(--color-border))] bg-[hsl(var(--color-card))] rounded-lg text-sm h-8"
                       placeholder="1"
                     />
                     <button
                       type="button"
                       onClick={() => setEditingBookmark({ ...editingBookmark, pageNumber: currentPage })}
-                      className="p-1 text-blue-500 hover:text-blue-700 bg-white border rounded h-8 w-8 flex items-center justify-center transition-colors"
+                      className="p-1 text-[hsl(var(--color-muted-foreground))] hover:text-[hsl(var(--color-foreground))] border border-[hsl(var(--color-border))] bg-[hsl(var(--color-card))] rounded-lg h-8 w-8 flex items-center justify-center transition-colors"
                       title={tTools('bookmark.setToCurrentPage') || 'Set to current page'}
                     >
-                      📍
+                      <MapPin className="w-4 h-4" />
                     </button>
                   </div>
                 </div>
               </div>
               <div className="flex items-center gap-2">
                 <div className="flex-shrink-0">
-                  <label className="block text-[10px] text-gray-500 uppercase font-bold mb-1">{tTools('bookmark.color') || 'Color'}</label>
+                  <label className="block text-xs text-[hsl(var(--color-muted-foreground))] font-medium mb-1">{tTools('bookmark.color') || 'Color'}</label>
                   <input
                     type="color"
                     value={editingBookmark.color || '#000000'}
                     onChange={(e) => setEditingBookmark({ ...editingBookmark, color: e.target.value })}
-                    className="w-10 h-8 p-0 border rounded cursor-pointer"
+                    className="w-10 h-8 p-0 border border-[hsl(var(--color-border))] bg-[hsl(var(--color-card))] rounded-lg cursor-pointer"
                     title={tTools('bookmark.color') || 'Color'}
                   />
                 </div>
                 <div className="flex-1">
-                  <label className="block text-[10px] text-gray-500 uppercase font-bold mb-1">{tTools('bookmark.style') || 'Style'}</label>
+                  <label className="block text-xs text-[hsl(var(--color-muted-foreground))] font-medium mb-1">{tTools('bookmark.style') || 'Style'}</label>
                   <select
                     value={editingBookmark.style || ''}
                     onChange={(e) => setEditingBookmark({ ...editingBookmark, style: e.target.value as any || undefined })}
-                    className="w-full px-2 py-1 border rounded text-sm h-8"
+                    className="w-full px-2 py-1 border border-[hsl(var(--color-border))] bg-[hsl(var(--color-card))] rounded-lg text-sm h-8"
                   >
                     <option value="">{tTools('bookmark.normal') || 'Normal'}</option>
                     <option value="bold">{tTools('bookmark.bold') || 'Bold'}</option>
@@ -712,8 +713,8 @@ export function BookmarkTool({ className = '' }: BookmarkToolProps) {
                   </select>
                 </div>
                 <div className="flex gap-1 self-end mb-0.5">
-                  <Button size="sm" onClick={() => handleUpdateBookmark(editingBookmark)} title={t('buttons.save') || 'Save'}>✓</Button>
-                  <Button size="sm" variant="ghost" onClick={() => setEditingBookmark(null)} title={t('buttons.cancel') || 'Cancel'}>✕</Button>
+                  <Button size="sm" onClick={() => handleUpdateBookmark(editingBookmark)} title={t('buttons.save') || 'Save'}><Check className="w-4 h-4" /></Button>
+                  <Button size="sm" variant="ghost" onClick={() => setEditingBookmark(null)} title={t('buttons.cancel') || 'Cancel'}><X className="w-4 h-4" /></Button>
                 </div>
               </div>
             </div>
@@ -721,38 +722,38 @@ export function BookmarkTool({ className = '' }: BookmarkToolProps) {
             <>
               <span 
                 className={`flex-1 text-sm truncate ${
-                  bookmark.style === 'bold' ? 'font-bold' : 
+                  bookmark.style === 'bold' ? 'font-medium' : 
                   bookmark.style === 'italic' ? 'italic' : 
-                  bookmark.style === 'bold-italic' ? 'font-bold italic' : ''
+                  bookmark.style === 'bold-italic' ? 'font-medium italic' : ''
                 }`}
                 style={{ color: bookmark.color }}
               >
                 {bookmark.title}
               </span>
-              <span className="text-xs text-gray-500">p.{bookmark.pageNumber}</span>
+              <span className="text-xs font-mono tabular-nums text-[hsl(var(--color-muted-foreground))]">p.{bookmark.pageNumber}</span>
 
               {/* Actions */}
               <div className="flex gap-1 opacity-0 group-hover:opacity-100 hover:opacity-100" style={{ opacity: isSelected ? 1 : undefined }}>
                 <button
                   onClick={(e) => { e.stopPropagation(); setEditingBookmark(bookmark); }}
-                  className="p-1 text-gray-400 hover:text-blue-500"
+                  className="p-1 text-[hsl(var(--color-muted-foreground))] hover:text-[hsl(var(--color-foreground))]"
                   title="Edit"
                 >
-                  ✎
+                  <Pencil className="w-4 h-4" />
                 </button>
                 <button
                   onClick={(e) => { e.stopPropagation(); handleAddChild(bookmark.id); }}
-                  className="p-1 text-gray-400 hover:text-green-500"
+                  className="p-1 text-[hsl(var(--color-muted-foreground))] hover:text-[hsl(var(--color-foreground))]"
                   title="Add child"
                 >
-                  +
+                  <Plus className="w-4 h-4" />
                 </button>
                 <button
                   onClick={(e) => { e.stopPropagation(); handleDeleteBookmark(bookmark.id); }}
-                  className="p-1 text-gray-400 hover:text-red-500"
+                  className="p-1 text-[hsl(var(--color-muted-foreground))] hover:text-red-500"
                   title="Delete"
                 >
-                  ×
+                  <X className="w-4 h-4" />
                 </button>
               </div>
             </>
@@ -761,7 +762,7 @@ export function BookmarkTool({ className = '' }: BookmarkToolProps) {
 
         {/* Render children */}
         {bookmark.isExpanded && bookmark.children.length > 0 && (
-          <div className="border-l border-gray-200 ml-2">
+          <div className="border-l border-[hsl(var(--color-border))] ml-2">
             {bookmark.children.map(child => renderBookmarkItem(child, depth + 1))}
           </div>
         )}
@@ -785,7 +786,7 @@ export function BookmarkTool({ className = '' }: BookmarkToolProps) {
       )}
 
       {error && (
-        <div className="p-4 rounded-[var(--radius-md)] bg-red-50 border border-red-200 text-red-700" role="alert">
+        <div className="p-4 rounded-[var(--radius-md)] bg-red-500/10 border border-red-500/20 text-red-700 dark:text-red-400" role="alert">
           <p className="text-sm">{error}</p>
         </div>
       )}
@@ -809,9 +810,10 @@ export function BookmarkTool({ className = '' }: BookmarkToolProps) {
                 onClick={() => setCurrentPage(p => Math.max(1, p - 1))}
                 disabled={currentPage <= 1}
               >
-                ← {t('buttons.back') || 'Prev'}
+                <ChevronLeft className="w-4 h-4" />
+                {t('buttons.back') || 'Prev'}
               </Button>
-              <span className="text-sm">
+              <span className="text-sm tabular-nums text-[hsl(var(--color-muted-foreground))]">
                 Page {currentPage} / {totalPages}
               </span>
               <Button
@@ -820,13 +822,14 @@ export function BookmarkTool({ className = '' }: BookmarkToolProps) {
                 onClick={() => setCurrentPage(p => Math.min(totalPages, p + 1))}
                 disabled={currentPage >= totalPages}
               >
-                {t('buttons.next') || 'Next'} →
+                {t('buttons.next') || 'Next'}
+                <ChevronRight className="w-4 h-4" />
               </Button>
             </div>
 
             {/* Canvas */}
-            <div className="flex justify-center bg-gray-100 rounded p-4 overflow-auto max-h-[600px]">
-              <canvas ref={canvasRef} className="shadow-lg max-w-full h-auto" />
+            <div className="flex justify-center bg-[hsl(var(--color-muted))] rounded-lg p-4 overflow-auto max-h-[600px]">
+              <canvas ref={canvasRef} className="shadow-sm max-w-full h-auto" />
             </div>
           </Card>
 
@@ -866,7 +869,8 @@ export function BookmarkTool({ className = '' }: BookmarkToolProps) {
                   onClick={handleExtractBookmarks}
                   title={tTools('bookmark.extractExisting') || 'Extract Existing Bookmarks'}
                 >
-                  📥 {tTools('bookmark.extractExisting') || 'Extract'}
+                  <Import className="w-4 h-4" />
+                  {tTools('bookmark.extractExisting') || 'Extract'}
                 </Button>
                 <Button 
                   variant="secondary" 
@@ -875,22 +879,24 @@ export function BookmarkTool({ className = '' }: BookmarkToolProps) {
                   title={tTools('bookmark.sortByPage') || 'Sort by page number'}
                   disabled={bookmarks.length === 0}
                 >
-                  ↑↓ {tTools('bookmark.sort') || 'Sort'}
+                  <ArrowUpDown className="w-4 h-4" />
+                  {tTools('bookmark.sort') || 'Sort'}
                 </Button>
                 <Button variant="primary" size="sm" onClick={handleAddBookmark}>
-                  + {tTools('bookmark.addBookmark') || 'Add Bookmark'}
+                  <Plus className="w-4 h-4" />
+                  {tTools('bookmark.addBookmark') || 'Add Bookmark'}
                 </Button>
               </div>
             </div>
 
             {isExtractingBookmarks && (
-              <p className="text-sm text-gray-500 mb-4">{tTools('bookmark.extracting') || 'Extracting existing bookmarks...'}</p>
+              <p className="text-sm text-[hsl(var(--color-muted-foreground))] mb-4">{tTools('bookmark.extracting') || 'Extracting existing bookmarks...'}</p>
             )}
 
             {/* Bookmark list */}
-            <div className="border rounded max-h-[500px] overflow-y-auto">
+            <div className="border border-[hsl(var(--color-border))] rounded-lg max-h-[500px] overflow-y-auto">
               {bookmarks.length === 0 ? (
-                <div className="p-8 text-center text-gray-500">
+                <div className="p-8 text-center text-[hsl(var(--color-muted-foreground))]">
                   <p>
                     {bookmarksCleared
                       ? (tTools('bookmark.removedAllHint') || 'All bookmarks removed. Save to download a PDF with no bookmarks.')
@@ -906,7 +912,7 @@ export function BookmarkTool({ className = '' }: BookmarkToolProps) {
 
             {bookmarks.length > 0 && (
               <div
-                className="mt-2 rounded border border-dashed p-3 text-center text-sm text-gray-500"
+                className="mt-2 rounded-lg border border-dashed border-[hsl(var(--color-border))] p-3 text-center text-sm text-[hsl(var(--color-muted-foreground))]"
                 onDragOver={(e) => { if (dragSourceRef.current) { e.preventDefault(); dropTargetRef.current = null; setDragOverNodeId(null); setDropPosition(null); } }}
                 onDrop={(e) => {
                   e.preventDefault();
@@ -924,13 +930,13 @@ export function BookmarkTool({ className = '' }: BookmarkToolProps) {
 
             {/* Hint */}
             <div className="mt-2 space-y-1">
-              <p className="text-xs text-gray-500">
-                {tTools('bookmark.hint') || 'Click a bookmark to preview its page. Use +/✎/× to add child, edit, or delete.'}
+              <p className="text-xs text-[hsl(var(--color-muted-foreground))]">
+                {tTools('bookmark.hint') || 'Click a bookmark to preview its page. Hover a row to add a child, edit or delete it.'}
               </p>
-              <p className="text-xs text-gray-500">
+              <p className="text-xs text-[hsl(var(--color-muted-foreground))]">
                 {isZh ? 'Shift+点击选择范围，Ctrl/Cmd+点击切换选择；拖动选中书签可批量整理，子书签会一同移动。' : 'Shift+click selects a range; Ctrl/Cmd+click toggles selection. Drag selected bookmarks together, including their children.'}
               </p>
-              <p className="text-xs text-blue-500 font-medium">
+              <p className="text-xs text-[hsl(var(--color-muted-foreground))]">
                 {tTools('bookmark.dragHint') || 'Drag and drop to reorder bookmarks.'}
               </p>
             </div>
@@ -974,9 +980,9 @@ export function BookmarkTool({ className = '' }: BookmarkToolProps) {
       )}
 
       {status === 'complete' && result && (
-        <div className="p-4 rounded-[var(--radius-md)] bg-green-50 border border-green-200 text-green-700">
+        <div className="p-4 rounded-[var(--radius-md)] bg-green-500/10 border border-green-500/20 text-green-700 dark:text-green-400">
           <p className="text-sm font-medium">
-            {tTools('bookmark.successMessage') || 'Bookmarks saved successfully!'}
+            {tTools('bookmark.successMessage') || 'Bookmarks saved'}
           </p>
         </div>
       )}

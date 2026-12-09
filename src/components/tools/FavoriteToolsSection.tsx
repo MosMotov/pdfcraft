@@ -57,13 +57,13 @@ export function FavoriteToolsSection({
         <section className={`${className}`} aria-labelledby="favorite-tools-heading">
             <div className="flex items-center gap-3 mb-6">
                 <div className="flex items-center gap-2">
-                    <div className="w-10 h-10 rounded-xl bg-amber-100 dark:bg-amber-900/30 flex items-center justify-center">
-                        <Star className="w-5 h-5 text-amber-500 fill-amber-500" />
+                    <div className="w-10 h-10 rounded-xl bg-[hsl(var(--color-muted))] text-[hsl(var(--color-muted-foreground))] flex items-center justify-center">
+                        <Star className="w-5 h-5" />
                     </div>
                     <div>
                         <h2
                             id="favorite-tools-heading"
-                            className="text-2xl font-bold text-[hsl(var(--color-foreground))]"
+                            className="text-2xl font-medium text-[hsl(var(--color-foreground))]"
                         >
                             {t('tools.favorite.title')}
                         </h2>
@@ -102,13 +102,13 @@ export function EmptyFavoritesCard({ className = '' }: { className?: string }) {
     }
 
     return (
-        <Card className={`glass-card text-center py-8 px-6 ${className}`}>
+        <Card className={`surface-card text-center py-8 px-6 ${className}`}>
             <div className="flex flex-col items-center gap-4">
-                <div className="w-16 h-16 rounded-2xl bg-[hsl(var(--color-secondary)/0.5)] flex items-center justify-center">
+                <div className="w-16 h-16 rounded-2xl bg-[hsl(var(--color-muted))] flex items-center justify-center">
                     <Star className="w-8 h-8 text-[hsl(var(--color-muted-foreground))]" />
                 </div>
                 <div>
-                    <h3 className="text-lg font-semibold text-[hsl(var(--color-foreground))] mb-2">
+                    <h3 className="text-lg font-medium text-[hsl(var(--color-foreground))] mb-2">
                         {t('tools.favorite.empty')}
                     </h3>
                     <p className="text-sm text-[hsl(var(--color-muted-foreground))] max-w-md">

@@ -19,7 +19,10 @@ import {
   Palette, 
   Search, 
   FileCode,
-  Maximize2
+  Maximize2,
+  FileText,
+  ChevronLeft,
+  ChevronRight,
 } from 'lucide-react';
 
 export interface PDFVectorExtractorToolProps {
@@ -158,9 +161,9 @@ export function PDFVectorExtractorTool({ className = '' }: PDFVectorExtractorToo
       if (selectableTags.includes(target.tagName.toLowerCase())) {
         e.stopPropagation();
         
-        // Add visual glowing styles on the fly
-        target.style.transition = 'all 0.25s ease';
-        target.style.filter = 'drop-shadow(0 4px 8px rgba(59, 130, 246, 0.5))';
+        // Outline the hovered element with a hairline in the accent
+        target.style.transition = 'filter 0.15s ease';
+        target.style.filter = 'drop-shadow(0 0 1px hsl(var(--color-primary)))';
         target.style.cursor = 'pointer';
         
         setHoveredElementId(target.id || target.tagName);
@@ -261,45 +264,45 @@ export function PDFVectorExtractorTool({ className = '' }: PDFVectorExtractorToo
       {/* Error alert */}
       {error && (
         <div className="p-4 rounded-2xl bg-red-50 dark:bg-red-950/20 border border-red-200 dark:border-red-900/50 text-red-700 dark:text-red-400">
-          <p className="text-sm font-semibold">{error}</p>
+          <p className="text-sm font-medium">{error}</p>
         </div>
       )}
 
       {/* Metadata bar */}
       {file && (
-        <Card variant="outlined" className="p-4 flex items-center justify-between border-2 border-[hsl(var(--color-primary)/0.25)] rounded-2xl">
+        <Card variant="outlined" className="p-4 flex items-center justify-between rounded-2xl">
           <div className="flex items-center gap-3">
-            <svg className="w-10 h-10 text-red-500" viewBox="0 0 24 24" fill="currentColor">
-              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6z" />
-              <path d="M14 2v6h6" fill="white" />
-              <text x="7" y="17" fontSize="6" fill="white" fontWeight="bold">PDF</text>
-            </svg>
+            <div className="w-10 h-10 rounded-lg bg-[hsl(var(--color-muted))] flex items-center justify-center text-[hsl(var(--color-muted-foreground))]">
+              <FileText className="w-5 h-5" />
+            </div>
             <div>
-              <p className="font-semibold text-sm text-[hsl(var(--color-foreground))] truncate max-w-[280px]" title={file.name}>
+              <p className="font-medium text-sm text-[hsl(var(--color-foreground))] truncate max-w-[280px]" title={file.name}>
                 {file.name}
               </p>
               <div className="flex items-center gap-4 mt-0.5">
-                <span className="text-xs text-[hsl(var(--color-muted-foreground))]">
-                  {totalPages > 0 ? t('comparePdfs.totalAligned', { count: totalPages }) : t('status.loading')} • {(file.size / (1024 * 1024)).toFixed(2)} MB
+                <span className="slug">
+                  {totalPages > 0 ? t('comparePdfs.totalAligned', { count: totalPages }) : t('status.loading')} · {(file.size / (1024 * 1024)).toFixed(2)} MB
                 </span>
                 
                 {/* Page Selector */}
                 {totalPages > 1 && (
-                  <div className="flex items-center gap-1.5 border border-zinc-200 dark:border-zinc-800 rounded-lg px-2 py-0.5 bg-white dark:bg-zinc-900">
+                  <div className="flex items-center gap-1 border border-[hsl(var(--color-border))] rounded-lg px-2 py-0.5 bg-[hsl(var(--color-background))]">
                     <button 
                       onClick={() => handlePageChange(targetPage - 1)}
                       disabled={targetPage <= 1}
-                      className="text-xs font-black px-1 opacity-60 hover:opacity-100 disabled:opacity-30"
+                      aria-label="Previous page"
+                      className="px-1 opacity-60 hover:opacity-100 disabled:opacity-30"
                     >
-                      ◀
+                      <ChevronLeft className="w-4 h-4" />
                     </button>
-                    <span className="text-[11px] font-bold">{t('comparePdfs.pageNumber', { page: targetPage })}</span>
+                    <span className="text-[11px] font-mono tabular-nums">{t('comparePdfs.pageNumber', { page: targetPage })}</span>
                     <button 
                       onClick={() => handlePageChange(targetPage + 1)}
                       disabled={targetPage >= totalPages}
-                      className="text-xs font-black px-1 opacity-60 hover:opacity-100 disabled:opacity-30"
+                      aria-label="Next page"
+                      className="px-1 opacity-60 hover:opacity-100 disabled:opacity-30"
                     >
-                      ▶
+                      <ChevronRight className="w-4 h-4" />
                     </button>
                   </div>
                 )}
@@ -318,27 +321,23 @@ export function PDFVectorExtractorTool({ className = '' }: PDFVectorExtractorToo
           
           {/* LEFT: SVG Display Canvas */}
           <div className="lg:col-span-8 flex flex-col space-y-4">
-            <Card variant="outlined" className="p-4 bg-zinc-100 dark:bg-zinc-950 flex-1 flex flex-col justify-between rounded-[2rem] border-2 shadow-inner min-h-[480px]">
+            <Card variant="outlined" className="p-4 bg-[hsl(var(--color-muted))] flex-1 flex flex-col justify-between rounded-2xl min-h-[480px]">
               
-              <div className="flex items-center justify-between pb-3 border-b border-zinc-200 dark:border-zinc-800">
-                <span className="text-xs font-bold text-[hsl(var(--color-foreground))] flex items-center gap-1.5">
-                  <Search className="w-4 h-4 text-zinc-400" />
+              <div className="flex items-center justify-between pb-3 border-b border-[hsl(var(--color-border))]">
+                <span className="text-xs font-medium text-[hsl(var(--color-foreground))] flex items-center gap-1.5">
+                  <Search className="w-4 h-4 text-[hsl(var(--color-muted-foreground))]" />
                   {tTools('vectorExtractor.previewHelp')}
                 </span>
-                <span className="text-[10px] text-zinc-400">
-                  {hoveredElementId ? `Hovered: ${hoveredElementId}` : 'Awaiting Selection'}
+                <span className="text-[10px] font-mono text-[hsl(var(--color-muted-foreground))]">
+                  {hoveredElementId ? `Hovered: ${hoveredElementId}` : 'Nothing selected'}
                 </span>
               </div>
 
-              {/* Rendered SVG wrapper with 3D Explode perspective container */}
+              {/* Rendered SVG wrapper */}
               <div className="flex-1 flex items-center justify-center p-6 overflow-auto">
                 <div 
                   ref={containerRef}
-                  className="w-full max-w-lg aspect-square bg-white border border-zinc-200 dark:border-zinc-800 shadow-md rounded-2xl p-4 overflow-hidden relative"
-                  style={{
-                    transform: 'perspective(800px) rotateX(8deg)',
-                    transformStyle: 'preserve-3d',
-                  }}
+                  className="w-full max-w-lg aspect-square bg-white border border-[hsl(var(--color-border))] shadow-sm rounded-xl p-4 overflow-hidden relative"
                   dangerouslySetInnerHTML={{ __html: svgContent }}
                 />
               </div>
@@ -350,28 +349,28 @@ export function PDFVectorExtractorTool({ className = '' }: PDFVectorExtractorToo
           <div className="lg:col-span-4 flex flex-col space-y-6">
             
             {/* Inspector Panel */}
-            <Card variant="default" className="flex-1 p-6 rounded-[2rem] border border-white/20 dark:border-zinc-800/40 bg-white/40 dark:bg-black/30 backdrop-blur-md flex flex-col justify-between shadow-xl">
+            <Card variant="default" className="flex-1 p-6 rounded-2xl flex flex-col justify-between">
               
               <div className="space-y-6">
                 <div className="border-b border-[hsl(var(--color-border))] pb-3">
-                  <h3 className="text-base font-bold text-[hsl(var(--color-foreground))] flex items-center gap-2">
-                    <Settings2 className="w-5 h-5 text-[hsl(var(--color-primary))]" />
+                  <h3 className="text-base font-medium text-[hsl(var(--color-foreground))] flex items-center gap-2">
+                    <Settings2 className="w-4 h-4 text-[hsl(var(--color-muted-foreground))]" />
                     {tTools('vectorExtractor.propertiesTitle')}
                   </h3>
                 </div>
 
                 {!selectedElementHtml ? (
                   <div className="text-center p-6 text-[hsl(var(--color-muted-foreground))] space-y-2">
-                    <Layers className="w-12 h-12 text-zinc-400 mx-auto opacity-50" />
-                    <h4 className="text-xs font-bold text-[hsl(var(--color-foreground))]">{tTools('vectorExtractor.emptyTitle')}</h4>
+                    <Layers className="w-12 h-12 text-[hsl(var(--color-muted-foreground))] mx-auto opacity-50" />
+                    <h4 className="text-xs font-medium text-[hsl(var(--color-foreground))]">{tTools('vectorExtractor.emptyTitle')}</h4>
                     <p className="text-[10px]">{tTools('vectorExtractor.emptyDescription')}</p>
                   </div>
                 ) : (
                   <div className="space-y-5 animate-in fade-in zoom-in-95 duration-200">
                     
                     {/* SVG Preview Box */}
-                    <div className="border border-[hsl(var(--color-border))] rounded-2xl p-4 bg-white flex items-center justify-center aspect-video shadow-sm relative overflow-hidden">
-                      <div className="absolute top-2 left-2 text-[8px] font-bold text-zinc-400">Preview</div>
+                    <div className="border border-[hsl(var(--color-border))] rounded-xl p-4 bg-white flex items-center justify-center aspect-video relative overflow-hidden">
+                      <div className="absolute top-2 left-2 text-[10px] text-zinc-500">Preview</div>
                       <div 
                         className="w-20 h-20 flex items-center justify-center"
                         dangerouslySetInnerHTML={{ __html: `<svg viewBox="0 0 100 100" width="100%" height="100%">${selectedElementHtml}</svg>` }}
@@ -380,7 +379,7 @@ export function PDFVectorExtractorTool({ className = '' }: PDFVectorExtractorToo
 
                     {/* Recolor panel */}
                     <div className="space-y-2">
-                      <label className="text-[11px] font-bold text-[hsl(var(--color-muted-foreground))] flex items-center gap-1.5">
+                      <label className="text-[11px] font-medium text-[hsl(var(--color-muted-foreground))] flex items-center gap-1.5">
                         <Palette className="w-4 h-4" /> {tTools('vectorExtractor.colorFill')}
                       </label>
                       <div className="flex items-center gap-3">
@@ -388,14 +387,14 @@ export function PDFVectorExtractorTool({ className = '' }: PDFVectorExtractorToo
                           type="color"
                           value={elementColor}
                           onChange={(e) => setElementColor(e.target.value)}
-                          className="w-10 h-10 rounded-xl cursor-pointer border-0 bg-transparent"
+                          className="w-10 h-10 rounded-lg cursor-pointer border-0 bg-transparent"
                         />
-                        <code className="text-xs font-mono font-bold">{elementColor}</code>
+                        <code className="text-xs font-mono font-medium">{elementColor}</code>
                       </div>
                     </div>
 
                     {/* Actions list */}
-                    <div className="space-y-2.5 pt-2 border-t border-[hsl(var(--color-border))]">
+                    <div className="space-y-2 pt-2 border-t border-[hsl(var(--color-border))]">
                       
                       {/* Copy Code */}
                       <Button 
@@ -433,7 +432,7 @@ export function PDFVectorExtractorTool({ className = '' }: PDFVectorExtractorToo
                     filename={file.name.replace(/\.pdf$/i, `_page_${targetPage}.svg`)}
                     variant="primary"
                     size="lg"
-                    className="w-full py-4 font-bold shadow-lg"
+                    className="w-full"
                     showFileSize
                   />
                 )}

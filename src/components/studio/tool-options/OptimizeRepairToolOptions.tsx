@@ -39,7 +39,7 @@ export function OptimizeRepairToolOptions({
       return (
         <div className="space-y-4">
           <div className="rounded-xl border border-border/70 bg-card p-4 space-y-3">
-            <label className="text-xs font-semibold text-muted-foreground uppercase tracking-wider block">
+            <label className="text-xs font-medium text-muted-foreground block">
               {isZh ? '线性化 Fast Web View 选项' : 'Linearization Options'}
             </label>
             <div className="flex items-center justify-between text-xs">
@@ -67,13 +67,13 @@ export function OptimizeRepairToolOptions({
       return (
         <div className="space-y-4">
           <div className="rounded-xl border border-border/70 bg-card p-4 space-y-3">
-            <label className="text-xs font-semibold text-muted-foreground uppercase tracking-wider block">
+            <label className="text-xs font-medium text-muted-foreground block">
               {isZh ? '扫描件倾斜校正与纠偏' : 'Deskew & Align'}
             </label>
             <div className="space-y-1.5">
               <div className="flex justify-between text-xs">
                 <span>{isZh ? '霍夫变换灵敏度阈值' : 'Hough Sensitivity Threshold'}</span>
-                <span className="font-semibold text-primary">{threshold}</span>
+                <span className="font-medium text-primary">{threshold}</span>
               </div>
               <input
                 type="range"
@@ -109,7 +109,7 @@ export function OptimizeRepairToolOptions({
       return (
         <div className="space-y-4">
           <div className="rounded-xl border border-border/70 bg-card p-4 space-y-3">
-            <label className="text-xs font-semibold text-muted-foreground uppercase tracking-wider block">
+            <label className="text-xs font-medium text-muted-foreground block">
               {isZh ? '转换为 PDF/A 归档规范' : 'PDF/A Compliance'}
             </label>
             <div className="space-y-1.5">
@@ -168,7 +168,7 @@ export function OptimizeRepairToolOptions({
       return (
         <div className="space-y-4">
           <div className="rounded-xl border border-border/70 bg-card p-4 space-y-3">
-            <label className="text-xs font-semibold text-muted-foreground uppercase tracking-wider block">
+            <label className="text-xs font-medium text-muted-foreground block">
               {isZh ? '字体转曲 / 矢量轮廓化' : 'Font to Outlines'}
             </label>
             <div className="space-y-1.5">
@@ -203,7 +203,7 @@ export function OptimizeRepairToolOptions({
       return (
         <div className="space-y-4">
           <div className="rounded-xl border border-border/70 bg-card p-4 space-y-3">
-            <label className="text-xs font-semibold text-muted-foreground uppercase tracking-wider block">
+            <label className="text-xs font-medium text-muted-foreground block">
               {isZh ? '图层 (OCG) 管理' : 'Layer Management'}
             </label>
             <div className="space-y-1.5">
@@ -240,13 +240,13 @@ export function OptimizeRepairToolOptions({
       return (
         <div className="space-y-4">
           <div className="rounded-xl border border-border/70 bg-card p-4 space-y-3">
-            <label className="text-xs font-semibold text-muted-foreground uppercase tracking-wider block">
+            <label className="text-xs font-medium text-muted-foreground block">
               {isZh ? '墨水屏电子书阅读优化' : 'E-Ink Optimizer'}
             </label>
             <div className="space-y-1.5">
               <div className="flex justify-between text-xs">
                 <span>{isZh ? '黑度对比度提升' : 'Black Contrast Boost'}</span>
-                <span className="font-semibold text-primary">+{contrastOffset}%</span>
+                <span className="font-medium text-primary">+{contrastOffset}%</span>
               </div>
               <input
                 type="range"
@@ -260,7 +260,7 @@ export function OptimizeRepairToolOptions({
             <div className="space-y-1.5 pt-2">
               <div className="flex justify-between text-xs">
                 <span>{isZh ? '笔画文字加粗膨胀' : 'Stroke Dilation'}</span>
-                <span className="font-semibold text-primary">{dilationAmount} px</span>
+                <span className="font-medium text-primary">{dilationAmount} px</span>
               </div>
               <input
                 type="range"
@@ -283,7 +283,7 @@ export function OptimizeRepairToolOptions({
       return (
         <div className="space-y-4">
           <div className="rounded-xl border border-border/70 bg-card p-4 space-y-3">
-            <label className="text-xs font-semibold text-muted-foreground uppercase tracking-wider block">
+            <label className="text-xs font-medium text-muted-foreground block">
               {isZh ? '批量去水印参数' : 'Batch Watermark Remover'}
             </label>
             <div className="space-y-1.5">
@@ -315,7 +315,7 @@ export function OptimizeRepairToolOptions({
       return (
         <div className="space-y-4">
           <div className="rounded-xl border border-border/70 bg-card p-4 space-y-3">
-            <label className="text-xs font-semibold text-muted-foreground uppercase tracking-wider block">
+            <label className="text-xs font-medium text-muted-foreground block">
               {isZh ? '死链检测与自动修复' : 'Dead Link Debugger'}
             </label>
             <div className="space-y-1.5">
@@ -353,7 +353,7 @@ export function OptimizeRepairToolOptions({
       return (
         <div className="space-y-4">
           <div className="rounded-xl border border-border/70 bg-card p-4 space-y-3">
-            <label className="text-xs font-semibold text-muted-foreground uppercase tracking-wider block">
+            <label className="text-xs font-medium text-muted-foreground block">
               {isZh ? '手写笔记与墨水增强' : 'Handwriting Ink Booster'}
             </label>
             <div className="space-y-1.5">
@@ -382,7 +382,7 @@ export function OptimizeRepairToolOptions({
             <div className="space-y-1.5 pt-2">
               <div className="flex justify-between text-xs">
                 <span>{isZh ? '二值化阈值' : 'Threshold'}</span>
-                <span className="font-semibold text-primary">{threshold}</span>
+                <span className="font-medium text-primary">{threshold}</span>
               </div>
               <input
                 type="range"
@@ -396,7 +396,7 @@ export function OptimizeRepairToolOptions({
             <div className="space-y-1.5 pt-2">
               <div className="flex justify-between text-xs">
                 <span>{isZh ? '黑度加深' : 'Contrast'}</span>
-                <span className="font-semibold text-primary">{contrast}x</span>
+                <span className="font-medium text-primary">{contrast}x</span>
               </div>
               <input
                 type="range"

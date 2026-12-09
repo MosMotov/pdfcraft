@@ -1,6 +1,7 @@
 'use client';
 
 import React, { useState, useCallback, useRef, useEffect } from 'react';
+import { FileText, Loader2 } from 'lucide-react';
 import { useTranslations } from 'next-intl';
 import { FileUploader } from '../FileUploader';
 import { ProcessingProgress, ProcessingStatus } from '../ProcessingProgress';
@@ -635,12 +636,12 @@ export function WatermarkTool({ className = '' }: WatermarkToolProps) {
             <Card variant="outlined">
               <div className="flex items-center justify-between">
                 <div className="flex items-center gap-3">
-                  <svg className="w-10 h-10 text-red-500 shrink-0" viewBox="0 0 24 24" fill="currentColor">
-                    <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6z" />
-                  </svg>
+                  <div className="w-10 h-10 shrink-0 rounded-lg bg-[hsl(var(--color-muted))] flex items-center justify-center text-[hsl(var(--color-muted-foreground))]">
+                    <FileText className="w-5 h-5" />
+                  </div>
                   <div className="min-w-0">
-                    <p className="font-medium text-gray-900 dark:text-gray-100 truncate">{file.name}</p>
-                    <p className="text-sm text-gray-500 dark:text-gray-400">{formatSize(file.size)}</p>
+                    <p className="font-medium text-[hsl(var(--color-foreground))] truncate">{file.name}</p>
+                    <p className="slug">{formatSize(file.size)}</p>
                   </div>
                 </div>
                 <Button variant="ghost" size="sm" onClick={handleClearFile} disabled={isProcessing}>
@@ -650,7 +651,7 @@ export function WatermarkTool({ className = '' }: WatermarkToolProps) {
             </Card>
 
             <Card variant="outlined" size="lg">
-              <h3 className="text-lg font-medium mb-4 text-gray-900 dark:text-gray-100">
+              <h3 className="text-lg font-medium mb-4 text-[hsl(var(--color-foreground))]">
                 {tTools('optionsTitle')}
               </h3>
 
@@ -663,10 +664,10 @@ export function WatermarkTool({ className = '' }: WatermarkToolProps) {
                     value="text"
                     checked={watermarkType === 'text'}
                     onChange={() => setWatermarkType('text')}
-                    className="w-4 h-4 text-blue-600"
+                    className="w-4 h-4 text-[hsl(var(--color-primary))]"
                     disabled={isProcessing}
                   />
-                  <span className="text-sm font-medium text-gray-700 dark:text-gray-300">
+                  <span className="text-sm font-medium text-[hsl(var(--color-foreground))]">
                     {tTools('textWatermark')}
                   </span>
                 </label>
@@ -677,10 +678,10 @@ export function WatermarkTool({ className = '' }: WatermarkToolProps) {
                     value="image"
                     checked={watermarkType === 'image'}
                     onChange={() => setWatermarkType('image')}
-                    className="w-4 h-4 text-blue-600"
+                    className="w-4 h-4 text-[hsl(var(--color-primary))]"
                     disabled={isProcessing}
                   />
-                  <span className="text-sm font-medium text-gray-700 dark:text-gray-300">
+                  <span className="text-sm font-medium text-[hsl(var(--color-foreground))]">
                     {tTools('imageWatermark')}
                   </span>
                 </label>
@@ -690,7 +691,7 @@ export function WatermarkTool({ className = '' }: WatermarkToolProps) {
               {watermarkType === 'text' && (
                 <div className="space-y-4">
                   <div>
-                    <label className="block text-sm font-medium mb-1 text-gray-700 dark:text-gray-300">
+                    <label className="block text-sm font-medium mb-1 text-[hsl(var(--color-foreground))]">
                       {tTools('watermarkText')}
                     </label>
                     <input
@@ -698,7 +699,7 @@ export function WatermarkTool({ className = '' }: WatermarkToolProps) {
                       value={watermarkText}
                       onChange={(e) => setWatermarkText(e.target.value)}
                       placeholder={tTools('textPlaceholder') || 'CONFIDENTIAL'}
-                      className="w-full px-3 py-2 border rounded-lg bg-white dark:bg-gray-800 border-gray-300 dark:border-gray-600 text-gray-900 dark:text-gray-100"
+                      className="w-full px-3 py-2 border rounded-lg bg-[hsl(var(--color-background))] border-[hsl(var(--color-border))] text-[hsl(var(--color-foreground))]"
                       disabled={isProcessing}
                     />
                   </div>
@@ -706,10 +707,10 @@ export function WatermarkTool({ className = '' }: WatermarkToolProps) {
                   <div className="grid grid-cols-2 gap-4">
                     <div>
                       <div className="flex justify-between items-center mb-1">
-                        <label className="text-sm font-medium text-gray-700 dark:text-gray-300">
+                        <label className="text-sm font-medium text-[hsl(var(--color-foreground))]">
                           {tTools('fontSize')}
                         </label>
-                        <span className="text-xs text-gray-500 dark:text-gray-400">{fontSize}pt</span>
+                        <span className="text-xs text-[hsl(var(--color-muted-foreground))]">{fontSize}pt</span>
                       </div>
                       <input
                         type="range"
@@ -722,7 +723,7 @@ export function WatermarkTool({ className = '' }: WatermarkToolProps) {
                       />
                     </div>
                     <div>
-                      <label className="block text-sm font-medium mb-1 text-gray-700 dark:text-gray-300">
+                      <label className="block text-sm font-medium mb-1 text-[hsl(var(--color-foreground))]">
                         {tTools('color')}
                       </label>
                       <div className="flex items-center gap-2">
@@ -730,14 +731,14 @@ export function WatermarkTool({ className = '' }: WatermarkToolProps) {
                           type="color"
                           value={textColor}
                           onChange={(e) => setTextColor(e.target.value)}
-                          className="w-9 h-9 p-0.5 cursor-pointer rounded border border-gray-300 dark:border-gray-600 shrink-0"
+                          className="w-9 h-9 p-0.5 cursor-pointer rounded border border-[hsl(var(--color-border))] shrink-0"
                           disabled={isProcessing}
                         />
                         <input
                           type="text"
                           value={textColor}
                           onChange={(e) => setTextColor(e.target.value)}
-                          className="flex-1 px-3 py-1.5 border rounded-lg bg-white dark:bg-gray-800 border-gray-300 dark:border-gray-600 text-gray-900 dark:text-gray-100 text-sm"
+                          className="flex-1 px-3 py-1.5 border rounded-lg bg-[hsl(var(--color-background))] border-[hsl(var(--color-border))] text-[hsl(var(--color-foreground))] text-sm"
                           disabled={isProcessing}
                         />
                       </div>
@@ -747,10 +748,10 @@ export function WatermarkTool({ className = '' }: WatermarkToolProps) {
                   <div className="grid grid-cols-2 gap-4">
                     <div>
                       <div className="flex justify-between items-center mb-1">
-                        <label className="text-sm font-medium text-gray-700 dark:text-gray-300">
+                        <label className="text-sm font-medium text-[hsl(var(--color-foreground))]">
                           {tTools('opacity')}
                         </label>
-                        <span className="text-xs text-gray-500 dark:text-gray-400">{Math.round(textOpacity * 100)}%</span>
+                        <span className="text-xs text-[hsl(var(--color-muted-foreground))]">{Math.round(textOpacity * 100)}%</span>
                       </div>
                       <input
                         type="range"
@@ -765,10 +766,10 @@ export function WatermarkTool({ className = '' }: WatermarkToolProps) {
                     </div>
                     <div>
                       <div className="flex justify-between items-center mb-1">
-                        <label className="text-sm font-medium text-gray-700 dark:text-gray-300">
+                        <label className="text-sm font-medium text-[hsl(var(--color-foreground))]">
                           {tTools('angle')}
                         </label>
-                        <span className="text-xs text-gray-500 dark:text-gray-400">{textAngle}°</span>
+                        <span className="text-xs text-[hsl(var(--color-muted-foreground))]">{textAngle}°</span>
                       </div>
                       <input
                         type="range"
@@ -789,18 +790,18 @@ export function WatermarkTool({ className = '' }: WatermarkToolProps) {
               {watermarkType === 'image' && (
                 <div className="space-y-4">
                   <div>
-                    <label className="block text-sm font-medium mb-1 text-gray-700 dark:text-gray-300">
+                    <label className="block text-sm font-medium mb-1 text-[hsl(var(--color-foreground))]">
                       {tTools('watermarkImage')}
                     </label>
                     <input
                       type="file"
                       accept="image/png, image/jpeg"
                       onChange={handleImageSelected}
-                      className="w-full px-3 py-2 border rounded-lg bg-white dark:bg-gray-800 border-gray-300 dark:border-gray-600 text-gray-900 dark:text-gray-100 file:mr-4 file:py-1.5 file:px-3 file:rounded-md file:border-0 file:text-sm file:font-semibold file:bg-blue-600 file:text-white hover:file:bg-blue-700"
+                      className="w-full px-3 py-2 border rounded-lg bg-[hsl(var(--color-background))] border-[hsl(var(--color-border))] text-[hsl(var(--color-foreground))] file:mr-4 file:py-1.5 file:px-3 file:rounded-md file:border-0 file:text-sm file:font-medium file:bg-[hsl(var(--color-muted))] file:text-[hsl(var(--color-foreground))] hover:file:bg-[hsl(var(--color-muted-foreground)/0.15)]"
                       disabled={isProcessing}
                     />
                     {imageFile && (
-                      <p className="text-sm text-gray-500 dark:text-gray-400 mt-1">
+                      <p className="text-sm text-[hsl(var(--color-muted-foreground))] mt-1">
                         {imageFile.name} ({formatSize(imageFile.size)})
                       </p>
                     )}
@@ -809,10 +810,10 @@ export function WatermarkTool({ className = '' }: WatermarkToolProps) {
                   <div className="grid grid-cols-2 gap-4">
                     <div>
                       <div className="flex justify-between items-center mb-1">
-                        <label className="text-sm font-medium text-gray-700 dark:text-gray-300">
+                        <label className="text-sm font-medium text-[hsl(var(--color-foreground))]">
                           {tTools('scale')}
                         </label>
-                        <span className="text-xs text-gray-500 dark:text-gray-400">{imageScale}%</span>
+                        <span className="text-xs text-[hsl(var(--color-muted-foreground))]">{imageScale}%</span>
                       </div>
                       <input
                         type="range"
@@ -827,10 +828,10 @@ export function WatermarkTool({ className = '' }: WatermarkToolProps) {
                     </div>
                     <div>
                       <div className="flex justify-between items-center mb-1">
-                        <label className="text-sm font-medium text-gray-700 dark:text-gray-300">
+                        <label className="text-sm font-medium text-[hsl(var(--color-foreground))]">
                           {tTools('opacity')}
                         </label>
-                        <span className="text-xs text-gray-500 dark:text-gray-400">{Math.round(imageOpacity * 100)}%</span>
+                        <span className="text-xs text-[hsl(var(--color-muted-foreground))]">{Math.round(imageOpacity * 100)}%</span>
                       </div>
                       <input
                         type="range"
@@ -847,10 +848,10 @@ export function WatermarkTool({ className = '' }: WatermarkToolProps) {
 
                   <div>
                     <div className="flex justify-between items-center mb-1">
-                      <label className="text-sm font-medium text-gray-700 dark:text-gray-300">
+                      <label className="text-sm font-medium text-[hsl(var(--color-foreground))]">
                         {tTools('angle')}
                       </label>
-                      <span className="text-xs text-gray-500 dark:text-gray-400">{imageAngle}°</span>
+                      <span className="text-xs text-[hsl(var(--color-muted-foreground))]">{imageAngle}°</span>
                     </div>
                     <input
                       type="range"
@@ -868,12 +869,12 @@ export function WatermarkTool({ className = '' }: WatermarkToolProps) {
 
               {/* 9-Grid Position Presets (only shown when repeat is false) */}
               {!repeatWatermark && (
-                <div className="mt-5 pt-4 border-t border-gray-100 dark:border-gray-800">
+                <div className="mt-5 pt-4 border-t border-[hsl(var(--color-border))]">
                   <div className="flex items-center justify-between mb-2">
-                    <label className="text-sm font-medium text-gray-700 dark:text-gray-300">
+                    <label className="text-sm font-medium text-[hsl(var(--color-foreground))]">
                       {tTools('position')}
                     </label>
-                    <span className="text-xs text-gray-400">
+                    <span className="text-xs font-mono tabular-nums text-[hsl(var(--color-muted-foreground))]">
                       ({Math.round(watermarkX * 100)}%, {Math.round(watermarkY * 100)}%)
                     </span>
                   </div>
@@ -889,10 +890,10 @@ export function WatermarkTool({ className = '' }: WatermarkToolProps) {
                             setWatermarkY(p.y);
                           }}
                           disabled={isProcessing}
-                          className={`py-1.5 px-2 text-xs rounded-md font-medium transition-all ${
+                          className={`py-1.5 px-2 text-xs rounded-md font-medium transition-colors ${
                             active
-                              ? 'bg-blue-600 text-white shadow-sm ring-2 ring-blue-500/30'
-                              : 'bg-gray-100 hover:bg-gray-200 dark:bg-gray-800 dark:hover:bg-gray-700 text-gray-700 dark:text-gray-300'
+                              ? 'bg-[hsl(var(--color-primary))] text-[hsl(var(--color-primary-foreground))]'
+                              : 'bg-[hsl(var(--color-muted))] hover:bg-[hsl(var(--color-muted-foreground)/0.15)] text-[hsl(var(--color-foreground))]'
                           }`}
                         >
                           {p.label}
@@ -907,7 +908,7 @@ export function WatermarkTool({ className = '' }: WatermarkToolProps) {
             {/* Repeat Watermark Options */}
             <Card variant="outlined" size="lg">
               <div className="flex items-center justify-between mb-4">
-                <h3 className="text-lg font-medium text-gray-900 dark:text-gray-100">
+                <h3 className="text-lg font-medium text-[hsl(var(--color-foreground))]">
                   {tTools('repeatTitle')}
                 </h3>
                 <label className="flex items-center gap-2 cursor-pointer select-none">
@@ -921,7 +922,7 @@ export function WatermarkTool({ className = '' }: WatermarkToolProps) {
                     />
                     <div
                       className={`w-11 h-6 rounded-full transition-colors ${
-                        repeatWatermark ? 'bg-blue-600' : 'bg-gray-300 dark:bg-gray-600'
+                        repeatWatermark ? 'bg-[hsl(var(--color-primary))]' : 'bg-[hsl(var(--color-muted-foreground)/0.3)]'
                       }`}
                     />
                     <div
@@ -930,7 +931,7 @@ export function WatermarkTool({ className = '' }: WatermarkToolProps) {
                       }`}
                     />
                   </div>
-                  <span className="text-sm font-medium text-gray-700 dark:text-gray-300">
+                  <span className="text-sm font-medium text-[hsl(var(--color-foreground))]">
                     {tTools('repeatEnable')}
                   </span>
                 </label>
@@ -940,7 +941,7 @@ export function WatermarkTool({ className = '' }: WatermarkToolProps) {
                 <div className="space-y-4">
                   <div className="grid grid-cols-2 gap-4">
                     <div>
-                      <div className="flex justify-between text-xs text-gray-500 dark:text-gray-400 mb-1">
+                      <div className="flex justify-between text-xs text-[hsl(var(--color-muted-foreground))] mb-1">
                         <span>{tTools('repeatSpacingX')}</span>
                         <span>{repeatSpacingX}pt</span>
                       </div>
@@ -956,7 +957,7 @@ export function WatermarkTool({ className = '' }: WatermarkToolProps) {
                       />
                     </div>
                     <div>
-                      <div className="flex justify-between text-xs text-gray-500 dark:text-gray-400 mb-1">
+                      <div className="flex justify-between text-xs text-[hsl(var(--color-muted-foreground))] mb-1">
                         <span>{tTools('repeatSpacingY')}</span>
                         <span>{repeatSpacingY}pt</span>
                       </div>
@@ -973,12 +974,12 @@ export function WatermarkTool({ className = '' }: WatermarkToolProps) {
                     </div>
                   </div>
 
-                  <div className="flex items-center justify-between pt-2 border-t border-gray-100 dark:border-gray-800">
+                  <div className="flex items-center justify-between pt-2 border-t border-[hsl(var(--color-border))]">
                     <div>
-                      <p className="text-sm font-medium text-gray-700 dark:text-gray-300">
+                      <p className="text-sm font-medium text-[hsl(var(--color-foreground))]">
                         {tTools('staggerTitle')}
                       </p>
-                      <p className="text-xs text-gray-500 dark:text-gray-400">
+                      <p className="text-xs text-[hsl(var(--color-muted-foreground))]">
                         {tTools('staggerDescription')}
                       </p>
                     </div>
@@ -993,7 +994,7 @@ export function WatermarkTool({ className = '' }: WatermarkToolProps) {
                         />
                         <div
                           className={`w-11 h-6 rounded-full transition-colors ${
-                            staggerWatermark ? 'bg-blue-600' : 'bg-gray-300 dark:bg-gray-600'
+                            staggerWatermark ? 'bg-[hsl(var(--color-primary))]' : 'bg-[hsl(var(--color-muted-foreground)/0.3)]'
                           }`}
                         />
                         <div
@@ -1016,14 +1017,14 @@ export function WatermarkTool({ className = '' }: WatermarkToolProps) {
                   id="flatten-watermark"
                   checked={flattenWatermark}
                   onChange={(e) => setFlattenWatermark(e.target.checked)}
-                  className="mt-1 w-4 h-4 rounded text-blue-600 border-gray-300 focus:ring-blue-500"
+                  className="mt-1 w-4 h-4 rounded text-[hsl(var(--color-primary))] border-[hsl(var(--color-border))] focus:ring-[hsl(var(--color-primary))]"
                   disabled={isProcessing}
                 />
                 <label htmlFor="flatten-watermark" className="cursor-pointer">
-                  <span className="block text-sm font-medium text-gray-900 dark:text-gray-100">
+                  <span className="block text-sm font-medium text-[hsl(var(--color-foreground))]">
                     {tTools('flattenTitle')}
                   </span>
-                  <span className="block text-xs text-gray-500 dark:text-gray-400 mt-0.5">
+                  <span className="block text-xs text-[hsl(var(--color-muted-foreground))] mt-0.5">
                     {tTools('flattenDescription')}
                   </span>
                 </label>
@@ -1032,7 +1033,7 @@ export function WatermarkTool({ className = '' }: WatermarkToolProps) {
 
             {/* Page Range Selection */}
             <Card variant="outlined" size="lg">
-              <h3 className="text-lg font-medium mb-4 text-gray-900 dark:text-gray-100">
+              <h3 className="text-lg font-medium mb-4 text-[hsl(var(--color-foreground))]">
                 {tTools('rangeTitle')}
               </h3>
 
@@ -1045,10 +1046,10 @@ export function WatermarkTool({ className = '' }: WatermarkToolProps) {
                       value="all"
                       checked={pageMode === 'all'}
                       onChange={() => setPageMode('all')}
-                      className="w-4 h-4 text-blue-600"
+                      className="w-4 h-4 text-[hsl(var(--color-primary))]"
                       disabled={isProcessing}
                     />
-                    <span className="text-sm font-medium text-gray-700 dark:text-gray-300">
+                    <span className="text-sm font-medium text-[hsl(var(--color-foreground))]">
                       {tTools('rangeAll')}
                     </span>
                   </label>
@@ -1059,10 +1060,10 @@ export function WatermarkTool({ className = '' }: WatermarkToolProps) {
                       value="odd"
                       checked={pageMode === 'odd'}
                       onChange={() => setPageMode('odd')}
-                      className="w-4 h-4 text-blue-600"
+                      className="w-4 h-4 text-[hsl(var(--color-primary))]"
                       disabled={isProcessing}
                     />
-                    <span className="text-sm font-medium text-gray-700 dark:text-gray-300">
+                    <span className="text-sm font-medium text-[hsl(var(--color-foreground))]">
                       {tTools('rangeOdd')}
                     </span>
                   </label>
@@ -1073,10 +1074,10 @@ export function WatermarkTool({ className = '' }: WatermarkToolProps) {
                       value="even"
                       checked={pageMode === 'even'}
                       onChange={() => setPageMode('even')}
-                      className="w-4 h-4 text-blue-600"
+                      className="w-4 h-4 text-[hsl(var(--color-primary))]"
                       disabled={isProcessing}
                     />
-                    <span className="text-sm font-medium text-gray-700 dark:text-gray-300">
+                    <span className="text-sm font-medium text-[hsl(var(--color-foreground))]">
                       {tTools('rangeEven')}
                     </span>
                   </label>
@@ -1087,10 +1088,10 @@ export function WatermarkTool({ className = '' }: WatermarkToolProps) {
                       value="custom"
                       checked={pageMode === 'custom'}
                       onChange={() => setPageMode('custom')}
-                      className="w-4 h-4 text-blue-600"
+                      className="w-4 h-4 text-[hsl(var(--color-primary))]"
                       disabled={isProcessing}
                     />
-                    <span className="text-sm font-medium text-gray-700 dark:text-gray-300">
+                    <span className="text-sm font-medium text-[hsl(var(--color-foreground))]">
                       {tTools('rangeCustom')}
                     </span>
                   </label>
@@ -1103,7 +1104,7 @@ export function WatermarkTool({ className = '' }: WatermarkToolProps) {
                       value={customPageRange}
                       onChange={(e) => setCustomPageRange(e.target.value)}
                       placeholder={tTools('rangePlaceholder')}
-                      className="w-full px-3 py-2 border rounded-lg bg-white dark:bg-gray-800 border-gray-300 dark:border-gray-600 text-gray-900 dark:text-gray-100 placeholder:text-gray-400"
+                      className="w-full px-3 py-2 border rounded-lg bg-[hsl(var(--color-background))] border-[hsl(var(--color-border))] text-[hsl(var(--color-foreground))] placeholder:text-[hsl(var(--color-muted-foreground))]"
                       disabled={isProcessing}
                     />
                   </div>
@@ -1162,23 +1163,24 @@ export function WatermarkTool({ className = '' }: WatermarkToolProps) {
             {/* Page Navigation Header */}
             <div className="w-full flex items-center justify-between px-2">
               <div className="flex items-center gap-2">
-                <h3 className="text-base font-semibold text-gray-900 dark:text-gray-100">
+                <h3 className="text-base font-medium text-[hsl(var(--color-foreground))]">
                   {tTools('previewTitle')}
                 </h3>
                 {isRenderingPage && (
-                  <span className="text-xs text-blue-600 dark:text-blue-400 animate-pulse">
+                  <span className="inline-flex items-center gap-1 text-xs text-[hsl(var(--color-muted-foreground))]">
+                    <Loader2 className="w-4 h-4 animate-spin" />
                     {tTools('previewGenerating')}
                   </span>
                 )}
               </div>
 
               {totalPages > 1 && (
-                <div className="flex items-center gap-1.5 bg-gray-100 dark:bg-gray-800 px-2 py-1 rounded-lg text-sm">
+                <div className="flex items-center gap-1.5 bg-[hsl(var(--color-muted))] px-2 py-1 rounded-lg text-sm">
                   <button
                     type="button"
                     onClick={() => setCurrentPage((p) => Math.max(1, p - 1))}
                     disabled={currentPage <= 1 || isRenderingPage}
-                    className="p-1 rounded hover:bg-gray-200 dark:hover:bg-gray-700 disabled:opacity-30 disabled:cursor-not-allowed"
+                    className="p-1 rounded hover:bg-[hsl(var(--color-muted-foreground)/0.15)] disabled:opacity-30 disabled:cursor-not-allowed"
                     aria-label="Previous Page"
                   >
                     <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
@@ -1186,7 +1188,7 @@ export function WatermarkTool({ className = '' }: WatermarkToolProps) {
                     </svg>
                   </button>
 
-                  <div className="flex items-center gap-1 text-xs text-gray-600 dark:text-gray-300">
+                  <div className="flex items-center gap-1 text-xs text-[hsl(var(--color-muted-foreground))]">
                     <span>{tTools('page')}</span>
                     <input
                       type="number"
@@ -1199,7 +1201,7 @@ export function WatermarkTool({ className = '' }: WatermarkToolProps) {
                           setCurrentPage(val);
                         }
                       }}
-                      className="w-10 text-center py-0.5 border border-gray-300 dark:border-gray-600 rounded bg-white dark:bg-gray-900 font-medium"
+                      className="w-10 text-center py-0.5 border border-[hsl(var(--color-border))] rounded bg-[hsl(var(--color-background))] font-mono tabular-nums"
                     />
                     <span>{tTools('of')} {totalPages} {tTools('pages')}</span>
                   </div>
@@ -1208,7 +1210,7 @@ export function WatermarkTool({ className = '' }: WatermarkToolProps) {
                     type="button"
                     onClick={() => setCurrentPage((p) => Math.min(totalPages, p + 1))}
                     disabled={currentPage >= totalPages || isRenderingPage}
-                    className="p-1 rounded hover:bg-gray-200 dark:hover:bg-gray-700 disabled:opacity-30 disabled:cursor-not-allowed"
+                    className="p-1 rounded hover:bg-[hsl(var(--color-muted-foreground)/0.15)] disabled:opacity-30 disabled:cursor-not-allowed"
                     aria-label="Next Page"
                   >
                     <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
@@ -1221,16 +1223,16 @@ export function WatermarkTool({ className = '' }: WatermarkToolProps) {
 
             {/* Hint */}
             {!repeatWatermark && (
-              <p className="text-xs text-gray-500 dark:text-gray-400 self-start px-2">
-                💡 {tTools('dragHint')}
+              <p className="text-xs text-[hsl(var(--color-muted-foreground))] self-start px-2">
+                {tTools('dragHint')}
               </p>
             )}
 
             {/* Preview Box & Overlay Container */}
-            <div className="w-full flex justify-center p-3 rounded-xl border border-dashed border-gray-300 dark:border-gray-700 bg-gray-50/80 dark:bg-gray-900/40 overflow-auto min-h-[500px]">
+            <div className="w-full flex justify-center p-3 rounded-xl border border-dashed border-[hsl(var(--color-border))] bg-[hsl(var(--color-muted)/0.5)] overflow-auto min-h-[500px]">
               <div
                 ref={previewContainerRef}
-                className="relative overflow-hidden select-none inline-block shadow-lg rounded bg-white transition-shadow hover:shadow-xl"
+                className="relative overflow-hidden select-none inline-block shadow-md rounded bg-white"
                 style={{ touchAction: 'none' }}
                 onPointerDown={handlePointerDown}
                 onPointerMove={handlePointerMove}
@@ -1262,10 +1264,10 @@ export function WatermarkTool({ className = '' }: WatermarkToolProps) {
                       transformOrigin: 'center center',
                     }}
                   >
-                    <div className="relative border-2 border-dashed border-blue-500/80 cursor-grab active:cursor-grabbing p-1 rounded group">
+                    <div className="relative border-2 border-dashed border-[hsl(var(--color-primary)/0.8)] cursor-grab active:cursor-grabbing p-1 rounded group">
                       {watermarkType === 'text' ? (
                         <div
-                          className="whitespace-nowrap select-none font-bold"
+                          className="whitespace-nowrap select-none font-medium"
                           style={{
                             fontSize: `${Math.max(10, Math.round(fontSize * displayScale))}px`,
                             color: textColor,
@@ -1295,19 +1297,19 @@ export function WatermarkTool({ className = '' }: WatermarkToolProps) {
                       {/* 4 Corner Resize Handles */}
                       <div
                         data-handle="nw"
-                        className="resize-handle absolute -top-1.5 -left-1.5 w-3.5 h-3.5 bg-white border-2 border-blue-600 rounded-sm cursor-nw-resize pointer-events-auto z-10 hover:scale-125 transition-transform"
+                        className="resize-handle absolute -top-1.5 -left-1.5 w-3.5 h-3.5 bg-white border-2 border-[hsl(var(--color-primary))] rounded-sm cursor-nw-resize pointer-events-auto z-10 transition-transform"
                       />
                       <div
                         data-handle="ne"
-                        className="resize-handle absolute -top-1.5 -right-1.5 w-3.5 h-3.5 bg-white border-2 border-blue-600 rounded-sm cursor-ne-resize pointer-events-auto z-10 hover:scale-125 transition-transform"
+                        className="resize-handle absolute -top-1.5 -right-1.5 w-3.5 h-3.5 bg-white border-2 border-[hsl(var(--color-primary))] rounded-sm cursor-ne-resize pointer-events-auto z-10 transition-transform"
                       />
                       <div
                         data-handle="sw"
-                        className="resize-handle absolute -bottom-1.5 -left-1.5 w-3.5 h-3.5 bg-white border-2 border-blue-600 rounded-sm cursor-sw-resize pointer-events-auto z-10 hover:scale-125 transition-transform"
+                        className="resize-handle absolute -bottom-1.5 -left-1.5 w-3.5 h-3.5 bg-white border-2 border-[hsl(var(--color-primary))] rounded-sm cursor-sw-resize pointer-events-auto z-10 transition-transform"
                       />
                       <div
                         data-handle="se"
-                        className="resize-handle absolute -bottom-1.5 -right-1.5 w-3.5 h-3.5 bg-white border-2 border-blue-600 rounded-sm cursor-se-resize pointer-events-auto z-10 hover:scale-125 transition-transform"
+                        className="resize-handle absolute -bottom-1.5 -right-1.5 w-3.5 h-3.5 bg-white border-2 border-[hsl(var(--color-primary))] rounded-sm cursor-se-resize pointer-events-auto z-10 transition-transform"
                       />
                     </div>
                   </div>

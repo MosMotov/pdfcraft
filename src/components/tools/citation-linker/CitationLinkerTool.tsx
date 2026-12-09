@@ -257,14 +257,14 @@ export function CitationLinkerTool({ className = '' }: CitationLinkerToolProps) 
 
       {/* Error Alert */}
       {error && (
-        <div className="p-4 rounded-2xl bg-red-50 dark:bg-red-950/20 border border-red-200 dark:border-red-900/50 text-red-700 dark:text-red-400">
-          <p className="text-sm font-semibold">{error}</p>
+        <div className="p-4 rounded-2xl bg-red-500/10 border border-red-500/20 text-red-700 dark:text-red-400">
+          <p className="text-sm font-medium">{error}</p>
         </div>
       )}
 
       {/* File Metadata Overview */}
       {file && (
-        <Card variant="outlined" className="p-4 flex items-center justify-between border-2 border-[hsl(var(--color-primary)/0.25)] rounded-2xl">
+        <Card variant="outlined" className="p-4 flex items-center justify-between rounded-2xl">
           <div className="flex items-center gap-3">
             <svg className="w-10 h-10 text-red-500" viewBox="0 0 24 24" fill="currentColor">
               <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6z" />
@@ -272,11 +272,11 @@ export function CitationLinkerTool({ className = '' }: CitationLinkerToolProps) 
               <text x="7" y="17" fontSize="6" fill="white" fontWeight="bold">PDF</text>
             </svg>
             <div>
-              <p className="font-semibold text-sm text-[hsl(var(--color-foreground))] truncate max-w-[280px]" title={file.name}>
+              <p className="font-medium text-sm text-[hsl(var(--color-foreground))] truncate max-w-[280px]" title={file.name}>
                 {file.name}
               </p>
-              <p className="text-xs text-[hsl(var(--color-muted-foreground))]">
-                {totalPages > 0 ? `${totalPages} ${t('pdfToCbz.pagesLabel') || 'pages'}` : t('citationLinker.scanningMetadata')} • {(file.size / (1024 * 1024)).toFixed(2)} MB
+              <p className="slug">
+                {totalPages > 0 ? `${totalPages} ${t('pdfToCbz.pagesLabel') || 'pages'}` : t('citationLinker.scanningMetadata')} · {(file.size / (1024 * 1024)).toFixed(2)} MB
               </p>
             </div>
           </div>
@@ -292,12 +292,12 @@ export function CitationLinkerTool({ className = '' }: CitationLinkerToolProps) 
           
           {/* LEFT: Citation Configuration & List */}
           <div className="lg:col-span-5 flex flex-col space-y-6">
-            <Card variant="default" className="flex-1 p-6 rounded-[2rem] border border-white/20 dark:border-zinc-800/40 bg-white/40 dark:bg-black/30 backdrop-blur-md flex flex-col justify-between shadow-xl">
+            <Card variant="default" className="flex-1 p-6 rounded-2xl flex flex-col justify-between">
               
               <div className="space-y-4">
                 <div className="border-b border-[hsl(var(--color-border))] pb-3">
-                  <h3 className="text-base font-bold text-[hsl(var(--color-foreground))] flex items-center gap-2">
-                    <Settings2 className="w-5 h-5 text-[hsl(var(--color-primary))]" />
+                  <h3 className="text-base font-medium text-[hsl(var(--color-foreground))] flex items-center gap-2">
+                    <Settings2 className="w-4 h-4 text-[hsl(var(--color-muted-foreground))]" />
                     {t('citationLinker.optionsTitle')}
                   </h3>
                 </div>
@@ -308,30 +308,30 @@ export function CitationLinkerTool({ className = '' }: CitationLinkerToolProps) 
                       type="checkbox"
                       checked={detectDoi}
                       onChange={(e) => setDetectDoi(e.target.checked)}
-                      className="w-4.5 h-4.5 rounded border-zinc-300 text-[hsl(var(--color-primary))] focus:ring-[hsl(var(--color-primary))]"
+                      className="w-4 h-4 rounded border-[hsl(var(--color-border))] accent-[hsl(var(--color-primary))] focus:ring-[hsl(var(--color-primary))]"
                     />
-                    <span className="text-xs font-semibold text-[hsl(var(--color-foreground))]">{t('citationLinker.detectDoi')}</span>
+                    <span className="text-xs font-medium text-[hsl(var(--color-foreground))]">{t('citationLinker.detectDoi')}</span>
                   </label>
                   <label className="flex items-center gap-3 cursor-pointer">
                     <input
                       type="checkbox"
                       checked={fallbackToPageJump}
                       onChange={(e) => setFallbackToPageJump(e.target.checked)}
-                      className="w-4.5 h-4.5 rounded border-zinc-300 text-[hsl(var(--color-primary))] focus:ring-[hsl(var(--color-primary))]"
+                      className="w-4 h-4 rounded border-[hsl(var(--color-border))] accent-[hsl(var(--color-primary))] focus:ring-[hsl(var(--color-primary))]"
                     />
-                    <span className="text-xs font-semibold text-[hsl(var(--color-foreground))]">{t('citationLinker.enableGoto')}</span>
+                    <span className="text-xs font-medium text-[hsl(var(--color-foreground))]">{t('citationLinker.enableGoto')}</span>
                   </label>
                 </div>
 
                 {/* Edit Link input */}
                 {selectedCitation && (
-                  <div className="p-4 bg-[hsl(var(--color-muted)/0.3)] border border-[hsl(var(--color-border))] rounded-2xl space-y-3 animate-in fade-in zoom-in-95 duration-200">
+                  <div className="p-4 bg-[hsl(var(--color-muted))] border border-[hsl(var(--color-border))] rounded-xl space-y-3 animate-in fade-in duration-200">
                     <div className="flex items-center justify-between">
-                      <span className="text-xs font-bold text-amber-500">{t('citationLinker.editingCitation', { marker: selectedCitation.marker })}</span>
-                      <span className="text-[10px] opacity-60">{t('citationLinker.citationPage', { page: selectedCitation.pageNum })}</span>
+                      <span className="text-xs font-medium text-[hsl(var(--color-foreground))]">{t('citationLinker.editingCitation', { marker: selectedCitation.marker })}</span>
+                      <span className="text-xs font-mono tabular-nums text-[hsl(var(--color-muted-foreground))]">{t('citationLinker.citationPage', { page: selectedCitation.pageNum })}</span>
                     </div>
                     
-                    <p className="text-[11px] leading-relaxed line-clamp-2 text-zinc-500 dark:text-zinc-400">
+                    <p className="text-xs leading-relaxed line-clamp-2 text-[hsl(var(--color-muted-foreground))]">
                       {t('citationLinker.citationRef', { ref: selectedCitation.refText })}
                     </p>
 
@@ -341,10 +341,10 @@ export function CitationLinkerTool({ className = '' }: CitationLinkerToolProps) 
                         value={editUrl}
                         onChange={(e) => setEditUrl(e.target.value)}
                         placeholder={t('citationLinker.doiPlaceholder')}
-                        className="flex-1 px-3 py-2 text-xs rounded-xl bg-white dark:bg-zinc-800 border border-[hsl(var(--color-border))] focus:ring-1 focus:ring-[hsl(var(--color-primary))]"
+                        className="flex-1 px-3 py-2 text-xs rounded-lg bg-[hsl(var(--color-background))] border border-[hsl(var(--color-border))] focus:ring-1 focus:ring-[hsl(var(--color-primary))]"
                       />
                       <Button size="sm" variant="primary" onClick={handleSaveUrl}>
-                        <Check className="w-3.5 h-3.5" />
+                        <Check className="w-4 h-4" />
                       </Button>
                     </div>
                   </div>
@@ -352,10 +352,10 @@ export function CitationLinkerTool({ className = '' }: CitationLinkerToolProps) 
 
                 {/* Citations checklist */}
                 <div className="space-y-2">
-                  <label className="text-xs font-bold text-[hsl(var(--color-muted-foreground))] uppercase tracking-wider">
+                  <label className="text-xs font-medium text-[hsl(var(--color-muted-foreground))]">
                     {t('citationLinker.citationListTitle', { count: citations.length })}
                   </label>
-                  <div className="space-y-1.5 max-h-[160px] overflow-y-auto pr-1">
+                  <div className="space-y-1 max-h-[160px] overflow-y-auto pr-1">
                     {citations.map((c) => (
                       <div
                         key={c.id}
@@ -363,23 +363,23 @@ export function CitationLinkerTool({ className = '' }: CitationLinkerToolProps) 
                           setSelectedCitation(c);
                           setEditUrl(c.url);
                         }}
-                        className={`p-2.5 rounded-xl border flex items-center justify-between text-xs cursor-pointer transition-all ${
+                        className={`p-2 rounded-lg border flex items-center justify-between text-xs cursor-pointer transition-colors ${
                           selectedCitation?.id === c.id
-                            ? 'border-[hsl(var(--color-primary))] bg-[hsl(var(--color-primary)/0.035)]'
-                            : 'border-[hsl(var(--color-border))] bg-[hsl(var(--color-card))] hover:bg-[hsl(var(--color-muted)/0.3)]'
+                            ? 'border-[hsl(var(--color-primary))] bg-[hsl(var(--color-primary)/0.05)]'
+                            : 'border-[hsl(var(--color-border))] bg-[hsl(var(--color-card))] hover:bg-[hsl(var(--color-muted))]'
                         }`}
                       >
                         <div className="flex items-center gap-2">
-                          <span className="font-bold text-[hsl(var(--color-foreground))]">{c.marker}</span>
-                          <span className="text-[10px] text-zinc-400">Page {c.pageNum}</span>
+                          <span className="font-medium text-[hsl(var(--color-foreground))]">{c.marker}</span>
+                          <span className="font-mono tabular-nums text-[hsl(var(--color-muted-foreground))]">Page {c.pageNum}</span>
                         </div>
                         <div className="flex items-center gap-1.5">
                           {c.url ? (
-                            <span className="text-[10px] text-emerald-500 font-bold flex items-center gap-0.5">
-                              <Link2 className="w-3 h-3" /> DOI
+                            <span className="text-[hsl(var(--color-foreground))] flex items-center gap-1">
+                              <Link2 className="w-4 h-4 text-[hsl(var(--color-muted-foreground))]" /> DOI
                             </span>
                           ) : (
-                            <span className="text-[10px] text-zinc-400 font-medium">{t('citationLinker.gotoPage')}</span>
+                            <span className="text-[hsl(var(--color-muted-foreground))]">{t('citationLinker.gotoPage')}</span>
                           )}
                         </div>
                       </div>
@@ -393,38 +393,23 @@ export function CitationLinkerTool({ className = '' }: CitationLinkerToolProps) 
                 <Button
                   variant="primary"
                   size="lg"
-                  className="w-full py-4 font-bold shadow-lg flex items-center justify-center gap-2"
+                  className="w-full font-medium flex items-center justify-center gap-2"
                   onClick={handleApplyLinks}
                 >
-                  <GitBranch className="w-5 h-5" />
+                  <GitBranch className="w-4 h-4" />
                   {t('citationLinker.injectLink')}
                 </Button>
               </div>
             </Card>
           </div>
 
-          {/* RIGHT: Interactive Glassmorphism Citation Star Map */}
+          {/* RIGHT: citation map */}
           <div className="lg:col-span-7 flex flex-col justify-between">
-            <Card variant="outlined" className="flex-1 p-6 bg-[hsl(var(--color-card))] border-2 border-dashed border-[hsl(var(--color-border))] rounded-[2rem] flex flex-col items-center justify-center relative overflow-hidden shadow-inner h-full min-h-[420px]">
+            <Card variant="outlined" className="flex-1 p-6 bg-[hsl(var(--color-card))] rounded-2xl flex flex-col items-center justify-center relative overflow-hidden h-full min-h-[420px]">
               
               {/* Star Topology SVG Map */}
               <div className="absolute inset-0 z-10 flex items-center justify-center pointer-events-none">
                 <svg className="w-full h-full opacity-60">
-                  <defs>
-                    <radialGradient id="star-glow" cx="50%" cy="50%" r="50%">
-                      <stop offset="0%" stopColor="hsl(var(--color-primary))" stopOpacity="0.15" />
-                      <stop offset="100%" stopColor="hsl(var(--color-primary))" stopOpacity="0" />
-                    </radialGradient>
-                    {/* Glowing path filter */}
-                    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
-                      <feGaussianBlur stdDeviation="3" result="blur" />
-                      <feComposite in="SourceGraphic" in2="blur" operator="over" />
-                    </filter>
-                  </defs>
-                  
-                  {/* Central Glow */}
-                  <circle cx="50%" cy="50%" r="150" fill="url(#star-glow)" />
-
                   {/* Connected line graphs */}
                   {citations.slice(0, 10).map((c, idx) => {
                     const angle = (idx * (2 * Math.PI)) / Math.min(10, citations.length);
@@ -435,7 +420,7 @@ export function CitationLinkerTool({ className = '' }: CitationLinkerToolProps) 
                     const strokeColor = isSelected 
                       ? 'hsl(var(--color-primary))' 
                       : c.url 
-                        ? 'rgba(16, 185, 129, 0.4)' 
+                        ? 'rgba(113, 113, 122, 0.6)' 
                         : 'rgba(156, 163, 175, 0.3)';
                     const strokeDash = isSelected ? 'none' : c.url ? 'none' : '4,4';
 
@@ -448,20 +433,9 @@ export function CitationLinkerTool({ className = '' }: CitationLinkerToolProps) 
                           x2={`${x}%`}
                           y2={`${y}%`}
                           stroke={strokeColor}
-                          strokeWidth={isSelected ? 2.5 : 1.2}
+                          strokeWidth={isSelected ? 2 : 1}
                           strokeDasharray={strokeDash}
-                          filter={isSelected ? 'url(#glow)' : ''}
                         />
-                        {/* Shimmer pulse effect along active link lines */}
-                        {c.url && (
-                          <circle r="3" fill="#10b981">
-                            <animateMotion
-                              path={`M 170 210 L ${1.7 * x + 85} ${2.1 * y + 105}`}
-                              dur="3s"
-                              repeatCount="indefinite"
-                            />
-                          </circle>
-                        )}
                       </g>
                     );
                   })}
@@ -472,9 +446,9 @@ export function CitationLinkerTool({ className = '' }: CitationLinkerToolProps) 
               <div className="w-full h-full relative z-20 flex items-center justify-center">
                 
                 {/* Central paper node */}
-                <div className="w-20 h-20 rounded-full border-4 border-[hsl(var(--color-primary)/0.6)] bg-white dark:bg-zinc-800 shadow-2xl flex flex-col items-center justify-center text-center p-2 z-30 transform hover:scale-105 transition-transform">
-                  <FileText className="w-6 h-6 text-[hsl(var(--color-primary))]" />
-                  <span className="text-[9px] font-black mt-1 leading-none uppercase">Paper</span>
+                <div className="w-20 h-20 rounded-full border border-[hsl(var(--color-border))] bg-[hsl(var(--color-card))] shadow-sm flex flex-col items-center justify-center text-center p-2 z-30">
+                  <FileText className="w-6 h-6 text-[hsl(var(--color-muted-foreground))]" />
+                  <span className="text-[11px] font-medium mt-1 leading-none text-[hsl(var(--color-muted-foreground))]">Paper</span>
                 </div>
 
                 {/* Circumferential nodes (slice first 10 for layout clarity) */}
@@ -497,16 +471,16 @@ export function CitationLinkerTool({ className = '' }: CitationLinkerToolProps) 
                       style={{
                         transform: `translate(${x}px, ${y}px)`,
                       }}
-                      className={`absolute w-12 h-12 rounded-xl flex flex-col items-center justify-center text-center cursor-pointer transition-all hover:scale-110 shadow-lg border-2 z-30 ${
+                      className={`absolute w-12 h-12 rounded-xl flex flex-col items-center justify-center text-center cursor-pointer transition-colors border z-30 ${
                         isSelected
-                          ? 'border-[hsl(var(--color-primary))] bg-[hsl(var(--color-primary)/0.15)] ring-2 ring-[hsl(var(--color-primary)/0.3)]'
+                          ? 'border-[hsl(var(--color-primary))] bg-[hsl(var(--color-primary)/0.1)]'
                           : c.url
-                            ? 'border-emerald-500/50 bg-emerald-50/90 dark:bg-emerald-950/20'
-                            : 'border-zinc-300 dark:border-zinc-700 bg-white/90 dark:bg-zinc-900/90'
+                            ? 'border-[hsl(var(--color-muted-foreground)/0.5)] bg-[hsl(var(--color-card))]'
+                            : 'border-dashed border-[hsl(var(--color-border))] bg-[hsl(var(--color-card))]'
                       }`}
                     >
-                      <span className="text-[10px] font-bold leading-none">{c.marker}</span>
-                      <span className="text-[8px] opacity-50 mt-1">P{c.pageNum}</span>
+                      <span className="text-xs font-medium leading-none">{c.marker}</span>
+                      <span className="text-[11px] font-mono tabular-nums text-[hsl(var(--color-muted-foreground))] mt-1">P{c.pageNum}</span>
                     </div>
                   );
                 })}
@@ -514,7 +488,7 @@ export function CitationLinkerTool({ className = '' }: CitationLinkerToolProps) 
               </div>
 
               {/* Topology Instructions Overlay */}
-              <div className="absolute bottom-4 left-4 right-4 flex items-center justify-between text-[10px] text-zinc-400 dark:text-zinc-500 z-30">
+              <div className="absolute bottom-4 left-4 right-4 flex items-center justify-between text-xs text-[hsl(var(--color-muted-foreground))] z-30">
                 <span>{t('citationLinker.doiExternalLink')}</span>
                 <span>{t('citationLinker.gotoPageLink')}</span>
               </div>
@@ -525,9 +499,9 @@ export function CitationLinkerTool({ className = '' }: CitationLinkerToolProps) 
         </div>
       )}
 
-      {/* Processing State (Rotating gear dynamic panel) */}
+      {/* Processing state */}
       {isProcessing && (
-        <Card variant="default" className="p-10 rounded-[2.5rem] bg-white/40 dark:bg-black/30 backdrop-blur-md border border-white/20 dark:border-zinc-800/40 flex flex-col items-center justify-center space-y-6 shadow-2xl">
+        <Card variant="default" className="p-10 rounded-2xl flex flex-col items-center justify-center space-y-6">
           {/* 3D Gear rotate animation */}
           <div className="relative w-24 h-24 flex items-center justify-center">
             <div 
@@ -543,7 +517,7 @@ export function CitationLinkerTool({ className = '' }: CitationLinkerToolProps) 
             {/* Small offset gear */}
             <div 
               style={{ transform: `rotate(${-gearAngle * 1.5}deg)` }}
-              className="absolute -top-1 -right-1 w-10 h-10 text-zinc-500 opacity-60"
+              className="absolute -top-1 -right-1 w-10 h-10 text-[hsl(var(--color-muted-foreground))] opacity-60"
             >
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" className="w-full h-full">
                 <circle cx="12" cy="12" r="3" />
@@ -553,7 +527,7 @@ export function CitationLinkerTool({ className = '' }: CitationLinkerToolProps) 
           </div>
 
           <div className="text-center space-y-2">
-            <h4 className="text-sm font-bold text-[hsl(var(--color-foreground))]">{t('citationLinker.injectingMessage')}</h4>
+            <h4 className="text-sm font-medium text-[hsl(var(--color-foreground))]">{t('citationLinker.injectingMessage')}</h4>
             <p className="text-xs text-[hsl(var(--color-muted-foreground))]">{progressMessage}</p>
           </div>
         </Card>
@@ -561,13 +535,13 @@ export function CitationLinkerTool({ className = '' }: CitationLinkerToolProps) 
 
       {/* Finished Stage (Success screen) */}
       {status === 'complete' && result && (
-        <Card variant="default" className="p-8 rounded-[2.5rem] bg-white/40 dark:bg-black/30 backdrop-blur-md border border-white/20 dark:border-zinc-800/40 text-center space-y-6 shadow-2xl">
-          <div className="w-16 h-16 rounded-full bg-emerald-500/10 text-emerald-500 flex items-center justify-center mx-auto">
-            <ShieldCheck className="w-10 h-10" />
+        <Card variant="default" className="p-8 rounded-2xl text-center space-y-6">
+          <div className="w-12 h-12 rounded-full bg-green-500/10 text-green-600 dark:text-green-500 flex items-center justify-center mx-auto">
+            <ShieldCheck className="w-6 h-6" />
           </div>
           
           <div className="space-y-2 max-w-sm mx-auto">
-            <h3 className="text-base font-extrabold text-[hsl(var(--color-foreground))]">{t('citationLinker.injectLink')}</h3>
+            <h3 className="text-base font-medium text-[hsl(var(--color-foreground))]">{t('citationLinker.injectLink')}</h3>
             <p className="text-xs text-[hsl(var(--color-muted-foreground))]">
               {t('citationLinker.successDesc', { count: citations.length })}
             </p>
@@ -579,7 +553,7 @@ export function CitationLinkerTool({ className = '' }: CitationLinkerToolProps) 
               filename={file?.name.replace(/\.pdf$/i, '_linked.pdf') || 'citations_linked.pdf'}
               variant="primary"
               size="lg"
-              className="flex-1 font-bold shadow-lg"
+              className="flex-1 font-medium"
               showFileSize
             />
           </div>

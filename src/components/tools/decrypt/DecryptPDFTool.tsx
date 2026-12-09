@@ -10,6 +10,7 @@ import { Card } from '@/components/ui/Card';
 import { Modal } from '@/components/ui/Modal';
 import { decryptPDF, type DecryptPDFOptions } from '@/lib/pdf/processors/decrypt';
 import type { ProcessOutput } from '@/types/pdf';
+import { Eye, EyeOff } from 'lucide-react';
 
 export interface DecryptPDFToolProps {
   /** Custom class name */
@@ -168,7 +169,7 @@ export function DecryptPDFTool({ className = '' }: DecryptPDFToolProps) {
       {/* Error Message */}
       {error && (
         <div 
-          className="p-4 rounded-[var(--radius-md)] bg-red-50 border border-red-200 text-red-700"
+          className="p-4 rounded-[var(--radius-md)] bg-red-500/10 border border-red-500/20 text-red-700 dark:text-red-400"
           role="alert"
         >
           <p className="text-sm">{error}</p>
@@ -217,9 +218,9 @@ export function DecryptPDFTool({ className = '' }: DecryptPDFToolProps) {
           
           <div className="space-y-4">
             {/* Privacy Notice */}
-            <div className="p-3 rounded-[var(--radius-sm)] bg-green-50 border border-green-200">
-              <p className="text-sm text-green-700">
-                {tTools('decryptPdf.privacyNotice') || '🔒 Your password is processed locally and never sent to any server.'}
+            <div className="p-3 rounded-[var(--radius-md)] bg-[hsl(var(--color-muted))] border border-[hsl(var(--color-border))]">
+              <p className="text-sm text-[hsl(var(--color-muted-foreground))]">
+                {tTools('decryptPdf.privacyNotice') || 'Your password is processed locally and never sent to any server.'}
               </p>
             </div>
 
@@ -245,7 +246,7 @@ export function DecryptPDFTool({ className = '' }: DecryptPDFToolProps) {
                   aria-label={showPassword ? 'Hide password' : 'Show password'}
                   className="absolute right-2 top-1/2 -translate-y-1/2 p-1 text-[hsl(var(--color-muted-foreground))] hover:text-[hsl(var(--color-foreground))]"
                 >
-                  {showPassword ? '🙈' : '👁️'}
+                  {showPassword ? <EyeOff className="w-4 h-4" /> : <Eye className="w-4 h-4" />}
                 </button>
               </div>
               <p id="decrypt-password-hint" className="mt-1 text-xs text-[hsl(var(--color-muted-foreground))]">
@@ -296,13 +297,13 @@ export function DecryptPDFTool({ className = '' }: DecryptPDFToolProps) {
       {/* Success Message */}
       {status === 'complete' && result && (
         <div 
-          className="p-4 rounded-[var(--radius-md)] bg-green-50 border border-green-200 text-green-700"
+          className="p-4 rounded-[var(--radius-md)] bg-green-500/10 border border-green-500/20 text-green-700 dark:text-green-400"
           role="status"
         >
           <p className="text-sm font-medium">
-            {tTools('decryptPdf.successMessage') || 'PDF decrypted successfully!'}
+            {tTools('decryptPdf.successMessage') || 'PDF decrypted'}
           </p>
-          <p className="text-xs mt-1 text-green-600">
+          <p className="text-xs mt-1">
             {tTools('decryptPdf.successHint') || 'The PDF is now unlocked and can be opened without a password.'}
           </p>
         </div>
@@ -317,8 +318,8 @@ export function DecryptPDFTool({ className = '' }: DecryptPDFToolProps) {
       >
         <div className="space-y-4">
           <div className="flex items-start gap-3">
-            <div className="flex-shrink-0 w-10 h-10 rounded-full bg-red-100 flex items-center justify-center">
-              <svg className="w-5 h-5 text-red-600" viewBox="0 0 20 20" fill="currentColor">
+            <div className="flex-shrink-0 w-10 h-10 rounded-full bg-red-500/10 flex items-center justify-center">
+              <svg className="w-5 h-5 text-red-600 dark:text-red-400" viewBox="0 0 20 20" fill="currentColor">
                 <path fillRule="evenodd" d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-7 4a1 1 0 11-2 0 1 1 0 012 0zm-1-9a1 1 0 00-1 1v4a1 1 0 102 0V6a1 1 0 00-1-1z" clipRule="evenodd" />
               </svg>
             </div>

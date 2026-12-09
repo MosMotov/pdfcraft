@@ -36,7 +36,7 @@
   },
   "common": {
     "brand": "PDFCraft",
-    "tagline": "专业PDF工具 - 免费且私密",
+    "tagline": "在浏览器中运行的 PDF 工具",
     "navigation": {
       "home": "首页",
       "tools": "工具",
@@ -129,7 +129,7 @@
       "finish": "完成",
       "skip": "跳过",
       "stepOf": "/",
-      "welcomeTitle": "欢迎使用PDFCraft！",
+      "welcomeTitle": "欢迎使用PDFCraft",
       "welcomeMessage": "想要快速了解如何使用我们的PDF工具吗？只需一分钟。",
       "helpButton": "帮助导览"
     },
@@ -179,7 +179,7 @@
       "uploadDescription": "系统基于霍夫变换直线拟合模型，毫秒级分析文档网格轴心，重绘歪斜扫描页面以完美实现物理水平对齐。",
       "optionsTitle": "倾斜对齐参数",
       "processButton": "执行物理纠偏对齐",
-      "successMessage": "文档扫描轴线水平纠偏成功！",
+      "successMessage": "文档扫描轴线水平纠偏成功",
       "compassTitle": "发光陀螺仪对齐罗盘",
       "clearButton": "清空",
       "gyroHelp": "右侧设置检测灵敏度。陀螺仪探针正在纠偏物理轴线。",
@@ -194,7 +194,7 @@
       "uploadDescription": "中缝智能矢量对齐切分。无损提取页面左右子栏并自动垂直串联，一键输出单栏排版适合移动端直接畅读。",
       "optionsTitle": "论文单栏重排设置",
       "processButton": "智能单栏矢量重排",
-      "successMessage": "学术论文双栏排版无损单栏重排成功！",
+      "successMessage": "学术论文双栏排版无损单栏重排成功",
       "previewTitle": "3D 微折叠透视渲染预览页",
       "clearButton": "清空",
       "splitRatio": "中缝定位分栏比例",
@@ -207,7 +207,7 @@
       "uploadDescription": "将各种 A3、Letter、信纸、发票或异形图纸自动等比缩放并置中对齐，一键导出规格绝对规整一致的标准 PDF。",
       "optionsTitle": "尺寸归一化设置",
       "processButton": "执行尺寸规格强归一",
-      "successMessage": "多规格页面尺寸完美归一成功！",
+      "successMessage": "多规格页面尺寸完美归一成功",
       "magnifierTitle": "3D 多规格纸张叠放收纳舱",
       "clearButton": "清空",
       "loadedFiles": "已加载 {count} 个多规格文档",
@@ -225,7 +225,7 @@
       "uploadDescription": "采用高级局部对比度直方图增强(CLAHE)算法。将手机拍摄照片中发黄、霉斑阴影背景强效漂白，加粗加浓蓝/黑色签字笔锋和红色印章。",
       "optionsTitle": "去噪增强设置",
       "processButton": "执行笔迹去噪漂白",
-      "successMessage": "手写笔锋与盖泥印迹局部对比度强效纯化成功！",
+      "successMessage": "手写笔锋与盖泥印迹局部对比度强效纯化成功",
       "magnifierTitle": "发光探照对比镜 (拖拽鼠标穿透漂除霉斑)",
       "clearButton": "清空",
       "inkTitle": "Handwritten Ink / 签字笔迹",
@@ -242,7 +242,7 @@
       "uploadDescription": "输入页数与纸张克重，毫秒级建模计算物理书脊宽度。自动画出压线折叠线，设计出超宽标准印刷书脊封面。",
       "optionsTitle": "胶装书脊压痕线计算",
       "processButton": "设计并导出书脊封套",
-      "successMessage": "胶装书脊厚度估算及印刷折叠封面生成成功！",
+      "successMessage": "胶装书脊厚度估算及印刷折叠封面生成成功",
       "magnifierTitle": "3D 书籍胶装折页模型 (按住鼠标左键任意旋转)",
       "spineWidthText": "预测书脊厚度: {width} mm",
       "spineTextLabel": "书脊版面铭刻文字",
@@ -260,7 +260,7 @@
       "uploadDescription": "在协议预览画面中任意点击即可瞬间定位。自动在特定坐标无损追加闪烁发光的‘此处签字’指示层和便捷跳转链接。",
       "optionsTitle": "指引标徽设置",
       "processButton": "向 PDF 注入签字雷达指引",
-      "successMessage": "合同签字指示标徽及跳转链接物理注入成功！",
+      "successMessage": "合同签字指示标徽及跳转链接物理注入成功",
       "anchorLabelDefault": "Sign Here / 此处签字",
       "magnifierTitle": "合同签字指引定位台 (在画面任意处点击以修改定位)",
       "clearButton": "清空",
@@ -272,7 +272,7 @@
       "uploadDescription": "采用纯物理级 MediaBox 矩阵裁剪模型。无损缩紧坐标空间，不做任何有损分辨率截图，原汁原味导出矢量图纸切片。",
       "optionsTitle": "激光切片参数设置",
       "processButton": "执行无损物理切片",
-      "successMessage": "超大工程蓝图局部矢量无损切片成功！",
+      "successMessage": "超大工程蓝图局部矢量无损切片成功",
       "magnifierTitle": "发光绿色激光切割网格 (按住拖拽以缩放裁剪网格)",
       "clearButton": "清空",
       "targetPageLabel": "目标切片页码",
@@ -284,7 +284,7 @@
       "uploadDescription": "自动无损物理拓宽 PDF 页面边界。在右侧或者底部完美拼接发光网格、课本横线、康奈尔信纸，供用户在离线状态下大展拳脚肆意批注记录。",
       "optionsTitle": "草稿留白方向及底网设置",
       "processButton": "执行草稿网格拼接",
-      "successMessage": "页面物理维度外扩及草稿便签格拼接成功！",
+      "successMessage": "页面物理维度外扩及草稿便签格拼接成功",
       "previewTitle": "3D 折页拼接草稿展示 (点击切换显示隐藏看折页动画)",
       "foldPad": "折叠草稿",
       "unfoldPad": "展平草稿",
@@ -302,7 +302,7 @@
       "uploadDescription": "将单张证件照或生活卡片在 5寸/6寸 高档相纸上矩阵式自动铺满排版。精确平铺并贴心地加盖物理虚线裁切刻度线，方便打印后用美工刀完美切割。",
       "optionsTitle": "印前排版与磁力网格设置",
       "processButton": "执行物理矩阵拼版贴版",
-      "successMessage": "多规格照片印前矩阵贴版排版及裁剪虚线加盖成功！",
+      "successMessage": "多规格照片印前矩阵贴版排版及裁剪虚线加盖成功",
       "previewTitle": "木质排版贴纸台 (磁性吸附拼版格子)",
       "clearButton": "清空",
       "photoSpecLabel": "目标证件照片尺寸规格",
@@ -318,7 +318,7 @@
       "uploadDescription": "智能识别发票金额并在本地自动换算汇率，为您盖印一张精美的本地化汇率折算记账卡片。",
       "optionsTitle": "外币发票换算设置",
       "processButton": "执行发票分析与换算",
-      "successMessage": "汇率折算记账印章成功盖印在外币发票上！",
+      "successMessage": "汇率折算记账印章成功盖印在外币发票上",
       "previewTitle": "发票换算记账沙盘",
       "clearButton": "清空",
       "convertedSuccess": "换算成功",
@@ -337,7 +337,7 @@
       "uploadDescription": "支持 PDF 或者是 JPG/PNG 图片。系统将智能对齐并拼合至 A4 规格。",
       "optionsTitle": "拼版拼合设置",
       "processButton": "一键生成国标拼大版",
-      "successMessage": "多规格证件A4拼版贴版成功！",
+      "successMessage": "多规格证件A4拼版贴版成功",
       "previewTitle": "证件拼合排版沙盘 (磁性碰撞吸附网格)",
       "clearButton": "清空",
       "frontLabel": "正面 (FRONT)",
@@ -355,7 +355,7 @@
       "uploadDescription": "系统将自动反序列化 PDF 批注流，提取所有高亮及文本划线并整理成结构化大纲。",
       "optionsTitle": "提取类型过滤",
       "processButton": "一键分析并提取大纲笔记",
-      "successMessage": "PDF文本划线高亮及批注摘要提取成功！",
+      "successMessage": "PDF文本划线高亮及批注摘要提取成功",
       "previewTitle": "大纲笔记本预览舱",
       "clearButton": "清空",
       "formatLabel": "导出格式",
@@ -373,7 +373,7 @@
       "uploadDescription": "接收水印文本关键词，从底层内容流中定位擦除 Tj/TJ 数据块，完全保留原始矢量分辨率。",
       "optionsTitle": "水印擦除净化选项",
       "processButton": "一键分析并物理擦除",
-      "successMessage": "PDF批量水印流物理擦除清除成功！",
+      "successMessage": "PDF批量水印流物理擦除清除成功",
       "previewTitle": "高精内容流去水印沙盘",
       "clearButton": "清空",
       "emptyStateDescription": "智能检索 Tj/TJ 文本操作数流，物理剔除背景特定文本层，不做任何有损转图，无缝维持高清晰度。",
@@ -386,7 +386,7 @@
       "uploadDescription": "系统采用 NLP 正则与坐标流检测。自动发现电话、邮箱、身份证等隐私，盖印黑色并抹除文本流防提取。",
       "optionsTitle": "脱敏规则设定",
       "processButton": "一键扫描并脱敏敏感隐私",
-      "successMessage": "PDF隐私敏感数据脱敏成功！",
+      "successMessage": "PDF隐私敏感数据脱敏成功",
       "previewTitle": "智能脱敏沙盘舱",
       "clearButton": "清空",
       "emptyStateDescription": "一键分析并用黑色图块完美掩盖敏感模式，从底层 PDF 字符流中完全擦除对应文本块，防止提取。",
@@ -401,7 +401,7 @@
       "uploadDescription": "系统基于字号高低层次与章节名序号自动反推标题大纲，并直接物理注入 /Outline 二进制书签结构。",
       "optionsTitle": "书签自动推导规则",
       "processButton": "一键推导并注入大纲书签",
-      "successMessage": "PDF多级书签大纲目录物理注入成功！",
+      "successMessage": "PDF多级书签大纲目录物理注入成功",
       "previewTitle": "3D 书签层级分支图",
       "clearButton": "清空",
       "emptyStateDescription": "自动检测字号与诸如“第一章”、“1.1”等层级表达式，并自动生成可多级展开的书签侧边栏。",
@@ -416,7 +416,7 @@
       "uploadDescription": "接收资产链接或编号清单，生成专属 QR / 条码，精确定位并批量注入到各页指定物理坐标上。",
       "optionsTitle": "资产条码批量注入选项",
       "processButton": "批量定位并盖印注入",
-      "successMessage": "资产条码/二维码批量定位注入成功！",
+      "successMessage": "资产条码/二维码批量定位注入成功",
       "previewTitle": "可视化注入对齐导轨舱",
       "clearButton": "清空",
       "gridLabel": "对齐导轨以左下角为原点 (X: {xPos}pt, Y: {yPos}pt)",
@@ -432,7 +432,7 @@
       "uploadDescription": "系统采用 Alpha 色差去杂噪算法。一键剥除背景杂色、光影褶皱，只留下通透立体的墨迹/红色盖章。",
       "optionsTitle": "墨迹去噪滤镜选项",
       "processButton": "提取纯净透明手写签章",
-      "successMessage": "手写签名/盖章背景去噪净化提取成功！",
+      "successMessage": "手写签名/盖章背景去噪净化提取成功",
       "previewTitle": "签字笔迹净化舱舱门",
       "clearButton": "清空",
       "emptyStateDescription": "拉动右侧净化离心滑条，白灰色背景杂讯将如水波般融化消失，仅保留高保真笔划线条。",
@@ -448,7 +448,7 @@
       "uploadDescription": "系统将遍历扫描文档内所有的 /URI 跳转动作，进行在线可达性探测，并允许在网页中一键热覆盖修复。",
       "optionsTitle": "超链接探测与重定向选项",
       "processButton": "开始全局超链接探测",
-      "successMessage": "PDF网页死链探测与坐标重定向覆盖成功！",
+      "successMessage": "PDF网页死链探测与坐标重定向覆盖成功",
       "previewTitle": "PDF 超链接深度探测脉络图",
       "clearButton": "清空",
       "detectingText": "探测链接可达性中...",
@@ -462,7 +462,7 @@
       "uploadDescription": "捕获标题并排版生成精美前置索引页，注入双向 GoTo 锚定定位器及“Back to TOC”双向边缘锚点。",
       "optionsTitle": "双向互动目录参数",
       "processButton": "一键生成并双向锚定",
-      "successMessage": "前置互动目录页及双向跳转锚点物理注入成功！",
+      "successMessage": "前置互动目录页及双向跳转锚点物理注入成功",
       "previewTitle": "互动目录折纸生成预览舱",
       "clearButton": "清空",
       "emptyStateDescription": "生成排版艺术感拉满的前置目录页，为每一章建立超链接；同时正文页边缘注入“Back to TOC”双向悬浮锚点。",
@@ -554,23 +554,23 @@
       "nextPage": "下一步",
       "prevPair": "上一页对齐",
       "pagePairIndex": "对齐序列 {current} / {total} 页",
-      "insertedPage": "📂 插入页 (Inserted Page)",
-      "deletedPage": "❌ 移除页 (Deleted Page)",
-      "detectedDiff": "⚠️ 检出 {percent}% 语义差异",
-      "noDiff": "✅ 无差异 (完全一致)",
+      "insertedPage": "插入页 (Inserted Page)",
+      "deletedPage": "移除页 (Deleted Page)",
+      "detectedDiff": "检出 {percent}% 语义差异",
+      "noDiff": "无差异 (完全一致)",
       "fullscreenTooltip": "全屏沉浸比对",
       "nextPair": "下一页对齐",
       "originalVersion": " (原版本)",
       "pageIndex": "第 {page} 页",
-      "removedText": "❌ 移除了文本",
-      "modifiedText": "⚠️ 文本被修改",
-      "paragraphMovedRight": "➡️ 段落在此处发生跨行位移",
-      "insertedPageTitle": "📂 插入页面 (Inserted Page)",
+      "removedText": "移除了文本",
+      "modifiedText": "文本被修改",
+      "paragraphMovedRight": "段落在此处发生跨行位移",
+      "insertedPageTitle": "插入页面 (Inserted Page)",
       "insertedPageDesc": "此页面为修改版本中强行增加的页面。原版本在此无对应映射，已自动实现隔空对齐。",
       "modifiedVersion": " (修改版)",
-      "addedText": "💚 新增了文本",
+      "addedText": "新增了文本",
       "paragraphMovedLeft": "⬅️ 承接自前方的段落跨行位移",
-      "deletedPageTitle": "❌ 移除页面 (Deleted Page)",
+      "deletedPageTitle": "移除页面 (Deleted Page)",
       "deletedPageDesc": "此页面在修改版本中已被完全删除。系统在此处插入空白对齐，以防扰乱后续页面的比对秩序。"
     },
     "compress": {
@@ -592,9 +592,9 @@
       "optimizeGraphics": "优化嵌入的所有图形资产",
       "clearMetadata": "强力清空作者/软件描述元数据",
       "processingButton": "优化执行中...",
-      "successTitle": "压缩操作执行完毕！",
+      "successTitle": "压缩操作执行完毕",
       "zipDownload": "打包下载 ZIP ({count} 个文件)",
-      "successDone": "文档优化压缩完毕！",
+      "successDone": "文档优化压缩完毕",
       "sizeInfo": "原始大小: {size} MB • 成功在本地清理了非必要废弃片段和无用元数据流。"
     },
     "deepSanitize": {
@@ -612,7 +612,7 @@
       "clearAnnotationsDesc": "将删除文档中的可点击外链、手写文字高亮和备注批注",
       "processButton": "执行深度净化脱敏",
       "riskReport": "扫描发现的安全风险排查报告:",
-      "successTitle": "深度元数据净化完成！",
+      "successTitle": "深度元数据净化完成",
       "successDesc": "已将原始文档的 XMP 元数据、描述字典、PieceInfo 缓冲、可选内容图层（OCG）全部剔除，并完成 xref 的物理重构。旧版本修改残留已不具恢复可能。"
     },
     "editPdf": {
@@ -678,7 +678,7 @@
       "enhanceContrast": "智能画质增强 (对比度与边缘锐化)",
       "enhanceContrastDesc": "自动校正暗部、发黄扫描件与浅色发票印记，大幅提升识别率",
       "copyText": "复制识别文本",
-      "copied": "已复制到剪贴板！",
+      "copied": "已复制到剪贴板",
       "openInEditor": "在直接编辑器中编辑",
       "openInEditorDesc": "无需下载，立即对生成的 PDF 进行正文修改与排版",
       "statsPages": "处理页数",
@@ -696,7 +696,7 @@
       "startOcr": "开始文字识别",
       "advantageTitle": "双层 PDF 核心优势:",
       "advantageDesc": "重构后的可搜索 PDF 功能，会在后台计算 OCR 文字排版物理 Bounding Box，在原始 PDF 图层上层精确注入完全透明的文字图层 (Invisible Text Layer)。这不仅保持了原始扫描文件的图纸外观，还让文本完美支持划词复制、检索和选定。",
-      "successTitle": "文字识别提取完成！",
+      "successTitle": "文字识别提取完成",
       "successSearchablePdf": "双层可搜索 PDF 编译完成。原始扫描图片已被文字遮罩覆盖，您可以使用任意 PDF 查看器打开文件并进行划词搜索与复制。",
       "successText": "纯文本文件结构提取成功，已在下方显示文本流预览。",
       "previewTitle": "提取出来的文本流预览"
@@ -725,7 +725,7 @@
       "loopOverlayLabel": "C. 循环重复图层文档 (Loop Shorter Overlay Document)",
       "loopOverlayDesc": "当图层文件总页数短于主 PDF 时，自动循环重复套用该图层（例如信笺背景）。若关闭，则超出页数的页面不再应用覆叠。",
       "processButton": "开始应用覆叠生成 PDF",
-      "successMessage": "🎉 PDF 覆叠拼版处理成功！点击上方按钮进行下载。"
+      "successMessage": "PDF 覆叠拼版处理成功。点击上方按钮进行下载。"
     },
     "pageLabels": {
       "errorMetadata": "无法解析主 PDF 的元数据，该文件可能已损坏。",
@@ -755,7 +755,7 @@
       "prefixPlaceholder": "例如: Appendix-, A-",
       "startValueLabel": "起始数值 (Start Value)",
       "processButton": "开始注入 PageLabels",
-      "successMessage": "🎉 页面标签注入成功！请下载已签名的 PDF 并在专业阅读器中查看侧栏导航。",
+      "successMessage": "页面标签注入成功。请下载已签名的 PDF 并在专业阅读器中查看侧栏导航。",
       "previewTitle": "页面标签序列实时流预览",
       "algorithmTitle": "规则优先覆盖与不相交算法：",
       "algorithmDesc": "下方徽章代表 PDF 内部每一页最终算出的标签序列。物理页码旁的渐变色小徽章，即为其展现给用户的结构标签。",
@@ -799,7 +799,7 @@
       "einkGreyscale": "墨水屏灰阶处理",
       "einkGreyscaleDesc": "脱色加速墨水屏刷新率与画质对比度",
       "processButton": "开始提取编译 CBZ 漫画包",
-      "successMessage": "🎉 漫画 CBZ 打包成功！内置 metadata.opf 与 ComicInfo.xml 元数据。请一键下载。"
+      "successMessage": "漫画 CBZ 打包成功。内置 metadata.opf 与 ComicInfo.xml 元数据。请一键下载。"
     },
     "pdfToSlide": {
       "themeLabel": "PPT 主题基色",
@@ -841,10 +841,10 @@
       "tipDesc": "多页 TIFF (Multi-page TIFF) 在导入 Acrobat 或 Photoshop 时，可像 PDF 一样顺畅地进行页面上下滚动，但其完全由光栅位图构成。对图表和文字，我们极力推荐使用",
       "tipRecommend": "300 DPI",
       "processButton": "开始编译并生成多页 TIFF",
-      "successMessage": "🎉 单文件多页 TIFF 编译成功！所有页面已合并就位。一键极速下载。"
+      "successMessage": "单文件多页 TIFF 编译成功。所有页面已合并就位。一键极速下载。"
     },
     "removeBlankPages": {
-      "pagesCount": "{count} 页 • {size} MB",
+      "pagesCount": "{count} 页 · {size} MB",
       "summaryTitle": "过滤状态汇总",
       "totalLabel": "共 {count} 页",
       "blankLabel": "待删除: {count} 页",
@@ -891,7 +891,7 @@
       "inputTip": "输入提示：您可以输入任意角度，比如较大值，在失焦或按下回车时系统将自动取模规范化在 [-180°, 180°] 的等效区间内。",
       "processingButton": "旋转处理中...",
       "processButton": "开始旋转 {count} 个已校准页面",
-      "successMessage": "🎉 PDF 页面物理旋转保存成功！点击上方按钮进行下载。",
+      "successMessage": "PDF 页面物理旋转保存成功。点击上方按钮进行下载。",
       "previewTitle": "实时物理预览视窗",
       "previewHelp": "点击页面切换选择 • 拖拽左侧控制进行细粒度微调",
       "loadingPreview": "正在解压并加载 PDF 预览图...",
@@ -939,7 +939,7 @@
       "checking": "正在检查更新...",
       "errorTitle": "无法检查更新",
       "retry": "重试",
-      "latest": "已是最新版本！",
+      "latest": "已是最新版本",
       "latestDesc": "您当前使用的是最新版本的 PDFCraft ({version})。",
       "available": "发现新版本",
       "currentVersion": "当前版本",
@@ -958,13 +958,13 @@
       "newVersionBadge": "新版本",
       "toastPrompt": "新版本已发布，已优化应用稳定性与多项核心功能，推荐立即更新体验。",
       "viewDetails": "立即更新 / 查看详情",
-      "mirrorDownload": "⚡ 国内高速镜像通道下载",
+      "mirrorDownload": "国内高速镜像通道下载",
       "copyLink": "复制链接",
       "copyMirrorLink": "复制镜像直链",
       "openingBrowser": "正在打开系统浏览器...",
-      "downloadStartedNotice": "已唤起浏览器开始下载！若未自动弹出，可点击右侧按钮复制直链并在浏览器中粘贴。",
+      "downloadStartedNotice": "已唤起浏览器开始下载。若未自动弹出，可点击右侧按钮复制直链并在浏览器中粘贴。",
       "downloadFailedNotice": "无法自动打开浏览器，请点击复制按钮手动在浏览器中粘贴下载。",
-      "linkCopied": "下载链接已复制到剪贴板！"
+      "linkCopied": "下载链接已复制到剪贴板"
     }
   },
   "toolsPage": {
@@ -1098,7 +1098,7 @@
       },
       "accessible": {
         "title": "随处可用",
-        "description": "提供 9 种语言版本，可在任何带有现代浏览器的设备上工作。无需安装。"
+        "description": "提供 18 种语言版本，可在任何带有现代浏览器的设备上工作。无需安装。"
       },
       "free": {
         "title": "永久免费",
@@ -1157,7 +1157,7 @@
       "title": "发送消息",
       "description": "填写下面的表格，我们会尽快回复您。",
       "success": {
-        "title": "消息已发送！",
+        "title": "消息已发送",
         "description": "感谢您的联系。我们将在 24-48 小时内回复您。",
         "button": "发送另一条消息"
       },
@@ -1226,10 +1226,11 @@
   },
   "home": {
     "hero": {
-      "title": "专业PDF工具",
+      "title": "无需上传，即可编辑、合并和转换 PDF",
       "highlight": "专业工具",
-      "subtitle": "在浏览器中免费、私密、强大的PDF处理",
-      "cta": "开始使用"
+      "subtitle": "{count} 个在浏览器中运行的工具。文件始终留在你的设备上。",
+      "cta": "浏览工具",
+      "onDevice": "在此设备上"
     },
     "features": {
       "privacy": {
@@ -1247,12 +1248,12 @@
     },
     "popularTools": {
       "badge": "最热门",
-      "title": "热门 PDF 工具",
-      "description": "我们最常用的工具，帮助您更快地完成工作。"
+      "title": "常用工具",
+      "description": "大家最常打开的工具"
     },
     "categoriesSection": {
-      "title": "浏览所有工具分类",
-      "description": "{count}+ 个按类别组织的专业 PDF 工具",
+      "title": "按类别浏览",
+      "description": "六个类别，共 {count} 个工具",
       "toolsCount": "{count} 个工具"
     },
     "categoriesDescription": {
@@ -1302,8 +1303,8 @@
     "imageInput": "图片输入源",
     "fileInput": "通用文件输入源",
     "downloadPdf": "下载 PDF",
-    "downloadZip": "打包 ZIP 下载",
-    "outputCategory": "输出与导出 (Output & Export)",
+    "downloadZip": "打包为 ZIP 下载",
+    "outputCategory": "输出与导出",
     "noSavedWorkflows": "暂无已保存的工作流",
     "saveWorkflowHint": "创建并保存您的第一个工作流",
     "noFavorites": "暂无收藏的工作流",
@@ -1329,7 +1330,7 @@
     "description": "描述",
     "optional": "可选",
     "enterDescription": "输入描述...",
-    "workflowComplete": "工作流执行成功！",
+    "workflowComplete": "工作流执行成功",
     "downloadResults": "下载结果",
     "emptyTitle": "创建您的工作流",
     "emptyDescription": "从侧边栏拖拽工具来构建您的 PDF 处理管道。连接节点以定义处理顺序。",
@@ -1473,12 +1474,9 @@
     },
     "autoLayout": "一键整理布局",
     "duplicateNode": "复制节点",
-    "downloadZip": "打包为 ZIP 下载",
     "downloadIndividually": "分别下载各文件",
     "flowControl": "流程控制",
     "conditionGateway": "条件分支",
-    "downloadPdf": "下载 PDF",
-    "outputCategory": "输出与导出",
     "filenameLabel": "输出文件名"
   },
   "tools": {
@@ -1492,7 +1490,7 @@
     "useCases": "使用场景",
     "faq": "常见问题",
     "comingSoon": "此工具即将推出。",
-    "successTitle": "转换成功！",
+    "successTitle": "转换成功",
     "favorite": {
       "add": "添加收藏",
       "remove": "取消收藏",
@@ -1516,7 +1514,7 @@
       "optionsTitle": "合并选项",
       "preserveBookmarks": "保留书签（自动以原文件名生成目录书签）",
       "mergeButton": "合并文件为 PDF",
-      "successMessage": "文件合并成功！点击下载按钮保存您的 PDF 文件。"
+      "successMessage": "文件合并成功。点击下载按钮保存您的 PDF 文件。"
     },
     "gridCombine": {
       "uploadLabel": "上传PDF文件",
@@ -1532,7 +1530,7 @@
       "addBorder": "添加边框",
       "borderColor": "边框颜色",
       "combineButton": "合并PDF",
-      "successMessage": "PDF合并成功！点击下载按钮保存文件。",
+      "successMessage": "PDF合并成功。点击下载按钮保存文件。",
       "layoutPreview": "布局预览",
       "columns": "列",
       "rows": "行",
@@ -1584,7 +1582,7 @@
       "pagesLabel": "页",
       "sheetsLabel": "张",
       "perSheetLabel": "页/张",
-      "successMessage": "N-Up PDF 创建成功！点击下载按钮保存文件。"
+      "successMessage": "N-Up PDF 创建成功。点击下载按钮保存文件。"
     },
     "splitPdf": {
       "uploadLabel": "上传PDF文件",
@@ -1616,7 +1614,7 @@
       "pagePreviewTitle": "选择页面",
       "splitButton": "拆分PDF",
       "resultsTitle": "拆分结果",
-      "successMessage": "PDF拆分成功！点击下载按钮保存文件。",
+      "successMessage": "PDF拆分成功。点击下载按钮保存文件。",
       "modeVisualShort": "可视化选择",
       "modeBookmarksShort": "按书签",
       "modeNTimesShort": "N等分",
@@ -1632,7 +1630,7 @@
       "deleteButton": "删除页面",
       "pageRange": "页面范围",
       "pageRangePlaceholder": "例如：1, 3-5, 8",
-      "successMessage": "页面删除成功！点击下载按钮保存文件。"
+      "successMessage": "页面删除成功。点击下载按钮保存文件。"
     },
     "extractPages": {
       "uploadLabel": "上传PDF文件",
@@ -1644,7 +1642,7 @@
       "selectOdd": "奇数页",
       "selectEven": "偶数页",
       "extractButton": "提取页面",
-      "successMessage": "页面提取成功！点击下载按钮保存文件。"
+      "successMessage": "页面提取成功。点击下载按钮保存文件。"
     },
     "posterizePdf": {
       "uploadLabel": "上传PDF文件",
@@ -1662,7 +1660,7 @@
       "pageRangePlaceholder": "例如：1-5, 8, 10-15（留空表示所有页面）",
       "previewInfo": "每页将被分割为 {rows}×{cols} = {total} 个图块。",
       "createButton": "海报化PDF",
-      "successMessage": "PDF海报化成功！点击下载按钮保存文件。"
+      "successMessage": "PDF海报化成功。点击下载按钮保存文件。"
     },
     "digitalSign": {
       "uploadLabel": "上传要签名的 PDF",
@@ -1699,7 +1697,7 @@
       "textColorLabel": "文本颜色",
       "textSizeLabel": "文本大小",
       "signButton": "签名 PDF",
-      "successMessage": "PDF 签名成功！可以在任何 PDF 阅读器中验证签名。",
+      "successMessage": "PDF 签名成功。可以在任何 PDF 阅读器中验证签名。",
       "errorFetch": "获取证书链失败。请检查网络连接并重试。",
       "errorParse": "解析证书失败",
       "errorPEM": "读取 PEM 文件失败。",
@@ -1788,7 +1786,7 @@
       "numberOfPages": "页面数量",
       "insertPosition": "插入位置",
       "processButton": "应用更改",
-      "successMessage": "PDF处理成功！点击下载按钮保存文件。"
+      "successMessage": "PDF处理成功。点击下载按钮保存文件。"
     },
     "viewMetadata": {
       "uploadLabel": "上传PDF文件",
@@ -1810,7 +1808,7 @@
       "isLinearized": "线性化（快速Web视图）",
       "customMetadata": "其他元数据",
       "exportJson": "导出为JSON",
-      "successMessage": "元数据提取成功！如需要可导出为JSON。"
+      "successMessage": "元数据提取成功。如需要可导出为JSON。"
     },
     "editMetadata": {
       "uploadLabel": "上传PDF文件",
@@ -1832,7 +1830,7 @@
       "saveButton": "保存元数据",
       "editAnother": "编辑另一个PDF",
       "modificationNote": "保存时修改日期将自动更新。",
-      "successMessage": "元数据更新成功！点击下载按钮保存文件。",
+      "successMessage": "元数据更新成功。点击下载按钮保存文件。",
       "datesSection": "文档日期",
       "creationDate": "创建日期",
       "creationDateHelp": "文档最初创建的日期。",
@@ -1848,7 +1846,7 @@
       "saveDownload": "保存并下载",
       "saveError": "保存PDF失败。请使用工具栏中的导出按钮。",
       "savingMessage": "正在保存带注释的PDF...",
-      "successMessage": "PDF保存成功！点击下载按钮保存编辑后的文件。",
+      "successMessage": "PDF保存成功。点击下载按钮保存编辑后的文件。",
       "redactWarningTitle": "涂黑模式已激活",
       "redactWarningDescription": "选择要永久删除内容的区域。保存后涂黑的内容无法恢复。",
       "toolbar": {
@@ -1914,8 +1912,8 @@
       "batchMode": "拆分为多个PDF",
       "imagesPerPdf": "每个PDF的图片数",
       "batchModeHint": "将创建 {pdfCount} 个PDF文件，打包为ZIP压缩包。",
-      "batchSuccessMessage": "已成功从 {imageCount} 张图片创建 {pdfCount} 个PDF文件！点击下载按钮保存ZIP压缩包。",
-      "successMessage": "图片已成功转换为PDF！点击下载按钮保存文件。"
+      "batchSuccessMessage": "已成功从 {imageCount} 张图片创建 {pdfCount} 个PDF文件。点击下载按钮保存ZIP压缩包。",
+      "successMessage": "图片已成功转换为PDF。点击下载按钮保存文件。"
     },
     "compressPdf": {
       "uploadLabel": "上传PDF文件",
@@ -1945,8 +1943,8 @@
       "optimizeImages": "优化嵌入图片",
       "removeMetadata": "移除元数据（标题、作者等）",
       "compressButton": "压缩PDF",
-      "successMessage": "PDF压缩成功！",
-      "batchSuccessMessage": "所有PDF文件压缩成功！",
+      "successMessage": "PDF压缩成功",
+      "batchSuccessMessage": "所有PDF文件压缩成功",
       "downloadAllZip": "全部下载为ZIP",
       "originalSize": "原始：",
       "compressedSize": "压缩后：",
@@ -1962,7 +1960,7 @@
       "instruction4": "完成后点击下方的「保存签名PDF」",
       "flattenOption": "扁平化签名（推荐 - 使签名永久）",
       "saveButton": "保存签名PDF",
-      "successMessage": "PDF签名成功！"
+      "successMessage": "PDF签名成功"
     },
     "cropPdf": {
       "uploadLabel": "上传PDF文件",
@@ -1970,7 +1968,7 @@
       "pages": "页",
       "applyToAll": "应用到所有页面",
       "cropButton": "裁剪PDF",
-      "successMessage": "PDF裁剪成功！",
+      "successMessage": "PDF裁剪成功",
       "zoomIn": "放大",
       "zoomOut": "缩小",
       "resetZoom": "重置缩放",
@@ -1993,7 +1991,7 @@
       "reorderHint": "拖放页面以重新排序。使用箭头向上或向下移动页面。",
       "orderChanged": "页面顺序已更改。点击「应用更改」保存。",
       "applyButton": "应用更改",
-      "successMessage": "PDF页面重新整理成功！点击下载按钮保存文件。",
+      "successMessage": "PDF页面重新整理成功。点击下载按钮保存文件。",
       "duplicatePage": "复制",
       "deletePage": "删除",
       "cannotDeleteLast": "无法删除最后一页"
@@ -2003,7 +2001,7 @@
       "uploadDescription": "拖放PDF文件到此处进行修复。",
       "filesTitle": "要修复的文件",
       "repairButton": "修复PDF",
-      "successMessage": "PDF修复成功！"
+      "successMessage": "PDF修复成功"
     },
     "dividePages": {
       "uploadLabel": "上传PDF文件",
@@ -2016,7 +2014,7 @@
       "grid3x3": "3×3网格",
       "previewInfo": "每页将根据所选选项进行分割。",
       "divideButton": "分割页面",
-      "successMessage": "页面分割成功！"
+      "successMessage": "页面分割成功"
     },
     "extractAttachments": {
       "uploadLabel": "上传PDF文件",
@@ -2025,7 +2023,7 @@
       "extractButton": "提取附件",
       "extractedTitle": "已提取的附件",
       "downloadAll": "全部下载",
-      "successMessage": "附件提取成功！"
+      "successMessage": "附件提取成功"
     },
     "extractImages": {
       "uploadLabel": "上传PDF文件",
@@ -2041,7 +2039,7 @@
       "downloadAll": "全部下载",
       "downloadZip": "下载为ZIP",
       "page": "页面",
-      "successMessage": "图片提取成功！点击下载单个图片或使用\"下载为ZIP\"。",
+      "successMessage": "图片提取成功。点击下载单个图片或使用\"下载为ZIP\"。",
       "optionsTitle": "设置",
       "format": "输出格式",
       "minSize": "最小尺寸 (px)"
@@ -2050,7 +2048,7 @@
       "uploadLabel": "上传PDF文件",
       "uploadDescription": "拖放PDF文件到此处，或点击浏览。",
       "passwordTitle": "密码设置",
-      "privacyNotice": "🔒 您的密码在本地处理，永远不会发送到任何服务器。",
+      "privacyNotice": "您的密码在本地处理，永远不会发送到任何服务器。",
       "userPasswordLabel": "用户密码（打开文档）",
       "userPasswordPlaceholder": "输入打开PDF的密码",
       "userPasswordHint": "打开和查看PDF时需要此密码。",
@@ -2066,19 +2064,19 @@
       "permAccessibility": "允许辅助功能",
       "permAssembly": "允许组装",
       "encryptButton": "加密PDF",
-      "successMessage": "PDF加密成功！",
+      "successMessage": "PDF加密成功",
       "successHint": "请妥善保存您的密码。"
     },
     "decryptPdf": {
       "uploadLabel": "上传PDF文件",
       "uploadDescription": "拖放加密的PDF文件到此处。",
       "passwordTitle": "输入密码",
-      "privacyNotice": "🔒 您的密码在本地处理，永远不会发送到任何服务器。",
+      "privacyNotice": "您的密码在本地处理，永远不会发送到任何服务器。",
       "passwordLabel": "PDF密码",
       "passwordPlaceholder": "输入PDF密码",
       "passwordHint": "如果PDF仅有所有者密码限制，可留空。",
       "decryptButton": "解密PDF",
-      "successMessage": "PDF解密成功！",
+      "successMessage": "PDF解密成功",
       "successHint": "PDF现已解锁，无需密码即可打开。",
       "invalidPassword": "您输入的密码不正确，请检查后重试。"
     },
@@ -2090,7 +2088,7 @@
       "hint": "点击每页上的旋转按钮单独旋转，或使用上方按钮旋转所有页面。",
       "rotateAll": "旋转所有页面",
       "rotateButton": "旋转PDF",
-      "successMessage": "PDF页面旋转成功！点击下载按钮保存文件。",
+      "successMessage": "PDF页面旋转成功。点击下载按钮保存文件。",
       "angle": "旋转角度",
       "rotateRight": "向右旋转 90°",
       "rotateLeft": "向左旋转 90°",
@@ -2108,7 +2106,7 @@
       "applyToAll": "全部应用",
       "rotateButton": "旋转 PDF",
       "rotatedCount": "({count} 页已设置)",
-      "successMessage": "旋转完成！点击下载按钮保存文件。"
+      "successMessage": "旋转完成。点击下载按钮保存文件。"
     },
     "addBlankPage": {
       "uploadLabel": "上传PDF文件",
@@ -2124,7 +2122,7 @@
       "pageSize": "页面大小",
       "matchSource": "匹配源文件",
       "addButton": "添加空白页",
-      "successMessage": "空白页添加成功！点击下载按钮保存文件。"
+      "successMessage": "空白页添加成功。点击下载按钮保存文件。"
     },
     "reversePages": {
       "uploadLabel": "上传PDF文件",
@@ -2132,7 +2130,7 @@
       "infoTitle": "反转页面顺序",
       "infoDescription": "这将反转PDF中所有页面的顺序。最后一页将变成第一页，依此类推。",
       "reverseButton": "反转页面",
-      "successMessage": "页面顺序反转成功！点击下载按钮保存文件。"
+      "successMessage": "页面顺序反转成功。点击下载按钮保存文件。"
     },
     "alternateMerge": {
       "uploadLabel": "上传PDF文件",
@@ -2145,7 +2143,7 @@
       "howItWorks": "工作原理：",
       "howItWorksDescription": "页面交替合并：文件1的第1页，文件2的第1页，文件1的第2页，文件2的第2页，依此类推。如果文档页数不同，多余的页面将附加在末尾。",
       "mergeButton": "交替合并PDF",
-      "successMessage": "PDF交替合并成功！点击下载按钮保存文件。"
+      "successMessage": "PDF交替合并成功。点击下载按钮保存文件。"
     },
     "combineSinglePage": {
       "uploadLabel": "上传PDF文件",
@@ -2161,7 +2159,7 @@
       "separatorColor": "分隔线颜色",
       "previewInfo": "{pages} 页将合并为 1 个连续的{orientation}页面。",
       "combineButton": "合并页面",
-      "successMessage": "页面合并成功！点击下载按钮保存文件。"
+      "successMessage": "页面合并成功。点击下载按钮保存文件。"
     },
     "addAttachments": {
       "pdfFileTitle": "1. 选择PDF文件",
@@ -2177,7 +2175,7 @@
       "pageRange": "页面范围",
       "pageRangeHint": "指定要附加文件的页面。",
       "addButton": "添加附件",
-      "successMessage": "附件添加成功！点击下载按钮保存文件。"
+      "successMessage": "附件添加成功。点击下载按钮保存文件。"
     },
     "editAttachments": {
       "uploadLabel": "上传PDF文件",
@@ -2192,7 +2190,7 @@
       "selectAtLeastOne": "请至少选择一个附件进行移除。",
       "attachmentCount": "个附件",
       "saveButton": "保存更改",
-      "successMessage": "附件移除成功！点击下载按钮保存文件。"
+      "successMessage": "附件移除成功。点击下载按钮保存文件。"
     },
     "comparePdfs": {
       "file1Label": "第一个PDF（原始）",
@@ -2212,7 +2210,7 @@
       "pageOverview": "页面概览",
       "fullscreen": "全屏",
       "exitFullscreen": "退出全屏",
-      "successMessage": "比较完成！使用查看模式和页面导航来探索差异。"
+      "successMessage": "比较完成。使用查看模式和页面导航来探索差异。"
     },
     "pdfToZip": {
       "uploadLabel": "上传PDF文件",
@@ -2246,7 +2244,7 @@
       "preserveLineBreaks": "保留换行符",
       "wrapLines": "自动换行",
       "convertButton": "转换为PDF",
-      "successMessage": "文本已成功转换为PDF！点击下载按钮保存文件。"
+      "successMessage": "文本已成功转换为PDF。点击下载按钮保存文件。"
     },
     "txtToPdf": {
       "uploadLabel": "上传文本文件",
@@ -2261,7 +2259,7 @@
       "preserveLineBreaks": "保留换行符",
       "wrapLines": "自动换行",
       "convertButton": "转换为PDF",
-      "successMessage": "文本已成功转换为PDF！点击下载按钮保存文件。",
+      "successMessage": "文本已成功转换为PDF。点击下载按钮保存文件。",
       "modeUpload": "上传文件",
       "modeText": "输入文本",
       "enterText": "输入文本",
@@ -2287,7 +2285,7 @@
       "uploadLabel": "上传JSON文件",
       "uploadDescription": "拖放JSON文件到此处。",
       "convertButton": "转换为PDF",
-      "successMessage": "JSON已成功转换为PDF！"
+      "successMessage": "JSON已成功转换为PDF"
     },
     "pdfToImage": {
       "uploadLabel": "上传PDF文件",
@@ -2312,7 +2310,7 @@
       "convertButton": "转换为图片",
       "downloadZip": "全部下载为ZIP",
       "previewTitle": "转换后的图片",
-      "successMessage": "PDF已成功转换为图片！"
+      "successMessage": "PDF已成功转换为图片"
     },
     "pdfToSvg": {
       "uploadLabel": "上传PDF文件",
@@ -2327,7 +2325,7 @@
       "downloadZip": "全部下载为ZIP",
       "previewTitle": "转换后的SVG",
       "previewPage": "页面",
-      "successMessage": "PDF已成功转换为SVG！点击缩略图预览或下载单个文件。"
+      "successMessage": "PDF已成功转换为SVG。点击缩略图预览或下载单个文件。"
     },
     "pdfToGreyscale": {
       "uploadLabel": "上传PDF文件",
@@ -2345,7 +2343,7 @@
       "pageRangePlaceholder": "例如：1-3, 5, 7",
       "pageRangeHint": "留空表示所有页面",
       "convertButton": "转换为灰度",
-      "successMessage": "PDF已成功转换为灰度！"
+      "successMessage": "PDF已成功转换为灰度"
     },
     "pdfToJson": {
       "uploadLabel": "上传PDF文件",
@@ -2361,7 +2359,7 @@
       "pageRangeHint": "留空表示所有页面",
       "previewTitle": "JSON预览",
       "convertButton": "提取为JSON",
-      "successMessage": "PDF已成功提取为JSON！点击下载按钮保存文件。"
+      "successMessage": "PDF已成功提取为JSON。点击下载按钮保存文件。"
     },
     "ocrPdf": {
       "uploadLabel": "上传PDF文件",
@@ -2381,7 +2379,7 @@
       "pageRangeHint": "留空表示所有页面",
       "processButton": "开始OCR",
       "previewTitle": "提取文本预览",
-      "successMessage": "OCR完成！点击下载按钮保存文件。",
+      "successMessage": "OCR完成。点击下载按钮保存文件。",
       "infoTitle": "关于OCR",
       "infoText": "OCR（光学字符识别）从扫描文档和图像中提取文本。为获得最佳效果，请使用高质量扫描件并选择正确的语言。"
     },
@@ -2394,7 +2392,7 @@
       "useObjectStreams": "使用对象流以获得更好的压缩",
       "useObjectStreamsDesc": "推荐使用以获得更小的文件大小。如需与旧版PDF阅读器兼容，请禁用此选项。",
       "linearizeButton": "线性化PDF",
-      "successMessage": "PDF线性化成功！",
+      "successMessage": "PDF线性化成功",
       "filesProcessed": "文件：",
       "pages": "页数：",
       "originalSize": "原始：",
@@ -2423,7 +2421,7 @@
       "orientation": "方向",
       "standardSize": "标准尺寸",
       "showingFirst50": "显示前50页。下载JSON获取完整数据。",
-      "successMessage": "尺寸分析成功！"
+      "successMessage": "尺寸分析成功"
     },
     "removeRestrictions": {
       "uploadLabel": "上传PDF文件",
@@ -2435,7 +2433,7 @@
       "info": "此工具可移除阻止打印、复制和编辑的所有者密码限制。它适用于有权限限制的PDF，但无法移除打开文档所需的用户密码。",
       "warning": "请仅对您拥有或有权修改的PDF使用此工具。未经授权移除受版权保护材料的限制可能违反版权法。",
       "removeButton": "移除限制",
-      "successMessage": "PDF限制已成功移除！",
+      "successMessage": "PDF限制已成功移除",
       "originalSize": "原始大小：",
       "newSize": "新大小：",
       "successHint": "PDF现在可以无限制地打印、复制和编辑。",
@@ -2453,7 +2451,7 @@
       "removeMetadata": "移除元数据",
       "removeAnnotations": "移除注释",
       "sanitizeButton": "清理PDF",
-      "successMessage": "PDF清理成功！",
+      "successMessage": "PDF清理成功",
       "removedItems": "已移除："
     },
     "flattenPdf": {
@@ -2463,7 +2461,7 @@
       "flattenForms": "扁平化表单字段",
       "flattenAnnotations": "扁平化注释",
       "flattenButton": "扁平化PDF",
-      "successMessage": "PDF扁平化成功！"
+      "successMessage": "PDF扁平化成功"
     },
     "removeMetadata": {
       "uploadLabel": "上传PDF文件",
@@ -2481,7 +2479,7 @@
       "creationDate": "创建日期",
       "modificationDate": "修改日期",
       "removeButton": "移除元数据",
-      "successMessage": "元数据移除成功！",
+      "successMessage": "元数据移除成功",
       "removedFields": "已移除："
     },
     "changePermissions": {
@@ -2489,7 +2487,7 @@
       "uploadDescription": "拖放PDF文件到此处，或点击浏览。",
       "optionsTitle": "文档权限",
       "passwordTitle": "密码设置",
-      "privacyNotice": "🔒 您的密码在本地处理，永远不会发送到任何服务器。",
+      "privacyNotice": "您的密码在本地处理，永远不会发送到任何服务器。",
       "currentPasswordLabel": "当前密码（如果PDF已加密）",
       "currentPasswordPlaceholder": "输入当前密码",
       "currentPasswordHint": "如果PDF已受密码保护，则需要输入。",
@@ -2519,7 +2517,7 @@
       "allowAssembly": "允许组装",
       "allowAssemblyDesc": "用户可以插入、删除或旋转页面",
       "applyButton": "应用权限",
-      "successMessage": "权限更新成功！",
+      "successMessage": "权限更新成功",
       "successHint": "如需完全执行权限，请使用所有者密码加密PDF。",
       "invalidPassword": "您输入的当前密码不正确，请检查后重试。",
       "passwordRequired": "此PDF受密码保护，请输入当前密码以继续。"
@@ -2547,7 +2545,7 @@
       "orientLandscape": "横向",
       "maintainAspectRatio": "保持纵横比",
       "applyButton": "修复页面尺寸",
-      "successMessage": "页面尺寸修复成功！"
+      "successMessage": "页面尺寸修复成功"
     },
     "bookmark": {
       "uploadLabel": "上传 PDF 文件",
@@ -2558,7 +2556,7 @@
       "noBookmarks": "暂无书签。点击“添加书签”开始创建。",
       "hint": "点击书签可预览对应页面。使用 +/✎/× 进行添加子节点、编辑或删除。",
       "saveButton": "保存书签",
-      "successMessage": "书签保存成功！",
+      "successMessage": "书签保存成功",
       "sort": "排序",
       "sortByPage": "按页码排序",
       "extractExisting": "抽取现有书签",
@@ -2609,7 +2607,7 @@
       "firstPageSkipped": "首页将被跳过",
       "previewText": "预览：「{text}」",
       "addButton": "添加页码",
-      "successMessage": "页码添加成功！",
+      "successMessage": "页码添加成功",
       "zoomIn": "放大",
       "zoomOut": "缩小",
       "zoomReset": "重置缩放",
@@ -2657,7 +2655,7 @@
       "unsupportedImage": "不支持的图片格式，请使用 PNG 或 JPG。",
       "failed": "添加水印失败。",
       "addButton": "添加水印",
-      "successMessage": "水印添加成功！",
+      "successMessage": "水印添加成功",
       "repeatTitle": "重复水印",
       "repeatEnable": "在整页平铺水印",
       "repeatSpacingX": "水平间距",
@@ -2700,20 +2698,20 @@
       "preview": "预览",
       "previewHint": "输入页眉或页脚文本以查看预览",
       "addButton": "添加页眉页脚",
-      "successMessage": "页眉页脚添加成功！"
+      "successMessage": "页眉页脚添加成功"
     },
     "invertColors": {
       "uploadLabel": "上传PDF文件",
       "uploadDescription": "拖放PDF文件到此处。",
       "invertButton": "反转颜色",
-      "successMessage": "颜色反转成功！"
+      "successMessage": "颜色反转成功"
     },
     "backgroundColor": {
       "uploadLabel": "上传PDF文件",
       "uploadDescription": "拖放PDF文件到此处。",
       "colorLabel": "背景颜色",
       "applyButton": "应用背景",
-      "successMessage": "背景颜色应用成功！"
+      "successMessage": "背景颜色应用成功"
     },
     "textColor": {
       "uploadLabel": "上传PDF文件",
@@ -2725,7 +2723,7 @@
       "thresholdLabel": "亮度阈值",
       "thresholdHint": "调整以控制哪些像素会被改变",
       "applyButton": "应用文本颜色",
-      "successMessage": "文本颜色应用成功！"
+      "successMessage": "文本颜色应用成功"
     },
     "stamps": {
       "uploadLabel": "上传PDF文件",
@@ -2739,7 +2737,7 @@
       "saveButton": "保存印章PDF",
       "viewerNotReady": "查看器未就绪，请等待PDF加载完成。",
       "saveFailed": "保存印章PDF失败，请重试。",
-      "successMessage": "印章添加成功！"
+      "successMessage": "印章添加成功"
     },
     "removeAnnotations": {
       "uploadLabel": "上传 PDF 文件",
@@ -2747,7 +2745,7 @@
       "optionsTitle": "删除选项",
       "removeAllLabel": "删除所有注释（评论、高亮、链接等）",
       "processButton": "删除注释",
-      "successMessage": "注释删除成功！",
+      "successMessage": "注释删除成功",
       "removeComments": "删除评论",
       "removeHighlights": "删除高亮",
       "removeLinks": "删除链接"
@@ -2756,7 +2754,7 @@
       "uploadLabel": "上传PDF文件",
       "uploadDescription": "拖放PDF表单到此处。",
       "saveButton": "保存表单",
-      "successMessage": "表单保存成功！"
+      "successMessage": "表单保存成功"
     },
     "formCreator": {
       "uploadLabel": "上传PDF文件",
@@ -2786,7 +2784,7 @@
       "noFieldsYet": "尚未添加字段。点击PDF添加表单字段。",
       "page": "第 {number} 页",
       "createButton": "创建表单",
-      "successMessage": "表单创建成功！",
+      "successMessage": "表单创建成功",
       "formOptions": "表单选项",
       "flattenForm": "扁平化表单",
       "flattenFormHint": "使表单字段不可编辑（转换为静态内容）",
@@ -2871,7 +2869,7 @@
       "uploadDescription": "拖放PDF文件到此处。",
       "optionsTitle": "检测选项",
       "removeButton": "应用并移除空白页",
-      "successMessage": "空白页移除成功！",
+      "successMessage": "空白页移除成功",
       "analyzingPages": "正在读取页面并计算信息熵...",
       "sensitivity": "灵敏度阈值 (0-100)",
       "sensitivityHint": "值越高判定条件越宽松，即使带有少许墨迹或噪点的页面也会被当成空白页删除。系统推荐删除的页面会显示为置灰和红圈禁止符。你可以直接点击卡片来强行保留或删除某页。",
@@ -2887,7 +2885,7 @@
       "uploadDescription": "拖放PDF文件到此处。",
       "optionsTitle": "目录选项",
       "generateButton": "生成目录",
-      "successMessage": "目录生成成功！",
+      "successMessage": "目录生成成功",
       "options": "目录选项",
       "tocTitle": "目录标题",
       "tocTitlePlaceholder": "输入目录标题...",
@@ -2896,7 +2894,7 @@
       "addBookmark": "将目录添加到书签",
       "bookmarkRequired": "此工具从现有PDF书签生成可点击的目录。请确保您的PDF已有书签。您可以使用「编辑书签」工具添加书签。",
       "generate": "生成目录",
-      "success": "目录生成成功！"
+      "success": "目录生成成功"
     },
     "markdownToPdf": {
       "uploadLabel": "上传 Markdown 文件",
@@ -2914,7 +2912,7 @@
       "gfmLabel": "启用 GitHub 风格 Markdown（表格、任务列表等）",
       "syntaxHighlightLabel": "启用代码块语法高亮",
       "convertButton": "转换为 PDF",
-      "successMessage": "PDF 创建成功！点击下载保存。"
+      "successMessage": "PDF 创建成功。点击下载保存。"
     },
     "pdfToDocx": {
       "uploadLabel": "上传PDF文件",
@@ -2923,7 +2921,7 @@
       "preserveFormatting": "Preserve formatting",
       "extractImages": "Extract images",
       "convertButton": "转换为DOCX",
-      "successMessage": "您的PDF已成功转换为DOCX！点击下载按钮保存文件。"
+      "successMessage": "您的PDF已成功转换为DOCX。点击下载按钮保存文件。"
     },
     "pdfToMarkdown": {
       "uploadLabel": "上传PDF文件",
@@ -2937,7 +2935,7 @@
       "convertButton": "转换为Markdown",
       "previewTab": "预览",
       "sourceTab": "Markdown 源码",
-      "successMessage": "您的PDF已成功转换为Markdown！点击下载按钮保存文件。",
+      "successMessage": "您的PDF已成功转换为Markdown。点击下载按钮保存文件。",
       "failed": "PDF转换为Markdown失败。"
     },
     "pdfToExcel": {
@@ -2947,7 +2945,7 @@
       "detectTables": "Auto-detect tables",
       "extractNote": "每一页的表格都将提取到 Excel 文件中的独立工作表中。",
       "convertButton": "转换为 Excel",
-      "successTitle": "转换成功！",
+      "successTitle": "转换成功",
       "successMessage": "您的 PDF 表格已提取到 Excel。"
     },
     "pdfToPptx": {
@@ -2961,62 +2959,62 @@
       "highSet": "高 (200 DPI - 质量更好)",
       "veryHighSet": "极高 (300 DPI - 最佳质量)",
       "convertButton": "转换为 PowerPoint",
-      "successTitle": "转换成功！",
+      "successTitle": "转换成功",
       "successMessage": "您的 PDF 已成功转换为 PowerPoint。每一页现在都是具有高质量图像的幻灯片。"
     },
     "wordToPdf": {
       "uploadLabel": "上传Word文档",
       "uploadDescription": "拖放Word文档（.docx）到此处，或点击浏览。",
       "convertButton": "转换为PDF",
-      "successMessage": "您的Word文档已成功转换为PDF！"
+      "successMessage": "您的Word文档已成功转换为PDF"
     },
     "psdToPdf": {
       "uploadLabel": "上传 PSD 文件",
       "uploadDescription": "将 PSD (Photoshop) 文件拖放到此处，或点击浏览。",
       "convertButton": "转换为 PDF",
-      "successMessage": "PSD 已成功转换为 PDF！点击下载按钮保存文件。"
+      "successMessage": "PSD 已成功转换为 PDF。点击下载按钮保存文件。"
     },
     "excelToPdf": {
       "uploadLabel": "上传Excel文件",
       "uploadDescription": "拖放Excel文件（.xlsx）到此处，或点击浏览。",
       "convertButton": "转换为PDF",
-      "successMessage": "您的Excel文件已成功转换为PDF！"
+      "successMessage": "您的Excel文件已成功转换为PDF"
     },
     "pptxToPdf": {
       "uploadLabel": "上传PowerPoint文件",
       "uploadDescription": "拖放PowerPoint文件（.pptx）到此处，或点击浏览。",
       "convertButton": "转换为PDF",
-      "successMessage": "您的PowerPoint文件已成功转换为PDF！"
+      "successMessage": "您的PowerPoint文件已成功转换为PDF"
     },
     "xpsToPdf": {
       "uploadLabel": "上传XPS文件",
       "uploadDescription": "拖放XPS文件到此处，或点击浏览。",
       "convertButton": "转换为PDF",
-      "successMessage": "您的XPS文件已成功转换为PDF！"
+      "successMessage": "您的XPS文件已成功转换为PDF"
     },
     "rtfToPdf": {
       "uploadLabel": "上传RTF文件",
       "uploadDescription": "拖放RTF文件到此处，或点击浏览。",
       "convertButton": "转换为PDF",
-      "successMessage": "您的RTF文件已成功转换为PDF！"
+      "successMessage": "您的RTF文件已成功转换为PDF"
     },
     "epubToPdf": {
       "uploadLabel": "上传EPUB文件",
       "uploadDescription": "拖放EPUB电子书文件到此处，或点击浏览。",
       "convertButton": "转换为PDF",
-      "successMessage": "您的EPUB文件已成功转换为PDF！"
+      "successMessage": "您的EPUB文件已成功转换为PDF"
     },
     "mobiToPdf": {
       "uploadLabel": "上传MOBI文件",
       "uploadDescription": "拖放MOBI/AZW电子书文件到此处，或点击浏览。",
       "convertButton": "转换为PDF",
-      "successMessage": "您的MOBI文件已成功转换为PDF！"
+      "successMessage": "您的MOBI文件已成功转换为PDF"
     },
     "fb2ToPdf": {
       "uploadLabel": "上传FB2文件",
       "uploadDescription": "拖放FB2电子书文件到此处，或点击浏览。支持多个文件。",
       "convertButton": "转换为PDF",
-      "successMessage": "您的FB2文件已成功转换为PDF！"
+      "successMessage": "您的FB2文件已成功转换为PDF"
     },
     "djvuToPdf": {
       "uploadLabel": "上传DJVU文件",
@@ -3027,8 +3025,8 @@
       "qualityLabel": "图像质量",
       "qualityHint": "页面的JPEG压缩质量",
       "convertButton": "转换为PDF",
-      "successTitle": "转换成功！",
-      "successMessage": "您的DJVU文件已成功转换为PDF！"
+      "successTitle": "转换成功",
+      "successMessage": "您的DJVU文件已成功转换为PDF"
     },
     "deskewPdf": {
       "uploadLabel": "上传扫描的PDF文件",
@@ -3041,7 +3039,7 @@
       "dpiDesc": "DPI越高检测越准确，但处理时间更长。",
       "processButton": "校正PDF",
       "downloadAllZip": "全部下载为ZIP",
-      "successMessage": "PDF文件校正成功！"
+      "successMessage": "PDF文件校正成功"
     },
     "pdfBooklet": {
       "uploadLabel": "上传PDF文件",
@@ -3059,7 +3057,7 @@
       "previewLabel": "布局预览",
       "previewDesc": "此预览显示页面在每张纸上的排列方式。",
       "createButton": "创建小册子",
-      "successMessage": "小册子创建成功！点击下载保存。"
+      "successMessage": "小册子创建成功。点击下载保存。"
     },
     "rasterizePdf": {
       "uploadLabel": "上传PDF文件",
@@ -3072,7 +3070,7 @@
       "pageRangeDesc": "留空转换所有页面。",
       "bgColorLabel": "背景颜色",
       "convertButton": "栅格化",
-      "successMessage": "栅格化完成！点击下载保存文件。"
+      "successMessage": "栅格化完成。点击下载保存文件。"
     },
     "emailToPdf": {
       "uploadLabel": "上传邮件文件",
@@ -3084,7 +3082,7 @@
       "includeAttachmentsLabel": "包含附件列表",
       "timezoneLabel": "时区",
       "convertButton": "转换为PDF",
-      "successMessage": "邮件转换成功！"
+      "successMessage": "邮件转换成功"
     },
     "cbzToPdf": {
       "uploadLabel": "上传CBZ文件",
@@ -3094,7 +3092,7 @@
       "qualityLabel": "图片质量",
       "preserveAspectLabel": "保持宽高比",
       "convertButton": "转换为PDF",
-      "successMessage": "漫画转换成功！"
+      "successMessage": "漫画转换成功"
     },
     "pdfToPdfa": {
       "uploadLabel": "上传PDF文件",
@@ -3106,7 +3104,7 @@
       "flattenTransparencyLabel": "扁平化透明度（PDF/A-1b必需）",
       "convertButton": "转换为PDF/A",
       "downloadAllZip": "全部下载为ZIP",
-      "successMessage": "PDF/A转换成功！"
+      "successMessage": "PDF/A转换成功"
     },
     "fontToOutline": {
       "uploadLabel": "上传PDF文件",
@@ -3118,7 +3116,7 @@
       "pageRange": "页面范围",
       "convertButton": "将字体转换为轮廓",
       "downloadAllZip": "全部下载为ZIP",
-      "successMessage": "转换成功！"
+      "successMessage": "转换成功"
     },
     "extractTables": {
       "uploadLabel": "上传PDF文件",
@@ -3130,7 +3128,7 @@
       "minRowsLabel": "最少行数",
       "includePageNumbersLabel": "在输出中包含页码",
       "extractButton": "提取表格",
-      "successMessage": "表格提取成功！点击下载保存。"
+      "successMessage": "表格提取成功。点击下载保存。"
     },
     "ocgManager": {
       "uploadLabel": "上传PDF文件",
@@ -3138,7 +3136,7 @@
       "layersTitle": "PDF图层",
       "noLayers": "此PDF没有图层（OCG）。",
       "addLayerLabel": "添加新图层",
-      "successMessage": "图层更改保存成功！"
+      "successMessage": "图层更改保存成功"
     },
     "pdfReader": {
       "uploadLabel": "打开PDF文件",
@@ -3178,7 +3176,7 @@
       "warningText": "遮盖是永久性的。一旦应用，原始内容将无法恢复。",
       "redactButton": "遮盖 {count} 处选中内容",
       "redactFailed": "遮盖应用失败。",
-      "successMessage": "选中的文本已成功遮盖！点击下载保存。",
+      "successMessage": "选中的文本已成功遮盖。点击下载保存。",
       "previewTitle": "预览",
       "pagesWithMatches": "包含匹配的页面：",
       "selectedMatch": "已选中",
@@ -3189,7 +3187,7 @@
       "uploadDescription": "拖放PDF文件到此处进行3D折页模拟。",
       "optionsTitle": "拼版折页选项",
       "processButton": "应用拼大版",
-      "successMessage": "拼大版折页PDF生成成功！",
+      "successMessage": "拼大版折页PDF生成成功",
       "foldingMode": "折页方案",
       "simulate3D": "3D折叠模拟",
       "sheetProgress": "第 {current} / {total} 印张"
@@ -3199,7 +3197,7 @@
       "uploadDescription": "拖放PDF文件到此处，提取大纲与图表重建幻灯片。",
       "optionsTitle": "Slide重建选项",
       "processButton": "重建幻灯片 (PPTX)",
-      "successMessage": "幻灯片重建成功！点击下载PPTX文件。",
+      "successMessage": "幻灯片重建成功。点击下载PPTX文件。",
       "outlineExtracting": "正在分析文档层级并提炼大纲...",
       "chartExtracting": "正在扫描分割矢量图表与表格并保存为独立图像..."
     },
@@ -3208,7 +3206,7 @@
       "uploadDescription": "拖放含有 AcroForm 表单的 PDF，在这里设计表单字段的条件依赖逻辑。",
       "optionsTitle": "表单逻辑配置",
       "processButton": "注入逻辑并保存",
-      "successMessage": "AcroJS 逻辑注入成功！已生成智能联动表单。",
+      "successMessage": "AcroJS 逻辑注入成功。已生成智能联动表单。",
       "canvasTitle": "毛玻璃节点逻辑设计器",
       "compileError": "未能编译 AcroJS 逻辑，请检查连接流节点。"
     },
@@ -3217,7 +3215,7 @@
       "uploadDescription": "拖放PDF电子书到此处，进行墨水屏护眼黑白对比优化。",
       "optionsTitle": "墨水屏调色优化选项",
       "processButton": "优化并漂白字迹",
-      "successMessage": "护眼墨水屏PDF优化完成！文件已成功瘦身。",
+      "successMessage": "护眼墨水屏PDF优化完成。文件已成功瘦身。",
       "binarizationThreshold": "大津二值化阀值",
       "dilationAmount": "字迹膨胀加粗程度"
     },
@@ -3226,7 +3224,7 @@
       "uploadDescription": "拖放PDF文件到此处以放置3D火漆印章及证书锁。",
       "optionsTitle": "物理签名与证书加密选项",
       "processButton": "执行黄金蜡封签名",
-      "successMessage": "3D火漆签名与双钥证书加密已成功执行！",
+      "successMessage": "3D火漆签名与双钥证书加密已成功执行",
       "waxColor": "火漆蜡色",
       "signCoordinates": "盖印坐标"
     },
@@ -3235,70 +3233,70 @@
       "uploadDescription": "拖放身份证/护照正面与反面到此处进行拼大版。",
       "optionsTitle": "证件拼版选项",
       "processButton": "一键合成国标拼大版",
-      "successMessage": "国标证件双面拼版成功！"
+      "successMessage": "国标证件双面拼版成功"
     },
     "annotationExporter": {
       "uploadLabel": "上传已批注的PDF",
       "uploadDescription": "拖放PDF文件到此处以提取所有高亮及笔记大纲。",
       "optionsTitle": "批注提取选项",
       "processButton": "提炼大纲笔记",
-      "successMessage": "PDF批注提炼成功！"
+      "successMessage": "PDF批注提炼成功"
     },
     "batchWatermarkRemover": {
       "uploadLabel": "上传有水印的PDF",
       "uploadDescription": "拖放PDF文件到此处以一键物理清除水印。",
       "optionsTitle": "水印批量擦除选项",
       "processButton": "一键物理擦除水印",
-      "successMessage": "水印物理擦除净化完成！"
+      "successMessage": "水印物理擦除净化完成"
     },
     "smartDataRedactor": {
       "uploadLabel": "上传待脱敏PDF",
       "uploadDescription": "拖放PDF文件到此处进行隐私脱敏。",
       "optionsTitle": "智能脱敏规则",
       "processButton": "自动扫描并脱敏敏感词",
-      "successMessage": "PDF隐私数据脱敏成功！"
+      "successMessage": "PDF隐私数据脱敏成功"
     },
     "bookmarksAutoGenerator": {
       "uploadLabel": "上传无大纲的PDF",
       "uploadDescription": "拖放PDF文件到此处推导自动生成书签大纲。",
       "optionsTitle": "书签自动推导规则",
       "processButton": "一键推导并注入大纲书签",
-      "successMessage": "PDF多级书签物理注入成功！"
+      "successMessage": "PDF多级书签物理注入成功"
     },
     "batchBarcodeInjector": {
       "uploadLabel": "上传目标PDF",
       "uploadDescription": "拖放PDF文件到此处以批量对齐注入二维码/条码。",
       "optionsTitle": "资产条码批量注入选项",
       "processButton": "批量定位并盖印注入",
-      "successMessage": "资产条码/二维码批量注入成功！"
+      "successMessage": "资产条码/二维码批量注入成功"
     },
     "signatureInkOptimizer": {
       "uploadLabel": "上传签名/印章照片",
       "uploadDescription": "拖放手写字迹或印泥照片进行Alpha去底噪净化。",
       "optionsTitle": "墨迹去噪滤镜选项",
       "processButton": "提取纯净透明手写签章",
-      "successMessage": "手写签名/盖章背景去噪净化成功！"
+      "successMessage": "手写签名/盖章背景去噪净化成功"
     },
     "deadLinkDebugger": {
       "uploadLabel": "上传待调试PDF",
       "uploadDescription": "拖放PDF文件到此处进行超链接探测。",
       "optionsTitle": "超链接探测与重定向选项",
       "processButton": "开始全局超链接探测",
-      "successMessage": "超链接探测与修复成功！"
+      "successMessage": "超链接探测与修复成功"
     },
     "interactiveTocGenerator": {
       "uploadLabel": "上传需要目录的PDF",
       "uploadDescription": "拖放PDF文件到此处一键自动添加互动目录。",
       "optionsTitle": "双向互动目录参数",
       "processButton": "一键生成并双向锚定",
-      "successMessage": "前置互动目录页及双向跳转锚点注入成功！"
+      "successMessage": "前置互动目录页及双向跳转锚点注入成功"
     },
     "globalInvoiceParser": {
       "uploadLabel": "上传外币发票PDF",
       "uploadDescription": "拖放PDF账单到此处进行汇率折算与账本盖印。",
       "optionsTitle": "全球发票折算汇率选项",
       "processButton": "一键发票翻译与折算",
-      "successMessage": "外币发票翻译与本地折算账本印盖成功！"
+      "successMessage": "外币发票翻译与本地折算账本印盖成功"
     }
   }
 }

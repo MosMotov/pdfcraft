@@ -51,13 +51,14 @@ export function CustomEdge({
     const targetNode = getNode(target);
     const isProcessing = sourceNode?.data?.status === 'processing' || targetNode?.data?.status === 'processing' || animated;
 
-    let strokeColor = (style?.stroke as string) || (selected ? '#3b82f6' : '#94a3b8');
+    // Neutral link, the accent when selected or running, quiet green/amber for condition branches
+    let strokeColor = selected || isProcessing
+        ? 'hsl(var(--color-primary))'
+        : 'hsl(var(--color-muted-foreground) / 0.6)';
     if (isTrueBranch) {
-        strokeColor = selected ? '#059669' : '#10b981';
+        strokeColor = selected ? 'hsl(var(--color-success))' : 'hsl(var(--color-success) / 0.7)';
     } else if (isFalseBranch) {
-        strokeColor = selected ? '#d97706' : '#f59e0b';
-    } else if (isProcessing) {
-        strokeColor = '#3b82f6';
+        strokeColor = selected ? 'hsl(var(--color-warning))' : 'hsl(var(--color-warning) / 0.7)';
     }
 
     return (
@@ -93,24 +94,26 @@ export function CustomEdge({
                     className="nodrag nopan flex items-center gap-1.5"
                 >
                     {isTrueBranch && (
-                        <span className="px-2 py-0.5 rounded-full text-[10px] font-bold bg-emerald-100 text-emerald-800 dark:bg-emerald-950 dark:text-emerald-200 border border-emerald-400 shadow-sm select-none">
-                            ✓ True
+                        <span className="flex items-center gap-1 px-1.5 py-0.5 rounded-md text-[10px] font-medium bg-[hsl(var(--color-card))] text-[hsl(var(--color-muted-foreground))] border border-[hsl(var(--color-border))] select-none">
+                            <span className="w-1.5 h-1.5 rounded-full bg-[hsl(var(--color-success))]" />
+                            True
                         </span>
                     )}
 
                     {isFalseBranch && (
-                        <span className="px-2 py-0.5 rounded-full text-[10px] font-bold bg-amber-100 text-amber-800 dark:bg-amber-950 dark:text-amber-200 border border-amber-400 shadow-sm select-none">
-                            ✗ False
+                        <span className="flex items-center gap-1 px-1.5 py-0.5 rounded-md text-[10px] font-medium bg-[hsl(var(--color-card))] text-[hsl(var(--color-muted-foreground))] border border-[hsl(var(--color-border))] select-none">
+                            <span className="w-1.5 h-1.5 rounded-full bg-[hsl(var(--color-warning))]" />
+                            False
                         </span>
                     )}
 
                     {selected && (
                         <button
                             onClick={onEdgeDelete}
-                            className="w-5 h-5 bg-red-500 hover:bg-red-600 text-white rounded-full flex items-center justify-center shadow-lg transition-all hover:scale-110"
+                            className="w-5 h-5 rounded-md border border-[hsl(var(--color-border))] bg-[hsl(var(--color-card))] text-[hsl(var(--color-muted-foreground))] hover:text-[hsl(var(--color-destructive))] flex items-center justify-center shadow-sm transition-colors"
                             title="删除连接 (Delete)"
                         >
-                            <X className="w-3 h-3" />
+                            <X className="w-3.5 h-3.5" />
                         </button>
                     )}
                 </div>

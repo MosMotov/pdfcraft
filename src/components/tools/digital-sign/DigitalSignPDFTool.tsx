@@ -290,7 +290,7 @@ export function DigitalSignPDFTool({ className = '' }: { className?: string }) {
       />
 
       {error && (
-        <div className="p-4 rounded-[var(--radius-md)] bg-red-50 border border-red-200 text-red-700 dark:bg-red-950 dark:border-red-800 dark:text-red-300" role="alert">
+        <div className="p-4 rounded-[var(--radius-md)] bg-red-500/10 border border-red-500/20 text-red-700 dark:text-red-400" role="alert">
           <p className="text-sm">{error}</p>
         </div>
       )}
@@ -352,7 +352,7 @@ export function DigitalSignPDFTool({ className = '' }: { className?: string }) {
                 accept=".pfx,.p12,.pem"
                 onChange={handleCertSelected}
                 disabled={isProcessing}
-                className="block w-full text-sm text-[hsl(var(--color-foreground))] file:mr-4 file:py-2 file:px-4 file:rounded-[var(--radius-md)] file:border-0 file:text-sm file:font-medium file:bg-[hsl(var(--color-primary))] file:text-white hover:file:opacity-90 cursor-pointer"
+                className="block w-full text-sm text-[hsl(var(--color-foreground))] file:mr-4 file:py-2 file:px-4 file:rounded-[var(--radius-md)] file:border-0 file:text-sm file:font-medium file:bg-[hsl(var(--color-primary))] file:text-[hsl(var(--color-primary-foreground))] hover:file:opacity-90 cursor-pointer"
               />
             </div>
 
@@ -550,7 +550,7 @@ export function DigitalSignPDFTool({ className = '' }: { className?: string }) {
 
       {
         status === 'complete' && result && (
-          <div className="p-4 rounded-[var(--radius-md)] bg-green-50 border border-green-200 text-green-700 dark:bg-green-950 dark:border-green-800 dark:text-green-300" role="status">
+          <div className="p-4 rounded-[var(--radius-md)] bg-green-500/10 border border-green-500/20 text-green-700 dark:text-green-400" role="status">
             <p className="text-sm font-medium">{tTool('successMessage')}</p>
           </div>
         )

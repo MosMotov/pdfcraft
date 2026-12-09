@@ -2,7 +2,7 @@
 
 import React, { useMemo } from 'react';
 import { useTranslations } from 'next-intl';
-import { Tool, ToolCategory, CATEGORY_INFO } from '@/types/tool';
+import { Tool, ToolCategory } from '@/types/tool';
 import { ToolCard } from './ToolCard';
 
 export interface ToolGridProps {
@@ -115,23 +115,23 @@ export function ToolGrid({
   // Render grouped by category
   if (showCategoryHeaders && groupedTools) {
     return (
-      <div className={`space-y-8 ${className}`} data-testid="tool-grid">
+      <div className={`space-y-12 ${className}`} data-testid="tool-grid">
         {Object.entries(groupedTools).map(([cat, categoryTools]) => {
           if (categoryTools.length === 0) return null;
 
-          const categoryInfo = CATEGORY_INFO[cat as ToolCategory];
-          const categoryName = t(`home.categories.${categoryTranslationKeys[cat as ToolCategory]}`);
+          const key = categoryTranslationKeys[cat as ToolCategory];
 
           return (
             <section key={cat} data-testid={`tool-grid-category-${cat}`}>
-              <div className="mb-4">
-                <h2 className="text-xl font-semibold text-[hsl(var(--color-foreground))]">
-                  {categoryName}
+              <div className="mb-4 flex items-baseline gap-3">
+                <h2 className="text-xl font-medium text-[hsl(var(--color-foreground))]">
+                  {t(`home.categories.${key}`)}
                 </h2>
-                <p className="text-sm text-[hsl(var(--color-muted-foreground))]">
-                  {categoryInfo.description}
-                </p>
+                <span className="slug">{categoryTools.length}</span>
               </div>
+              <p className="-mt-3 mb-4 text-sm text-[hsl(var(--color-muted-foreground))]">
+                {t(`home.categoriesDescription.${key}`)}
+              </p>
               <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4">
                 {categoryTools.map(tool => (
                   <ToolCard

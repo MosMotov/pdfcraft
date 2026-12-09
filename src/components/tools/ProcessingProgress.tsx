@@ -147,14 +147,13 @@ export const ProcessingProgress: React.FC<ProcessingProgressProps> = ({
         <div className="flex items-center gap-2">
           {/* Status indicator */}
           {(status === 'uploading' || status === 'processing') && (
-            <div className="relative">
-              <div className="w-4 h-4 rounded-full bg-[hsl(var(--color-primary)/0.3)]" />
-              <div className="absolute inset-0 w-4 h-4 rounded-full bg-[hsl(var(--color-primary))] animate-ping opacity-75" />
-            </div>
+            <span className="flex w-4 h-4 items-center justify-center" aria-hidden="true">
+              <span className="w-2 h-2 rounded-full bg-[hsl(var(--color-primary))]" />
+            </span>
           )}
           {status === 'complete' && (
             <svg
-              className="w-5 h-5 text-green-500"
+              className="w-4 h-4 text-green-600 dark:text-green-500"
               fill="none"
               stroke="currentColor"
               viewBox="0 0 24 24"
@@ -170,7 +169,7 @@ export const ProcessingProgress: React.FC<ProcessingProgressProps> = ({
           )}
           {status === 'error' && (
             <svg
-              className="w-5 h-5 text-red-500"
+              className="w-4 h-4 text-red-600 dark:text-red-500"
               fill="none"
               stroke="currentColor"
               viewBox="0 0 24 24"
@@ -193,7 +192,7 @@ export const ProcessingProgress: React.FC<ProcessingProgressProps> = ({
 
         {/* Percentage */}
         {showPercentage && (
-          <span className="text-sm font-medium text-[hsl(var(--color-muted-foreground))]">
+          <span className="text-sm font-mono tabular-nums text-[hsl(var(--color-muted-foreground))]">
             {Math.round(clampedProgress)}%
           </span>
         )}
@@ -202,17 +201,9 @@ export const ProcessingProgress: React.FC<ProcessingProgressProps> = ({
       {/* Progress bar */}
       <div className="relative w-full h-2 bg-[hsl(var(--color-muted))] rounded-full overflow-hidden">
         <div
-          className={`absolute left-0 top-0 h-full transition-all duration-300 ease-out rounded-full ${progressBarColor}`}
-          style={{ width: `${clampedProgress}%` }}
+          className={`absolute inset-0 origin-left transition-transform duration-300 ease-out ${progressBarColor}`}
+          style={{ transform: `scaleX(${clampedProgress / 100})` }}
         />
-        
-        {/* Animated shimmer for active states */}
-        {(status === 'uploading' || status === 'processing') && clampedProgress < 100 && (
-          <div
-            className="absolute left-0 top-0 h-full bg-gradient-to-r from-transparent via-[hsl(var(--color-primary-foreground)/0.3)] to-transparent motion-safe:animate-shimmer"
-            style={{ width: `${clampedProgress}%` }}
-          />
-        )}
       </div>
 
       {/* Message and estimated time */}

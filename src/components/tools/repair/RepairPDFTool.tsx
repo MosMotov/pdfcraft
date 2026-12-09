@@ -106,7 +106,7 @@ export function RepairPDFTool({ className = '' }: RepairPDFToolProps) {
                         </div>
                         <div className="space-y-2 max-h-60 overflow-y-auto">
                             {files.map((file, index) => (
-                                <div key={index} className="flex items-center justify-between p-2 bg-gray-50 rounded">
+                                <div key={index} className="flex items-center justify-between p-2 bg-[hsl(var(--color-muted))] rounded-lg">
                                     <span className="text-sm truncate">{file.name}</span>
                                     <Button
                                         variant="ghost"
@@ -151,7 +151,7 @@ export function RepairPDFTool({ className = '' }: RepairPDFToolProps) {
                 <div className="p-4 rounded-[var(--radius-md)] bg-green-50 border border-green-200">
                     <div className="flex flex-wrap items-center justify-between gap-4">
                         <div className="text-green-700 font-medium">
-                            {tTools('repairPdf.successMessage') || 'PDF repaired successfully!'}
+                            {tTools('repairPdf.successMessage') || 'PDF repaired'}
                         </div>
                         <DownloadButton
                             file={result}

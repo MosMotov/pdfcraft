@@ -9,6 +9,7 @@ import { Button } from '@/components/ui/Button';
 import { Card } from '@/components/ui/Card';
 import { addPageNumbers, PageNumberOptions } from '@/lib/pdf/processors/page-numbers';
 import type { ProcessOutput } from '@/types/pdf';
+import { ArrowUpLeft, ArrowUp, ArrowUpRight, ArrowDownLeft, ArrowDown, ArrowDownRight } from 'lucide-react';
 
 // Store pdfjs module reference
 let pdfjsModule: typeof import('pdfjs-dist') | null = null;
@@ -346,12 +347,12 @@ export function PageNumbersTool({ className = '' }: PageNumbersToolProps) {
 
   // Position options with visual representation
   const positionOptions = [
-    { value: 'top-left', label: 'Top Left', icon: '↖' },
-    { value: 'top-center', label: 'Top Center', icon: '↑' },
-    { value: 'top-right', label: 'Top Right', icon: '↗' },
-    { value: 'bottom-left', label: 'Bottom Left', icon: '↙' },
-    { value: 'bottom-center', label: 'Bottom Center', icon: '↓' },
-    { value: 'bottom-right', label: 'Bottom Right', icon: '↘' },
+    { value: 'top-left', label: 'Top left', icon: ArrowUpLeft },
+    { value: 'top-center', label: 'Top center', icon: ArrowUp },
+    { value: 'top-right', label: 'Top right', icon: ArrowUpRight },
+    { value: 'bottom-left', label: 'Bottom left', icon: ArrowDownLeft },
+    { value: 'bottom-center', label: 'Bottom center', icon: ArrowDown },
+    { value: 'bottom-right', label: 'Bottom right', icon: ArrowDownRight },
   ];
 
   return (
@@ -388,8 +389,8 @@ export function PageNumbersTool({ className = '' }: PageNumbersToolProps) {
                   </svg>
                   <div className="min-w-0">
                     <p className="font-medium text-sm truncate">{file.name}</p>
-                    <p className="text-xs text-[hsl(var(--color-muted-foreground))]">
-                      {formatSize(file.size)} • {totalPages} pages
+                    <p className="slug">
+                      {totalPages} pages · {formatSize(file.size)}
                     </p>
                   </div>
                 </div>
@@ -402,7 +403,7 @@ export function PageNumbersTool({ className = '' }: PageNumbersToolProps) {
             {/* Main Options Card */}
             <Card variant="outlined" className="p-4">
               {/* Position Section */}
-              <h4 className="text-sm font-semibold mb-2 text-gray-700">
+              <h4 className="text-sm font-medium mb-2 text-gray-700">
                 {tTools('pageNumbers.positionTitle')}
               </h4>
               <div className="grid grid-cols-3 gap-1.5 mb-4">
@@ -412,22 +413,22 @@ export function PageNumbersTool({ className = '' }: PageNumbersToolProps) {
                     onClick={() => setPosition(opt.value as Position)}
                     disabled={isProcessing}
                     className={`
-                      p-2 rounded-md border transition-all text-center
+                      p-2 rounded-md border transition text-center
                       ${position === opt.value
-                        ? 'border-blue-500 bg-blue-50 text-blue-700'
-                        : 'border-gray-200 hover:border-gray-300'
+                        ? 'border-[hsl(var(--color-primary))] bg-[hsl(var(--color-primary)/0.1)] text-[hsl(var(--color-primary))]'
+                        : 'border-[hsl(var(--color-border))] hover:bg-[hsl(var(--color-muted))]'
                       }
                       disabled:opacity-50 disabled:cursor-not-allowed
                     `}
                   >
-                    <span className="text-base">{opt.icon}</span>
+                    <opt.icon className="w-4 h-4 mx-auto" />
                     <span className="block text-xs">{opt.label}</span>
                   </button>
                 ))}
               </div>
 
               {/* Format Section */}
-              <h4 className="text-sm font-semibold mb-2 text-gray-700">
+              <h4 className="text-sm font-medium mb-2 text-gray-700">
                 {tTools('pageNumbers.formatTitle')}
               </h4>
               <div className="grid grid-cols-2 gap-2 mb-3">
@@ -499,7 +500,7 @@ export function PageNumbersTool({ className = '' }: PageNumbersToolProps) {
               </div>
 
               {/* Style Section */}
-              <h4 className="text-sm font-semibold mb-2 text-gray-700 pt-2 border-t">
+              <h4 className="text-sm font-medium mb-2 text-gray-700 pt-2 border-t">
                 {tTools('pageNumbers.styleTitle')}
               </h4>
               <div className="grid grid-cols-2 gap-2 mb-3">
@@ -561,7 +562,7 @@ export function PageNumbersTool({ className = '' }: PageNumbersToolProps) {
 
               {/* Odd/Even Page Mode */}
               <div className="mt-3 pt-3 border-t border-gray-200">
-                <h4 className="text-sm font-semibold mb-2 text-gray-700">
+                <h4 className="text-sm font-medium mb-2 text-gray-700">
                   {tTools('pageNumbers.oddEvenTitle')}
                 </h4>
 
@@ -709,7 +710,7 @@ export function PageNumbersTool({ className = '' }: PageNumbersToolProps) {
                 >
                   <canvas
                     ref={previewCanvasRef}
-                    className="shadow-lg bg-white"
+                    className="shadow-sm bg-white"
                   />
                 </div>
               </div>

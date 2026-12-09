@@ -2610,11 +2610,11 @@ export function NodeSettingsPanel({ node, onClose, onUpdateSettings }: NodeSetti
     if (!node) return null;
 
     return (
-        <div className="fixed right-0 top-0 h-full w-80 bg-[hsl(var(--color-background))] border-l border-[hsl(var(--color-border))] shadow-xl z-[100] flex flex-col animate-in slide-in-from-right duration-200">
+        <div className="fixed right-0 top-0 h-full w-80 bg-[hsl(var(--color-card))] border-l border-[hsl(var(--color-border))] shadow-lg z-[100] flex flex-col animate-in slide-in-from-right duration-200">
             {/* Header */}
-            <div className="flex items-center justify-between px-4 py-3 border-b border-[hsl(var(--color-border))] bg-[hsl(var(--color-muted)/0.3)]">
+            <div className="flex items-center justify-between px-4 py-3 border-b border-[hsl(var(--color-border))]">
                 <div className="flex items-center gap-2">
-                    <Settings className="w-5 h-5 text-[hsl(var(--color-primary))]" />
+                    <Settings className="w-4 h-4 text-[hsl(var(--color-muted-foreground))]" />
                     <h3 className="font-medium text-[hsl(var(--color-foreground))] truncate max-w-[180px]">
                         {getToolTitle()}
                     </h3>
@@ -2631,7 +2631,7 @@ export function NodeSettingsPanel({ node, onClose, onUpdateSettings }: NodeSetti
             <div className="flex-1 overflow-y-auto p-4">
                 {isConditionGateway ? (
                     <div className="space-y-4">
-                        <div className="p-3 rounded-lg bg-indigo-50/70 dark:bg-indigo-950/40 border border-indigo-200 dark:border-indigo-800 text-xs text-indigo-900 dark:text-indigo-200 leading-relaxed">
+                        <div className="p-3 rounded-lg bg-[hsl(var(--color-muted))] border border-[hsl(var(--color-border))] text-xs text-[hsl(var(--color-muted-foreground))] leading-relaxed">
                             {locale === 'zh'
                                 ? '根据流经此节点的文件特征进行规则判定。满足条件的文件流向 True 端口，不满足的文件流向 False 端口。'
                                 : 'Evaluates files dynamically based on your rule. Matching files flow to the True port, otherwise to False.'}
@@ -2653,7 +2653,7 @@ export function NodeSettingsPanel({ node, onClose, onUpdateSettings }: NodeSetti
                                         value: nextType === 'file-format' ? 'pdf' : (nextType === 'file-size' ? 10 : 1),
                                     }));
                                 }}
-                                className="w-full px-3 py-2 text-sm rounded-md border border-[hsl(var(--color-border))] bg-[hsl(var(--color-background))] focus:outline-none focus:ring-2 focus:ring-[hsl(var(--color-primary))]"
+                                className="w-full px-3 py-2 text-sm rounded-lg border border-[hsl(var(--color-border))] bg-[hsl(var(--color-background))] focus:outline-none focus:ring-2 focus:ring-[hsl(var(--color-primary))]"
                             >
                                 <option value="file-count">{locale === 'zh' ? '文件数量 (File Count)' : 'File Count'}</option>
                                 <option value="file-size">{locale === 'zh' ? '总文件体积 (File Size)' : 'Total File Size'}</option>
@@ -2669,7 +2669,7 @@ export function NodeSettingsPanel({ node, onClose, onUpdateSettings }: NodeSetti
                             <select
                                 value={(settings.operator as string) || (settings.conditionType === 'file-format' ? 'equals' : 'greater-than')}
                                 onChange={(e) => handleFieldChange('operator', e.target.value)}
-                                className="w-full px-3 py-2 text-sm rounded-md border border-[hsl(var(--color-border))] bg-[hsl(var(--color-background))] focus:outline-none focus:ring-2 focus:ring-[hsl(var(--color-primary))]"
+                                className="w-full px-3 py-2 text-sm rounded-lg border border-[hsl(var(--color-border))] bg-[hsl(var(--color-background))] focus:outline-none focus:ring-2 focus:ring-[hsl(var(--color-primary))]"
                             >
                                 {settings.conditionType === 'file-format' ? (
                                     <>
@@ -2704,7 +2704,7 @@ export function NodeSettingsPanel({ node, onClose, onUpdateSettings }: NodeSetti
                                     step={1}
                                     value={Number(settings.value ?? 1)}
                                     onChange={(e) => handleFieldChange('value', Number(e.target.value))}
-                                    className="w-full px-3 py-2 text-sm rounded-md border border-[hsl(var(--color-border))] bg-[hsl(var(--color-background))] focus:outline-none focus:ring-2 focus:ring-[hsl(var(--color-primary))]"
+                                    className="w-full px-3 py-2 text-sm rounded-lg border border-[hsl(var(--color-border))] bg-[hsl(var(--color-background))] focus:outline-none focus:ring-2 focus:ring-[hsl(var(--color-primary))]"
                                 />
                             )}
 
@@ -2716,12 +2716,12 @@ export function NodeSettingsPanel({ node, onClose, onUpdateSettings }: NodeSetti
                                         step={0.1}
                                         value={Number(settings.value ?? 10)}
                                         onChange={(e) => handleFieldChange('value', Number(e.target.value))}
-                                        className="flex-1 px-3 py-2 text-sm rounded-md border border-[hsl(var(--color-border))] bg-[hsl(var(--color-background))] focus:outline-none focus:ring-2 focus:ring-[hsl(var(--color-primary))]"
+                                        className="flex-1 px-3 py-2 text-sm rounded-lg border border-[hsl(var(--color-border))] bg-[hsl(var(--color-background))] focus:outline-none focus:ring-2 focus:ring-[hsl(var(--color-primary))]"
                                     />
                                     <select
                                         value={(settings.sizeUnit as string) || 'MB'}
                                         onChange={(e) => handleFieldChange('sizeUnit', e.target.value)}
-                                        className="w-24 px-2 py-2 text-sm rounded-md border border-[hsl(var(--color-border))] bg-[hsl(var(--color-background))] focus:outline-none focus:ring-2 focus:ring-[hsl(var(--color-primary))]"
+                                        className="w-24 px-2 py-2 text-sm rounded-lg border border-[hsl(var(--color-border))] bg-[hsl(var(--color-background))] focus:outline-none focus:ring-2 focus:ring-[hsl(var(--color-primary))]"
                                     >
                                         <option value="MB">MB</option>
                                         <option value="KB">KB</option>
@@ -2736,7 +2736,7 @@ export function NodeSettingsPanel({ node, onClose, onUpdateSettings }: NodeSetti
                                     placeholder="例如: pdf, docx, png, jpg"
                                     value={(settings.value as string) || ''}
                                     onChange={(e) => handleFieldChange('value', e.target.value)}
-                                    className="w-full px-3 py-2 text-sm rounded-md border border-[hsl(var(--color-border))] bg-[hsl(var(--color-background))] focus:outline-none focus:ring-2 focus:ring-[hsl(var(--color-primary))]"
+                                    className="w-full px-3 py-2 text-sm rounded-lg border border-[hsl(var(--color-border))] bg-[hsl(var(--color-background))] focus:outline-none focus:ring-2 focus:ring-[hsl(var(--color-primary))]"
                                 />
                             )}
                         </div>
@@ -2746,15 +2746,15 @@ export function NodeSettingsPanel({ node, onClose, onUpdateSettings }: NodeSetti
                             <p className="font-medium text-[hsl(var(--color-foreground))]">
                                 {locale === 'zh' ? '分支流向指引:' : 'Routing Guide:'}
                             </p>
-                            <div className="flex items-start gap-1.5 text-emerald-700 dark:text-emerald-300">
-                                <span className="font-bold">✓ True:</span>
+                            <div className="flex items-start gap-1.5 text-[hsl(var(--color-muted-foreground))]">
+                                <span className="flex items-center gap-1.5 font-medium text-[hsl(var(--color-foreground))]"><span className="w-1.5 h-1.5 rounded-full shrink-0 bg-[hsl(var(--color-success))]" />True:</span>
                                 <span>{locale === 'zh' ? '满足条件时流入此端口下游节点' : 'Files proceed here if condition is met'}</span>
                             </div>
-                            <div className="flex items-start gap-1.5 text-amber-700 dark:text-amber-300">
-                                <span className="font-bold">✗ False:</span>
+                            <div className="flex items-start gap-1.5 text-[hsl(var(--color-muted-foreground))]">
+                                <span className="flex items-center gap-1.5 font-medium text-[hsl(var(--color-foreground))]"><span className="w-1.5 h-1.5 rounded-full shrink-0 bg-[hsl(var(--color-warning))]" />False:</span>
                                 <span>{locale === 'zh' ? '不满足条件时流入此端口下游节点' : 'Files proceed here if condition is not met'}</span>
                             </div>
-                            <p className="text-[10px] text-[hsl(var(--color-muted-foreground))] pt-1 border-t border-[hsl(var(--color-border)/0.5)]">
+                            <p className="text-[11px] text-[hsl(var(--color-muted-foreground))] pt-2 border-t border-[hsl(var(--color-border))]">
                                 {locale === 'zh'
                                     ? '* 执行时未命中的下游分支将被自动跳过并置灰，无需担心额外开销。'
                                     : '* Inactive branch nodes will be skipped during execution.'}
@@ -2803,7 +2803,7 @@ export function NodeSettingsPanel({ node, onClose, onUpdateSettings }: NodeSetti
                                         value={(settings[field.key] as string) || ''}
                                         onChange={(e) => handleFieldChange(field.key, e.target.value)}
                                         placeholder={field.placeholderKey ? getTranslation(field.placeholderKey) : undefined}
-                                        className="w-full px-3 py-2 text-sm rounded-md border border-[hsl(var(--color-border))] bg-[hsl(var(--color-background))] focus:outline-none focus:ring-2 focus:ring-[hsl(var(--color-primary))] placeholder:text-[hsl(var(--color-muted-foreground))]"
+                                        className="w-full px-3 py-2 text-sm rounded-lg border border-[hsl(var(--color-border))] bg-[hsl(var(--color-background))] focus:outline-none focus:ring-2 focus:ring-[hsl(var(--color-primary))] placeholder:text-[hsl(var(--color-muted-foreground))]"
                                     />
                                     {field.key === 'filename' && (
                                         <div className="pt-1">
@@ -2835,7 +2835,7 @@ export function NodeSettingsPanel({ node, onClose, onUpdateSettings }: NodeSetti
                                                             }
                                                             handleFieldChange(field.key, next);
                                                         }}
-                                                        className="px-1.5 py-0.5 text-[10px] font-mono rounded bg-[hsl(var(--color-muted))] hover:bg-[hsl(var(--color-primary)/0.15)] text-[hsl(var(--color-foreground))] hover:text-[hsl(var(--color-primary))] border border-[hsl(var(--color-border))] transition-colors"
+                                                        className="px-1.5 py-0.5 text-[10px] font-mono rounded-md bg-[hsl(var(--color-muted))] text-[hsl(var(--color-muted-foreground))] hover:text-[hsl(var(--color-foreground))] border border-[hsl(var(--color-border))] transition-colors"
                                                     >
                                                         + {token}
                                                     </button>
@@ -2854,7 +2854,7 @@ export function NodeSettingsPanel({ node, onClose, onUpdateSettings }: NodeSetti
                                         min={field.min}
                                         max={field.max}
                                         placeholder={field.placeholderKey ? getTranslation(field.placeholderKey) : undefined}
-                                        className="w-full px-3 py-2 text-sm rounded-md border border-[hsl(var(--color-border))] bg-[hsl(var(--color-background))] focus:outline-none focus:ring-2 focus:ring-[hsl(var(--color-primary))] placeholder:text-[hsl(var(--color-muted-foreground))]"
+                                        className="w-full px-3 py-2 text-sm rounded-lg border border-[hsl(var(--color-border))] bg-[hsl(var(--color-background))] focus:outline-none focus:ring-2 focus:ring-[hsl(var(--color-primary))] placeholder:text-[hsl(var(--color-muted-foreground))]"
                                     />
                                 )}
 
@@ -2873,7 +2873,7 @@ export function NodeSettingsPanel({ node, onClose, onUpdateSettings }: NodeSetti
                                                         return (
                                                             <div
                                                                 key={pos.value}
-                                                                className="h-7 rounded border border-dashed border-[hsl(var(--color-border)/0.5)] bg-[hsl(var(--color-muted)/0.2)] opacity-30 cursor-not-allowed"
+                                                                className="h-7 rounded-md border border-dashed border-[hsl(var(--color-border)/0.5)] bg-[hsl(var(--color-muted)/0.2)] opacity-30 cursor-not-allowed"
                                                             />
                                                         );
                                                     }
@@ -2883,10 +2883,10 @@ export function NodeSettingsPanel({ node, onClose, onUpdateSettings }: NodeSetti
                                                             type="button"
                                                             title={getTranslation(field.options?.find(o => o.value === pos.value)?.labelKey || pos.title)}
                                                             onClick={() => handleFieldChange(field.key, pos.value)}
-                                                            className={`h-7 text-xs font-semibold rounded border transition-all flex items-center justify-center ${
+                                                            className={`h-7 text-xs font-medium rounded-md border transition-colors flex items-center justify-center ${
                                                                 isSelected
-                                                                    ? 'bg-[hsl(var(--color-primary))] text-[hsl(var(--color-primary-foreground))] border-[hsl(var(--color-primary))] shadow-sm scale-105'
-                                                                    : 'bg-[hsl(var(--color-background))] text-[hsl(var(--color-foreground))] border-[hsl(var(--color-border))] hover:border-[hsl(var(--color-primary)/0.6)] hover:bg-[hsl(var(--color-primary)/0.05)]'
+                                                                    ? 'bg-[hsl(var(--color-primary))] text-[hsl(var(--color-primary-foreground))] border-[hsl(var(--color-primary))]'
+                                                                    : 'bg-[hsl(var(--color-background))] text-[hsl(var(--color-foreground))] border-[hsl(var(--color-border))] hover:bg-[hsl(var(--color-muted))]'
                                                             }`}
                                                         >
                                                             {pos.label}
@@ -2899,7 +2899,7 @@ export function NodeSettingsPanel({ node, onClose, onUpdateSettings }: NodeSetti
                                     <select
                                         value={(settings[field.key] as string) || ''}
                                         onChange={(e) => handleFieldChange(field.key, e.target.value)}
-                                        className="w-full px-3 py-2 text-sm rounded-md border border-[hsl(var(--color-border))] bg-[hsl(var(--color-background))] focus:outline-none focus:ring-2 focus:ring-[hsl(var(--color-primary))]"
+                                        className="w-full px-3 py-2 text-sm rounded-lg border border-[hsl(var(--color-border))] bg-[hsl(var(--color-background))] focus:outline-none focus:ring-2 focus:ring-[hsl(var(--color-primary))]"
                                     >
                                         {field.options?.map(opt => (
                                             <option key={opt.value} value={opt.value}>
@@ -2965,7 +2965,7 @@ export function NodeSettingsPanel({ node, onClose, onUpdateSettings }: NodeSetti
                                             type="text"
                                             value={(settings[field.key] as string) || ''}
                                             onChange={(e) => handleFieldChange(field.key, e.target.value)}
-                                            className="flex-1 px-3 py-2 text-sm rounded-md border border-[hsl(var(--color-border))] bg-[hsl(var(--color-background))] focus:outline-none focus:ring-2 focus:ring-[hsl(var(--color-primary))]"
+                                            className="flex-1 px-3 py-2 text-sm rounded-lg border border-[hsl(var(--color-border))] bg-[hsl(var(--color-background))] focus:outline-none focus:ring-2 focus:ring-[hsl(var(--color-primary))]"
                                         />
                                     </div>
                                 )}
@@ -2995,7 +2995,7 @@ export function NodeSettingsPanel({ node, onClose, onUpdateSettings }: NodeSetti
                                         value={(settings[field.key] as string) || ''}
                                         onChange={(e) => handleFieldChange(field.key, e.target.value)}
                                         placeholder={field.placeholderKey ? getTranslation(field.placeholderKey) : undefined}
-                                        className="w-full px-3 py-2 text-sm rounded-md border border-[hsl(var(--color-border))] bg-[hsl(var(--color-background))] focus:outline-none focus:ring-2 focus:ring-[hsl(var(--color-primary))] placeholder:text-[hsl(var(--color-muted-foreground))]"
+                                        className="w-full px-3 py-2 text-sm rounded-lg border border-[hsl(var(--color-border))] bg-[hsl(var(--color-background))] focus:outline-none focus:ring-2 focus:ring-[hsl(var(--color-primary))] placeholder:text-[hsl(var(--color-muted-foreground))]"
                                     />
                                 )}
                             </div>
@@ -3007,7 +3007,7 @@ export function NodeSettingsPanel({ node, onClose, onUpdateSettings }: NodeSetti
 
             {/* Footer */}
             {(isConditionGateway || (config && config.fields.length > 0)) && (
-                <div className="flex items-center justify-between gap-3 px-4 py-3 border-t border-[hsl(var(--color-border))] bg-[hsl(var(--color-muted)/0.3)]">
+                <div className="flex items-center justify-between gap-3 px-4 py-3 border-t border-[hsl(var(--color-border))]">
                     <Button
                         variant="ghost"
                         size="sm"
@@ -3016,8 +3016,8 @@ export function NodeSettingsPanel({ node, onClose, onUpdateSettings }: NodeSetti
                         <RotateCcw className="w-4 h-4 mr-1.5" />
                         {tWorkflow('reset') || 'Reset'}
                     </Button>
-                    <div className="flex items-center gap-2.5">
-                        <span className="text-[11px] text-emerald-600 dark:text-emerald-400 font-medium">
+                    <div className="flex items-center gap-2">
+                        <span className="text-[11px] text-[hsl(var(--color-muted-foreground))]">
                             {locale === 'zh' ? '即时已同步' : 'Auto-synced'}
                         </span>
                         <Button

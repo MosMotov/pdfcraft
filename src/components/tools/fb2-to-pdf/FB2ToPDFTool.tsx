@@ -146,9 +146,9 @@ export function FB2ToPDFTool({ className = '' }: FB2ToPDFToolProps) {
             )}
 
             {files.length > 0 && (
-                <Card variant="outlined" size="lg" className="glass-card">
+                <Card variant="outlined" size="lg" className="surface-card">
                     <div className="space-y-3">
-                        <h3 className="font-semibold text-[hsl(var(--color-foreground))]">
+                        <h3 className="font-medium text-[hsl(var(--color-foreground))]">
                             {files.length} {files.length === 1 ? 'File' : 'Files'} Selected
                         </h3>
                         <div className="space-y-2 max-h-64 overflow-y-auto">
@@ -190,7 +190,7 @@ export function FB2ToPDFTool({ className = '' }: FB2ToPDFToolProps) {
                     onClick={handleConvert}
                     disabled={!canConvert}
                     loading={isProcessing}
-                    className="min-w-[200px] shadow-lg hover:shadow-primary/25 transition-all hover:-translate-y-0.5"
+                    className="min-w-[200px] transition-colors"
                 >
                     {!isProcessing && <RefreshCw className="w-5 h-5 mr-2" />}
                     {isProcessing ? (t('status.processing') || 'Converting...') : (tTools('fb2ToPdf.convertButton') || 'Convert to PDF')}
@@ -203,7 +203,7 @@ export function FB2ToPDFTool({ className = '' }: FB2ToPDFToolProps) {
                         variant="secondary"
                         size="lg"
                         showFileSize
-                        className="min-w-[200px] shadow-lg transition-all hover:-translate-y-0.5"
+                        className="min-w-[200px] transition-colors"
                     />
                 )}
                 {result && Array.isArray(result) && result.map((blob, index) => (
@@ -214,7 +214,7 @@ export function FB2ToPDFTool({ className = '' }: FB2ToPDFToolProps) {
                         variant="secondary"
                         size="lg"
                         showFileSize
-                        className="min-w-[200px] shadow-lg transition-all hover:-translate-y-0.5"
+                        className="min-w-[200px] transition-colors"
                     />
                 ))}
             </div>
@@ -224,7 +224,7 @@ export function FB2ToPDFTool({ className = '' }: FB2ToPDFToolProps) {
                     <div className="inline-flex items-center justify-center w-12 h-12 rounded-full bg-green-100 mb-4">
                         <CheckCircle2 className="w-6 h-6 text-green-600" />
                     </div>
-                    <h3 className="text-lg font-semibold mb-2">{tTools('successTitle') || 'Conversion Successful!'}</h3>
+                    <h3 className="text-lg font-medium mb-2">{tTools('successTitle') || 'Conversion complete'}</h3>
                     <p className="text-green-800/80 max-w-md mx-auto">
                         {tTools('fb2ToPdf.successMessage') || 'Your FB2 file(s) have been converted to PDF.'}
                     </p>

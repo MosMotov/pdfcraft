@@ -9,7 +9,7 @@ import { Button } from '@/components/ui/Button';
 import { Card } from '@/components/ui/Card';
 import { resizePDFPagesUniform, type PdfPageResizerUniformOptions } from '@/lib/pdf/processors/pdf-page-resizer-uniform';
 import type { ProcessOutput } from '@/types/pdf';
-import { Sliders, Copy, LayoutGrid, Layers, RefreshCw, Zap } from 'lucide-react';
+import { Sliders, Copy, LayoutGrid, Layers, RefreshCw, Ruler } from 'lucide-react';
 
 export interface PdfPageResizerUniformToolProps {
   className?: string;
@@ -103,10 +103,10 @@ export function PdfPageResizerUniformTool({ className = '' }: PdfPageResizerUnif
       {files.length > 0 && (
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8">
           <div className="lg:col-span-8 space-y-4">
-            <Card variant="outlined" className="p-6 bg-zinc-50 dark:bg-zinc-950/40 relative overflow-hidden rounded-[2rem] min-h-[380px] flex flex-col justify-between border-2 border-dashed border-zinc-200 dark:border-zinc-800">
-              <div className="flex items-center justify-between pb-3 border-b border-zinc-200 dark:border-zinc-800">
-                <span className="text-xs font-bold text-zinc-500 flex items-center gap-1.5">
-                  <Layers className="w-4 h-4 text-primary animate-pulse" />
+            <Card variant="outlined" className="p-6 bg-[hsl(var(--color-muted))] relative overflow-hidden rounded-2xl min-h-[380px] flex flex-col justify-between">
+              <div className="flex items-center justify-between pb-3 border-b border-[hsl(var(--color-border))]">
+                <span className="text-xs font-medium text-[hsl(var(--color-muted-foreground))] flex items-center gap-1.5">
+                  <Layers className="w-4 h-4" />
                   {t('pdfPageResizerUniform.magnifierTitle')}
                 </span>
                 <Button variant="ghost" size="sm" onClick={handleClear} disabled={status === 'processing'}>
@@ -115,23 +115,23 @@ export function PdfPageResizerUniformTool({ className = '' }: PdfPageResizerUnif
               </div>
 
               <div className="flex-1 flex flex-col items-center justify-center p-6 relative">
-                {/* 3D Stack of cards representation */}
+                {/* Stack of pages */}
                 <div className="relative w-48 h-36 flex items-center justify-center">
-                  <div className="absolute w-36 h-28 bg-white dark:bg-zinc-900 border border-zinc-300 dark:border-zinc-800 rounded-lg shadow-md transform rotate-12 scale-90 translate-y-3 z-10" />
-                  <div className="absolute w-44 h-32 bg-white/80 dark:bg-zinc-900/80 border border-zinc-200 dark:border-zinc-800 rounded-lg shadow-lg transform -rotate-6 translate-y-1 z-20 flex items-center justify-center">
-                    <span className="text-[10px] text-zinc-400 font-mono">Letter / A3</span>
+                  <div className="absolute w-36 h-28 bg-[hsl(var(--color-card))] border border-[hsl(var(--color-border))] rounded-lg shadow-sm transform rotate-12 scale-90 translate-y-3 z-10" />
+                  <div className="absolute w-44 h-32 bg-[hsl(var(--color-card))] border border-[hsl(var(--color-border))] rounded-lg shadow-sm transform -rotate-6 translate-y-1 z-20 flex items-center justify-center">
+                    <span className="text-[10px] text-[hsl(var(--color-muted-foreground))] font-mono">Letter / A3</span>
                   </div>
-                  <div className="absolute w-40 h-28 border-2 border-primary bg-primary/5 rounded-lg shadow-xl z-30 flex flex-col items-center justify-center animate-pulse">
-                    <Zap className="w-5 h-5 text-primary mb-1 animate-bounce" />
-                    <span className="text-[10px] text-primary font-black tracking-widest">{targetSize} UNIFORM</span>
+                  <div className="absolute w-40 h-28 border-2 border-primary bg-[hsl(var(--color-card))] rounded-lg shadow-sm z-30 flex flex-col items-center justify-center">
+                    <Ruler className="w-4 h-4 text-primary mb-1" />
+                    <span className="text-[10px] text-primary font-mono font-medium">{targetSize} uniform</span>
                   </div>
                 </div>
 
                 <div className="max-w-md text-center mt-6 space-y-2">
-                  <h4 className="text-sm font-bold text-zinc-800 dark:text-zinc-200">
+                  <h4 className="text-sm font-medium text-[hsl(var(--color-foreground))]">
                     {t('pdfPageResizerUniform.filesLoaded', { count: files.length })}
                   </h4>
-                  <p className="text-xs text-zinc-400">
+                  <p className="text-xs text-[hsl(var(--color-muted-foreground))]">
                     {t('pdfPageResizerUniform.uniformHelp')}
                   </p>
                 </div>
@@ -140,11 +140,11 @@ export function PdfPageResizerUniformTool({ className = '' }: PdfPageResizerUnif
           </div>
 
           <div className="lg:col-span-4 space-y-6">
-            <Card variant="default" className="p-6 bg-white/40 dark:bg-black/30 backdrop-blur-md border border-zinc-200/50 dark:border-zinc-850 rounded-[2rem] shadow-xl flex flex-col justify-between min-h-[380px]">
+            <Card variant="default" className="p-6 rounded-2xl flex flex-col justify-between min-h-[380px]">
               <div className="space-y-6">
-                <div className="border-b border-zinc-150 dark:border-zinc-800 pb-3 flex items-center gap-2">
-                  <Sliders className="w-5 h-5 text-primary" />
-                  <h3 className="text-sm font-black text-zinc-800 dark:text-zinc-200">{t('pdfPageResizerUniform.optionsTitle')}</h3>
+                <div className="border-b border-[hsl(var(--color-border))] pb-3 flex items-center gap-2">
+                  <Sliders className="w-4 h-4 text-[hsl(var(--color-muted-foreground))]" />
+                  <h3 className="text-sm font-medium text-[hsl(var(--color-foreground))]">{t('pdfPageResizerUniform.optionsTitle')}</h3>
                 </div>
 
                 <div className="space-y-4 text-xs">
@@ -153,7 +153,7 @@ export function PdfPageResizerUniformTool({ className = '' }: PdfPageResizerUnif
                     <select
                       value={targetSize}
                       onChange={(e) => setTargetSize(e.target.value as any)}
-                      className="w-full text-xs bg-white dark:bg-zinc-950 border border-zinc-200 dark:border-zinc-800 rounded-xl p-3"
+                      className="w-full text-xs bg-[hsl(var(--color-background))] border border-[hsl(var(--color-border))] rounded-lg p-3"
                     >
                       {t('pdfPageResizerUniform.specA4')}
                       {t('pdfPageResizerUniform.specA3')}
@@ -166,7 +166,7 @@ export function PdfPageResizerUniformTool({ className = '' }: PdfPageResizerUnif
                     <select
                       value={scaleMode}
                       onChange={(e) => setScaleMode(e.target.value as any)}
-                      className="w-full text-xs bg-white dark:bg-zinc-950 border border-zinc-200 dark:border-zinc-800 rounded-xl p-3"
+                      className="w-full text-xs bg-[hsl(var(--color-background))] border border-[hsl(var(--color-border))] rounded-lg p-3"
                     >
                       {t('pdfPageResizerUniform.modeFit')}
                       {t('pdfPageResizerUniform.modeFill')}
@@ -175,21 +175,21 @@ export function PdfPageResizerUniformTool({ className = '' }: PdfPageResizerUnif
                 </div>
               </div>
 
-              <div className="pt-6 border-t border-zinc-150 dark:border-zinc-800 mt-6">
+              <div className="pt-6 border-t border-[hsl(var(--color-border))] mt-6">
                 {status === 'complete' && resultBlob ? (
                   <DownloadButton
                     file={resultBlob}
                     filename={`${files[0].name.replace(/\.[^/.]+$/, '')}_uniform_${targetSize.toLowerCase()}.pdf`}
                     variant="primary"
                     size="lg"
-                    className="w-full py-4 font-bold shadow-lg shadow-primary/25 rounded-2xl"
+                    className="w-full py-4 font-medium"
                     showFileSize
                   />
                 ) : (
                   <Button
                     variant="primary"
                     size="lg"
-                    className="w-full py-4 font-bold rounded-2xl flex items-center justify-center gap-2"
+                    className="w-full py-4 font-medium flex items-center justify-center gap-2"
                     onClick={handleResize}
                     disabled={status === 'processing'}
                   >

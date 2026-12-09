@@ -174,14 +174,14 @@ export function PDFToDocxTool({ className = '' }: PDFToDocxToolProps) {
 
             {/* File Info */}
             {file && (
-                <Card variant="outlined" size="lg" className="glass-card">
+                <Card variant="outlined" size="lg" className="surface-card">
                     <div className="flex items-center justify-between">
                         <div className="flex items-center gap-4">
                             <div className="w-12 h-12 rounded-xl bg-[hsl(var(--color-primary)/0.1)] flex items-center justify-center text-[hsl(var(--color-primary))]">
                                 <FileText className="w-6 h-6" />
                             </div>
                             <div>
-                                <p className="font-semibold text-[hsl(var(--color-foreground))]">{file.file.name}</p>
+                                <p className="font-medium text-[hsl(var(--color-foreground))]">{file.file.name}</p>
                                 <p className="text-sm text-[hsl(var(--color-muted-foreground))]">{formatSize(file.file.size)}</p>
                             </div>
                         </div>
@@ -218,7 +218,7 @@ export function PDFToDocxTool({ className = '' }: PDFToDocxToolProps) {
                     onClick={handleConvert}
                     disabled={!canConvert}
                     loading={isProcessing}
-                    className="min-w-[200px] shadow-lg hover:shadow-primary/25 transition-all hover:-translate-y-0.5"
+                    className="min-w-[200px] transition-colors"
                 >
                     {!isProcessing && <RefreshCw className="w-5 h-5 mr-2" />}
                     {isProcessing
@@ -234,7 +234,7 @@ export function PDFToDocxTool({ className = '' }: PDFToDocxToolProps) {
                         variant="secondary"
                         size="lg"
                         showFileSize
-                        className="min-w-[200px] shadow-lg transition-all hover:-translate-y-0.5"
+                        className="min-w-[200px] transition-colors"
                     />
                 )}
             </div>
@@ -248,7 +248,7 @@ export function PDFToDocxTool({ className = '' }: PDFToDocxToolProps) {
                     <div className="inline-flex items-center justify-center w-12 h-12 rounded-full bg-green-100 mb-4">
                         <CheckCircle2 className="w-6 h-6 text-green-600" />
                     </div>
-                    <h3 className="text-lg font-semibold mb-2">{tTools('successTitle') || 'Conversion Successful!'}</h3>
+                    <h3 className="text-lg font-medium mb-2">{tTools('successTitle') || 'Conversion complete'}</h3>
                     <p className="text-green-800/80 max-w-md mx-auto">
                         {tTools('pdfToDocx.successMessage') || 'Your PDF has been converted to DOCX. You can now download the editable Word document.'}
                     </p>

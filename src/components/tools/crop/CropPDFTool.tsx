@@ -400,7 +400,7 @@ export function CropPDFTool({ className = '' }: CropPDFToolProps) {
       )}
 
       {error && (
-        <div className="p-4 rounded-[var(--radius-md)] bg-red-50 border border-red-200 text-red-700" role="alert">
+        <div className="p-4 rounded-[var(--radius-md)] bg-red-500/10 border border-red-500/20 text-red-700 dark:text-red-400" role="alert">
           <p className="text-sm">{error}</p>
         </div>
       )}
@@ -430,7 +430,7 @@ export function CropPDFTool({ className = '' }: CropPDFToolProps) {
           </Card>
 
           {/* Visual Cropper */}
-          <Card variant="outlined" className="p-0 overflow-hidden bg-gray-100">
+          <Card variant="outlined" className="p-0 overflow-hidden bg-[hsl(var(--color-muted))]">
             <div
               ref={cropperContainerRef}
               className={`relative ${isFullscreen ? 'bg-gray-900 flex flex-col' : ''}`}
@@ -451,18 +451,18 @@ export function CropPDFTool({ className = '' }: CropPDFToolProps) {
                 />
               ) : (
                 <div className="flex items-center justify-center h-[500px]">
-                  <span className="text-gray-400">Loading page...</span>
+                  <span className="text-[hsl(var(--color-muted-foreground))]">Loading page...</span>
                 </div>
               )}
 
               {/* Zoom Controls - positioned at bottom center of cropper */}
               {state.pageImage && (
-                <div className={`${isFullscreen ? 'fixed' : 'absolute'} left-1/2 bottom-4 -translate-x-1/2 z-10 flex items-center gap-2 bg-white/95 backdrop-blur-sm rounded-full shadow-lg px-4 py-2 border border-gray-200`}>
+                <div className={`${isFullscreen ? 'fixed' : 'absolute'} left-1/2 bottom-4 -translate-x-1/2 z-10 flex items-center gap-2 bg-[hsl(var(--color-card))] rounded-xl shadow-md px-4 py-2 border border-[hsl(var(--color-border))]`}>
                   <button
                     type="button"
                     onClick={handleZoomOut}
                     disabled={isProcessing}
-                    className="w-10 h-10 flex items-center justify-center rounded-full hover:bg-gray-100 transition-colors disabled:opacity-50 disabled:cursor-not-allowed"
+                    className="w-10 h-10 flex items-center justify-center rounded-lg hover:bg-[hsl(var(--color-muted))] transition-colors disabled:opacity-50 disabled:cursor-not-allowed"
                     title={tTools('cropPdf.zoomOut') || 'Zoom Out'}
                   >
                     <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
@@ -470,7 +470,7 @@ export function CropPDFTool({ className = '' }: CropPDFToolProps) {
                     </svg>
                   </button>
 
-                  <span className="px-2 text-sm font-medium text-gray-600 min-w-[60px] text-center">
+                  <span className="px-2 text-sm font-mono tabular-nums text-[hsl(var(--color-muted-foreground))] min-w-[60px] text-center">
                     {Math.round(currentZoom * 100)}%
                   </span>
 
@@ -478,7 +478,7 @@ export function CropPDFTool({ className = '' }: CropPDFToolProps) {
                     type="button"
                     onClick={handleResetZoom}
                     disabled={isProcessing}
-                    className="px-3 py-1 text-sm font-medium text-gray-600 hover:bg-gray-100 rounded-md transition-colors disabled:opacity-50 disabled:cursor-not-allowed"
+                    className="px-3 py-1 text-sm font-medium text-[hsl(var(--color-muted-foreground))] hover:bg-[hsl(var(--color-muted))] rounded-md transition-colors disabled:opacity-50 disabled:cursor-not-allowed"
                     title={tTools('cropPdf.resetZoom') || 'Reset Zoom'}
                   >
                     {tTools('cropPdf.reset') || 'Reset'}
@@ -488,7 +488,7 @@ export function CropPDFTool({ className = '' }: CropPDFToolProps) {
                     type="button"
                     onClick={handleZoomIn}
                     disabled={isProcessing}
-                    className="w-10 h-10 flex items-center justify-center rounded-full hover:bg-gray-100 transition-colors disabled:opacity-50 disabled:cursor-not-allowed"
+                    className="w-10 h-10 flex items-center justify-center rounded-lg hover:bg-[hsl(var(--color-muted))] transition-colors disabled:opacity-50 disabled:cursor-not-allowed"
                     title={tTools('cropPdf.zoomIn') || 'Zoom In'}
                   >
                     <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
@@ -496,12 +496,12 @@ export function CropPDFTool({ className = '' }: CropPDFToolProps) {
                     </svg>
                   </button>
 
-                  <div className="w-px h-6 bg-gray-300 mx-1"></div>
+                  <div className="w-px h-6 bg-[hsl(var(--color-border))] mx-1"></div>
 
                   <button
                     type="button"
                     onClick={handleToggleFullscreen}
-                    className="w-10 h-10 flex items-center justify-center rounded-full hover:bg-gray-100 transition-colors"
+                    className="w-10 h-10 flex items-center justify-center rounded-lg hover:bg-[hsl(var(--color-muted))] transition-colors"
                     title={isFullscreen ? (tTools('cropPdf.exitFullscreen') || 'Exit Fullscreen') : (tTools('cropPdf.fullscreen') || 'Fullscreen')}
                   >
                     {isFullscreen ? (
@@ -519,18 +519,18 @@ export function CropPDFTool({ className = '' }: CropPDFToolProps) {
 
               {/* Fullscreen page navigation */}
               {isFullscreen && state.pageImage && (
-                <div className="fixed top-4 left-1/2 -translate-x-1/2 z-10 flex items-center gap-2 bg-white/95 backdrop-blur-sm rounded-full shadow-lg px-4 py-2 border border-gray-200">
+                <div className="fixed top-4 left-1/2 -translate-x-1/2 z-10 flex items-center gap-2 bg-[hsl(var(--color-card))] rounded-xl shadow-md px-4 py-2 border border-[hsl(var(--color-border))]">
                   <button
                     type="button"
                     onClick={() => changePage(-1)}
                     disabled={state.currentPage <= 1 || isProcessing}
-                    className="w-8 h-8 flex items-center justify-center rounded-full hover:bg-gray-100 transition-colors disabled:opacity-50 disabled:cursor-not-allowed"
+                    className="w-8 h-8 flex items-center justify-center rounded-lg hover:bg-[hsl(var(--color-muted))] transition-colors disabled:opacity-50 disabled:cursor-not-allowed"
                   >
                     <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 19l-7-7 7-7" />
                     </svg>
                   </button>
-                  <div className="flex items-center gap-1 text-sm font-medium text-gray-600">
+                  <div className="flex items-center gap-1 text-sm font-medium text-[hsl(var(--color-muted-foreground))]">
                     <input
                       type="text"
                       value={pageInputValue}
@@ -538,7 +538,7 @@ export function CropPDFTool({ className = '' }: CropPDFToolProps) {
                       onKeyDown={handlePageInputKeyDown}
                       onBlur={handlePageInputBlur}
                       disabled={isProcessing}
-                      className="w-12 text-center border border-gray-300 rounded px-1 py-0.5 text-sm focus:outline-none focus:ring-1 focus:ring-blue-500 disabled:opacity-50"
+                      className="w-12 text-center border border-[hsl(var(--color-border))] bg-[hsl(var(--color-background))] rounded px-1 py-0.5 text-sm tabular-nums focus:outline-none focus:ring-1 focus:ring-[hsl(var(--color-primary))] disabled:opacity-50"
                       aria-label="Go to page"
                     />
                     <span>/ {state.numPages}</span>
@@ -547,7 +547,7 @@ export function CropPDFTool({ className = '' }: CropPDFToolProps) {
                     type="button"
                     onClick={() => changePage(1)}
                     disabled={state.currentPage >= state.numPages || isProcessing}
-                    className="w-8 h-8 flex items-center justify-center rounded-full hover:bg-gray-100 transition-colors disabled:opacity-50 disabled:cursor-not-allowed"
+                    className="w-8 h-8 flex items-center justify-center rounded-lg hover:bg-[hsl(var(--color-muted))] transition-colors disabled:opacity-50 disabled:cursor-not-allowed"
                   >
                     <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
@@ -580,7 +580,7 @@ export function CropPDFTool({ className = '' }: CropPDFToolProps) {
                     onKeyDown={handlePageInputKeyDown}
                     onBlur={handlePageInputBlur}
                     disabled={isProcessing}
-                    className="w-14 text-center border border-gray-300 rounded px-1 py-0.5 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 disabled:opacity-50"
+                    className="w-14 text-center border border-[hsl(var(--color-border))] bg-[hsl(var(--color-background))] rounded px-1 py-0.5 text-sm tabular-nums focus:outline-none focus:ring-2 focus:ring-[hsl(var(--color-primary))] disabled:opacity-50"
                     aria-label="Go to page"
                   />
                   <span>/ {state.numPages}</span>
@@ -604,7 +604,7 @@ export function CropPDFTool({ className = '' }: CropPDFToolProps) {
                     type="checkbox"
                     checked={applyToAll}
                     onChange={(e) => setApplyToAll(e.target.checked)}
-                    className="w-4 h-4 rounded border-gray-300 text-blue-600 focus:ring-blue-500"
+                    className="w-4 h-4 rounded border-[hsl(var(--color-border))] accent-[hsl(var(--color-primary))] focus:ring-[hsl(var(--color-primary))]"
                     disabled={isProcessing}
                   />
                   <span className="text-sm font-medium">{tTools('cropPdf.applyToAll') || 'Apply to all pages'}</span>
@@ -627,10 +627,10 @@ export function CropPDFTool({ className = '' }: CropPDFToolProps) {
       {isProcessing && <ProcessingProgress progress={progress} status={status} onCancel={() => { cancelledRef.current = true; setStatus('idle'); }} showPercentage />}
 
       {state.file && result && status === 'complete' && (
-        <div className="p-4 rounded-[var(--radius-md)] bg-green-50 border border-green-200">
+        <div className="p-4 rounded-[var(--radius-md)] bg-green-500/10 border border-green-500/20">
           <div className="flex flex-wrap items-center justify-between gap-4">
-            <div className="text-green-700 font-medium">
-              {tTools('cropPdf.successMessage') || 'PDF cropped successfully!'}
+            <div className="text-green-700 dark:text-green-400 font-medium">
+              {tTools('cropPdf.successMessage') || 'PDF cropped'}
             </div>
             <DownloadButton file={result} filename={state.file.name.replace(/\.pdf$/i, '_cropped.pdf')} variant="primary" size="lg" />
           </div>

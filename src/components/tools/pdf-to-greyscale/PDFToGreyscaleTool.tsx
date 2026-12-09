@@ -344,7 +344,7 @@ export function PDFToGreyscaleTool({ className = '' }: PDFToGreyscaleToolProps) 
           role="status"
         >
           <p className="text-sm font-medium">
-            {tTools('pdfToGreyscale.successMessage') || 'PDF converted to greyscale successfully! Click the download button to save your file.'}
+            {tTools('pdfToGreyscale.successMessage') || 'PDF converted to greyscale. Click the download button to save your file.'}
           </p>
         </div>
       )}

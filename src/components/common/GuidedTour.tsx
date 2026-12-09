@@ -160,12 +160,12 @@ export const GuidedTour: React.FC<GuidedTourProps> = ({
         
         {/* Welcome Dialog */}
         <div className="fixed inset-0 flex items-center justify-center z-[9999] p-4">
-          <div className="bg-[hsl(var(--color-background))] rounded-[var(--radius-lg)] shadow-xl max-w-md w-full p-6">
+          <div className="bg-[hsl(var(--color-card))] border border-[hsl(var(--color-border))] rounded-[var(--radius-lg)] shadow-xl max-w-md w-full p-6">
             <div className="flex items-center gap-3 mb-4">
-              <div className="p-2 rounded-full bg-[hsl(var(--color-primary))]/10">
-                <HelpCircle className="h-6 w-6 text-[hsl(var(--color-primary))]" />
+              <div className="p-2 rounded-lg bg-[hsl(var(--color-muted))]">
+                <HelpCircle className="h-5 w-5 text-[hsl(var(--color-muted-foreground))]" />
               </div>
-              <h2 className="text-xl font-semibold text-[hsl(var(--color-foreground))]">
+              <h2 className="text-xl font-medium text-[hsl(var(--color-foreground))]">
                 {translations.welcomeTitle}
               </h2>
             </div>
@@ -227,7 +227,7 @@ export const GuidedTour: React.FC<GuidedTourProps> = ({
       {/* Highlight border around target */}
       {targetRect && (
         <div
-          className="fixed z-[9999] pointer-events-none border-2 border-[hsl(var(--color-primary))] rounded-[var(--radius-md)] transition-all duration-300"
+          className="fixed z-[9999] pointer-events-none border-2 border-[hsl(var(--color-primary))] rounded-[var(--radius-md)] transition duration-300"
           style={{
             top: targetRect.top - 8,
             left: targetRect.left - 8,
@@ -240,7 +240,7 @@ export const GuidedTour: React.FC<GuidedTourProps> = ({
       {/* Tooltip */}
       <div
         ref={tooltipRef}
-        className="fixed z-[10000] w-80 bg-[hsl(var(--color-background))] rounded-[var(--radius-lg)] shadow-xl border border-[hsl(var(--color-border))] transition-all duration-300"
+        className="fixed z-[10000] w-80 bg-[hsl(var(--color-background))] rounded-[var(--radius-lg)] shadow-xl border border-[hsl(var(--color-border))] transition duration-300"
         style={{
           top: tooltipPosition.top,
           left: tooltipPosition.left,
@@ -257,7 +257,7 @@ export const GuidedTour: React.FC<GuidedTourProps> = ({
 
         {/* Content */}
         <div className="p-4">
-          <h3 className="font-semibold text-[hsl(var(--color-foreground))] mb-2 pr-6">
+          <h3 className="font-medium text-[hsl(var(--color-foreground))] mb-2 pr-6">
             {currentStepData.title}
           </h3>
           <p className="text-sm text-[hsl(var(--color-muted-foreground))] mb-4">

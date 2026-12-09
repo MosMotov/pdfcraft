@@ -1,6 +1,7 @@
 'use client';
 
 import React, { useState, useCallback, useRef } from 'react';
+import { FileText } from 'lucide-react';
 import { useTranslations } from 'next-intl';
 import { FileUploader } from '../FileUploader';
 import { ProcessingProgress, ProcessingStatus } from '../ProcessingProgress';
@@ -191,15 +192,13 @@ export function ReversePagesTool({ className = '' }: ReversePagesToolProps) {
         <Card variant="outlined">
           <div className="flex items-center justify-between">
             <div className="flex items-center gap-3">
-              <svg className="w-10 h-10 text-red-500" viewBox="0 0 24 24" fill="currentColor">
-                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6z" />
-                <path d="M14 2v6h6" fill="white" />
-                <text x="7" y="17" fontSize="6" fill="white" fontWeight="bold">PDF</text>
-              </svg>
+              <div className="w-10 h-10 rounded-lg bg-[hsl(var(--color-muted))] flex items-center justify-center text-[hsl(var(--color-muted-foreground))]">
+                <FileText className="w-5 h-5" />
+              </div>
               <div>
                 <p className="font-medium text-[hsl(var(--color-foreground))]">{file.name}</p>
-                <p className="text-sm text-[hsl(var(--color-muted-foreground))]">
-                  {formatSize(file.size)} • {totalPages} {totalPages === 1 ? 'page' : 'pages'}
+                <p className="slug">
+                  {formatSize(file.size)} · {totalPages} {totalPages === 1 ? 'page' : 'pages'}
                 </p>
               </div>
             </div>
@@ -298,7 +297,7 @@ export function ReversePagesTool({ className = '' }: ReversePagesToolProps) {
           role="status"
         >
           <p className="text-sm font-medium">
-            {tTools('reversePages.successMessage') || 'Page order reversed successfully! Click the download button to save your file.'}
+            {tTools('reversePages.successMessage') || 'Page order reversed. Click the download button to save your file.'}
           </p>
         </div>
       )}

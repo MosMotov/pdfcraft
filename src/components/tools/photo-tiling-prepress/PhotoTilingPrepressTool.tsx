@@ -9,7 +9,7 @@ import { Button } from '@/components/ui/Button';
 import { Card } from '@/components/ui/Card';
 import { prepressPhotoTiling, type PhotoTilingPrepressOptions } from '@/lib/pdf/processors/photo-tiling-prepress';
 import type { ProcessOutput } from '@/types/pdf';
-import { Sliders, Layout, RefreshCw, Sparkles, AlertCircle } from 'lucide-react';
+import { Sliders, Layout, RefreshCw, AlertCircle } from 'lucide-react';
 
 export interface PhotoTilingPrepressToolProps {
   className?: string;
@@ -104,40 +104,40 @@ export function PhotoTilingPrepressTool({ className = '' }: PhotoTilingPrepressT
       {file && (
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8">
           <div className="lg:col-span-8 space-y-4">
-            <Card variant="outlined" className="p-6 bg-amber-950/5 dark:bg-amber-950/10 relative overflow-hidden rounded-[2rem] min-h-[380px] flex flex-col justify-between border-2 border-amber-900/10 shadow-inner">
-              <div className="flex items-center justify-between pb-3 border-b border-amber-900/10 pointer-events-none">
-                <span className="text-xs font-bold text-amber-800 dark:text-amber-600 flex items-center gap-1.5">
-                  <Layout className="w-4 h-4 text-amber-700 animate-pulse" />
+            <Card variant="outlined" className="p-6 bg-[hsl(var(--color-muted))] relative overflow-hidden rounded-2xl min-h-[380px] flex flex-col justify-between">
+              <div className="flex items-center justify-between pb-3 border-b border-[hsl(var(--color-border))] pointer-events-none">
+                <span className="text-xs font-medium text-[hsl(var(--color-muted-foreground))] flex items-center gap-1.5">
+                  <Layout className="w-4 h-4" />
                   {t('photoTilingPrepress.previewTitle')}
                 </span>
-                <Button variant="ghost" size="sm" className="text-amber-800 dark:text-amber-600 hover:bg-amber-900/5" onClick={handleClear} disabled={status === 'processing'}>
+                <Button variant="ghost" size="sm" onClick={handleClear} disabled={status === 'processing'}>
                   {t('photoTilingPrepress.clearButton')}
                 </Button>
               </div>
 
-              {/* Wooden magnet pre-flight card desk mockup */}
+              {/* Print sheet with photo slots */}
               <div className="flex-1 flex items-center justify-center p-6 relative">
-                <div className="w-72 h-44 bg-amber-100 dark:bg-zinc-800 border-4 border-amber-900/20 dark:border-zinc-700 shadow-2xl rounded-2xl p-4 relative overflow-hidden flex flex-wrap gap-2 items-center justify-center">
+                <div className="w-72 h-44 bg-[hsl(var(--color-card))] border border-[hsl(var(--color-border))] shadow-sm rounded-md p-4 relative overflow-hidden flex flex-wrap gap-2 items-center justify-center">
                   
-                  {/* Photo Matrix grids with strong snapping micro-animations */}
-                  <div className="w-12 h-16 border border-dashed border-amber-900/20 bg-white/40 rounded flex items-center justify-center text-[8px] text-amber-900/40 transform hover:scale-105 duration-200 shadow-sm">
+                  {/* Photo slots */}
+                  <div className="w-12 h-16 border border-dashed border-[hsl(var(--color-border))] bg-[hsl(var(--color-muted))] rounded flex items-center justify-center text-[8px] text-[hsl(var(--color-muted-foreground))]">
                     Snapped
                   </div>
-                  <div className="w-12 h-16 border border-dashed border-amber-900/20 bg-white/40 rounded flex items-center justify-center text-[8px] text-amber-900/40 transform hover:scale-105 duration-200 shadow-sm">
+                  <div className="w-12 h-16 border border-dashed border-[hsl(var(--color-border))] bg-[hsl(var(--color-muted))] rounded flex items-center justify-center text-[8px] text-[hsl(var(--color-muted-foreground))]">
                     Snapped
                   </div>
-                  <div className="w-12 h-16 border border-dashed border-amber-900/20 bg-white/40 rounded flex items-center justify-center text-[8px] text-amber-900/40 transform hover:scale-105 duration-200 shadow-sm">
+                  <div className="w-12 h-16 border border-dashed border-[hsl(var(--color-border))] bg-[hsl(var(--color-muted))] rounded flex items-center justify-center text-[8px] text-[hsl(var(--color-muted-foreground))]">
                     Snapped
                   </div>
-                  <div className="w-12 h-16 border border-dashed border-amber-900/20 bg-white/40 rounded flex items-center justify-center text-[8px] text-amber-900/40 transform hover:scale-105 duration-200 shadow-sm">
+                  <div className="w-12 h-16 border border-dashed border-[hsl(var(--color-border))] bg-[hsl(var(--color-muted))] rounded flex items-center justify-center text-[8px] text-[hsl(var(--color-muted-foreground))]">
                     Snapped
                   </div>
-                  <div className="w-12 h-16 border border-dashed border-amber-900/20 bg-white/40 rounded flex items-center justify-center text-[8px] text-amber-900/40 transform hover:scale-105 duration-200 shadow-sm">
+                  <div className="w-12 h-16 border border-dashed border-[hsl(var(--color-border))] bg-[hsl(var(--color-muted))] rounded flex items-center justify-center text-[8px] text-[hsl(var(--color-muted-foreground))]">
                     Snapped
                   </div>
 
-                  <div className="absolute top-2 right-2 text-[7px] text-amber-800 font-mono font-bold">
-                    GRID snaps ON
+                  <div className="absolute top-2 right-2 text-[7px] text-[hsl(var(--color-muted-foreground))] font-mono font-medium">
+                    Grid snap on
                   </div>
                 </div>
               </div>
@@ -145,20 +145,20 @@ export function PhotoTilingPrepressTool({ className = '' }: PhotoTilingPrepressT
           </div>
 
           <div className="lg:col-span-4 space-y-6">
-            <Card variant="default" className="p-6 bg-white/40 dark:bg-black/30 backdrop-blur-md border border-zinc-200/50 dark:border-zinc-850 rounded-[2rem] shadow-xl flex flex-col justify-between min-h-[380px]">
+            <Card variant="default" className="p-6 rounded-2xl flex flex-col justify-between min-h-[380px]">
               <div className="space-y-6">
-                <div className="border-b border-zinc-150 dark:border-zinc-800 pb-3 flex items-center gap-2">
-                  <Sliders className="w-5 h-5 text-primary" />
-                  <h3 className="text-sm font-black text-zinc-800 dark:text-zinc-200">{t('photoTilingPrepress.optionsTitle')}</h3>
+                <div className="border-b border-[hsl(var(--color-border))] pb-3 flex items-center gap-2">
+                  <Sliders className="w-4 h-4 text-[hsl(var(--color-muted-foreground))]" />
+                  <h3 className="text-sm font-medium text-[hsl(var(--color-foreground))]">{t('photoTilingPrepress.optionsTitle')}</h3>
                 </div>
 
                 <div className="space-y-4 text-xs">
                   <div className="space-y-1.5">
-                    <label className="text-zinc-500 font-bold">{t('photoTilingPrepress.photoSpecLabel')}</label>
+                    <label className="text-[hsl(var(--color-muted-foreground))] font-medium">{t('photoTilingPrepress.photoSpecLabel')}</label>
                     <select
                       value={photoSpec}
                       onChange={(e) => setPhotoSpec(e.target.value as any)}
-                      className="w-full text-xs bg-white dark:bg-zinc-950 border border-zinc-200 dark:border-zinc-800 rounded-xl p-3"
+                      className="w-full text-xs bg-[hsl(var(--color-background))] border border-[hsl(var(--color-border))] rounded-lg p-3"
                     >
                       <option value="1-inch">{t('photoTilingPrepress.photoSpec1Inch')}</option>
                       <option value="2-inch">{t('photoTilingPrepress.photoSpec2Inch')}</option>
@@ -166,11 +166,11 @@ export function PhotoTilingPrepressTool({ className = '' }: PhotoTilingPrepressT
                   </div>
 
                   <div className="space-y-1.5">
-                    <label className="text-zinc-500 font-bold">{t('photoTilingPrepress.paperSizeLabel')}</label>
+                    <label className="text-[hsl(var(--color-muted-foreground))] font-medium">{t('photoTilingPrepress.paperSizeLabel')}</label>
                     <select
                       value={paperSize}
                       onChange={(e) => setPaperSize(e.target.value as any)}
-                      className="w-full text-xs bg-white dark:bg-zinc-950 border border-zinc-200 dark:border-zinc-800 rounded-xl p-3"
+                      className="w-full text-xs bg-[hsl(var(--color-background))] border border-[hsl(var(--color-border))] rounded-lg p-3"
                     >
                       <option value="5-inch">{t('photoTilingPrepress.paperSize5Inch')}</option>
                       <option value="6-inch">{t('photoTilingPrepress.paperSize6Inch')}</option>
@@ -178,9 +178,9 @@ export function PhotoTilingPrepressTool({ className = '' }: PhotoTilingPrepressT
                   </div>
 
                   <div className="space-y-1">
-                    <label className="text-zinc-500 font-bold flex justify-between">
+                    <label className="text-[hsl(var(--color-muted-foreground))] font-medium flex justify-between">
                       <span>{t('photoTilingPrepress.gapPtLabel')}</span>
-                      <span className="font-mono text-primary font-bold">{gapPt} pt</span>
+                      <span className="font-mono tabular-nums text-[hsl(var(--color-foreground))] font-medium">{gapPt} pt</span>
                     </label>
                     <input
                       type="range"
@@ -188,27 +188,27 @@ export function PhotoTilingPrepressTool({ className = '' }: PhotoTilingPrepressT
                       max="20"
                       value={gapPt}
                       onChange={(e) => setGapPt(parseInt(e.target.value))}
-                      className="w-full h-1.5 bg-zinc-200 dark:bg-zinc-800 rounded-lg appearance-none cursor-pointer accent-primary"
+                      className="w-full h-1.5 bg-[hsl(var(--color-muted))] rounded-lg appearance-none cursor-pointer accent-primary"
                     />
                   </div>
                 </div>
               </div>
 
-              <div className="pt-6 border-t border-zinc-150 dark:border-zinc-800 mt-6">
+              <div className="pt-6 border-t border-[hsl(var(--color-border))] mt-6">
                 {status === 'complete' && resultBlob ? (
                   <DownloadButton
                     file={resultBlob}
                     filename="prepress_photos_matrix.pdf"
                     variant="primary"
                     size="lg"
-                    className="w-full py-4 font-bold shadow-lg shadow-primary/25 rounded-2xl"
+                    className="w-full py-4 font-medium"
                     showFileSize
                   />
                 ) : (
                   <Button
                     variant="primary"
                     size="lg"
-                    className="w-full py-4 font-bold rounded-2xl flex items-center justify-center gap-2"
+                    className="w-full py-4 font-medium flex items-center justify-center gap-2"
                     onClick={handlePrepress}
                     disabled={status === 'processing'}
                   >

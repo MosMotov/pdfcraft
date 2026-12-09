@@ -10,7 +10,6 @@ import {
   Download,
   Printer,
   X,
-  Sparkles,
   LayoutGrid,
   CheckCircle2,
   AlertCircle,
@@ -28,6 +27,7 @@ import {
 import JSZip from 'jszip';
 import { Button } from '@/components/ui/Button';
 import { Card } from '@/components/ui/Card';
+import { BrandMark } from '@/components/layout/BrandMark';
 import { StudioLeftRail } from './StudioLeftRail';
 import { StudioToolDrawer } from './StudioToolDrawer';
 import { StudioDirectEditor } from './StudioDirectEditor';
@@ -831,7 +831,7 @@ export const PDFStudio: React.FC<PDFStudioProps> = ({
     >
       {editSession && <StudioDirectEditor file={editSession.blob} name={editSession.name} locale={validLocale} onSave={saveDirectEditor} onClose={closeDirectEditor} />}
       {/* Studio Header (Compact Toolbar - 52px) */}
-      <header className="h-[52px] flex-shrink-0 border-b border-[hsl(var(--color-border))] bg-[hsl(var(--color-card)/0.9)] backdrop-blur-md px-4 flex items-center justify-between z-30 relative">
+      <header className="h-[52px] flex-shrink-0 border-b border-[hsl(var(--color-border))] bg-[hsl(var(--color-card))] px-4 flex items-center justify-between z-30 relative">
         {/* Left: Brand & File Info */}
         <div className="flex items-center gap-3 min-w-0">
           <Link
@@ -839,11 +839,9 @@ export const PDFStudio: React.FC<PDFStudioProps> = ({
             className="flex items-center gap-2 hover:opacity-80 transition-opacity shrink-0"
             title={isZh ? '返回首页' : 'Home'}
           >
-            <div className="flex h-7 w-7 items-center justify-center rounded-lg bg-gradient-to-br from-[hsl(var(--color-primary))] to-[hsl(var(--color-accent))] shadow-sm">
-              <Sparkles className="h-4 w-4 text-white" />
-            </div>
-            <span className="font-bold text-sm tracking-tight hidden sm:inline text-[hsl(var(--color-foreground))]">
-              PDFCraft <span className="text-[hsl(var(--color-primary))] font-medium">Studio</span>
+            <BrandMark className="h-7 w-7" />
+            <span className="font-medium text-sm hidden sm:inline text-[hsl(var(--color-foreground))]">
+              PDFCraft <span className="text-[hsl(var(--color-muted-foreground))] font-normal">Studio</span>
             </span>
           </Link>
 
@@ -855,14 +853,14 @@ export const PDFStudio: React.FC<PDFStudioProps> = ({
                 <button
                   type="button"
                   onClick={() => setIsHistoryOpen((prev) => !prev)}
-                  className={`text-[10px] px-2 py-0.5 rounded-full font-medium flex-shrink-0 flex items-center gap-1 transition-all ${
+                  className={`h-7 px-2 rounded-lg text-xs font-mono tabular-nums flex-shrink-0 flex items-center gap-1.5 transition-colors hover:bg-[hsl(var(--color-muted))] ${
                     historyStack.length > 0
-                      ? 'bg-[hsl(var(--color-primary)/0.15)] text-[hsl(var(--color-primary))] hover:bg-[hsl(var(--color-primary)/0.25)]'
-                      : 'bg-[hsl(var(--color-muted))] text-[hsl(var(--color-muted-foreground))]'
+                      ? 'text-[hsl(var(--color-foreground))]'
+                      : 'text-[hsl(var(--color-muted-foreground))]'
                   }`}
-                  title={isZh ? '查看操作历史记录' : 'View Action History'}
+                  title={isZh ? '查看操作历史记录' : 'View action history'}
                 >
-                  <History className="w-2.5 h-2.5" />
+                  <History className="w-4 h-4 text-[hsl(var(--color-muted-foreground))]" />
                   <span>+{historyStack.length} {isZh ? '操作' : 'action(s)'}</span>
                 </button>
               </div>
@@ -872,11 +870,11 @@ export const PDFStudio: React.FC<PDFStudioProps> = ({
 
         {/* Center: Undo / Redo & Revert Controls */}
         {file && (
-          <div className="flex items-center gap-1 bg-[hsl(var(--color-muted)/0.5)] p-1 rounded-xl border border-[hsl(var(--color-border)/0.6)]">
+          <div className="flex items-center gap-1 bg-[hsl(var(--color-muted))] p-1 rounded-xl border border-[hsl(var(--color-border))]">
             <button
               onClick={handleUndo}
               disabled={historyStack.length === 0}
-              className="p-1.5 rounded-lg text-[hsl(var(--color-foreground))] hover:bg-[hsl(var(--color-background))] disabled:opacity-30 disabled:hover:bg-transparent transition-all"
+              className="p-1.5 rounded-lg text-[hsl(var(--color-foreground))] hover:bg-[hsl(var(--color-background))] disabled:opacity-30 disabled:hover:bg-transparent transition-colors"
               title={isZh ? '撤销 (Ctrl+Z)' : 'Undo (Ctrl+Z)'}
               aria-label="Undo"
             >
@@ -885,7 +883,7 @@ export const PDFStudio: React.FC<PDFStudioProps> = ({
             <button
               onClick={handleRedo}
               disabled={redoStack.length === 0}
-              className="p-1.5 rounded-lg text-[hsl(var(--color-foreground))] hover:bg-[hsl(var(--color-background))] disabled:opacity-30 disabled:hover:bg-transparent transition-all"
+              className="p-1.5 rounded-lg text-[hsl(var(--color-foreground))] hover:bg-[hsl(var(--color-background))] disabled:opacity-30 disabled:hover:bg-transparent transition-colors"
               title={isZh ? '重做 (Ctrl+Y)' : 'Redo (Ctrl+Y)'}
               aria-label="Redo"
             >
@@ -893,13 +891,13 @@ export const PDFStudio: React.FC<PDFStudioProps> = ({
             </button>
             {historyStack.length > 0 && (
               <>
-                <div className="w-[1px] h-3.5 bg-[hsl(var(--color-border))] mx-1" />
+                <div className="w-px h-4 bg-[hsl(var(--color-border))] mx-1" />
                 <button
                   onClick={handleRevert}
-                  className="px-2 py-1 text-[11px] font-medium text-[hsl(var(--color-muted-foreground))] hover:text-red-500 rounded-lg hover:bg-[hsl(var(--color-background))] transition-all flex items-center gap-1"
-                  title={isZh ? '恢复至初始未编辑版本' : 'Revert to Initial Version'}
+                  className="h-7 px-2 text-xs font-medium text-[hsl(var(--color-muted-foreground))] hover:text-[hsl(var(--color-destructive))] rounded-lg hover:bg-[hsl(var(--color-background))] transition-colors flex items-center gap-1"
+                  title={isZh ? '恢复至初始未编辑版本' : 'Revert to initial version'}
                 >
-                  <RotateCcw className="w-3 h-3" />
+                  <RotateCcw className="w-4 h-4" />
                   <span className="hidden md:inline">{isZh ? '还原初始' : 'Revert'}</span>
                 </button>
               </>
@@ -918,43 +916,43 @@ export const PDFStudio: React.FC<PDFStudioProps> = ({
                 title={isZh ? '打印文档 (Ctrl+P)' : 'Print Document (Ctrl+P)'}
                 className="h-8 px-2.5 text-xs gap-1.5"
               >
-                <Printer className="w-3.5 h-3.5" />
+                <Printer className="w-4 h-4" />
                 <span className="hidden sm:inline">{isZh ? '打印' : 'Print'}</span>
               </Button>
 
               {/* Split Export Button */}
-              <div className="relative inline-flex items-center shadow-sm rounded-lg">
+              <div className="relative inline-flex items-center rounded-lg">
                 <Button
                   variant="primary"
                   size="sm"
                   onClick={handleExport}
                   title={isZh ? '导出并保存最终 PDF (Ctrl+S)' : 'Save & Export Final PDF (Ctrl+S)'}
-                  className="h-8 px-3 text-xs gap-1.5 rounded-r-none border-r border-white/20"
+                  className="h-8 px-3 text-xs gap-1.5 rounded-r-none border-r border-[hsl(var(--color-primary-foreground)/0.2)]"
                 >
-                  <Download className="w-3.5 h-3.5" />
+                  <Download className="w-4 h-4" />
                   <span>{isZh ? '保存导出' : 'Save & Export'}</span>
                 </Button>
                 <button
                   type="button"
                   onClick={() => setIsExportMenuOpen((prev) => !prev)}
-                  className="h-8 px-1.5 rounded-r-lg bg-[hsl(var(--color-primary))] text-white hover:bg-[hsl(var(--color-primary-hover))] transition-colors flex items-center justify-center border-l border-white/20"
-                  title={isZh ? '更多导出格式' : 'More Export Formats'}
+                  className="h-8 px-1.5 rounded-r-lg bg-[hsl(var(--color-primary))] text-[hsl(var(--color-primary-foreground))] hover:bg-[hsl(var(--color-primary-hover))] transition-colors flex items-center justify-center border-l border-[hsl(var(--color-primary-foreground)/0.2)]"
+                  title={isZh ? '更多导出格式' : 'More export formats'}
                   aria-label="More export formats"
                 >
-                  <ChevronDown className="w-3.5 h-3.5" />
+                  <ChevronDown className="w-4 h-4" />
                 </button>
 
                 {/* Export Dropdown Popover */}
                 {isExportMenuOpen && (
-                  <div className="absolute right-0 top-10 w-56 bg-[hsl(var(--color-card))] border border-[hsl(var(--color-border))] rounded-xl shadow-2xl p-1.5 z-50 animate-in fade-in zoom-in-95 duration-150">
+                  <div className="absolute right-0 top-10 w-56 bg-[hsl(var(--color-card))] border border-[hsl(var(--color-border))] rounded-xl shadow-lg p-1 z-50 animate-in fade-in zoom-in-95 duration-150">
                     <button
                       onClick={() => {
                         setIsExportMenuOpen(false);
                         handleExport();
                       }}
-                      className="w-full flex items-center gap-2.5 px-2.5 py-2 text-xs text-left rounded-lg hover:bg-[hsl(var(--color-muted))] text-[hsl(var(--color-foreground))] font-medium transition-colors"
+                      className="w-full h-8 flex items-center gap-2 px-2 text-xs text-left rounded-lg hover:bg-[hsl(var(--color-muted))] text-[hsl(var(--color-foreground))] transition-colors"
                     >
-                      <Download className="w-3.5 h-3.5 text-[hsl(var(--color-primary))]" />
+                      <Download className="w-4 h-4 text-[hsl(var(--color-muted-foreground))]" />
                       <span>{isZh ? '保存修改后 PDF (Ctrl+S)' : 'Save Edited PDF (Ctrl+S)'}</span>
                     </button>
                     <button
@@ -962,9 +960,9 @@ export const PDFStudio: React.FC<PDFStudioProps> = ({
                         setIsExportMenuOpen(false);
                         handleExportTool('pdf-to-docx', {});
                       }}
-                      className="w-full flex items-center gap-2.5 px-2.5 py-2 text-xs text-left rounded-lg hover:bg-[hsl(var(--color-muted))] text-[hsl(var(--color-foreground))] font-medium transition-colors"
+                      className="w-full h-8 flex items-center gap-2 px-2 text-xs text-left rounded-lg hover:bg-[hsl(var(--color-muted))] text-[hsl(var(--color-foreground))] transition-colors"
                     >
-                      <FileType className="w-3.5 h-3.5 text-blue-500" />
+                      <FileType className="w-4 h-4 text-[hsl(var(--color-muted-foreground))]" />
                       <span>{isZh ? '导出为 Word (.docx)' : 'Export as Word (.docx)'}</span>
                     </button>
                     <button
@@ -972,9 +970,9 @@ export const PDFStudio: React.FC<PDFStudioProps> = ({
                         setIsExportMenuOpen(false);
                         handleExportTool('pdf-to-image', { quality: 90 });
                       }}
-                      className="w-full flex items-center gap-2.5 px-2.5 py-2 text-xs text-left rounded-lg hover:bg-[hsl(var(--color-muted))] text-[hsl(var(--color-foreground))] font-medium transition-colors"
+                      className="w-full h-8 flex items-center gap-2 px-2 text-xs text-left rounded-lg hover:bg-[hsl(var(--color-muted))] text-[hsl(var(--color-foreground))] transition-colors"
                     >
-                      <ImageIcon className="w-3.5 h-3.5 text-amber-500" />
+                      <ImageIcon className="w-4 h-4 text-[hsl(var(--color-muted-foreground))]" />
                       <span>{isZh ? '导出为图片包 (.zip)' : 'Export as Images (.zip)'}</span>
                     </button>
                     {documents.length > 1 && (
@@ -982,9 +980,9 @@ export const PDFStudio: React.FC<PDFStudioProps> = ({
                         <div className="my-1 border-t border-[hsl(var(--color-border)/0.5)]" />
                         <button
                           onClick={handleExportAllZip}
-                          className="w-full flex items-center gap-2.5 px-2.5 py-2 text-xs text-left rounded-lg hover:bg-[hsl(var(--color-muted))] text-emerald-600 dark:text-emerald-400 font-semibold transition-colors"
+                          className="w-full h-8 flex items-center gap-2 px-2 text-xs text-left rounded-lg hover:bg-[hsl(var(--color-muted))] text-[hsl(var(--color-foreground))] transition-colors"
                         >
-                          <Download className="w-3.5 h-3.5" />
+                          <Download className="w-4 h-4 text-[hsl(var(--color-muted-foreground))]" />
                           <span>
                             {isZh
                               ? `打包导出全部文档 (${documents.length}篇 .zip)`
@@ -999,9 +997,9 @@ export const PDFStudio: React.FC<PDFStudioProps> = ({
                         setIsExportMenuOpen(false);
                         handlePrint();
                       }}
-                      className="w-full flex items-center gap-2.5 px-2.5 py-2 text-xs text-left rounded-lg hover:bg-[hsl(var(--color-muted))] text-[hsl(var(--color-foreground))] font-medium transition-colors"
+                      className="w-full h-8 flex items-center gap-2 px-2 text-xs text-left rounded-lg hover:bg-[hsl(var(--color-muted))] text-[hsl(var(--color-foreground))] transition-colors"
                     >
-                      <Printer className="w-3.5 h-3.5 text-zinc-400" />
+                      <Printer className="w-4 h-4 text-[hsl(var(--color-muted-foreground))]" />
                       <span>{isZh ? '原生打印 (Ctrl+P)' : 'Native Print (Ctrl+P)'}</span>
                     </button>
                   </div>
@@ -1014,7 +1012,7 @@ export const PDFStudio: React.FC<PDFStudioProps> = ({
                     handleCloseDocument(activeDoc.id);
                   }
                 }}
-                className="p-1.5 rounded-lg text-[hsl(var(--color-muted-foreground))] hover:text-red-500 hover:bg-[hsl(var(--color-muted))] transition-colors ml-1"
+                className="p-1.5 rounded-lg text-[hsl(var(--color-muted-foreground))] hover:text-[hsl(var(--color-foreground))] hover:bg-[hsl(var(--color-muted))] transition-colors ml-1"
                 title={closeDocTooltip}
                 aria-label="Close file"
               >
@@ -1024,40 +1022,40 @@ export const PDFStudio: React.FC<PDFStudioProps> = ({
           ) : (
             <Link
               href={`/${locale}`}
-              className="flex items-center gap-1.5 px-3 py-1.5 rounded-xl border border-[hsl(var(--color-border))] text-xs font-medium text-[hsl(var(--color-muted-foreground))] hover:text-[hsl(var(--color-foreground))] hover:bg-[hsl(var(--color-muted))] transition-all"
+              className="h-8 flex items-center gap-1.5 px-3 rounded-lg border border-[hsl(var(--color-border))] text-xs font-medium text-[hsl(var(--color-muted-foreground))] hover:text-[hsl(var(--color-foreground))] hover:bg-[hsl(var(--color-muted))] transition-colors"
               title={isZh ? '切换到经典工具网格模式' : 'Classic Tool Grid View'}
             >
-              <LayoutGrid className="w-3.5 h-3.5" />
-              <span>{isZh ? '经典网格视图' : 'Classic Grid View'}</span>
+              <LayoutGrid className="w-4 h-4" />
+              <span>{isZh ? '经典网格视图' : 'Tool grid'}</span>
             </Link>
           )}
         </div>
 
         {/* History Timeline Popover */}
         {isHistoryOpen && file && (
-          <div className="absolute top-14 left-1/2 -translate-x-1/2 w-80 bg-[hsl(var(--color-card))] border border-[hsl(var(--color-border))] rounded-2xl shadow-2xl p-3 z-50 animate-in fade-in zoom-in-95 duration-150">
+          <div className="absolute top-14 left-1/2 -translate-x-1/2 w-80 bg-[hsl(var(--color-card))] border border-[hsl(var(--color-border))] rounded-xl shadow-lg p-3 z-50 animate-in fade-in zoom-in-95 duration-150">
             <div className="flex items-center justify-between pb-2 mb-2 border-b border-[hsl(var(--color-border))]">
-              <div className="flex items-center gap-1.5 text-xs font-bold text-[hsl(var(--color-foreground))]">
-                <History className="w-3.5 h-3.5 text-[hsl(var(--color-primary))]" />
+              <div className="flex items-center gap-2 text-xs font-medium text-[hsl(var(--color-foreground))]">
+                <History className="w-4 h-4 text-[hsl(var(--color-muted-foreground))]" />
                 <span>{isZh ? '操作历史时间线' : 'Operation Timeline'}</span>
               </div>
               <button
                 onClick={() => setIsHistoryOpen(false)}
-                className="p-1 rounded-md text-[hsl(var(--color-muted-foreground))] hover:bg-[hsl(var(--color-muted))]"
+                className="p-1 rounded-md text-[hsl(var(--color-muted-foreground))] hover:text-[hsl(var(--color-foreground))] hover:bg-[hsl(var(--color-muted))] transition-colors"
               >
-                <X className="w-3.5 h-3.5" />
+                <X className="w-4 h-4" />
               </button>
             </div>
-            <div className="space-y-1.5 max-h-64 overflow-y-auto">
-              <div className="flex items-center justify-between p-2 rounded-xl text-xs bg-[hsl(var(--color-muted)/0.3)]">
+            <div className="space-y-1 max-h-64 overflow-y-auto">
+              <div className="flex items-center justify-between h-8 px-2 rounded-lg text-xs">
                 <div className="flex items-center gap-2 truncate">
-                  <FileText className="w-3.5 h-3.5 text-[hsl(var(--color-muted-foreground))] shrink-0" />
+                  <FileText className="w-4 h-4 text-[hsl(var(--color-muted-foreground))] shrink-0" />
                   <span className="truncate font-medium">{file.name} ({isZh ? '初始' : 'Original'})</span>
                 </div>
                 {historyStack.length > 0 && (
                   <button
                     onClick={handleRevert}
-                    className="text-[10px] text-[hsl(var(--color-primary))] font-semibold hover:underline"
+                    className="text-xs text-[hsl(var(--color-primary))] font-medium hover:underline"
                   >
                     {isZh ? '还原' : 'Revert'}
                   </button>
@@ -1066,13 +1064,13 @@ export const PDFStudio: React.FC<PDFStudioProps> = ({
               {historyStack.map((item, idx) => (
                 <div
                   key={idx}
-                  className="flex items-center justify-between p-2 rounded-xl text-xs bg-[hsl(var(--color-muted)/0.5)] border border-[hsl(var(--color-border)/0.4)]"
+                  className="flex items-center justify-between h-8 px-2 rounded-lg text-xs bg-[hsl(var(--color-muted))]"
                 >
                   <div className="flex items-center gap-2 truncate">
-                    <span className="w-4 h-4 rounded-full bg-[hsl(var(--color-primary)/0.2)] text-[hsl(var(--color-primary))] text-[10px] font-bold flex items-center justify-center shrink-0">
+                    <span className="w-4 text-right text-xs font-mono tabular-nums text-[hsl(var(--color-muted-foreground))] shrink-0">
                       {idx + 1}
                     </span>
-                    <span className="truncate font-semibold text-[hsl(var(--color-foreground))]">
+                    <span className="truncate font-medium text-[hsl(var(--color-foreground))]">
                       {item.action}
                     </span>
                   </div>
@@ -1085,11 +1083,11 @@ export const PDFStudio: React.FC<PDFStudioProps> = ({
 
       {/* Multi-Document Tabs Bar */}
       {documents.length > 0 && (
-        <div className="h-10 flex-shrink-0 border-b border-[hsl(var(--color-border)/0.8)] bg-[hsl(var(--color-muted)/0.35)] px-3 flex items-center justify-between z-20">
+        <div className="h-10 flex-shrink-0 border-b border-[hsl(var(--color-border))] bg-[hsl(var(--color-muted))] px-3 flex items-center justify-between z-20">
           {/* Scrollable Document Tabs */}
           <div
             ref={tabStripRef}
-            className="flex items-center gap-1.5 overflow-x-auto scrollbar-none py-1 flex-1 min-w-0 mr-2"
+            className="flex items-center gap-1 overflow-x-auto scrollbar-none py-1 flex-1 min-w-0 mr-2"
           >
             {documents.map((doc) => {
               const isActive = doc.id === activeDoc?.id;
@@ -1099,15 +1097,15 @@ export const PDFStudio: React.FC<PDFStudioProps> = ({
                   key={doc.id}
                   data-doc-id={doc.id}
                   onClick={() => handleSelectDocument(doc.id)}
-                  className={`group flex items-center gap-2 px-3 py-1.5 rounded-lg text-xs font-medium cursor-pointer transition-all border shrink-0 max-w-[220px] select-none ${
+                  className={`group flex items-center gap-2 h-8 px-3 rounded-lg text-xs font-medium cursor-pointer transition-colors border shrink-0 max-w-[220px] select-none ${
                     isActive
-                      ? 'bg-[hsl(var(--color-card))] text-[hsl(var(--color-primary))] border-[hsl(var(--color-border))] shadow-xs font-semibold'
-                      : 'bg-transparent text-[hsl(var(--color-muted-foreground))] border-transparent hover:bg-[hsl(var(--color-card)/0.6)] hover:text-[hsl(var(--color-foreground))]'
+                      ? 'bg-[hsl(var(--color-card))] text-[hsl(var(--color-foreground))] border-[hsl(var(--color-border))]'
+                      : 'bg-transparent text-[hsl(var(--color-muted-foreground))] border-transparent hover:text-[hsl(var(--color-foreground))]'
                   }`}
                   title={isZh ? `文档: ${doc.name}${isModified ? ' (已修改)' : ''}` : `Document: ${doc.name}${isModified ? ' (Modified)' : ''}`}
                 >
                   <FileText
-                    className={`w-3.5 h-3.5 shrink-0 ${
+                    className={`w-4 h-4 shrink-0 ${
                       isActive ? 'text-[hsl(var(--color-primary))]' : 'text-[hsl(var(--color-muted-foreground))]'
                     }`}
                   />
@@ -1121,11 +1119,11 @@ export const PDFStudio: React.FC<PDFStudioProps> = ({
                   <button
                     type="button"
                     onClick={(e) => handleCloseDocument(doc.id, e)}
-                    className="p-0.5 rounded-md hover:bg-[hsl(var(--color-muted))] text-[hsl(var(--color-muted-foreground))] hover:text-red-500 opacity-60 group-hover:opacity-100 transition-all ml-0.5"
+                    className="p-0.5 rounded-md hover:bg-[hsl(var(--color-muted))] text-[hsl(var(--color-muted-foreground))] hover:text-[hsl(var(--color-foreground))] opacity-60 group-hover:opacity-100 transition ml-0.5"
                     title={closeDocTooltip}
                     aria-label={`Close ${doc.name}`}
                   >
-                    <X className="w-3 h-3" />
+                    <X className="w-4 h-4" />
                   </button>
                 </div>
               );
@@ -1137,10 +1135,10 @@ export const PDFStudio: React.FC<PDFStudioProps> = ({
             <button
               type="button"
               onClick={() => multiFileInputRef.current?.click()}
-              className="flex items-center gap-1 px-2.5 py-1 rounded-lg border border-dashed border-[hsl(var(--color-border))] hover:border-[hsl(var(--color-primary))] hover:bg-[hsl(var(--color-primary)/0.08)] text-[hsl(var(--color-muted-foreground))] hover:text-[hsl(var(--color-primary))] text-xs font-medium transition-all"
+              className="h-8 flex items-center gap-1.5 px-2.5 rounded-lg border border-dashed border-[hsl(var(--color-border))] hover:bg-[hsl(var(--color-card))] text-[hsl(var(--color-muted-foreground))] hover:text-[hsl(var(--color-foreground))] text-xs font-medium transition-colors"
               title={isZh ? '打开或导入更多 PDF (支持多选)' : 'Open or import more PDFs (multi-select)'}
             >
-              <Plus className="w-3.5 h-3.5" />
+              <Plus className="w-4 h-4" />
               <span className="hidden sm:inline">{isZh ? '导入更多 PDF' : 'Import More PDFs'}</span>
             </button>
             <input
@@ -1157,7 +1155,7 @@ export const PDFStudio: React.FC<PDFStudioProps> = ({
               }}
             />
             {documents.length > 1 && (
-              <span className="text-[10px] font-medium text-[hsl(var(--color-muted-foreground))] px-1.5 py-0.5 rounded bg-[hsl(var(--color-muted))]">
+              <span className="text-xs font-mono tabular-nums text-[hsl(var(--color-muted-foreground))]">
                 {isZh ? `共 ${documents.length} 个文档` : `${documents.length} Documents`}
               </span>
             )}
@@ -1181,7 +1179,7 @@ export const PDFStudio: React.FC<PDFStudioProps> = ({
             />
 
             {/* Center: Single Seamless PDF Viewer */}
-            <main className="flex-1 relative bg-zinc-900/10 dark:bg-black/40 overflow-hidden">
+            <main className="flex-1 relative bg-[hsl(var(--color-muted))] overflow-hidden">
               <iframe
                 ref={iframeRef}
                 onLoad={attachIframeListener}
@@ -1193,11 +1191,11 @@ export const PDFStudio: React.FC<PDFStudioProps> = ({
               {/* Processing Overlay Feedback */}
               {isApplying && (
                 <div className="absolute inset-0 bg-background/50 backdrop-blur-xs z-30 flex flex-col items-center justify-center animate-in fade-in duration-200">
-                  <div className="flex flex-col items-center gap-3 p-6 rounded-2xl bg-[hsl(var(--color-card)/0.95)] border border-[hsl(var(--color-border))] shadow-2xl">
+                  <div className="flex flex-col items-center gap-3 p-6 rounded-xl bg-[hsl(var(--color-card))] border border-[hsl(var(--color-border))] shadow-lg">
                     <Loader2 className="w-8 h-8 text-[hsl(var(--color-primary))] animate-spin" />
                     <div className="text-center">
-                      <p className="text-xs font-bold text-[hsl(var(--color-foreground))]">{isZh ? '正在就地处理文档...' : 'Processing document in-place...'}</p>
-                      <p className="text-[10px] text-[hsl(var(--color-muted-foreground))] mt-0.5">{isZh ? '100% 浏览器内存安全运行，零网络上传' : '100% Client-side safe, zero network upload'}</p>
+                      <p className="text-xs font-medium text-[hsl(var(--color-foreground))]">{isZh ? '正在就地处理文档...' : 'Processing document in-place...'}</p>
+                      <p className="text-[11px] text-[hsl(var(--color-muted-foreground))] mt-1">{isZh ? '100% 浏览器内存安全运行，零网络上传' : 'Runs in your browser, nothing is uploaded'}</p>
                     </div>
                   </div>
                 </div>
@@ -1232,18 +1230,18 @@ export const PDFStudio: React.FC<PDFStudioProps> = ({
               }}
             />
 
-            <div className="max-w-md w-full p-8 rounded-3xl border-2 border-dashed border-[hsl(var(--color-border))] bg-[hsl(var(--color-card)/0.4)] backdrop-blur-md flex flex-col items-center shadow-xl hover:border-[hsl(var(--color-primary))] transition-all duration-300 group">
-              <div className="w-16 h-16 rounded-2xl bg-gradient-to-br from-[hsl(var(--color-primary)/0.2)] to-[hsl(var(--color-accent))] text-[hsl(var(--color-primary))] flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
-                <Upload className="w-8 h-8" />
+            <div className="max-w-md w-full p-8 rounded-2xl border-2 border-dashed border-[hsl(var(--color-border))] bg-[hsl(var(--color-card))] flex flex-col items-center hover:border-[hsl(var(--color-primary))] transition-colors group">
+              <div className="w-12 h-12 rounded-xl bg-[hsl(var(--color-muted))] text-[hsl(var(--color-muted-foreground))] flex items-center justify-center mb-6">
+                <Upload className="w-6 h-6" />
               </div>
 
-              <h2 className="text-xl font-bold text-[hsl(var(--color-foreground))] mb-2">
-                {isZh ? '导入 PDF 开启 Studio 工作台' : 'Import PDF to Launch Studio Workspace'}
+              <h2 className="text-xl font-medium text-[hsl(var(--color-foreground))] mb-2">
+                {isZh ? '导入 PDF 开启 Studio 工作台' : 'Open PDFs in Studio'}
               </h2>
               <p className="text-xs text-[hsl(var(--color-muted-foreground))] mb-6 leading-relaxed">
                 {isZh
-                  ? '无需在不同工具页面反复跳转和重新上传。在单一视图中就地旋转、加水印、压缩、签名、提取页面，一气呵成。'
-                  : 'No more jumping between tools or re-uploading. Rotate, watermark, compress, sign, and organize pages seamlessly in a single in-place view.'}
+                  ? '在同一视图中旋转、加水印、压缩、签名和整理页面。每个文档在独立标签页中打开。'
+                  : 'Rotate, watermark, compress, sign and organize pages in one view. Each document opens in its own tab.'}
               </p>
 
               <div className="flex flex-col sm:flex-row gap-3 w-full">
@@ -1251,27 +1249,27 @@ export const PDFStudio: React.FC<PDFStudioProps> = ({
                   variant="primary"
                   size="md"
                   onClick={() => fileInputRef.current?.click()}
-                  className="flex-1 gap-2 shadow-lg shadow-[hsl(var(--color-primary)/0.2)] text-xs font-semibold py-2.5"
+                  className="flex-1 gap-2 text-xs font-medium"
                 >
                   <FileText className="w-4 h-4" />
-                  <span>{isZh ? '选择 PDF 文件 (支持多选)' : 'Select PDF Files (Multi-Select)'}</span>
+                  <span>{isZh ? '选择 PDF 文件 (支持多选)' : 'Select PDF files'}</span>
                 </Button>
 
                 <Link
                   href={`/${locale}`}
-                  className="flex-1 flex items-center justify-center gap-1.5 px-4 py-2.5 rounded-xl border border-[hsl(var(--color-border))] text-xs font-semibold text-[hsl(var(--color-muted-foreground))] hover:text-[hsl(var(--color-foreground))] hover:bg-[hsl(var(--color-muted))] transition-all"
+                  className="flex-1 flex items-center justify-center gap-2 px-4 py-2 rounded-lg border border-[hsl(var(--color-border))] text-xs font-medium text-[hsl(var(--color-muted-foreground))] hover:text-[hsl(var(--color-foreground))] hover:bg-[hsl(var(--color-muted))] transition-colors"
                 >
                   <LayoutGrid className="w-4 h-4" />
-                  <span>{isZh ? '返回所有工具' : 'Back to All Tools'}</span>
+                  <span>{isZh ? '返回所有工具' : 'All tools'}</span>
                 </Link>
               </div>
 
-              <div className="mt-6 flex items-center gap-4 text-[11px] text-[hsl(var(--color-muted-foreground)/0.7)]">
-                <span>{isZh ? '支持拖拽多个 PDF 至此' : 'Drag & drop multiple PDFs here'}</span>
+              <div className="mt-6 flex items-center gap-4 text-[11px] text-[hsl(var(--color-muted-foreground))]">
+                <span>{isZh ? '支持拖拽多个 PDF 至此' : 'Or drop PDFs here'}</span>
                 <span>•</span>
-                <span>{isZh ? '全本地纯离线处理' : '100% Offline & Private'}</span>
+                <span>{isZh ? '全本地纯离线处理' : 'Works offline'}</span>
                 <span>•</span>
-                <span>{isZh ? '多标签快速切换' : 'Multi-Tab Document Switch'}</span>
+                <span>{isZh ? '多标签快速切换' : 'One tab per document'}</span>
               </div>
             </div>
           </div>
@@ -1282,16 +1280,12 @@ export const PDFStudio: React.FC<PDFStudioProps> = ({
       {notification && (
         <div
           role="status"
-          className={`fixed bottom-6 right-6 px-4 py-2.5 rounded-xl shadow-2xl flex items-center gap-2.5 text-xs font-medium z-50 animate-in fade-in slide-in-from-bottom-4 duration-300 ${
-            notification.type === 'success'
-              ? 'bg-emerald-600 text-white shadow-emerald-600/20'
-              : 'bg-red-600 text-white shadow-red-600/20'
-          }`}
+          className="fixed bottom-6 right-6 px-4 py-3 rounded-xl border border-[hsl(var(--color-border))] bg-[hsl(var(--color-card))] text-[hsl(var(--color-foreground))] shadow-lg flex items-center gap-2 text-xs font-medium z-50 animate-in fade-in slide-in-from-bottom-2 duration-200"
         >
           {notification.type === 'success' ? (
-            <CheckCircle2 className="w-4 h-4 flex-shrink-0" />
+            <CheckCircle2 className="w-4 h-4 flex-shrink-0 text-[hsl(var(--color-success))]" />
           ) : (
-            <AlertCircle className="w-4 h-4 flex-shrink-0" />
+            <AlertCircle className="w-4 h-4 flex-shrink-0 text-[hsl(var(--color-destructive))]" />
           )}
           <span>{notification.message}</span>
         </div>

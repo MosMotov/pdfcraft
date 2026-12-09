@@ -466,7 +466,7 @@ export function PDFMultiTool({ className = '' }: PDFMultiToolProps) {
       const blob = new Blob([new Uint8Array(pdfBytes)], { type: 'application/pdf' });
 
       setProgress(100);
-      setProgressMessage('Complete!');
+      setProgressMessage('Complete');
       setResult(blob);
       setStatus('complete');
 
@@ -672,7 +672,7 @@ export function PDFMultiTool({ className = '' }: PDFMultiToolProps) {
                   onDrop={(e) => handleDrop(e, index)}
                   onDragEnd={handleDragEnd}
                   className={`
-                    group relative rounded-lg cursor-grab transition-all duration-200
+                    group relative rounded-lg cursor-grab transition duration-200
                     ${draggedIndex === index ? 'opacity-50 scale-95' : ''}
                     ${dragOverIndex === index ? 'ring-2 ring-[hsl(var(--color-primary))] ring-offset-2' : ''}
                   `}
@@ -681,7 +681,7 @@ export function PDFMultiTool({ className = '' }: PDFMultiToolProps) {
                   <div
                     onClick={() => handleToggleSelect(index)}
                     className={`
-                      relative aspect-[3/4] rounded-lg border-2 overflow-hidden transition-all cursor-pointer
+                      relative aspect-[3/4] rounded-lg border-2 overflow-hidden transition cursor-pointer
                       ${page.selected
                         ? 'border-[hsl(var(--color-primary))] ring-2 ring-[hsl(var(--color-primary)/0.3)]'
                         : 'border-[hsl(var(--color-border))] hover:border-[hsl(var(--color-primary)/0.5)]'
@@ -848,7 +848,7 @@ export function PDFMultiTool({ className = '' }: PDFMultiToolProps) {
             className="max-w-sm w-full mx-4"
             onClick={(e: React.MouseEvent) => e.stopPropagation()}
           >
-            <h3 className="text-lg font-semibold mb-4">
+            <h3 className="text-lg font-medium mb-4">
               {tTools('pdfMultiTool.addBlankPageTitle') || 'Add Blank Pages'}
             </h3>
             <div className="space-y-4">
@@ -906,7 +906,7 @@ export function PDFMultiTool({ className = '' }: PDFMultiToolProps) {
       {status === 'complete' && result && (
         <Card variant="outlined" className="!bg-green-50 dark:!bg-green-900/20 !border-green-200 dark:!border-green-800">
           <p className="text-sm font-medium text-green-700 dark:text-green-400">
-            {tTools('pdfMultiTool.successMessage') || 'PDF processed successfully! Click the download button to save your file.'}
+            {tTools('pdfMultiTool.successMessage') || 'PDF processed. Click the download button to save your file.'}
           </p>
         </Card>
       )}

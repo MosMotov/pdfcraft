@@ -22,7 +22,6 @@ import {
   List,
   Maximize2,
   Lock,
-  Sparkles,
   Palette,
   Sliders,
   CheckCircle2,
@@ -32,6 +31,7 @@ import {
   FileCheck,
   Paintbrush,
   Square,
+  Droplet,
 } from 'lucide-react';
 
 import { FileUploader } from '../FileUploader';
@@ -658,8 +658,8 @@ export function RedactPDFTool({ className = '' }: RedactPDFToolProps) {
           // Badge at start point
           ctx.setLineDash([]);
           ctx.fillStyle = draftStyle.stroke;
-          ctx.font = 'bold 11px sans-serif';
-          const labelText = `#${index + 1} 🖌️ ${style.toUpperCase()}`;
+          ctx.font = '500 11px sans-serif';
+          const labelText = `#${index + 1} ${style.charAt(0).toUpperCase()}${style.slice(1)}`;
           const textMetrics = ctx.measureText(labelText);
           const badgeW = textMetrics.width + 8;
           const badgeH = 18;
@@ -787,8 +787,8 @@ export function RedactPDFTool({ className = '' }: RedactPDFToolProps) {
         // Number badge & style tag
         ctx.setLineDash([]);
         ctx.fillStyle = draftStyle.stroke;
-        ctx.font = 'bold 11px sans-serif';
-        const labelText = `#${index + 1} ${style.toUpperCase()}`;
+        ctx.font = '500 11px sans-serif';
+        const labelText = `#${index + 1} ${style.charAt(0).toUpperCase()}${style.slice(1)}`;
         const textMetrics = ctx.measureText(labelText);
         const badgeW = textMetrics.width + 8;
         const badgeH = 18;
@@ -1435,24 +1435,24 @@ export function RedactPDFTool({ className = '' }: RedactPDFToolProps) {
 
             <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-6 text-left border-t border-border">
               <div className="flex items-start gap-2 p-3 rounded-lg bg-muted/40">
-                <Lock className="w-4 h-4 text-emerald-500 mt-0.5 flex-shrink-0" />
+                <Lock className="w-4 h-4 text-muted-foreground mt-0.5 flex-shrink-0" />
                 <div className="text-xs">
-                  <div className="font-semibold text-foreground">不可逆物理销毁</div>
+                  <div className="font-medium text-foreground">不可逆物理销毁</div>
                   <div className="text-muted-foreground mt-0.5">彻底消灭底层文字与矢量流，杜绝复制或文本提取</div>
                 </div>
               </div>
               <div className="flex items-start gap-2 p-3 rounded-lg bg-muted/40">
-                <Shield className="w-4 h-4 text-blue-500 mt-0.5 flex-shrink-0" />
+                <Shield className="w-4 h-4 text-muted-foreground mt-0.5 flex-shrink-0" />
                 <div className="text-xs">
-                  <div className="font-semibold text-foreground">深度元数据擦除</div>
+                  <div className="font-medium text-foreground">深度元数据擦除</div>
                   <div className="text-muted-foreground mt-0.5">清空作者、标题、创建日期及 XMP 扩展隐私指纹</div>
                 </div>
               </div>
               <div className="flex items-start gap-2 p-3 rounded-lg bg-muted/40">
-                <CheckCircle2 className="w-4 h-4 text-primary mt-0.5 flex-shrink-0" />
+                <CheckCircle2 className="w-4 h-4 text-muted-foreground mt-0.5 flex-shrink-0" />
                 <div className="text-xs">
-                  <div className="font-semibold text-foreground">100% 本地计算</div>
-                  <div className="text-muted-foreground mt-0.5">文件无需上传至云端服务器，保障极致安全</div>
+                  <div className="font-medium text-foreground">100% 本地计算</div>
+                  <div className="text-muted-foreground mt-0.5">文件在浏览器内处理，不上传到服务器</div>
                 </div>
               </div>
             </div>
@@ -1464,11 +1464,11 @@ export function RedactPDFTool({ className = '' }: RedactPDFToolProps) {
       {file && (
         <div className="space-y-4">
           {/* Top Control Bar */}
-          <Card className="p-3 sm:p-3.5 bg-card border border-border rounded-xl shadow-sm">
+          <Card className="p-3 bg-card border border-border rounded-xl shadow-sm">
             {/* ROW 1: Tool Mode, Redaction Style & Main Actions */}
             <div className="flex flex-wrap items-center justify-between gap-3">
               {/* Left: Tools & Styles */}
-              <div className="flex flex-wrap items-center gap-2.5">
+              <div className="flex flex-wrap items-center gap-2">
                 {/* Tool Selector: Brush vs Rect */}
                 <div className="flex items-center bg-muted/60 p-0.5 rounded-lg border border-border/80">
                   <Button
@@ -1530,7 +1530,7 @@ export function RedactPDFTool({ className = '' }: RedactPDFToolProps) {
                     onClick={() => setActiveStyle('blur')}
                     className="gap-1.5 text-xs h-8"
                   >
-                    <Sparkles className="w-3.5 h-3.5" />
+                    <Droplet className="w-3.5 h-3.5" />
                     高斯模糊
                   </Button>
                 </div>
@@ -1596,7 +1596,7 @@ export function RedactPDFTool({ className = '' }: RedactPDFToolProps) {
             </div>
 
             {/* Subtle Divider */}
-            <div className="border-t border-border/60 my-2.5" />
+            <div className="border-t border-border/60 my-3" />
 
             {/* ROW 2: Contextual Parameters & Draft Color Picker */}
             <div className="flex flex-wrap items-center justify-between gap-3 text-xs">
@@ -1604,7 +1604,7 @@ export function RedactPDFTool({ className = '' }: RedactPDFToolProps) {
               <div className="flex flex-wrap items-center gap-3">
                 {/* Brush Thickness Controls (when in Brush mode) */}
                 {activeTool === 'brush' && (
-                  <div className="flex items-center gap-2.5">
+                  <div className="flex items-center gap-2">
                     <span className="text-muted-foreground font-medium whitespace-nowrap">画笔粗细:</span>
                     <div className="flex items-center bg-muted/60 p-0.5 rounded-lg border border-border/70">
                       {[
@@ -1617,9 +1617,9 @@ export function RedactPDFTool({ className = '' }: RedactPDFToolProps) {
                           key={preset.size}
                           type="button"
                           onClick={() => setBrushWidth(preset.size)}
-                          className={`px-2 py-0.5 rounded text-[11px] font-medium transition-all ${
+                          className={`px-2 py-0.5 rounded text-[11px] font-medium transition ${
                             brushWidth === preset.size
-                              ? 'bg-background text-foreground shadow-xs font-bold'
+                              ? 'bg-background text-foreground shadow-xs font-medium'
                               : 'text-muted-foreground hover:text-foreground'
                           }`}
                         >
@@ -1639,7 +1639,7 @@ export function RedactPDFTool({ className = '' }: RedactPDFToolProps) {
                         className="w-24 cursor-pointer accent-primary"
                         title="滑动调节画笔粗细"
                       />
-                      <span className="font-mono text-xs font-semibold w-8 text-foreground">{brushWidth}px</span>
+                      <span className="font-mono text-xs font-medium w-8 text-foreground">{brushWidth}px</span>
 
                       {/* Circle Preview */}
                       <div
@@ -1671,7 +1671,7 @@ export function RedactPDFTool({ className = '' }: RedactPDFToolProps) {
                       onChange={(e) => setActiveBlockSize(Number(e.target.value))}
                       className="w-20 cursor-pointer accent-primary"
                     />
-                    <span className="font-mono text-xs font-semibold w-7 text-foreground">{activeBlockSize}px</span>
+                    <span className="font-mono text-xs font-medium w-7 text-foreground">{activeBlockSize}px</span>
                   </div>
                 )}
 
@@ -1688,14 +1688,13 @@ export function RedactPDFTool({ className = '' }: RedactPDFToolProps) {
                       onChange={(e) => setActiveBlurRadius(Number(e.target.value))}
                       className="w-20 cursor-pointer accent-primary"
                     />
-                    <span className="font-mono text-xs font-semibold w-7 text-foreground">{activeBlurRadius}px</span>
+                    <span className="font-mono text-xs font-medium w-7 text-foreground">{activeBlurRadius}px</span>
                   </div>
                 )}
 
                 {/* Hint for Rect mode without sliders */}
                 {activeTool === 'rect' && activeStyle !== 'mosaic' && activeStyle !== 'blur' && (
                   <span className="text-muted-foreground text-[11px] flex items-center gap-1">
-                    <span className="text-primary font-bold">💡</span>
                     <span>按住鼠标左键在页面拖拽可绘制矩形遮盖区，点击选区可拖动或通过手柄缩放。</span>
                   </span>
                 )}
@@ -1713,10 +1712,10 @@ export function RedactPDFTool({ className = '' }: RedactPDFToolProps) {
                       key={c.id}
                       type="button"
                       onClick={() => setActiveDraftColor(c.id)}
-                      className={`w-4 h-4 rounded-full border transition-all ${
+                      className={`w-4 h-4 rounded-full border transition ${
                         activeDraftColor === c.id
                           ? 'ring-2 ring-primary ring-offset-1 scale-110 shadow-xs'
-                          : 'opacity-70 hover:opacity-100 hover:scale-110'
+                          : 'opacity-70 hover:opacity-100 '
                       }`}
                       style={{ backgroundColor: c.stroke }}
                       title={`${c.name} 标色`}
@@ -1732,10 +1731,10 @@ export function RedactPDFTool({ className = '' }: RedactPDFToolProps) {
             {/* Left Sidebar: Page List & Security Settings */}
             <div className="space-y-4 lg:col-span-1">
               {/* 1. Page Navigator Card */}
-              <Card className="p-3 bg-card border border-border rounded-xl space-y-2.5">
+              <Card className="p-3 bg-card border border-border rounded-xl space-y-2">
                 <div className="flex items-center justify-between px-1">
                   <div className="flex items-center gap-1.5">
-                    <span className="text-xs font-semibold text-foreground">页面导航</span>
+                    <span className="text-xs font-medium text-foreground">页面导航</span>
                     <span className="text-[11px] text-muted-foreground">({numPages} 页)</span>
                   </div>
                   <div className="flex items-center gap-1">
@@ -1745,14 +1744,14 @@ export function RedactPDFTool({ className = '' }: RedactPDFToolProps) {
                       onClick={() => setFilterRedactedOnly(!filterRedactedOnly)}
                       className={`px-2 py-0.5 rounded text-[11px] font-medium transition-colors flex items-center gap-1 ${
                         filterRedactedOnly
-                          ? 'bg-rose-500/15 text-rose-600 dark:text-rose-400 font-semibold border border-rose-500/30'
+                          ? 'bg-primary/10 text-primary font-medium border border-primary/30'
                           : 'text-muted-foreground hover:text-foreground bg-muted/40 hover:bg-muted'
                       }`}
                       title="仅查看已有脱敏标记的页面"
                     >
-                      <Shield className="w-3 h-3 text-rose-500" />
+                      <Shield className="w-3 h-3" />
                       <span>已脱敏</span>
-                      <span className="font-mono font-bold">({pagesWithRedactions.length})</span>
+                      <span className="font-mono font-medium">({pagesWithRedactions.length})</span>
                     </button>
 
                     {/* Grid / List Switcher */}
@@ -1803,20 +1802,16 @@ export function RedactPDFTool({ className = '' }: RedactPDFToolProps) {
                             ref={isSelected ? activePageButtonRef : null}
                             type="button"
                             onClick={() => setCurrentPage(p)}
-                            className={`relative flex flex-col items-center justify-center h-10 rounded-lg text-xs font-mono transition-all ${
+                            className={`relative flex flex-col items-center justify-center h-10 rounded-lg text-xs font-mono transition-colors ${
                               isSelected
-                                ? 'bg-primary text-primary-foreground font-bold shadow-xs scale-105 z-10'
+                                ? 'bg-primary text-primary-foreground font-medium z-10'
                                 : 'bg-muted/40 hover:bg-muted text-foreground border border-border/50'
                             }`}
                           >
                             <span>{p}</span>
                             {count > 0 && (
                               <span
-                                className={`absolute -top-1 -right-1 min-w-[15px] h-[15px] px-0.5 flex items-center justify-center rounded-full text-[9px] font-sans font-bold ${
-                                  isSelected
-                                    ? 'bg-rose-500 text-white shadow-xs'
-                                    : 'bg-rose-500 text-white'
-                                }`}
+                                className="absolute -top-1 -right-1 min-w-4 h-4 px-0.5 flex items-center justify-center rounded-full text-[9px] font-sans font-medium tabular-nums bg-rose-500 text-white"
                                 title={`第 ${p} 页有 ${count} 处脱敏`}
                               >
                                 {count}
@@ -1840,17 +1835,17 @@ export function RedactPDFTool({ className = '' }: RedactPDFToolProps) {
                             onClick={() => setCurrentPage(p)}
                             className={`w-full flex items-center justify-between px-3 py-2 rounded-lg text-xs transition-colors ${
                               isSelected
-                                ? 'bg-primary text-primary-foreground font-semibold'
+                                ? 'bg-primary text-primary-foreground font-medium'
                                 : 'bg-muted/40 hover:bg-muted text-foreground'
                             }`}
                           >
                             <span>第 {p} 页</span>
                             {count > 0 && (
                               <span
-                                className={`px-1.5 py-0.5 rounded-full text-[10px] ${
+                                className={`text-[10px] font-mono tabular-nums ${
                                   isSelected
-                                    ? 'bg-primary-foreground/20 text-primary-foreground'
-                                    : 'bg-rose-500/15 text-rose-500 font-semibold'
+                                    ? 'text-primary-foreground/80'
+                                    : 'text-muted-foreground'
                                 }`}
                               >
                                 {count} 处脱敏
@@ -1868,11 +1863,11 @@ export function RedactPDFTool({ className = '' }: RedactPDFToolProps) {
               <Card className="p-4 bg-card border border-border rounded-xl space-y-3">
                 <div className="flex items-center justify-between text-xs">
                   <span className="text-muted-foreground">当前页面脱敏区:</span>
-                  <span className="font-bold text-foreground">{(redactions[currentPage] || []).length} 处</span>
+                  <span className="font-medium text-foreground">{(redactions[currentPage] || []).length} 处</span>
                 </div>
                 <div className="flex items-center justify-between text-xs">
                   <span className="text-muted-foreground">全文档总脱敏区:</span>
-                  <span className="font-bold text-primary">{totalRedactionsCount} 处</span>
+                  <span className="font-medium text-primary">{totalRedactionsCount} 处</span>
                 </div>
 
                 {/* In-sidebar processing progress feedback */}
@@ -1880,11 +1875,11 @@ export function RedactPDFTool({ className = '' }: RedactPDFToolProps) {
                   <div className="space-y-1.5 pt-1">
                     <div className="flex items-center justify-between text-xs">
                       <span className="text-muted-foreground truncate max-w-[170px]">{progressMessage || '正在处理中...'}</span>
-                      <span className="font-mono font-bold text-primary">{progress}%</span>
+                      <span className="font-mono font-medium text-primary">{progress}%</span>
                     </div>
                     <div className="w-full h-2 bg-muted rounded-full overflow-hidden">
                       <div
-                        className="h-full bg-primary transition-all duration-300 rounded-full"
+                        className="h-full bg-primary transition duration-300 rounded-full"
                         style={{ width: `${progress}%` }}
                       />
                     </div>
@@ -1893,7 +1888,7 @@ export function RedactPDFTool({ className = '' }: RedactPDFToolProps) {
 
                 {/* In-sidebar error feedback */}
                 {error && (
-                  <div className="p-2.5 rounded-lg bg-destructive/10 border border-destructive/20 text-xs text-destructive flex items-center gap-2">
+                  <div className="p-3 rounded-lg bg-destructive/10 border border-destructive/20 text-xs text-destructive flex items-center gap-2">
                     <AlertTriangle className="w-4 h-4 flex-shrink-0" />
                     <span className="break-all">{error}</span>
                   </div>
@@ -1901,9 +1896,9 @@ export function RedactPDFTool({ className = '' }: RedactPDFToolProps) {
 
                 {/* In-sidebar success feedback */}
                 {status === 'complete' && result && (
-                  <div className="p-2.5 rounded-lg bg-emerald-500/10 border border-emerald-500/20 text-xs text-emerald-600 dark:text-emerald-400 flex items-center gap-2">
+                  <div className="p-3 rounded-lg bg-emerald-500/10 border border-emerald-500/20 text-xs text-emerald-600 dark:text-emerald-400 flex items-center gap-2">
                     <CheckCircle2 className="w-4 h-4 flex-shrink-0" />
-                    <span>脱敏完成！已自动启动下载。</span>
+                    <span>脱敏完成。已自动开始下载。</span>
                   </div>
                 )}
 
@@ -1957,20 +1952,20 @@ export function RedactPDFTool({ className = '' }: RedactPDFToolProps) {
               {/* 3. Security Configuration Panel */}
               <Card className="p-4 bg-card border border-border rounded-xl space-y-3">
                 <div className="flex items-center gap-2 pb-2 border-b border-border">
-                  <Shield className="w-4 h-4 text-emerald-500" />
-                  <span className="text-xs font-bold uppercase tracking-wider">安全与隐私加固</span>
+                  <Shield className="w-4 h-4 text-muted-foreground" />
+                  <span className="text-xs font-medium">安全与隐私加固</span>
                 </div>
 
-                <div className="space-y-2.5 text-xs">
+                <div className="space-y-3 text-xs">
                   <label className="flex items-start gap-2 cursor-pointer select-none">
                     <input
                       type="checkbox"
                       checked={true}
                       disabled={true}
-                      className="mt-0.5 rounded border-muted-foreground accent-emerald-500"
+                      className="mt-0.5 rounded border-muted-foreground accent-primary"
                     />
                     <div>
-                      <span className="font-semibold text-foreground">物理不可逆销毁 (必选)</span>
+                      <span className="font-medium text-foreground">物理不可逆销毁 (必选)</span>
                       <p className="text-[11px] text-muted-foreground">脱敏区域以像素合并烧录，彻底清除底层文字与对象流</p>
                     </div>
                   </label>
@@ -2059,7 +2054,7 @@ export function RedactPDFTool({ className = '' }: RedactPDFToolProps) {
                         value={jumpInput}
                         onChange={(e) => setJumpInput(e.target.value)}
                         onBlur={() => handleJumpPage()}
-                        className="w-10 h-6 text-center font-mono font-bold text-xs bg-transparent focus:outline-none focus:bg-muted/50 rounded"
+                        className="w-10 h-6 text-center font-mono font-medium text-xs bg-transparent focus:outline-none focus:bg-muted/50 rounded"
                         title="输入页码按 Enter 跳转"
                       />
                     </form>
@@ -2149,7 +2144,7 @@ export function RedactPDFTool({ className = '' }: RedactPDFToolProps) {
                   className="relative overflow-auto p-4 bg-muted/20 border border-border rounded-xl flex justify-center min-h-[520px] select-none"
                 >
                   {isPageLoading && (
-                    <div className="absolute inset-0 bg-background/50 backdrop-blur-sm z-20 flex items-center justify-center">
+                    <div className="absolute inset-0 bg-background/70 z-20 flex items-center justify-center">
                       <div className="flex items-center gap-2 text-sm text-muted-foreground">
                         <div className="w-4 h-4 border-2 border-primary border-t-transparent rounded-full animate-spin" />
                         渲染页面中...
@@ -2185,7 +2180,7 @@ export function RedactPDFTool({ className = '' }: RedactPDFToolProps) {
                       type="button"
                       onClick={() => setCurrentPage((p) => Math.max(1, p - 1))}
                       disabled={currentPage <= 1}
-                      className="absolute left-3 top-1/2 -translate-y-1/2 z-30 p-2.5 rounded-full bg-background/85 hover:bg-background shadow-lg backdrop-blur border border-border text-foreground transition-all opacity-40 group-hover:opacity-90 hover:!opacity-100 disabled:opacity-0 disabled:pointer-events-none hover:scale-110 active:scale-95"
+                      className="absolute left-3 top-1/2 -translate-y-1/2 z-30 p-2 rounded-full bg-background/90 hover:bg-background shadow-sm border border-border text-foreground transition-opacity opacity-40 group-hover:opacity-90 hover:!opacity-100 disabled:opacity-0 disabled:pointer-events-none active:scale-[0.98]"
                       title="上一页 (PageUp / ←)"
                     >
                       <ChevronLeft className="w-5 h-5" />
@@ -2195,7 +2190,7 @@ export function RedactPDFTool({ className = '' }: RedactPDFToolProps) {
                       type="button"
                       onClick={() => setCurrentPage((p) => Math.min(numPages, p + 1))}
                       disabled={currentPage >= numPages}
-                      className="absolute right-3 top-1/2 -translate-y-1/2 z-30 p-2.5 rounded-full bg-background/85 hover:bg-background shadow-lg backdrop-blur border border-border text-foreground transition-all opacity-40 group-hover:opacity-90 hover:!opacity-100 disabled:opacity-0 disabled:pointer-events-none hover:scale-110 active:scale-95"
+                      className="absolute right-3 top-1/2 -translate-y-1/2 z-30 p-2 rounded-full bg-background/90 hover:bg-background shadow-sm border border-border text-foreground transition-opacity opacity-40 group-hover:opacity-90 hover:!opacity-100 disabled:opacity-0 disabled:pointer-events-none active:scale-[0.98]"
                       title="下一页 (PageDown / →)"
                     >
                       <ChevronRight className="w-5 h-5" />
@@ -2209,11 +2204,11 @@ export function RedactPDFTool({ className = '' }: RedactPDFToolProps) {
                 <div className="flex items-center gap-2">
                   <span>
                     {activeTool === 'brush'
-                      ? '💡 提示：按住鼠标左键可直接在 PDF 上自由涂抹遮盖，松开鼠标完成绘制。'
-                      : '💡 提示：按住鼠标左键拖拽可绘制脱敏选区，拖拽边缘手柄调整尺寸或拖动移动。'}
+                      ? '提示：按住鼠标左键可直接在 PDF 上自由涂抹遮盖，松开鼠标完成绘制。'
+                      : '提示：按住鼠标左键拖拽可绘制脱敏选区，拖拽边缘手柄调整尺寸或拖动移动。'}
                   </span>
                   <span className="hidden sm:inline-block text-border">|</span>
-                  <span className="hidden sm:inline">快捷键：<kbd className="px-1 py-0.5 rounded bg-muted font-mono text-[10px]">Del</kbd> 删除 / <kbd className="px-1 py-0.5 rounded bg-muted font-mono text-[10px]">Ctrl+Z</kbd> 撤销 / <kbd className="px-1 py-0.5 rounded bg-muted font-mono text-[10px]">PgUp/PgDn</kbd> 翻页</span>
+                  <span className="hidden sm:inline">快捷键：<kbd className="kbd">Del</kbd> 删除 / <kbd className="kbd">Ctrl+Z</kbd> 撤销 / <kbd className="kbd">PgUp/PgDn</kbd> 翻页</span>
                 </div>
                 <span className="font-medium">
                   当前模式：{previewMode ? '真实脱敏预览' : activeTool === 'brush' ? '自由画笔涂抹' : '选区标定编辑'}
@@ -2241,7 +2236,7 @@ export function RedactPDFTool({ className = '' }: RedactPDFToolProps) {
             <CheckCircle2 className="w-8 h-8" />
           </div>
           <div className="space-y-1">
-            <h3 className="text-lg font-bold">PDF 脱敏处理已完成！</h3>
+            <h3 className="text-lg font-medium">PDF 脱敏处理已完成</h3>
             <p className="text-xs text-muted-foreground">
               敏感信息已被物理像素级不可逆抹除，元数据与隐私指纹均已清除。
             </p>

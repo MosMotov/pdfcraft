@@ -368,7 +368,7 @@ export function OCGManagerTool({ className = '' }: OCGManagerToolProps) {
 
             {resultBlob && (
                 <div className="p-4 rounded-[var(--radius-md)] bg-green-50 border border-green-200 text-green-700" role="status">
-                    <p className="text-sm font-medium">{tTools('ocgManager.successMessage') || 'Layer changes saved successfully!'}</p>
+                    <p className="text-sm font-medium">{tTools('ocgManager.successMessage') || 'Layer changes saved'}</p>
                 </div>
             )}
         </div>

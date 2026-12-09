@@ -402,7 +402,7 @@ export function GridCombineTool({ className = '' }: GridCombineToolProps) {
                                         onDrop={(e) => handleDrop(e, index)}
                                         onDragEnd={handleDragEnd}
                                         className={`
-                                            flex items-center gap-3 p-3 rounded-[var(--radius-md)] border transition-all duration-200
+                                            flex items-center gap-3 p-3 rounded-[var(--radius-md)] border transition duration-200
                                             ${draggedIndex === index ? 'opacity-50 border-dashed' : ''}
                                             ${dragOverIndex === index ? 'border-[hsl(var(--color-primary))] bg-[hsl(var(--color-primary)/0.05)]' : 'border-[hsl(var(--color-border))]'}
                                             ${!isProcessing ? 'cursor-grab hover:bg-[hsl(var(--color-muted)/0.5)]' : ''}
@@ -527,7 +527,7 @@ export function GridCombineTool({ className = '' }: GridCombineToolProps) {
                                             {tTools('gridCombine.layoutPreview') || 'Layout Preview'}:
                                         </p>
                                         <div
-                                            className="grid mx-auto border border-[hsl(var(--color-border))] rounded bg-white transition-all duration-300 ease-in-out"
+                                            className="grid mx-auto border border-[hsl(var(--color-border))] rounded bg-white transition duration-300 ease-in-out"
                                             style={{
                                                 gridTemplateColumns: `repeat(${cols}, 1fr)`,
                                                 gridTemplateRows: `repeat(${rows}, 1fr)`,
@@ -775,7 +775,7 @@ export function GridCombineTool({ className = '' }: GridCombineToolProps) {
             {status === 'complete' && result && (
                 <div className="p-4 rounded-[var(--radius-md)] bg-green-50 border border-green-200 text-green-700" role="status">
                     <p className="text-sm font-medium">
-                        {tTools('gridCombine.successMessage') || 'PDFs combined successfully! Click the download button to save your file.'}
+                        {tTools('gridCombine.successMessage') || 'PDFs combined. Click the download button to save your file.'}
                     </p>
                 </div>
             )}

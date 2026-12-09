@@ -448,7 +448,7 @@ export function OrganizePDFTool({ className = '' }: OrganizePDFToolProps) {
                     onDrop={(e) => handleDrop(e, index)}
                     onDragEnd={handleDragEnd}
                     className={`
-                      relative aspect-[3/4] rounded-[var(--radius-md)] border-2 overflow-hidden transition-all
+                      relative aspect-[3/4] rounded-[var(--radius-md)] border-2 overflow-hidden transition
                       ${draggedIndex === index ? 'opacity-50 border-dashed scale-95' : ''}
                       ${dragOverIndex === index ? 'border-[hsl(var(--color-primary))] ring-2 ring-[hsl(var(--color-primary)/0.3)]' : 'border-[hsl(var(--color-border))]'}
                       ${!isProcessing ? 'cursor-grab hover:border-[hsl(var(--color-primary)/0.5)]' : ''}
@@ -475,7 +475,7 @@ export function OrganizePDFTool({ className = '' }: OrganizePDFToolProps) {
                     </div>
 
                     {/* Position indicator */}
-                    <div className="absolute top-1 left-1 w-5 h-5 bg-[hsl(var(--color-primary))] rounded-full flex items-center justify-center text-[10px] font-bold text-white">
+                    <div className="absolute top-1 left-1 w-5 h-5 bg-[hsl(var(--color-primary))] rounded-full flex items-center justify-center text-[10px] font-medium text-[hsl(var(--color-primary-foreground))]">
                       {index + 1}
                     </div>
 
@@ -598,7 +598,7 @@ export function OrganizePDFTool({ className = '' }: OrganizePDFToolProps) {
           role="status"
         >
           <p className="text-sm font-medium">
-            {tTools('organizePdf.successMessage') || 'PDF pages reorganized successfully! Click the download button to save your file.'}
+            {tTools('organizePdf.successMessage') || 'PDF pages reorganized. Click the download button to save your file.'}
           </p>
         </div>
       )}

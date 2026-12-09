@@ -274,7 +274,7 @@ describe('DownloadButton', () => {
       );
       
       button = screen.getByRole('button');
-      expect(button).toHaveClass('px-6');
+      expect(button).toHaveClass('px-5');
     });
   });
 

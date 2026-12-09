@@ -24,8 +24,8 @@ describe('Button', () => {
     it('renders outline variant', () => {
       render(<Button variant="outline">Outline</Button>);
       const button = screen.getByRole('button');
-      expect(button).toHaveClass('border-2');
-      expect(button).toHaveClass('bg-transparent');
+      expect(button).toHaveClass('border');
+      expect(button).toHaveClass('bg-[hsl(var(--color-card))]');
     });
 
     it('renders ghost variant', () => {
@@ -49,15 +49,15 @@ describe('Button', () => {
       const button = screen.getByRole('button');
       expect(button).toHaveClass('px-4');
       expect(button).toHaveClass('py-2');
-      expect(button).toHaveClass('text-base');
+      expect(button).toHaveClass('text-sm');
     });
 
     it('renders large size', () => {
       render(<Button size="lg">Large</Button>);
       const button = screen.getByRole('button');
-      expect(button).toHaveClass('px-6');
+      expect(button).toHaveClass('px-5');
       expect(button).toHaveClass('py-3');
-      expect(button).toHaveClass('text-lg');
+      expect(button).toHaveClass('text-[15px]');
     });
   });
 

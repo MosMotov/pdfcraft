@@ -9,6 +9,7 @@ import { Button } from '@/components/ui/Button';
 import { Card } from '@/components/ui/Card';
 import { encryptPDF, type EncryptPDFOptions, type PDFPermissions } from '@/lib/pdf/processors/encrypt';
 import type { ProcessOutput } from '@/types/pdf';
+import { Eye, EyeOff } from 'lucide-react';
 
 export interface EncryptPDFToolProps {
   /** Custom class name */
@@ -171,7 +172,7 @@ export function EncryptPDFTool({ className = '' }: EncryptPDFToolProps) {
       {/* Error Message */}
       {error && (
         <div 
-          className="p-4 rounded-[var(--radius-md)] bg-red-50 border border-red-200 text-red-700"
+          className="p-4 rounded-[var(--radius-md)] bg-red-500/10 border border-red-500/20 text-red-700 dark:text-red-400"
           role="alert"
         >
           <p className="text-sm">{error}</p>
@@ -221,9 +222,9 @@ export function EncryptPDFTool({ className = '' }: EncryptPDFToolProps) {
           
           <div className="space-y-4">
             {/* Privacy Notice */}
-            <div className="p-3 rounded-[var(--radius-sm)] bg-green-50 border border-green-200">
-              <p className="text-sm text-green-700">
-                {tTools('encryptPdf.privacyNotice') || '🔒 Your passwords are processed locally and never sent to any server.'}
+            <div className="p-3 rounded-[var(--radius-md)] bg-[hsl(var(--color-muted))] border border-[hsl(var(--color-border))]">
+              <p className="text-sm text-[hsl(var(--color-muted-foreground))]">
+                {tTools('encryptPdf.privacyNotice') || 'Your passwords are processed locally and never sent to any server.'}
               </p>
             </div>
 
@@ -249,7 +250,7 @@ export function EncryptPDFTool({ className = '' }: EncryptPDFToolProps) {
                   aria-label={showUserPassword ? 'Hide user password' : 'Show user password'}
                   className="absolute right-2 top-1/2 -translate-y-1/2 p-1 text-[hsl(var(--color-muted-foreground))] hover:text-[hsl(var(--color-foreground))]"
                 >
-                  {showUserPassword ? '🙈' : '👁️'}
+                  {showUserPassword ? <EyeOff className="w-4 h-4" /> : <Eye className="w-4 h-4" />}
                 </button>
               </div>
               <p id="user-password-hint" className="mt-1 text-xs text-[hsl(var(--color-muted-foreground))]">
@@ -279,7 +280,7 @@ export function EncryptPDFTool({ className = '' }: EncryptPDFToolProps) {
                   aria-label={showOwnerPassword ? 'Hide owner password' : 'Show owner password'}
                   className="absolute right-2 top-1/2 -translate-y-1/2 p-1 text-[hsl(var(--color-muted-foreground))] hover:text-[hsl(var(--color-foreground))]"
                 >
-                  {showOwnerPassword ? '🙈' : '👁️'}
+                  {showOwnerPassword ? <EyeOff className="w-4 h-4" /> : <Eye className="w-4 h-4" />}
                 </button>
               </div>
               <p id="owner-password-hint" className="mt-1 text-xs text-[hsl(var(--color-muted-foreground))]">
@@ -362,13 +363,13 @@ export function EncryptPDFTool({ className = '' }: EncryptPDFToolProps) {
       {/* Success Message */}
       {status === 'complete' && result && (
         <div 
-          className="p-4 rounded-[var(--radius-md)] bg-green-50 border border-green-200 text-green-700"
+          className="p-4 rounded-[var(--radius-md)] bg-green-500/10 border border-green-500/20 text-green-700 dark:text-green-400"
           role="status"
         >
           <p className="text-sm font-medium">
-            {tTools('encryptPdf.successMessage') || 'PDF encrypted successfully!'}
+            {tTools('encryptPdf.successMessage') || 'PDF encrypted'}
           </p>
-          <p className="text-xs mt-1 text-green-600">
+          <p className="text-xs mt-1">
             {tTools('encryptPdf.successHint') || 'Remember to save your passwords securely. They cannot be recovered if lost.'}
           </p>
         </div>

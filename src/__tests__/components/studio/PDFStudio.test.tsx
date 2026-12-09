@@ -76,9 +76,9 @@ describe('PDFStudio Component', () => {
     render(<PDFStudio />);
 
     expect(screen.getByText(/PDFCraft/i)).toBeInTheDocument();
-    expect(screen.getByText(/Import PDF to Launch Studio Workspace/i)).toBeInTheDocument();
-    expect(screen.getByText(/Select PDF Files/i)).toBeInTheDocument();
-    expect(screen.getByText(/Back to All Tools/i)).toBeInTheDocument();
+    expect(screen.getByText(/Open PDFs in Studio/i)).toBeInTheDocument();
+    expect(screen.getByText(/Select PDF files/i)).toBeInTheDocument();
+    expect(screen.getByText(/All tools/i)).toBeInTheDocument();
   });
 
   it('renders English UI when locale="en" with initialFile', () => {
@@ -742,7 +742,7 @@ describe('PDFStudio Component', () => {
 
       // Document removed and empty dropzone visible
       expect(screen.queryByTitle('only.pdf')).not.toBeInTheDocument();
-      expect(screen.getByText('Import PDF to Launch Studio Workspace')).toBeInTheDocument();
+      expect(screen.getByText('Open PDFs in Studio')).toBeInTheDocument();
     });
 
     it('prompts confirmation when closing modified document and respects cancellation', async () => {

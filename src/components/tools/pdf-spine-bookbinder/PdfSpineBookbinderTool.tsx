@@ -111,23 +111,23 @@ export function PdfSpineBookbinderTool({ className = '' }: PdfSpineBookbinderToo
         <div className="lg:col-span-8 space-y-4">
           <Card 
             variant="outlined" 
-            className="p-6 bg-zinc-50 dark:bg-zinc-950/40 relative overflow-hidden rounded-[2rem] min-h-[400px] flex flex-col justify-between border-2 border-dashed border-zinc-200 dark:border-zinc-800 select-none"
+            className="p-6 bg-[hsl(var(--color-muted))] relative overflow-hidden rounded-2xl min-h-[400px] flex flex-col justify-between select-none"
             onMouseDown={handleMouseDown}
             onMouseMove={handleMouseMove}
             onMouseUp={handleMouseUp}
             onMouseLeave={handleMouseUp}
           >
-            <div className="flex items-center justify-between pb-3 border-b border-zinc-200 dark:border-zinc-800 pointer-events-none">
-              <span className="text-xs font-bold text-zinc-500 flex items-center gap-1.5">
-                <Compass className="w-4 h-4 text-primary animate-spin" style={{ animationDuration: '8s' }} />
+            <div className="flex items-center justify-between pb-3 border-b border-[hsl(var(--color-border))] pointer-events-none">
+              <span className="text-xs font-medium text-[hsl(var(--color-muted-foreground))] flex items-center gap-1.5">
+                <Compass className="w-4 h-4" />
                 {t('pdfSpineBookbinder.magnifierTitle')}
               </span>
-              <span className="text-[10px] text-primary bg-primary/10 px-2 py-0.5 rounded-full font-bold">
+              <span className="text-xs font-mono tabular-nums text-[hsl(var(--color-muted-foreground))]">
                 {t('pdfSpineBookbinder.spineWidthText', { width: spineWidthMm.toFixed(2) })}
               </span>
             </div>
 
-            {/* 3D rotate book viewport */}
+            {/* Rotatable book preview */}
             <div className="flex-1 flex items-center justify-center p-6 perspective-[1000px]">
               <div 
                 className="w-40 h-56 relative transform-style-3d transition-transform duration-100 ease-out"
@@ -136,36 +136,35 @@ export function PdfSpineBookbinderTool({ className = '' }: PdfSpineBookbinderToo
                 }}
               >
                 {/* Back Cover */}
-                <div className="absolute w-36 h-52 bg-zinc-400 border border-zinc-500 rounded-l-md origin-right -translate-x-36 z-10 flex items-center justify-center text-[10px] text-zinc-600 font-bold"
+                <div className="absolute w-36 h-52 bg-[hsl(var(--color-muted))] border border-[hsl(var(--color-border))] rounded-l-md origin-right -translate-x-36 z-10 flex items-center justify-center text-[10px] text-[hsl(var(--color-muted-foreground))] font-medium"
                   style={{ transform: 'rotateY(180deg) translateZ(0px)', transformOrigin: 'right' }}
                 >
-                  BACK COVER
+                  Back cover
                 </div>
 
                 {/* Spine side */}
                 <div 
-                  className="absolute h-52 bg-primary border-t border-b border-primary-hover flex items-center justify-center text-white text-[9px] font-bold overflow-hidden"
+                  className="absolute h-52 bg-primary border-t border-b border-primary-hover flex items-center justify-center text-[hsl(var(--color-primary-foreground))] text-[9px] font-medium overflow-hidden"
                   style={{ 
                     width: `${Math.max(4, spineWidthMm * 2)}px`,
                     transform: `rotateY(90deg) translateZ(18px) translateX(-${Math.max(2, spineWidthMm)}px)`,
-                    boxShadow: '0 0 10px rgba(var(--primary), 0.5)'
                   }}
                 >
-                  <div className="transform rotate-90 whitespace-nowrap tracking-wider font-mono">
-                    {bookTitle || 'SPINE'}
+                  <div className="transform rotate-90 whitespace-nowrap font-mono">
+                    {bookTitle || 'Spine'}
                   </div>
                 </div>
 
                 {/* Front Cover */}
-                <div className="absolute w-36 h-52 bg-white dark:bg-zinc-900 border-2 border-primary rounded-r-md z-20 flex flex-col items-center justify-center p-4"
+                <div className="absolute w-36 h-52 bg-[hsl(var(--color-card))] border-2 border-primary rounded-r-md z-20 flex flex-col items-center justify-center p-4"
                   style={{ transform: 'translateZ(1px)' }}
                 >
                   <Book className="w-8 h-8 text-primary mb-2" />
-                  <span className="text-[10px] text-center font-black line-clamp-2 text-zinc-800 dark:text-zinc-200">
-                    {bookTitle || 'Untitled Book'}
+                  <span className="text-[10px] text-center font-medium line-clamp-2 text-[hsl(var(--color-foreground))]">
+                    {bookTitle || 'Untitled book'}
                   </span>
-                  <span className="text-[8px] text-zinc-400 mt-2 font-mono">
-                    {pageCount} Pages
+                  <span className="text-[8px] text-[hsl(var(--color-muted-foreground))] mt-2 font-mono">
+                    {pageCount} pages
                   </span>
                 </div>
               </div>
@@ -174,11 +173,11 @@ export function PdfSpineBookbinderTool({ className = '' }: PdfSpineBookbinderToo
         </div>
 
         <div className="lg:col-span-4 space-y-6">
-          <Card variant="default" className="p-6 bg-white/40 dark:bg-black/30 backdrop-blur-md border border-zinc-200/50 dark:border-zinc-850 rounded-[2rem] shadow-xl flex flex-col justify-between min-h-[400px]">
+          <Card variant="default" className="p-6 rounded-2xl flex flex-col justify-between min-h-[400px]">
             <div className="space-y-6">
-              <div className="border-b border-zinc-150 dark:border-zinc-800 pb-3 flex items-center gap-2">
-                <Sliders className="w-5 h-5 text-primary" />
-                <h3 className="text-sm font-black text-zinc-800 dark:text-zinc-200">{t('pdfSpineBookbinder.optionsTitle')}</h3>
+              <div className="border-b border-[hsl(var(--color-border))] pb-3 flex items-center gap-2">
+                <Sliders className="w-4 h-4 text-[hsl(var(--color-muted-foreground))]" />
+                <h3 className="text-sm font-medium text-[hsl(var(--color-foreground))]">{t('pdfSpineBookbinder.optionsTitle')}</h3>
               </div>
 
               <div className="space-y-4 text-xs">
@@ -189,14 +188,14 @@ export function PdfSpineBookbinderTool({ className = '' }: PdfSpineBookbinderToo
                     value={bookTitle}
                     onChange={(e) => setBookTitle(e.target.value)}
                     placeholder={t('pdfSpineBookbinder.spineTextPlaceholder')}
-                    className="w-full text-xs bg-white dark:bg-zinc-950 border border-zinc-200 dark:border-zinc-800 rounded-xl p-3"
+                    className="w-full text-xs bg-[hsl(var(--color-background))] border border-[hsl(var(--color-border))] rounded-lg p-3"
                   />
                 </div>
 
                 <div className="space-y-1">
-                  <label className="text-zinc-500 font-bold flex justify-between">
+                  <label className="text-[hsl(var(--color-muted-foreground))] font-medium flex justify-between">
                     {t('pdfSpineBookbinder.totalPagesLabel')}
-                    <span className="font-mono text-primary font-bold">{t('pdfSpineBookbinder.totalPagesUnit', { count: pageCount })}</span>
+                    <span className="font-mono tabular-nums text-[hsl(var(--color-foreground))] font-medium">{t('pdfSpineBookbinder.totalPagesUnit', { count: pageCount })}</span>
                   </label>
                   <input
                     type="range"
@@ -205,7 +204,7 @@ export function PdfSpineBookbinderTool({ className = '' }: PdfSpineBookbinderToo
                     step="2"
                     value={pageCount}
                     onChange={(e) => setPageCount(parseInt(e.target.value))}
-                    className="w-full h-1.5 bg-zinc-200 dark:bg-zinc-800 rounded-lg appearance-none cursor-pointer accent-primary"
+                    className="w-full h-1.5 bg-[hsl(var(--color-muted))] rounded-lg appearance-none cursor-pointer accent-primary"
                   />
                 </div>
 
@@ -214,7 +213,7 @@ export function PdfSpineBookbinderTool({ className = '' }: PdfSpineBookbinderToo
                   <select
                     value={paperGsm}
                     onChange={(e) => setPaperGsm(parseInt(e.target.value) as any)}
-                    className="w-full text-xs bg-white dark:bg-zinc-950 border border-zinc-200 dark:border-zinc-800 rounded-xl p-3"
+                    className="w-full text-xs bg-[hsl(var(--color-background))] border border-[hsl(var(--color-border))] rounded-lg p-3"
                   >
                     {t('pdfSpineBookbinder.gsm80')}
                     {t('pdfSpineBookbinder.gsm100')}
@@ -225,21 +224,21 @@ export function PdfSpineBookbinderTool({ className = '' }: PdfSpineBookbinderToo
               </div>
             </div>
 
-            <div className="pt-6 border-t border-zinc-150 dark:border-zinc-800 mt-6">
+            <div className="pt-6 border-t border-[hsl(var(--color-border))] mt-6">
               {status === 'complete' && resultBlob ? (
                 <DownloadButton
                   file={resultBlob}
                   filename="spine_cover_binding_crease.pdf"
                   variant="primary"
                   size="lg"
-                  className="w-full py-4 font-bold shadow-lg shadow-primary/25 rounded-2xl"
+                  className="w-full py-4 font-medium"
                   showFileSize
                 />
               ) : (
                 <Button
                   variant="primary"
                   size="lg"
-                  className="w-full py-4 font-bold rounded-2xl flex items-center justify-center gap-2"
+                  className="w-full py-4 font-medium flex items-center justify-center gap-2"
                   onClick={handleDesign}
                   disabled={status === 'processing'}
                 >

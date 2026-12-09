@@ -433,7 +433,7 @@ export function JSONToPDFTool({ className = '' }: JSONToPDFToolProps) {
           role="status"
         >
           <p className="text-sm font-medium">
-            {tTools('jsonToPdf.successMessage') || 'JSON converted to PDF successfully! Click the download button to save your file.'}
+            {tTools('jsonToPdf.successMessage') || 'JSON converted to PDF. Click the download button to save your file.'}
           </p>
         </div>
       )}

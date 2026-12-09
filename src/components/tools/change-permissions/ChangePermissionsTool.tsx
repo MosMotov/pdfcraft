@@ -246,7 +246,7 @@ export function ChangePermissionsTool({ className = '' }: ChangePermissionsToolP
       {/* Error Message */}
       {error && (
         <div 
-          className="p-4 rounded-[var(--radius-md)] bg-red-50 border border-red-200 text-red-700"
+          className="p-4 rounded-[var(--radius-md)] bg-red-500/10 border border-red-500/20 text-red-700 dark:text-red-400"
           role="alert"
         >
           <p className="text-sm">{error}</p>
@@ -305,8 +305,8 @@ export function ChangePermissionsTool({ className = '' }: ChangePermissionsToolP
           
           <div className="space-y-4">
             {/* Info */}
-            <div className="p-3 rounded-[var(--radius-sm)] bg-yellow-50 border border-yellow-200">
-              <p className="text-sm text-yellow-700">
+            <div className="p-3 rounded-[var(--radius-md)] bg-amber-500/10 border border-amber-500/20">
+              <p className="text-sm text-amber-800 dark:text-amber-300">
                 {tTools('changePermissions.info') || 'Note: Permission enforcement requires PDF encryption. Set an owner password below to enforce restrictions.'}
               </p>
             </div>
@@ -346,9 +346,9 @@ export function ChangePermissionsTool({ className = '' }: ChangePermissionsToolP
           
           <div className="space-y-4">
             {/* Privacy Notice */}
-            <div className="p-3 rounded-[var(--radius-sm)] bg-blue-50 border border-blue-200">
-              <p className="text-sm text-blue-700">
-                {tTools('changePermissions.privacyNotice') || '🔒 Your passwords are processed locally and never sent to any server.'}
+            <div className="p-3 rounded-[var(--radius-md)] bg-[hsl(var(--color-muted))] border border-[hsl(var(--color-border))]">
+              <p className="text-sm text-[hsl(var(--color-muted-foreground))]">
+                {tTools('changePermissions.privacyNotice') || 'Your passwords are processed locally and never sent to any server.'}
               </p>
             </div>
 
@@ -449,13 +449,13 @@ export function ChangePermissionsTool({ className = '' }: ChangePermissionsToolP
       {/* Success Message */}
       {status === 'complete' && result && (
         <div 
-          className="p-4 rounded-[var(--radius-md)] bg-green-50 border border-green-200 text-green-700"
+          className="p-4 rounded-[var(--radius-md)] bg-green-500/10 border border-green-500/20 text-green-700 dark:text-green-400"
           role="status"
         >
           <p className="text-sm font-medium">
-            {tTools('changePermissions.successMessage') || 'Permissions updated successfully!'}
+            {tTools('changePermissions.successMessage') || 'Permissions updated'}
           </p>
-          <p className="text-xs mt-1 text-green-600">
+          <p className="text-xs mt-1">
             {tTools('changePermissions.successHint') || 'For full permission enforcement, encrypt the PDF with an owner password.'}
           </p>
         </div>

@@ -24,7 +24,6 @@ import { injectFormLogic, FormLogicRule } from '@/lib/pdf/processors/form-logic-
 import { loadPdfLib } from '@/lib/pdf/loader';
 import {
   Workflow,
-  Sparkles,
   RefreshCw,
   Plus,
   Trash2,
@@ -32,15 +31,14 @@ import {
   FileCheck
 } from 'lucide-react';
 
-// Custom Glowing Glassmorphic Node Style
+// Node style: plain card surface with a hairline, follows the theme
 const customNodeStyle: React.CSSProperties = {
-  background: 'rgba(30, 30, 30, 0.75)',
-  backdropFilter: 'blur(12px)',
-  border: '1px solid rgba(139, 92, 246, 0.35)',
+  background: 'hsl(var(--color-card))',
+  border: '1px solid hsl(var(--color-border))',
   borderRadius: '12px',
-  color: '#f3f4f6',
+  color: 'hsl(var(--color-foreground))',
   padding: '12px',
-  boxShadow: '0 8px 32px rgba(0, 0, 0, 0.3), 0 0 16px rgba(139, 92, 246, 0.15)',
+  boxShadow: 'none',
   fontSize: '11px',
   minWidth: '150px',
   textAlign: 'left',
@@ -118,8 +116,8 @@ export function FormLogicDesignerTool() {
       data: {
         label: (
           <div>
-            <div className="font-bold text-violet-400 text-xs truncate">{field.name}</div>
-            <div className="text-[9px] text-neutral-400 mt-0.5">{field.type}</div>
+            <div className="font-medium text-[hsl(var(--color-foreground))] text-xs truncate">{field.name}</div>
+            <div className="text-[9px] font-mono text-[hsl(var(--color-muted-foreground))] mt-0.5">{field.type}</div>
           </div>
         )
       },
@@ -134,7 +132,7 @@ export function FormLogicDesignerTool() {
     (params: Connection | Edge) => setEdges((eds) => addEdge({ 
       ...params, 
       animated: true, 
-      style: { stroke: '#a78bfa', strokeWidth: 2 },
+      style: { stroke: 'hsl(var(--color-primary))', strokeWidth: 2 },
       label: t('formLogicDesigner.triggerLink')
     }, eds)),
     [setEdges, t]
@@ -194,16 +192,16 @@ export function FormLogicDesignerTool() {
   };
 
   return (
-    <Card className="p-6 max-w-5xl mx-auto shadow-2xl bg-neutral-950 border-neutral-850 text-white">
+    <Card className="p-6 max-w-5xl mx-auto">
       <div className="flex items-center gap-3 mb-6">
-        <div className="p-3 rounded-lg bg-violet-600/20 text-violet-400">
+        <div className="p-3 rounded-lg bg-[hsl(var(--color-muted))] text-[hsl(var(--color-muted-foreground))]">
           <Workflow className="w-6 h-6" />
         </div>
         <div>
-          <h2 className="text-xl font-bold bg-gradient-to-r from-violet-400 to-indigo-400 bg-clip-text text-transparent">
+          <h2 className="text-xl font-medium text-[hsl(var(--color-foreground))]">
             {tTools('optionsTitle')}
           </h2>
-          <p className="text-xs text-neutral-400">
+          <p className="text-xs text-[hsl(var(--color-muted-foreground))]">
             {tTools('uploadDescription')}
           </p>
         </div>
@@ -218,11 +216,11 @@ export function FormLogicDesignerTool() {
         />
       ) : (
         <div className="space-y-6">
-          <div className="flex items-center justify-between p-3 rounded-lg bg-neutral-900 border border-neutral-850">
-            <div className="flex items-center gap-3">
-              <Workflow className="w-5 h-5 text-neutral-400" />
+          <div className="flex items-center justify-between p-3 rounded-lg bg-[hsl(var(--color-muted))] border border-[hsl(var(--color-border))]">
+            <div className="flex items-center gap-3 min-w-0">
+              <Workflow className="w-4 h-4 shrink-0 text-[hsl(var(--color-muted-foreground))]" />
               <span className="text-sm font-medium truncate max-w-md">{file.name}</span>
-              <span className="text-[10px] bg-violet-500/20 text-violet-300 px-2 py-0.5 rounded-full border border-violet-500/30">
+              <span className="text-xs font-mono text-[hsl(var(--color-muted-foreground))] shrink-0">
                 {t('formLogicDesigner.fieldsReady', { count: detectedFields.length })}
               </span>
             </div>
@@ -230,7 +228,7 @@ export function FormLogicDesignerTool() {
               variant="outline"
               size="sm"
               onClick={handleReset}
-              className="text-xs border-neutral-800 text-neutral-300 hover:bg-neutral-800"
+              className="text-xs"
             >
               {t('buttons.reset')}
             </Button>
@@ -239,12 +237,12 @@ export function FormLogicDesignerTool() {
           <div className="grid grid-cols-1 lg:grid-cols-4 gap-6">
             {/* Control Panel / Instructions */}
             <div className="lg:col-span-1 space-y-6">
-              <div className="space-y-3 p-4 rounded-xl bg-neutral-900 border border-neutral-800">
-                <h3 className="text-xs font-bold text-neutral-300 flex items-center gap-1.5">
-                  <Settings2 className="w-3.5 h-3.5 text-violet-400" />
+              <div className="space-y-3 p-4 rounded-xl bg-[hsl(var(--color-muted))] border border-[hsl(var(--color-border))]">
+                <h3 className="text-xs font-medium text-[hsl(var(--color-foreground))] flex items-center gap-2">
+                  <Settings2 className="w-4 h-4 text-[hsl(var(--color-muted-foreground))]" />
                   {t('formLogicDesigner.logicIntroTitle')}
                 </h3>
-                <ul className="text-[10px] text-neutral-400 space-y-2 list-disc pl-4 leading-relaxed">
+                <ul className="text-[10px] text-[hsl(var(--color-muted-foreground))] space-y-2 list-disc pl-4 leading-relaxed">
                   <li>{t('formLogicDesigner.logicIntro1')}</li>
                   <li>{t('formLogicDesigner.logicIntro2')}</li>
                   <li>{t('formLogicDesigner.logicIntro3')}</li>
@@ -255,9 +253,9 @@ export function FormLogicDesignerTool() {
               {status === 'idle' && (
                 <Button
                   onClick={handleProcess}
-                  className="w-full bg-violet-600 hover:bg-violet-700 font-bold flex items-center justify-center gap-2"
+                  className="w-full font-medium flex items-center justify-center gap-2"
                 >
-                  <Sparkles className="w-4 h-4" />
+                  <FileCheck className="w-4 h-4" />
                   {tTools('processButton')}
                 </Button>
               )}
@@ -268,27 +266,27 @@ export function FormLogicDesignerTool() {
 
               {status === 'complete' && result && (
                 <div className="space-y-3">
-                  <div className="p-3 rounded-lg bg-green-500/10 border border-green-500/20 text-green-400 text-sm text-center">
+                  <div className="p-3 rounded-lg bg-green-500/10 border border-green-500/20 text-green-700 dark:text-green-400 text-sm text-center">
                     {tTools('successMessage')}
                   </div>
                   <DownloadButton
                     file={result}
                     filename={file.name.replace(/\.pdf$/i, '_smart.pdf')}
-                    className="w-full bg-green-600 hover:bg-green-700 font-bold"
+                    className="w-full font-medium"
                   />
                 </div>
               )}
 
               {status === 'error' && error && (
-                <div className="p-3 rounded-lg bg-red-500/10 border border-red-500/20 text-red-400 text-sm">
+                <div className="p-3 rounded-lg bg-red-500/10 border border-red-500/20 text-red-700 dark:text-red-400 text-sm">
                   {error}
                 </div>
               )}
             </div>
 
-            {/* React Flow Editor (WOW FACTOR CANVAS) */}
-            <div className="lg:col-span-3 h-[400px] border border-neutral-800 rounded-xl overflow-hidden relative bg-neutral-950">
-              <div className="absolute top-3 left-3 bg-neutral-900/80 backdrop-blur border border-neutral-800 text-[10px] text-neutral-400 px-3 py-1 rounded z-15 font-mono shadow-md">
+            {/* React Flow editor canvas */}
+            <div className="lg:col-span-3 h-[400px] border border-[hsl(var(--color-border))] rounded-xl overflow-hidden relative bg-[hsl(var(--color-muted))]">
+              <div className="absolute top-3 left-3 bg-[hsl(var(--color-card))] border border-[hsl(var(--color-border))] text-[10px] text-[hsl(var(--color-muted-foreground))] px-3 py-1 rounded z-15 font-mono">
                 {tTools('canvasTitle')}
               </div>
               <ReactFlow
@@ -301,12 +299,12 @@ export function FormLogicDesignerTool() {
               >
                 <Controls />
                 <MiniMap 
-                  nodeStrokeColor={() => '#8b5cf6'}
-                  nodeColor={() => '#1e1e1e'}
-                  maskColor="rgba(0, 0, 0, 0.6)"
-                  style={{ background: '#0a0a0a' }}
+                  nodeStrokeColor={() => '#71717a'}
+                  nodeColor={() => '#a1a1aa'}
+                  maskColor="rgba(113, 113, 122, 0.25)"
+                  style={{ background: 'hsl(var(--color-card))' }}
                 />
-                <Background color="#2a2a2a" gap={16} size={1} />
+                <Background color="#a1a1aa" gap={16} size={1} />
               </ReactFlow>
             </div>
           </div>

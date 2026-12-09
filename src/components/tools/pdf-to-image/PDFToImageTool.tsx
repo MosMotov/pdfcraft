@@ -397,7 +397,7 @@ export function PDFToImageTool({ className = '', outputFormat }: PDFToImageToolP
                   onClick={() => setLayoutPreset(preset.value)}
                   disabled={isProcessing}
                   className={`
-                    p-3 rounded-lg border-2 transition-all flex flex-col items-center gap-1.5
+                    p-3 rounded-lg border-2 transition flex flex-col items-center gap-1.5
                     ${layoutPreset === preset.value
                       ? 'border-[hsl(var(--color-primary))] bg-[hsl(var(--color-primary)/0.05)]'
                       : 'border-[hsl(var(--color-border))] hover:border-[hsl(var(--color-primary)/0.5)]'
@@ -490,7 +490,7 @@ export function PDFToImageTool({ className = '', outputFormat }: PDFToImageToolP
               <div className="p-4 rounded-xl bg-gradient-to-br from-[hsl(var(--color-muted))] to-[hsl(var(--color-background))] border border-[hsl(var(--color-border))]">
                 <div className="flex items-center gap-2 mb-3">
                   <div className="w-2 h-2 rounded-full bg-[hsl(var(--color-primary))]"></div>
-                  <h4 className="text-sm font-semibold text-[hsl(var(--color-foreground))]">
+                  <h4 className="text-sm font-medium text-[hsl(var(--color-foreground))]">
                     {tTools('pdfToImage.layoutPreview') || 'Layout Preview'}
                   </h4>
                 </div>
@@ -511,7 +511,7 @@ export function PDFToImageTool({ className = '', outputFormat }: PDFToImageToolP
                       {Array.from({ length: (layoutPreset === 'custom' ? customColumns * customRows : parseInt(layoutPreset.split('x')[0]) * parseInt(layoutPreset.split('x')[1])) }).map((_, idx) => (
                         <div
                           key={idx}
-                          className="bg-gradient-to-br from-[hsl(var(--color-primary)/0.15)] to-[hsl(var(--color-primary)/0.05)] border border-[hsl(var(--color-primary)/0.2)] rounded flex items-center justify-center text-xs font-bold text-[hsl(var(--color-primary))]"
+                          className="bg-[hsl(var(--color-primary)/0.08)] border border-[hsl(var(--color-primary)/0.2)] rounded flex items-center justify-center text-xs font-mono text-[hsl(var(--color-primary))]"
                         >
                           {idx + 1}
                         </div>
@@ -630,7 +630,7 @@ export function PDFToImageTool({ className = '', outputFormat }: PDFToImageToolP
           role="status"
         >
           <p className="text-sm font-medium">
-            {tTools('pdfToImage.successMessage') || 'PDF converted to images successfully! Click the download button to save your files.'}
+            {tTools('pdfToImage.successMessage') || 'PDF converted to images. Click the download button to save your files.'}
           </p>
         </div>
       )}

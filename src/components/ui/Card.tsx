@@ -26,11 +26,12 @@ const variantStyles: Record<CardVariant, string> = {
   `,
   elevated: `
     bg-[hsl(var(--color-card))]
+    border border-[hsl(var(--color-border))]
     shadow-[var(--shadow-md)]
   `,
   outlined: `
     bg-transparent
-    border-2 border-[hsl(var(--color-border))]
+    border border-[hsl(var(--color-border))]
   `,
 };
 
@@ -50,14 +51,12 @@ export const Card = forwardRef<HTMLDivElement, CardProps>(
     const baseStyles = `
       rounded-[var(--radius-lg)]
       text-[hsl(var(--color-card-foreground))]
-      transition-all duration-[var(--transition-normal)]
+      transition-colors duration-150
     `;
 
     const hoverStyles = hover
       ? `
-        hover:shadow-[var(--shadow-lg)]
-        hover:border-[hsl(var(--color-primary))]
-        hover:-translate-y-0.5
+        hover:border-[hsl(var(--color-muted-foreground)/0.4)]
       `
       : '';
 
@@ -115,7 +114,7 @@ export const CardTitle = forwardRef<HTMLHeadingElement, CardTitleProps>(
   ({ children, as: Component = 'h3', className = '', ...props }, ref) => (
     <Component
       ref={ref}
-      className={`text-lg font-semibold text-[hsl(var(--color-card-foreground))] ${className}`.trim()}
+      className={`text-lg font-medium text-[hsl(var(--color-card-foreground))] ${className}`.trim()}
       {...props}
     >
       {children}

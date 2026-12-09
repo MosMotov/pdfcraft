@@ -3,7 +3,7 @@
 import { useState } from 'react';
 import { useTranslations } from 'next-intl';
 import Link from 'next/link';
-import { Mail, MessageSquare, Github, Twitter, Send, CheckCircle, AlertCircle } from 'lucide-react';
+import { Mail, Github, Twitter, Send, CheckCircle, AlertCircle } from 'lucide-react';
 import { Header } from '@/components/layout/Header';
 import { Footer } from '@/components/layout/Footer';
 import { Button } from '@/components/ui/Button';
@@ -74,10 +74,10 @@ export default function ContactPageClient({ locale }: ContactPageClientProps) {
 
       <main className="flex-1">
         {/* Hero Section */}
-        <section className="bg-[hsl(var(--color-muted)/0.3)] py-12">
+        <section className="pt-28 pb-8 md:pt-36">
           <div className="container mx-auto px-4">
-            <div className="max-w-3xl mx-auto text-center">
-              <h1 className="text-3xl md:text-4xl font-bold text-[hsl(var(--color-foreground))] mb-4">
+            <div className="max-w-3xl mx-auto">
+              <h1 className="font-display text-[40px] md:text-[52px] leading-[1.08] text-[hsl(var(--color-foreground))] mb-4">
                 {t('hero.title')}
               </h1>
               <p className="text-[hsl(var(--color-muted-foreground))]">
@@ -101,11 +101,11 @@ export default function ContactPageClient({ locale }: ContactPageClientProps) {
                     rel="noopener noreferrer"
                     className="block"
                   >
-                    <Card className="p-6 h-full text-center" hover>
+                    <Card className="p-6 h-full">
                       <div className="inline-flex items-center justify-center w-12 h-12 rounded-full bg-[hsl(var(--color-primary)/0.1)] mb-4">
-                        <Icon className="h-6 w-6 text-[hsl(var(--color-primary))]" />
+                        <Icon className="h-5 w-5 text-[hsl(var(--color-foreground))]" strokeWidth={1.5} aria-hidden="true" />
                       </div>
-                      <h3 className="font-semibold text-[hsl(var(--color-foreground))] mb-2">
+                      <h3 className="font-medium text-[hsl(var(--color-foreground))] mb-2">
                         {method.title}
                       </h3>
                       <p className="text-sm text-[hsl(var(--color-muted-foreground))] mb-4">
@@ -123,11 +123,11 @@ export default function ContactPageClient({ locale }: ContactPageClientProps) {
         </section>
 
         {/* Contact Form */}
-        <section className="py-12 bg-[hsl(var(--color-muted)/0.3)]">
+        <section className="py-12 border-t border-[hsl(var(--color-border))]">
           <div className="container mx-auto px-4">
             <div className="max-w-2xl mx-auto">
-              <div className="text-center mb-8">
-                <h2 className="text-2xl font-bold text-[hsl(var(--color-foreground))] mb-2">
+              <div className="mb-6">
+                <h2 className="text-2xl font-medium text-[hsl(var(--color-foreground))] mb-2">
                   {t('form.title')}
                 </h2>
                 <p className="text-[hsl(var(--color-muted-foreground))]">
@@ -137,10 +137,8 @@ export default function ContactPageClient({ locale }: ContactPageClientProps) {
 
               {formStatus === 'success' ? (
                 <Card className="p-8 text-center">
-                  <div className="inline-flex items-center justify-center w-16 h-16 rounded-full bg-green-100 mb-4">
-                    <CheckCircle className="h-8 w-8 text-green-600" />
-                  </div>
-                  <h3 className="text-xl font-semibold text-[hsl(var(--color-foreground))] mb-2">
+                  <CheckCircle className="h-6 w-6 mx-auto mb-4 text-[hsl(var(--color-success))]" strokeWidth={1.5} aria-hidden="true" />
+                  <h3 className="text-xl font-medium text-[hsl(var(--color-foreground))] mb-2">
                     {t('form.success.title')}
                   </h3>
                   <p className="text-[hsl(var(--color-muted-foreground))] mb-6">
@@ -236,7 +234,7 @@ export default function ContactPageClient({ locale }: ContactPageClientProps) {
                     </div>
 
                     {formStatus === 'error' && (
-                      <div className="flex items-center gap-2 p-4 bg-red-50 border border-red-200 rounded-lg text-red-700">
+                      <div className="flex items-center gap-2 p-4 rounded-lg border border-[hsl(var(--color-destructive)/0.3)] bg-[hsl(var(--color-destructive)/0.08)] text-[hsl(var(--color-destructive))]">
                         <AlertCircle className="h-5 w-5 flex-shrink-0" />
                         <p className="text-sm">
                           {t('form.error')}
@@ -252,7 +250,7 @@ export default function ContactPageClient({ locale }: ContactPageClientProps) {
                       disabled={formStatus === 'submitting'}
                     >
                       {formStatus === 'submitting' ? t('form.submit.loading') : t('form.submit.default')}
-                      {formStatus !== 'submitting' && <Send className="ml-2 h-4 w-4" />}
+                      {formStatus !== 'submitting' && <Send className="h-4 w-4" />}
                     </Button>
                   </form>
                 </Card>
@@ -264,9 +262,9 @@ export default function ContactPageClient({ locale }: ContactPageClientProps) {
         {/* FAQ Link */}
         <section className="py-12">
           <div className="container mx-auto px-4">
-            <div className="max-w-2xl mx-auto text-center">
-              <MessageSquare className="h-12 w-12 mx-auto mb-4 text-[hsl(var(--color-muted-foreground))]" />
-              <h2 className="text-2xl font-bold text-[hsl(var(--color-foreground))] mb-4">
+            <div className="max-w-3xl mx-auto">
+              
+              <h2 className="text-2xl font-medium text-[hsl(var(--color-foreground))] mb-4">
                 {t('faq.title')}
               </h2>
               <p className="text-[hsl(var(--color-muted-foreground))] mb-6">

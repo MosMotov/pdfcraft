@@ -310,7 +310,7 @@ export function PageDimensionsTool({ className = '' }: PageDimensionsToolProps) 
                 <p className="text-xs text-[hsl(var(--color-muted-foreground))]">
                   {tTools('pageDimensions.totalPages') || 'Total Pages'}
                 </p>
-                <p className="text-xl font-semibold text-[hsl(var(--color-foreground))]">
+                <p className="text-xl font-medium text-[hsl(var(--color-foreground))]">
                   {dimensionsResult.pageCount}
                 </p>
               </div>
@@ -318,7 +318,7 @@ export function PageDimensionsTool({ className = '' }: PageDimensionsToolProps) 
                 <p className="text-xs text-[hsl(var(--color-muted-foreground))]">
                   {tTools('pageDimensions.uniqueSizes') || 'Unique Sizes'}
                 </p>
-                <p className="text-xl font-semibold text-[hsl(var(--color-foreground))]">
+                <p className="text-xl font-medium text-[hsl(var(--color-foreground))]">
                   {dimensionsResult.uniqueSizes.length}
                 </p>
               </div>
@@ -326,7 +326,7 @@ export function PageDimensionsTool({ className = '' }: PageDimensionsToolProps) 
                 <p className="text-xs text-[hsl(var(--color-muted-foreground))]">
                   {tTools('pageDimensions.uniformSize') || 'Uniform Size'}
                 </p>
-                <p className="text-xl font-semibold text-[hsl(var(--color-foreground))]">
+                <p className="text-xl font-medium text-[hsl(var(--color-foreground))]">
                   {dimensionsResult.uniformSize 
                     ? (tTools('pageDimensions.yes') || 'Yes') 
                     : (tTools('pageDimensions.no') || 'No')

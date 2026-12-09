@@ -36,7 +36,7 @@
   },
   "common": {
     "brand": "PDFCraft",
-    "tagline": "Outils PDF Professionnels - Gratuits et Privés",
+    "tagline": "Des outils PDF qui fonctionnent dans votre navigateur",
     "navigation": {
       "home": "Accueil",
       "tools": "Outils",
@@ -129,7 +129,7 @@
       "finish": "Terminer",
       "skip": "Passer",
       "stepOf": "sur",
-      "welcomeTitle": "Bienvenue sur PDFCraft !",
+      "welcomeTitle": "Bienvenue sur PDFCraft",
       "welcomeMessage": "Souhaitez-vous une visite rapide pour apprendre à utiliser nos outils PDF ? Cela ne prend qu'une minute.",
       "helpButton": "Visite Guidée"
     },
@@ -179,7 +179,7 @@
       "uploadDescription": "Utilise l'ajustement des bords de la transformée de Hough pour sonder l'axe de la grille et redresser les pages sans perte pour un alignement horizontal parfait.",
       "optionsTitle": "Paramètres de redressement",
       "processButton": "Exécuter le redressement physique",
-      "successMessage": "Les axes numérisés du document ont été alignés horizontalement avec succès !",
+      "successMessage": "Les axes numérisés du document ont été alignés horizontalement avec succès",
       "compassTitle": "Aligneur de bord gyroscope",
       "clearButton": "Effacer",
       "gyroHelp": "Définissez les options de détection à droite. Les sondes gyroscopiques alignent les pages horizontalement.",
@@ -194,7 +194,7 @@
       "uploadDescription": "Divise intelligemment la gouttière centrale et fait défiler verticalement les colonnes gauche et droite vers des mises en page lisibles et confortables sur une seule colonne.",
       "optionsTitle": "Paramètres de mise en page du redimensionnement",
       "processButton": "Exécuter le redimensionnement sans perte",
-      "successMessage": "La mise en page en double colonne de l'article universitaire a été convertie avec succès en colonne unique !",
+      "successMessage": "La mise en page en double colonne de l'article universitaire a été convertie avec succès en colonne unique",
       "previewTitle": "Vue de simulation de page pliée en 3D",
       "clearButton": "Effacer",
       "splitRatio": "Ratio de décalage de la gouttière centrale",
@@ -207,7 +207,7 @@
       "uploadDescription": "Mettre à l'échelle et centrer différentes tailles de pages (comme A3, Lettre, factures personnalisées) vers des dimensions uniformes.",
       "optionsTitle": "Paramètres de redimensionnement uniforme",
       "processButton": "Unifier les dimensions de mise en page",
-      "successMessage": "Les différentes pages PDF ont été unifiées avec succès au format standard !",
+      "successMessage": "Les différentes pages PDF ont été unifiées avec succès au format standard",
       "magnifierTitle": "Bac de pages multi-tailles uniforme 3D",
       "clearButton": "Effacer",
       "loadedFiles": "{count} documents multi-formats chargés",
@@ -225,7 +225,7 @@
       "uploadDescription": "Applique une amélioration de l'histogramme CLAHE local pour blanchir les ombres de moisissure et rehausser nettement les signatures bleues/noires et l'encre rouge des tampons.",
       "optionsTitle": "Paramètres de l'amplificateur de contraste d'encre",
       "processButton": "Exécuter le blanchiment de l'arrière-plan",
-      "successMessage": "Contraste des traits manuscrits et du tampon rouge purifié avec succès !",
+      "successMessage": "Contraste des traits manuscrits et du tampon rouge purifié avec succès",
       "magnifierTitle": "Loupe de contraste éclairée (Faire glisser pour balayer la moisissure du papier)",
       "clearButton": "Effacer",
       "inkTitle": "Encre manuscrite / Signatures",
@@ -242,7 +242,7 @@
       "uploadDescription": "Saisissez le nombre total de pages et la densité du papier (g/m²) pour modéliser et calculer la largeur en mm du dos de reliure et compiler la mise en page des rainures d'impression.",
       "optionsTitle": "Paramètres du dos de reliure",
       "processButton": "Générer la couverture de reliure",
-      "successMessage": "Épaisseur du dos de reliure calculée et gabarit des lignes de pliage généré avec succès !",
+      "successMessage": "Épaisseur du dos de reliure calculée et gabarit des lignes de pliage généré avec succès",
       "magnifierTitle": "Modèle de pli de reliure 3D (Glisser la souris pour tourner)",
       "spineWidthText": "Épaisseur estimée du dos : {width} mm",
       "spineTextLabel": "Texte gravé sur le dos",
@@ -260,7 +260,7 @@
       "uploadDescription": "Cliquez n'importe où sur l'aperçu pour ancrer des balises interactives lumineuses « signer ici » et des signets de guidage d'index déroulants.",
       "optionsTitle": "Paramètres d'ancrage interactif",
       "processButton": "Injecter le guide de signature radar",
-      "successMessage": "Ancrages de signature interactifs et pointeurs de navigation intégrés avec succès !",
+      "successMessage": "Ancrages de signature interactifs et pointeurs de navigation intégrés avec succès",
       "anchorLabelDefault": "Signer ici / Cliquez pour placer",
       "magnifierTitle": "Panneau d'ancrage radar de l'accord (Cliquez sur l'aperçu pour placer les signatures)",
       "clearButton": "Effacer",
@@ -272,7 +272,7 @@
       "uploadDescription": "Réécrit la matrice d'affichage de la MediaBox. Découpe physiquement les zones sans tramage en images floues, conservant les vecteurs nets.",
       "optionsTitle": "Paramètres de découpe laser sans perte",
       "processButton": "Extraire la zone locale sans perte",
-      "successMessage": "Coupe locale du dessin haute résolution effectuée sans perte !",
+      "successMessage": "Coupe locale du dessin haute résolution effectuée sans perte",
       "magnifierTitle": "Matrice de découpe laser (Glisser et ajuster les bordures de recadrage)",
       "clearButton": "Effacer",
       "targetPageLabel": "Page cible pour la découpe",
@@ -284,7 +284,7 @@
       "uploadDescription": "Étend la limite du papier sans perte pour assembler une grille de 200pt, des lignes de cahier lignées ou des brouillons de mise en page Cornell le long des marges des diapositives.",
       "optionsTitle": "Paramètres du canevas du bloc-notes",
       "processButton": "Assembler le canevas du bloc-notes",
-      "successMessage": "Grilles de brouillon assemblées le long des marges de page avec succès !",
+      "successMessage": "Grilles de brouillon assemblées le long des marges de page avec succès",
       "previewTitle": "Aperçu du bloc-notes plié en 3D (Cliquez pour activer/désactiver l'animation de pliage)",
       "foldPad": "Plier le bloc",
       "unfoldPad": "Déplier le bloc",
@@ -302,7 +302,7 @@
       "uploadDescription": "Organisez les grilles de photos d'identité sur une feuille d'impression papier photo standard de 5\"/6\" avec précision et des marques physiques de découpe en pointillés.",
       "optionsTitle": "Paramètres d'imposition prépresse",
       "processButton": "Effectuer l'imposition de matrice",
-      "successMessage": "Imposition de la matrice de photos de passeport et marques de coupe appliquées avec succès !",
+      "successMessage": "Imposition de la matrice de photos de passeport et marques de coupe appliquées avec succès",
       "previewTitle": "Table de montage en bois prépresse (Alignements magnétiques)",
       "clearButton": "Effacer",
       "photoSpecLabel": "Spécifications de la photo cible",
@@ -318,7 +318,7 @@
       "uploadDescription": "Analyse le montant de la facture et calcule automatiquement le taux de change localement, créant ainsi une carte de grand livre de taux de change localisée de qualité supérieure.",
       "optionsTitle": "Paramètres globaux de conversion des factures",
       "processButton": "Exécuter l'analyse et la conversion des factures",
-      "successMessage": "Grand livre de taux de change estampillé avec succès sur une facture étrangère !",
+      "successMessage": "Grand livre de taux de change estampillé avec succès sur une facture étrangère",
       "previewTitle": "Table de sable de compte converti de facture intelligente",
       "clearButton": "Effacer",
       "convertedSuccess": "Converti avec succès",
@@ -337,7 +337,7 @@
       "uploadDescription": "Accepte les fichiers PDF ou les images JPG/PNG. Le système les alignera et les compilera sur une page de mise en page A4 standard.",
       "optionsTitle": "Paramètres d'imposition des cartes d'identité",
       "processButton": "Générer la feuille d'imposition des cartes d'identité",
-      "successMessage": "Cartes d'identité disposées sur une feuille A4 standard avec succès !",
+      "successMessage": "Cartes d'identité disposées sur une feuille A4 standard avec succès",
       "previewTitle": "Panneau d'aperçu de la disposition des cartes d'identité (Grilles de disposition magnétiques)",
       "clearButton": "Effacer",
       "frontLabel": "RECTO (Face)",
@@ -355,7 +355,7 @@
       "uploadDescription": "Désérialise automatiquement les flux de marquage PDF, extrayant les surbrillances fluorescentes et les notes de commentaires dans des résumés structurés.",
       "optionsTitle": "Filtrage de l'extraction des marquages",
       "processButton": "Extraer la note de résumé du PDF",
-      "successMessage": "Tous les surbrillances et notes de commentaires ont été extraits avec succès !",
+      "successMessage": "Tous les surbrillances et notes de commentaires ont été extraits avec succès",
       "previewTitle": "Panneau d'aperçu du résumé d'extraction",
       "clearButton": "Effacer",
       "formatLabel": "Format du document d'exportation",
@@ -373,7 +373,7 @@
       "uploadDescription": "Localise les motifs d'arrière-plan répétés et les marqueurs de texte, éliminant les flux de contenu du filigrane tout en conservant le vecteur physique.",
       "optionsTitle": "Paramètres de nettoyage des filigranes",
       "processButton": "Exécuter la purge du flux",
-      "successMessage": "Toutes les couches d'arrière-plan de filigrane correspondantes ont été purgées avec succès !",
+      "successMessage": "Toutes les couches d'arrière-plan de filigrane correspondantes ont été purgées avec succès",
       "previewTitle": "Bac à sable de précision pour la suppression des filigranes",
       "clearButton": "Effacer",
       "emptyStateDescription": "Identifiez les mots-clés du flux de contenu Tj/TJ et nettoyez automatiquement les mises en page d'arrière-plan répétitives, en conservant la résolution du vecteur d'origine.",
@@ -386,7 +386,7 @@
       "uploadDescription": "Utilise la correspondance regex. Découvre automatiquement les e-mails, les numéros de téléphone et les identifiants, en plaçant des barrières noires opaques pour masquer les données.",
       "optionsTitle": "Paramètres des filtres de caviardage",
       "processButton": "Exécuter le caviardage de confidentialité",
-      "successMessage": "Toutes les données de confidentialité sensibles ont été masquées et purgées avec succès !",
+      "successMessage": "Toutes les données de confidentialité sensibles ont été masquées et purgées avec succès",
       "previewTitle": "Panneau de caviardage de données de confidentialité",
       "clearButton": "Effacer",
       "emptyStateDescription": "Découvrez et masquez les catégories sensibles cibles, en effaçant complètement les flux de texte de glyphes correspondants du PDF.",
@@ -401,7 +401,7 @@
       "uploadDescription": "Sonde les différences d'épaisseur de texte et de hauteur de page pour analyser intelligemment les index de chapitres, en injectant des structures de plan dans le binaire du PDF.",
       "optionsTitle": "Stratégies automatiques de plan de signets",
       "processButton": "Générer des signets de plan",
-      "successMessage": "Plans de signets de chapitre calculés et injectés avec succès !",
+      "successMessage": "Plans de signets de chapitre calculés et injectés avec succès",
       "previewTitle": "Arbre hiérarchique de plan dynamique 3D",
       "clearButton": "Effacer",
       "emptyStateDescription": "Inspecte la taille de la police du titre et les balises hiérarchiques comme « Chapitre 1 » pour compiler des barres latérales de navigation de signets extensibles profondes.",
@@ -416,7 +416,7 @@
       "uploadDescription": "Reçoit une liste d'éléments de lien ou d'actifs textuels, compilant des codes QR / codes-barres à superposer sur les coordonnées de page spécifiées.",
       "optionsTitle": "Paramètres de superposition de codes-barres par lots",
       "processButton": "Positionner et injecter les codes-barres par lots",
-      "successMessage": "Lots de codes QR / codes-barres injectés avec succès !",
+      "successMessage": "Lots de codes QR / codes-barres injectés avec succès",
       "previewTitle": "Espace de travail de la grille d'alignement visuel des codes-barres",
       "clearButton": "Effacer",
       "gridLabel": "L'origine est dans le coin inférieur gauche (X: {xPos}pt, Y: {yPos}pt)",
@@ -432,7 +432,7 @@
       "uploadDescription": "Applique l'extraction de chrominance pour éliminer les détails des ombres sombres du papier et blanchir l'arrière-plan de moisissure, tout en conservant des tampons de haute fidélité.",
       "optionsTitle": "Paramètres de seuil d'extraction d'encre",
       "processButton": "Extraire le tampon haute fidélité",
-      "successMessage": "Arrière-plan de la signature et du tampon purgé avec succès !",
+      "successMessage": "Arrière-plan de la signature et du tampon purgé avec succès",
       "previewTitle": "Panneau d'extraction des signatures et tampons",
       "clearButton": "Effacer",
       "emptyStateDescription": "Faites glisser les facteurs de purification pour blanchir les pixels d'ombre gris de la feuille et accentuer les tampons rouges haute fidélité.",
@@ -448,7 +448,7 @@
       "uploadDescription": "Parcourt les structures des pages internes pour sonder les déclencheurs d'action /URI, exécutant la vérification des liens en direct et les remplacements de redirection.",
       "optionsTitle": "Options de vérification des liens hypertexte",
       "processButton": "Lancer le diagnostic des liens",
-      "successMessage": "Liens morts diagnostiqués et remplacés avec succès !",
+      "successMessage": "Liens morts diagnostiqués et remplacés avec succès",
       "previewTitle": "Carte d'arborescence de diagnostic des liens hypertexte interactive",
       "clearButton": "Effacer",
       "detectingText": "Vérification de l'accessibilité de l'URL...",
@@ -462,7 +462,7 @@
       "uploadDescription": "Analyse les titres pour formater des mises en page élégantes de pages d'index initiales, liant des déclencheurs de liens d'ancrage interactifs GoTo aux en-têtes.",
       "optionsTitle": "Options de table des matières recto-verso",
       "processButton": "Injecter une table des matières interactive bidirectionnelle",
-      "successMessage": "Page de garde de la table des matières interactive assemblée avec succès !",
+      "successMessage": "Page de garde de la table des matières interactive assemblée avec succès",
       "previewTitle": "Aperçu de la simulation pliée de la table des matières interactive",
       "clearButton": "Effacer",
       "emptyStateDescription": "Créez une feuille de table des matières élégante et liable tout en ancrant des guides de pointeur de saut « Retour à la table des matières » sur les marges de la feuille.",
@@ -525,7 +525,7 @@
       "doiExternalLink": "Vert continu : Lien externe DOI",
       "gotoPageLink": "Gris pointillé : Lien de saut de page",
       "injectingMessage": "Injection d'annotations de citations actives dans le catalogue PDF...",
-      "successDesc": "Liens actifs et actions de saut de page injectés avec succès pour {count} citations. Entièrement interactif dans n'importe quel lecteur PDF !"
+      "successDesc": "Liens actifs et actions de saut de page injectés avec succès pour {count} citations. Entièrement interactif dans n'importe quel lecteur PDF."
     },
     "comparePdfs": {
       "progressExtractingOriginal": "Analyse et extraction de la mise en page du PDF original...",
@@ -554,23 +554,23 @@
       "nextPage": "Suivant",
       "prevPair": "Paire de pages précédente",
       "pagePairIndex": "Page {current} sur {total}",
-      "insertedPage": "📂 Page insérée",
-      "deletedPage": "❌ Page supprimée",
-      "detectedDiff": "⚠️ Détection de {percent}% de différence sémantique",
-      "noDiff": "✅ Aucune différence (Identique)",
+      "insertedPage": "Page insérée",
+      "deletedPage": "Page supprimée",
+      "detectedDiff": "Détection de {percent}% de différence sémantique",
+      "noDiff": "Aucune différence (Identique)",
       "fullscreenTooltip": "Basculer en comparaison plein écran",
       "nextPair": "Paire de pages suivante",
       "originalVersion": "(Original)",
       "pageIndex": "Page {page}",
-      "removedText": "❌ Texte supprimé",
-      "modifiedText": "⚠️ Texte modifié",
-      "paragraphMovedRight": "➡️ Paragraphe décalé vers le bas",
-      "insertedPageTitle": "📂 Page insérée",
+      "removedText": "Texte supprimé",
+      "modifiedText": "Texte modifié",
+      "paragraphMovedRight": "Paragraphe décalé vers le bas",
+      "insertedPageTitle": "Page insérée",
       "insertedPageDesc": "Cette page a été ajoutée dans le document modifié. La version originale n'ayant pas de mise en page correspondante, elle est alignée automatiquement.",
       "modifiedVersion": " (Modifié)",
-      "addedText": "💚 Texte ajouté",
+      "addedText": "Texte ajouté",
       "paragraphMovedLeft": "⬅️ Paragraphe déplacé de la section précédente",
-      "deletedPageTitle": "❌ Page supprimée",
+      "deletedPageTitle": "Page supprimée",
       "deletedPageDesc": "Cette page a été complètement supprimée dans le document modifié. Alignée avec un espace vide pour conserver le flux des pages suivantes."
     },
     "compress": {
@@ -592,9 +592,9 @@
       "optimizeGraphics": "Optimiser les ressources graphiques intégrées",
       "clearMetadata": "Supprimer complètement les métadonnées d'auteur et d'éditeur",
       "processingButton": "Optimisation des flux de mise en page...",
-      "successTitle": "Optimisation terminée !",
+      "successTitle": "Optimisation terminée",
       "zipDownload": "Télécharger le ZIP ({count} fichiers)",
-      "successDone": "Document PDF optimisé localement !",
+      "successDone": "Document PDF optimisé localement",
       "sizeInfo": "Taille d'origine : {size} Mo • Nettoyage local des fragments obsolètes et des flux de métadonnées."
     },
     "deepSanitize": {
@@ -612,7 +612,7 @@
       "clearAnnotationsDesc": "Supprime définitivement les hyperliens, zones de texte et annotations manuscrites",
       "processButton": "Exécuter la désinfection approfondie",
       "riskReport": "Rapport de risques de sécurité découverts :",
-      "successTitle": "Désinfection approfondie terminée !",
+      "successTitle": "Désinfection approfondie terminée",
       "successDesc": "Toutes les métadonnées XMP, historiques, PieceInfo et calques de visibilité (OCG) ont été effacés. La table xref a été entièrement reconstruite."
     },
     "editPdf": {
@@ -682,8 +682,8 @@
       "startOcr": "Démarrer la reconnaissance de caractères",
       "advantageTitle": "Avantages du PDF double couche :",
       "advantageDesc": "Le PDF interrogeable reconstruit intègre une couche de texte invisible et parfaitement alignée au-dessus des pixels numérisés. Conserve l'aspect d'origine tout en permettant la surbrillance, la recherche et la copie du texte intégral.",
-      "successTitle": "Reconnaissance OCR terminée !",
-      "successSearchablePdf": "PDF interrogeable généré ! Les feuilles numérisées sont superposées avec du texte interactif. Surlignez et recherchez librement.",
+      "successTitle": "Reconnaissance OCR terminée",
+      "successSearchablePdf": "PDF interrogeable généré. Les feuilles numérisées sont superposées avec du texte interactif. Surlignez et recherchez librement.",
       "successText": "Structures de texte brut extraites avec succès. L'aperçu du texte s'affiche ci-dessous.",
       "previewTitle": "Aperçu du flux de texte extrait"
     },
@@ -711,7 +711,7 @@
       "loopOverlayLabel": "C. Répétition en boucle (Boucle du document de superposition plus court)",
       "loopOverlayDesc": "Répète en boucle le document de superposition s'il est plus court que le document de base. Si décoché, les pages restantes restent vierges.",
       "processButton": "Exécuter la superposition de couches",
-      "successMessage": "🎉 Couches PDF superposées avec succès ! Cliquez sur télécharger ci-dessus pour enregistrer."
+      "successMessage": "Couches PDF superposées avec succès. Cliquez sur télécharger ci-dessus pour enregistrer."
     },
     "pageLabels": {
       "errorMetadata": "Échec de l'analyse des métadonnées PDF. Le fichier est peut-être corrompu.",
@@ -741,7 +741,7 @@
       "prefixPlaceholder": "ex. Annexe-, A-",
       "startValueLabel": "Valeur de départ",
       "processButton": "Injecter les étiquettes de page",
-      "successMessage": "🎉 Étiquettes de page injectées avec succès ! Ouvrez-les dans une visionneuse professionnelle pour inspecter la barre latérale.",
+      "successMessage": "Étiquettes de page injectées avec succès. Ouvrez-les dans une visionneuse professionnelle pour inspecter la barre latérale.",
       "previewTitle": "Aperçu en temps réel de la séquence d'étiquettes de page",
       "algorithmTitle": "Logique de superposition des limites et de préséance :",
       "algorithmDesc": "Les badges ci-dessous affichent les mises en page d'étiquettes calculées. Le badge coloré à côté de l'index de chaque page représente la mise en page visible dans les champs de recherche du lecteur.",
@@ -785,7 +785,7 @@
       "einkGreyscale": "Optimisation e-Ink",
       "einkGreyscaleDesc": "Désature les pages vers une échelle de gris rapide de 16 niveaux pour accélérer le rafraîchissement du papier électronique.",
       "processButton": "Compiler le package de manga CBZ",
-      "successMessage": "🎉 Manga CBZ compilé avec succès ! metadata.opf et ComicInfo.xml injectés. Téléchargement prêt."
+      "successMessage": "Manga CBZ compilé avec succès. metadata.opf et ComicInfo.xml injectés. Téléchargement prêt."
     },
     "pdfToSlide": {
       "themeLabel": "Thème de fond de la présentation PPT",
@@ -827,10 +827,10 @@
       "tipDesc": "Les documents TIFF multipages défilent de manière fluide dans Photoshop ou Acrobat, mais restent des images matricielles. Pour le texte et les lignes vectorielles, nous recommandons au moins",
       "tipRecommend": "300 DPI",
       "processButton": "Exécuter l'empaquetage TIFF multipage",
-      "successMessage": "🎉 TIFF multipage à fichier unique compilé avec succès ! Téléchargement prêt."
+      "successMessage": "TIFF multipage à fichier unique compilé avec succès. Téléchargement prêt."
     },
     "removeBlankPages": {
-      "pagesCount": "{count} page(s) • {size} Mo",
+      "pagesCount": "{count} page(s) · {size} Mo",
       "summaryTitle": "Métriques de désinfection",
       "totalLabel": "Total : {count} pages",
       "blankLabel": "Supprimées : {count} pages",
@@ -877,7 +877,7 @@
       "inputTip": "Les angles se normaliseront automatiquement dans l'intervalle [-180°, 180°] après désactivation ou validation.",
       "processingButton": "Rotation des pages en cours...",
       "processButton": "Pivoter {count} pages alignées",
-      "successMessage": "🎉 Pages PDF pivotées avec succès ! Cliquez sur télécharger ci-dessus pour enregistrer.",
+      "successMessage": "Pages PDF pivotées avec succès. Cliquez sur télécharger ci-dessus pour enregistrer.",
       "previewTitle": "Espace de travail de la table des pages interactive",
       "previewHelp": "Cliquez sur la miniature de la page pour la sélectionner • Faites glisser les contrôleurs pour affiner l'alignement",
       "loadingPreview": "Décompression et chargement des pages PDF...",
@@ -925,7 +925,7 @@
       "checking": "Vérification des mises à jour...",
       "errorTitle": "Impossible de vérifier les mises à jour",
       "retry": "Réessayer",
-      "latest": "Vous êtes à jour !",
+      "latest": "Vous êtes à jour",
       "latestDesc": "PDFCraft est actuellement à la dernière version ({version}).",
       "available": "Nouvelle version disponible",
       "currentVersion": "Version actuelle",
@@ -944,13 +944,13 @@
       "newVersionBadge": "Nouvelle version",
       "toastPrompt": "Une nouvelle version est disponible avec une stabilité et des performances améliorées. Mettez à jour maintenant pour profiter de la meilleure expérience.",
       "viewDetails": "Mettre à jour maintenant / Voir les détails",
-      "mirrorDownload": "⚡ Téléchargement miroir rapide",
+      "mirrorDownload": "Téléchargement miroir rapide",
       "copyLink": "Copier le lien",
       "copyMirrorLink": "Copier le lien miroir",
       "openingBrowser": "Ouverture du navigateur...",
-      "downloadStartedNotice": "Téléchargement lancé dans le navigateur ! Sinon, copiez le lien et collez-le dans votre navigateur.",
+      "downloadStartedNotice": "Téléchargement lancé dans le navigateur. Sinon, copiez le lien et collez-le dans votre navigateur.",
       "downloadFailedNotice": "Impossible d'ouvrir le navigateur. Veuillez copier le lien et le coller manuellement.",
-      "linkCopied": "Lien de téléchargement copié dans le presse-papiers !"
+      "linkCopied": "Lien de téléchargement copié dans le presse-papiers"
     }
   },
   "toolsPage": {
@@ -1084,7 +1084,7 @@
       },
       "accessible": {
         "title": "Accessible partout",
-        "description": "Disponible en 9 langues et fonctionne sur n’importe quel appareil doté d’un navigateur moderne. Aucune installation requise."
+        "description": "Disponible en 18 langues et fonctionne sur n’importe quel appareil doté d’un navigateur moderne. Aucune installation requise."
       },
       "free": {
         "title": "Gratuit pour toujours",
@@ -1143,7 +1143,7 @@
       "title": "Envoyez-nous un Message",
       "description": "Remplissez le formulaire ci-dessous et nous vous répondrons dès que possible.",
       "success": {
-        "title": "Message Envoyé !",
+        "title": "Message Envoyé",
         "description": "Merci de nous avoir contactés. Nous vous répondrons d'ici 24 à 48 heures.",
         "button": "Envoyer un Autre Message"
       },
@@ -1212,10 +1212,11 @@
   },
   "home": {
     "hero": {
-      "title": "Outils PDF Professionnels",
+      "title": "Modifiez, fusionnez et convertissez vos PDF sans les envoyer",
       "highlight": "Outils Professionnels",
-      "subtitle": "Traitement PDF gratuit, privé et puissant dans votre navigateur",
-      "cta": "Commencer"
+      "subtitle": "{count} outils qui fonctionnent dans votre navigateur. Vos fichiers restent sur votre appareil.",
+      "cta": "Voir les outils",
+      "onDevice": "sur cet appareil"
     },
     "features": {
       "privacy": {
@@ -1233,12 +1234,12 @@
     },
     "popularTools": {
       "badge": "Le plus populaire",
-      "title": "Outils PDF Populaires",
-      "description": "Nos outils les plus utilisés pour vous aider à travailler plus rapidement."
+      "title": "Outils populaires",
+      "description": "Les outils les plus utilisés"
     },
     "categoriesSection": {
-      "title": "Explorer toutes les catégories",
-      "description": "{count}+ outils PDF professionnels organisés par catégorie",
+      "title": "Parcourir par catégorie",
+      "description": "{count} outils en six groupes",
       "toolsCount": "{count} outils"
     },
     "categoriesDescription": {
@@ -1307,7 +1308,7 @@
     "description": "Description",
     "optional": "facultatif",
     "enterDescription": "Entrez la description...",
-    "workflowComplete": "Flux de travail terminé avec succès !",
+    "workflowComplete": "Flux de travail terminé avec succès",
     "downloadResults": "Télécharger les Résultats",
     "emptyTitle": "Créez Votre Flux de Travail",
     "emptyDescription": "Faites glisser les outils depuis la barre latérale pour construire votre pipeline de traitement PDF. Connectez les nœuds pour définir l'ordre de traitement.",
@@ -1470,7 +1471,7 @@
     "useCases": "Cas d'utilisation",
     "faq": "Questions fréquemment posées",
     "comingSoon": "Cet outil sera bientôt disponible.",
-    "successTitle": "Conversion réussie !",
+    "successTitle": "Conversion réussie",
     "favorite": {
       "add": "Ajouter aux favoris",
       "remove": "Retirer des favoris",
@@ -1494,7 +1495,7 @@
       "optionsTitle": "Options de fusion",
       "preserveBookmarks": "Conserver les signets (créer un signet pour chaque fichier)",
       "mergeButton": "Fusionner des PDF",
-      "successMessage": "Les PDF ont été fusionnés avec succès ! Cliquez sur le bouton de téléchargement pour enregistrer votre fichier."
+      "successMessage": "Les PDF ont été fusionnés avec succès. Cliquez sur le bouton de téléchargement pour enregistrer votre fichier."
     },
     "gridCombine": {
       "uploadLabel": "Téléverser des fichiers PDF",
@@ -1510,7 +1511,7 @@
       "addBorder": "Ajouter des bordures",
       "borderColor": "Couleur de bordure",
       "combineButton": "Combiner PDFs",
-      "successMessage": "PDFs combinés avec succès ! Cliquez sur le bouton de téléchargement pour enregistrer votre fichier.",
+      "successMessage": "PDFs combinés avec succès. Cliquez sur le bouton de téléchargement pour enregistrer votre fichier.",
       "layoutPreview": "Aperçu de la mise en page",
       "columns": "colonnes",
       "rows": "lignes",
@@ -1562,7 +1563,7 @@
       "pagesLabel": "pages",
       "sheetsLabel": "feuilles",
       "perSheetLabel": "par feuille",
-      "successMessage": "PDF N-Up créé avec succès ! Cliquez sur le bouton de téléchargement pour enregistrer votre fichier."
+      "successMessage": "PDF N-Up créé avec succès. Cliquez sur le bouton de téléchargement pour enregistrer votre fichier."
     },
     "splitPdf": {
       "uploadLabel": "Télécharger un fichier PDF",
@@ -1594,7 +1595,7 @@
       "pagePreviewTitle": "Sélectionner les pages",
       "splitButton": "Diviser le PDF",
       "resultsTitle": "Résultats de la division",
-      "successMessage": "PDF divisé avec succès ! Cliquez sur les boutons de téléchargement pour enregistrer vos fichiers.",
+      "successMessage": "PDF divisé avec succès. Cliquez sur les boutons de téléchargement pour enregistrer vos fichiers.",
       "modeVisualShort": "Sélection Visuelle",
       "modeBookmarksShort": "Signets",
       "modeNTimesShort": "N Parties",
@@ -1610,7 +1611,7 @@
       "deleteButton": "Supprimer des pages",
       "pageRange": "Plage de pages",
       "pageRangePlaceholder": "ex: 1, 3-5, 8",
-      "successMessage": "Pages supprimées avec succès ! Cliquez sur le bouton de téléchargement pour enregistrer votre fichier."
+      "successMessage": "Pages supprimées avec succès. Cliquez sur le bouton de téléchargement pour enregistrer votre fichier."
     },
     "extractPages": {
       "uploadLabel": "Téléverser le fichier PDF",
@@ -1620,7 +1621,7 @@
       "pageRange": "Plage de pages",
       "pageRangePlaceholder": "ex: 1-5, 8, 10-12",
       "extractButton": "Extraire des pages",
-      "successMessage": "Pages extraites avec succès ! Cliquez sur le bouton de téléchargement pour enregistrer votre fichier."
+      "successMessage": "Pages extraites avec succès. Cliquez sur le bouton de téléchargement pour enregistrer votre fichier."
     },
     "posterizePdf": {
       "uploadLabel": "Téléverser le fichier PDF",
@@ -1638,7 +1639,7 @@
       "pageRangePlaceholder": "par exemple, 1-5, 8, 10-15 (laisser vide pour toutes les pages)",
       "previewInfo": "Chaque page sera divisée en {rows}×{cols} = {total} tuiles.",
       "createButton": "Postériser le PDF",
-      "successMessage": "PDF postérisé avec succès ! Cliquez sur le bouton de téléchargement pour enregistrer votre fichier."
+      "successMessage": "PDF postérisé avec succès. Cliquez sur le bouton de téléchargement pour enregistrer votre fichier."
     },
     "digitalSign": {
       "uploadLabel": "Télécharger un PDF pour signer",
@@ -1675,7 +1676,7 @@
       "textColorLabel": "Couleur du texte",
       "textSizeLabel": "Taille du texte",
       "signButton": "Signer le PDF",
-      "successMessage": "PDF signé avec succès ! La signature peut être vérifiée dans n'importe quel lecteur PDF.",
+      "successMessage": "PDF signé avec succès. La signature peut être vérifiée dans n'importe quel lecteur PDF.",
       "errorFetch": "Échec de la récupération de la chaîne de certificats. Vérifiez votre connexion Internet et réessayez.",
       "errorParse": "Échec de l'analyse du certificat",
       "errorPEM": "Échec de la lecture du fichier PEM.",
@@ -1742,7 +1743,7 @@
       "numberOfPages": "Nombre de pages",
       "insertPosition": "Insérer à la position",
       "processButton": "Appliquer les modifications",
-      "successMessage": "PDF traité avec succès ! Cliquez sur le bouton de téléchargement pour enregistrer votre fichier."
+      "successMessage": "PDF traité avec succès. Cliquez sur le bouton de téléchargement pour enregistrer votre fichier."
     },
     "viewMetadata": {
       "uploadLabel": "Téléverser le fichier PDF",
@@ -1764,7 +1765,7 @@
       "isLinearized": "Linéarisé (affichage Web rapide)",
       "customMetadata": "Métadonnées supplémentaires",
       "exportJson": "Exporter au format JSON",
-      "successMessage": "Métadonnées extraites avec succès ! Vous pouvez l'exporter au format JSON si nécessaire."
+      "successMessage": "Métadonnées extraites avec succès. Vous pouvez l'exporter au format JSON si nécessaire."
     },
     "editMetadata": {
       "uploadLabel": "Téléverser le fichier PDF",
@@ -1786,7 +1787,7 @@
       "saveButton": "Enregistrer les métadonnées",
       "editAnother": "Modifier un autre PDF",
       "modificationNote": "La date de modification sera mise à jour automatiquement lors de votre sauvegarde.",
-      "successMessage": "Métadonnées mises à jour avec succès ! Cliquez sur le bouton de téléchargement pour enregistrer votre fichier."
+      "successMessage": "Métadonnées mises à jour avec succès. Cliquez sur le bouton de téléchargement pour enregistrer votre fichier."
     },
     "editPdf": {
       "uploadLabel": "Télécharger un PDF pour le modifier",
@@ -1797,7 +1798,7 @@
       "saveDownload": "Enregistrer et télécharger",
       "saveError": "Échec de l'enregistrement du PDF. Veuillez utiliser le bouton Exporter dans la barre d'outils.",
       "savingMessage": "Enregistrement du PDF avec annotations...",
-      "successMessage": "PDF enregistré avec succès ! Cliquez sur le bouton de téléchargement pour enregistrer votre fichier modifié.",
+      "successMessage": "PDF enregistré avec succès. Cliquez sur le bouton de téléchargement pour enregistrer votre fichier modifié.",
       "redactWarningTitle": "Mode rédaction actif",
       "redactWarningDescription": "Sélectionnez les zones pour supprimer définitivement le contenu. Le contenu rédigé ne peut pas être récupéré après l'enregistrement.",
       "toolbar": {
@@ -1855,8 +1856,8 @@
       "batchMode": "Divisé en plusieurs PDF",
       "imagesPerPdf": "Images par PDF",
       "batchModeHint": "Créera un ou plusieurs fichiers PDF {pdfCount}, conditionnés sous forme d'archive ZIP.",
-      "batchSuccessMessage": "Fichiers PDF {pdfCount} créés avec succès à partir d'images {imageCount} ! Cliquez sur le bouton de téléchargement pour enregistrer votre archive ZIP.",
-      "successMessage": "Images converties en PDF avec succès ! Cliquez sur le bouton de téléchargement pour enregistrer votre fichier."
+      "batchSuccessMessage": "Fichiers PDF {pdfCount} créés avec succès à partir d'images {imageCount}. Cliquez sur le bouton de téléchargement pour enregistrer votre archive ZIP.",
+      "successMessage": "Images converties en PDF avec succès. Cliquez sur le bouton de téléchargement pour enregistrer votre fichier."
     },
     "compressPdf": {
       "uploadLabel": "Téléverser les fichiers PDF",
@@ -1886,8 +1887,8 @@
       "optimizeImages": "Optimiser les images intégrées",
       "removeMetadata": "Supprimer les métadonnées (titre, auteur, etc.)",
       "compressButton": "Compresser des PDF",
-      "successMessage": "PDF compressé avec succès !",
-      "batchSuccessMessage": "Compression réussie de tous les fichiers PDF !",
+      "successMessage": "PDF compressé avec succès",
+      "batchSuccessMessage": "Compression réussie de tous les fichiers PDF",
       "downloadAllZip": "Tout télécharger en ZIP",
       "originalSize": "Original:",
       "compressedSize": "Compressé :",
@@ -1903,7 +1904,7 @@
       "instruction4": "Cliquez sur \"Enregistrer le PDF signé\" ci-dessous lorsque vous avez terminé",
       "flattenOption": "Aplatir la signature (recommandé - rend la signature permanente)",
       "saveButton": "Enregistrer le PDF signé",
-      "successMessage": "PDF signé avec succès !"
+      "successMessage": "PDF signé avec succès"
     },
     "cropPdf": {
       "uploadLabel": "Téléverser le fichier PDF",
@@ -1911,7 +1912,7 @@
       "pages": "pages",
       "applyToAll": "Appliquer à toutes les pages",
       "cropButton": "Recadrer le PDF",
-      "successMessage": "PDF recadré avec succès !",
+      "successMessage": "PDF recadré avec succès",
       "zoomIn": "Zoomer",
       "zoomOut": "Zoom arrière",
       "resetZoom": "Réinitialiser le zoom",
@@ -1934,7 +1935,7 @@
       "reorderHint": "Glissez-déposez les pages pour les réorganiser. Utilisez les flèches pour déplacer les pages vers le haut ou le bas.",
       "orderChanged": "L'ordre des pages a été modifié. Cliquez sur « Appliquer les modifications » pour enregistrer.",
       "applyButton": "Appliquer les modifications",
-      "successMessage": "Pages du PDF réorganisées avec succès ! Cliquez sur le bouton de téléchargement pour enregistrer votre fichier.",
+      "successMessage": "Pages du PDF réorganisées avec succès. Cliquez sur le bouton de téléchargement pour enregistrer votre fichier.",
       "duplicatePage": "Dupliquer",
       "deletePage": "Supprimer",
       "cannotDeleteLast": "Impossible de supprimer la dernière page"
@@ -1944,7 +1945,7 @@
       "uploadDescription": "Faites glisser et déposez les fichiers PDF à réparer.",
       "filesTitle": "Fichiers à réparer",
       "repairButton": "Réparer des PDF",
-      "successMessage": "PDF réparé avec succès !"
+      "successMessage": "PDF réparé avec succès"
     },
     "dividePages": {
       "uploadLabel": "Téléverser le fichier PDF",
@@ -1957,7 +1958,7 @@
       "grid3x3": "Grille 3×3",
       "previewInfo": "Chaque page sera divisée en fonction de l'option sélectionnée.",
       "divideButton": "Diviser les pages",
-      "successMessage": "Pages divisées avec succès !"
+      "successMessage": "Pages divisées avec succès"
     },
     "extractAttachments": {
       "uploadLabel": "Téléverser les fichiers PDF",
@@ -1966,7 +1967,7 @@
       "extractButton": "Extraire les pièces jointes",
       "extractedTitle": "Pièces jointes extraites",
       "downloadAll": "Tout télécharger",
-      "successMessage": "Pièces jointes extraites avec succès !"
+      "successMessage": "Pièces jointes extraites avec succès"
     },
     "extractImages": {
       "uploadLabel": "Téléverser les fichiers PDF",
@@ -1982,7 +1983,7 @@
       "downloadAll": "Tout télécharger",
       "downloadZip": "Télécharger en ZIP",
       "page": "Page",
-      "successMessage": "Images extraites avec succès ! Cliquez pour télécharger des images individuelles ou utilisez « Télécharger en ZIP ».",
+      "successMessage": "Images extraites avec succès. Cliquez pour télécharger des images individuelles ou utilisez « Télécharger en ZIP ».",
       "optionsTitle": "Réglages",
       "format": "Format de sortie",
       "minSize": "Taille minimale (px)"
@@ -1991,7 +1992,7 @@
       "uploadLabel": "Téléverser le fichier PDF",
       "uploadDescription": "Glissez-déposez un fichier PDF ici, ou cliquez pour parcourir.",
       "passwordTitle": "Paramètres de mot de passe",
-      "privacyNotice": "🔒 Vos mots de passe sont traités localement et jamais envoyés à aucun serveur.",
+      "privacyNotice": "Vos mots de passe sont traités localement et jamais envoyés à aucun serveur.",
       "userPasswordLabel": "Mot de passe utilisateur (pour ouvrir le document)",
       "userPasswordPlaceholder": "Entrez le mot de passe pour ouvrir le PDF",
       "userPasswordHint": "Nécessaire pour ouvrir et visualiser le PDF.",
@@ -2007,19 +2008,19 @@
       "permAccessibility": "Autoriser l'accessibilité",
       "permAssembly": "Autoriser l'assemblage",
       "encryptButton": "Chiffrer le PDF",
-      "successMessage": "PDF crypté avec succès !",
+      "successMessage": "PDF crypté avec succès",
       "successHint": "N'oubliez pas de sauvegarder vos mots de passe en toute sécurité."
     },
     "decryptPdf": {
       "uploadLabel": "Téléverser le fichier PDF",
       "uploadDescription": "Faites glisser et déposez un fichier PDF crypté.",
       "passwordTitle": "Entrez le mot de passe",
-      "privacyNotice": "🔒 Votre mot de passe est traité localement et n'est jamais envoyé à aucun serveur.",
+      "privacyNotice": "Votre mot de passe est traité localement et n'est jamais envoyé à aucun serveur.",
       "passwordLabel": "Mot de passe PDF",
       "passwordPlaceholder": "Entrez le mot de passe PDF",
       "passwordHint": "Laissez vide si le PDF comporte uniquement des restrictions de mot de passe du propriétaire.",
       "decryptButton": "Décrypter le PDF",
-      "successMessage": "PDF décrypté avec succès !",
+      "successMessage": "PDF décrypté avec succès",
       "successHint": "Le PDF est désormais déverrouillé et peut être ouvert sans mot de passe.",
       "invalidPassword": "Le mot de passe que vous avez entré est incorrect. Veuillez vérifier et réessayer."
     },
@@ -2031,7 +2032,7 @@
       "hint": "Cliquez sur les boutons de rotation de chaque page pour faire pivoter individuellement ou utilisez les boutons ci-dessus pour faire pivoter toutes les pages.",
       "rotateAll": "Faire pivoter toutes les pages",
       "rotateButton": "Faire pivoter le PDF",
-      "successMessage": "Pages PDF tournées avec succès ! Cliquez sur le bouton de téléchargement pour enregistrer votre fichier.",
+      "successMessage": "Pages PDF tournées avec succès. Cliquez sur le bouton de téléchargement pour enregistrer votre fichier.",
       "angle": "Angle",
       "rotateRight": "Rotation à droite de 90°",
       "rotateLeft": "Rotation à gauche de 90°",
@@ -2049,7 +2050,7 @@
       "applyToAll": "Appliquer à tous",
       "rotateButton": "Faire pivoter le PDF",
       "rotatedCount": "(ensemble de {count} page(s))",
-      "successMessage": "Rotation terminée avec succès ! Cliquez sur le bouton de téléchargement pour enregistrer votre fichier."
+      "successMessage": "Rotation terminée avec succès. Cliquez sur le bouton de téléchargement pour enregistrer votre fichier."
     },
     "addBlankPage": {
       "uploadLabel": "Téléverser le fichier PDF",
@@ -2065,7 +2066,7 @@
       "pageSize": "Taille de page",
       "matchSource": "Faire correspondre au fichier source",
       "addButton": "Ajouter des pages vierges",
-      "successMessage": "Pages vierges ajoutées avec succès ! Cliquez sur le bouton de téléchargement pour enregistrer votre fichier."
+      "successMessage": "Pages vierges ajoutées avec succès. Cliquez sur le bouton de téléchargement pour enregistrer votre fichier."
     },
     "reversePages": {
       "uploadLabel": "Téléverser le fichier PDF",
@@ -2073,7 +2074,7 @@
       "infoTitle": "Inverser l’ordre des pages",
       "infoDescription": "Cela inversera l’ordre de toutes les pages de votre PDF. La dernière page deviendra la première, et ainsi de suite.",
       "reverseButton": "Pages inversées",
-      "successMessage": "L’ordre des pages a été inversé avec succès ! Cliquez sur le bouton de téléchargement pour enregistrer votre fichier."
+      "successMessage": "L’ordre des pages a été inversé avec succès. Cliquez sur le bouton de téléchargement pour enregistrer votre fichier."
     },
     "alternateMerge": {
       "uploadLabel": "Téléverser les fichiers PDF",
@@ -2086,7 +2087,7 @@
       "howItWorks": "Comment ça marche :",
       "howItWorksDescription": "Les pages sont entrelacées alternativement : page 1 du fichier 1, page 1 du fichier 2, page 2 du fichier 1, page 2 du fichier 2, etc. Si les documents ont un nombre de pages différent, des pages supplémentaires sont ajoutées à la fin.",
       "mergeButton": "Entrelacer des PDF",
-      "successMessage": "PDF entrelacés avec succès ! Cliquez sur le bouton de téléchargement pour enregistrer votre fichier."
+      "successMessage": "PDF entrelacés avec succès. Cliquez sur le bouton de téléchargement pour enregistrer votre fichier."
     },
     "combineSinglePage": {
       "uploadLabel": "Téléverser le fichier PDF",
@@ -2102,7 +2103,7 @@
       "separatorColor": "Couleur du séparateur",
       "previewInfo": "{pages} pages seront combinées en 1 page {orientation} continue.",
       "combineButton": "Combiner des pages",
-      "successMessage": "Pages combinées avec succès ! Cliquez sur le bouton de téléchargement pour enregistrer votre fichier."
+      "successMessage": "Pages combinées avec succès. Cliquez sur le bouton de téléchargement pour enregistrer votre fichier."
     },
     "addAttachments": {
       "pdfFileTitle": "1. Sélectionnez le fichier PDF",
@@ -2118,7 +2119,7 @@
       "pageRange": "Plage de pages",
       "pageRangeHint": "Spécifiez les pages auxquelles joindre les fichiers.",
       "addButton": "Ajouter des pièces jointes",
-      "successMessage": "Pièces jointes ajoutées avec succès ! Cliquez sur le bouton de téléchargement pour enregistrer votre fichier."
+      "successMessage": "Pièces jointes ajoutées avec succès. Cliquez sur le bouton de téléchargement pour enregistrer votre fichier."
     },
     "editAttachments": {
       "uploadLabel": "Téléverser le fichier PDF",
@@ -2133,7 +2134,7 @@
       "selectAtLeastOne": "Veuillez sélectionner au moins une pièce jointe à supprimer.",
       "attachmentCount": "pièce(s) jointe(s)",
       "saveButton": "Enregistrer les modifications",
-      "successMessage": "Pièces jointes supprimées avec succès ! Cliquez sur le bouton de téléchargement pour enregistrer votre fichier."
+      "successMessage": "Pièces jointes supprimées avec succès. Cliquez sur le bouton de téléchargement pour enregistrer votre fichier."
     },
     "comparePdfs": {
       "file1Label": "Premier PDF (original)",
@@ -2153,7 +2154,7 @@
       "pageOverview": "Aperçu des pages",
       "fullscreen": "Plein écran",
       "exitFullscreen": "Quitter le plein écran",
-      "successMessage": "Comparaison terminée ! Utilisez les modes d'affichage et la navigation dans les pages pour explorer les différences."
+      "successMessage": "Comparaison terminée. Utilisez les modes d'affichage et la navigation dans les pages pour explorer les différences."
     },
     "pdfToZip": {
       "uploadLabel": "Téléverser les fichiers PDF",
@@ -2187,7 +2188,7 @@
       "preserveLineBreaks": "Conserver les sauts de ligne",
       "wrapLines": "Enroulez les longues lignes",
       "convertButton": "Convertir en PDF",
-      "successMessage": "Texte converti en PDF avec succès ! Cliquez sur le bouton de téléchargement pour enregistrer votre fichier."
+      "successMessage": "Texte converti en PDF avec succès. Cliquez sur le bouton de téléchargement pour enregistrer votre fichier."
     },
     "txtToPdf": {
       "uploadLabel": "Télécharger des fichiers texte",
@@ -2202,7 +2203,7 @@
       "preserveLineBreaks": "Conserver les sauts de ligne",
       "wrapLines": "Enroulez les longues lignes",
       "convertButton": "Convertir en PDF",
-      "successMessage": "Texte converti en PDF avec succès ! Cliquez sur le bouton de téléchargement pour enregistrer votre fichier.",
+      "successMessage": "Texte converti en PDF avec succès. Cliquez sur le bouton de téléchargement pour enregistrer votre fichier.",
       "modeUpload": "Télécharger des fichiers",
       "modeText": "Saisir du texte",
       "enterText": "Saisir du texte",
@@ -2228,7 +2229,7 @@
       "uploadLabel": "Télécharger le fichier JSON",
       "uploadDescription": "Faites glisser et déposez un fichier JSON.",
       "convertButton": "Convertir en PDF",
-      "successMessage": "JSON converti en PDF avec succès !"
+      "successMessage": "JSON converti en PDF avec succès"
     },
     "pdfToImage": {
       "uploadLabel": "Téléverser le fichier PDF",
@@ -2253,7 +2254,7 @@
       "convertButton": "Convertir en images",
       "downloadZip": "Tout télécharger en ZIP",
       "previewTitle": "Images converties",
-      "successMessage": "PDF converti en images avec succès !"
+      "successMessage": "PDF converti en images avec succès"
     },
     "pdfToSvg": {
       "uploadLabel": "Téléverser le fichier PDF",
@@ -2268,7 +2269,7 @@
       "downloadZip": "Tout télécharger en ZIP",
       "previewTitle": "Fichiers SVG convertis",
       "previewPage": "Page",
-      "successMessage": "PDF converti en SVG avec succès ! Cliquez sur les vignettes pour prévisualiser ou télécharger des fichiers individuels."
+      "successMessage": "PDF converti en SVG avec succès. Cliquez sur les vignettes pour prévisualiser ou télécharger des fichiers individuels."
     },
     "pdfToGreyscale": {
       "uploadLabel": "Téléverser le fichier PDF",
@@ -2286,7 +2287,7 @@
       "pageRangePlaceholder": "ex: 1-3, 5, 7",
       "pageRangeHint": "Laisser vide pour toutes les pages",
       "convertButton": "Convertir en niveaux de gris",
-      "successMessage": "PDF converti en niveaux de gris avec succès !"
+      "successMessage": "PDF converti en niveaux de gris avec succès"
     },
     "pdfToJson": {
       "uploadLabel": "Téléverser le fichier PDF",
@@ -2302,7 +2303,7 @@
       "pageRangeHint": "Laisser vide pour toutes les pages",
       "previewTitle": "Aperçu JSON",
       "convertButton": "Extraire vers JSON",
-      "successMessage": "PDF extrait en JSON avec succès ! Cliquez sur le bouton de téléchargement pour enregistrer votre fichier."
+      "successMessage": "PDF extrait en JSON avec succès. Cliquez sur le bouton de téléchargement pour enregistrer votre fichier."
     },
     "ocrPdf": {
       "uploadLabel": "Téléverser le fichier PDF",
@@ -2322,7 +2323,7 @@
       "pageRangeHint": "Laisser vide pour toutes les pages",
       "processButton": "Démarrer la ROC",
       "previewTitle": "Aperçu du texte extrait",
-      "successMessage": "OCR terminé avec succès ! Cliquez sur le bouton de téléchargement pour enregistrer votre fichier.",
+      "successMessage": "OCR terminé avec succès. Cliquez sur le bouton de téléchargement pour enregistrer votre fichier.",
       "infoTitle": "À propos de l'OCR",
       "infoText": "OCR (Optical Character Recognition) extrait le texte des documents et des images numérisés. Pour de meilleurs résultats, utilisez des analyses de haute qualité et sélectionnez la ou les langues appropriées."
     },
@@ -2335,7 +2336,7 @@
       "useObjectStreams": "Utilisez des flux d'objets pour une meilleure compression",
       "useObjectStreamsDesc": "Recommandé pour les fichiers de petite taille. Désactivez-le pour une compatibilité maximale avec les anciens lecteurs PDF.",
       "linearizeButton": "Linéariser le PDF",
-      "successMessage": "PDF linéarisé avec succès !",
+      "successMessage": "PDF linéarisé avec succès",
       "filesProcessed": "Fichiers :",
       "pages": "Pages :",
       "originalSize": "Original:",
@@ -2364,7 +2365,7 @@
       "orientation": "Orientation",
       "standardSize": "Taille standard",
       "showingFirst50": "Affichage des 50 premières pages. Téléchargez JSON pour des données complètes.",
-      "successMessage": "Dimensions analysées avec succès !"
+      "successMessage": "Dimensions analysées avec succès"
     },
     "removeRestrictions": {
       "uploadLabel": "Téléverser le fichier PDF",
@@ -2376,7 +2377,7 @@
       "info": "Cet outil supprime les restrictions de mot de passe du propriétaire qui empêchent l'impression, la copie et la modification. Il fonctionne sur les PDF avec des restrictions d'autorisation mais ne peut pas supprimer les mots de passe utilisateur requis pour ouvrir le document.",
       "warning": "Utilisez cet outil uniquement sur les PDF que vous possédez ou que vous êtes autorisé à modifier. La suppression des restrictions sur du matériel protégé par le droit d'auteur sans autorisation peut enfreindre les lois sur le droit d'auteur.",
       "removeButton": "Supprimer les restrictions",
-      "successMessage": "Restrictions supprimées avec succès !",
+      "successMessage": "Restrictions supprimées avec succès",
       "originalSize": "Original:",
       "newSize": "Nouvelle taille :",
       "successHint": "Le PDF peut désormais être imprimé, copié et modifié sans restrictions.",
@@ -2394,7 +2395,7 @@
       "removeMetadata": "Supprimer les métadonnées",
       "removeAnnotations": "Supprimer les annotations",
       "sanitizeButton": "Désinfecter le PDF",
-      "successMessage": "PDF nettoyé avec succès !",
+      "successMessage": "PDF nettoyé avec succès",
       "removedItems": "Supprimé:"
     },
     "flattenPdf": {
@@ -2404,7 +2405,7 @@
       "flattenForms": "Aplatir les champs de formulaire",
       "flattenAnnotations": "Aplatir les annotations",
       "flattenButton": "Aplatir le PDF",
-      "successMessage": "PDF aplati avec succès !"
+      "successMessage": "PDF aplati avec succès"
     },
     "removeMetadata": {
       "uploadLabel": "Téléverser le fichier PDF",
@@ -2422,7 +2423,7 @@
       "creationDate": "Date de création",
       "modificationDate": "Date de modification",
       "removeButton": "Supprimer les métadonnées",
-      "successMessage": "Métadonnées supprimées avec succès !",
+      "successMessage": "Métadonnées supprimées avec succès",
       "removedFields": "Supprimé:"
     },
     "changePermissions": {
@@ -2430,7 +2431,7 @@
       "uploadDescription": "Glissez-déposez un fichier PDF ici, ou cliquez pour parcourir.",
       "optionsTitle": "Autorisations de documents",
       "passwordTitle": "Paramètres de mot de passe",
-      "privacyNotice": "🔒 Vos mots de passe sont traités localement et jamais envoyés à aucun serveur.",
+      "privacyNotice": "Vos mots de passe sont traités localement et jamais envoyés à aucun serveur.",
       "currentPasswordLabel": "Mot de passe actuel (si le PDF est crypté)",
       "currentPasswordPlaceholder": "Entrez le mot de passe actuel",
       "currentPasswordHint": "Obligatoire si le PDF est déjà protégé par mot de passe.",
@@ -2460,7 +2461,7 @@
       "allowAssembly": "Autoriser l'assemblage",
       "allowAssemblyDesc": "Les utilisateurs peuvent insérer, supprimer ou faire pivoter des pages",
       "applyButton": "Appliquer les autorisations",
-      "successMessage": "Autorisations mises à jour avec succès !",
+      "successMessage": "Autorisations mises à jour avec succès",
       "successHint": "Pour une application complète des autorisations, cryptez le PDF avec un mot de passe propriétaire.",
       "invalidPassword": "Le mot de passe actuel que vous avez entré est incorrect. Veuillez vérifier et réessayer.",
       "passwordRequired": "Ce PDF est protégé par mot de passe. Veuillez saisir le mot de passe actuel pour continuer."
@@ -2488,7 +2489,7 @@
       "orientLandscape": "Paysage",
       "maintainAspectRatio": "Conserver les proportions",
       "applyButton": "Corriger les tailles de page",
-      "successMessage": "Tailles de page corrigées avec succès !"
+      "successMessage": "Tailles de page corrigées avec succès"
     },
     "bookmark": {
       "uploadLabel": "Téléverser le fichier PDF",
@@ -2499,7 +2500,7 @@
       "noBookmarks": "Aucun signet pour le moment. Cliquez sur « Ajouter un signet » pour en créer un.",
       "hint": "Cliquez sur un signet pour prévisualiser sa page. Utilisez +/✎/× pour ajouter un enfant, modifier ou supprimer.",
       "saveButton": "Enregistrer les signets",
-      "successMessage": "Signets enregistrés avec succès !",
+      "successMessage": "Signets enregistrés avec succès",
       "sort": "Trier",
       "sortByPage": "Trier par numéro de page",
       "extractExisting": "Extraire les signets existants",
@@ -2543,7 +2544,7 @@
       "firstPageSkipped": "La première page sera ignorée",
       "previewText": "Aperçu : « {text} »",
       "addButton": "Ajouter des numéros de page",
-      "successMessage": "Numéros de page ajoutés avec succès !",
+      "successMessage": "Numéros de page ajoutés avec succès",
       "zoomIn": "Zoom avant",
       "zoomOut": "Zoom arrière",
       "zoomReset": "Réinitialiser le zoom",
@@ -2591,7 +2592,7 @@
       "unsupportedImage": "Format d'image non pris en charge. Veuillez utiliser PNG ou JPG.",
       "failed": "Échec de l'ajout du filigrane.",
       "addButton": "Ajouter un filigrane",
-      "successMessage": "Filigrane ajouté avec succès !",
+      "successMessage": "Filigrane ajouté avec succès",
       "repeatTitle": "Répéter le filigrane",
       "repeatEnable": "Répéter le filigrane en mosaïque sur toute la page",
       "repeatSpacingX": "Espacement horizontal",
@@ -2634,20 +2635,20 @@
       "preview": "Aperçu",
       "previewHint": "Saisissez le texte de l'en-tête ou du pied de page pour voir l'aperçu",
       "addButton": "Ajouter un en-tête et un pied de page",
-      "successMessage": "En-tête et pied de page ajoutés avec succès !"
+      "successMessage": "En-tête et pied de page ajoutés avec succès"
     },
     "invertColors": {
       "uploadLabel": "Téléverser le fichier PDF",
       "uploadDescription": "Glissez-déposez un fichier PDF.",
       "invertButton": "Inverser les couleurs",
-      "successMessage": "Couleurs inversées avec succès !"
+      "successMessage": "Couleurs inversées avec succès"
     },
     "backgroundColor": {
       "uploadLabel": "Téléverser le fichier PDF",
       "uploadDescription": "Glissez-déposez un fichier PDF.",
       "colorLabel": "Couleur de fond",
       "applyButton": "Appliquer l'arrière-plan",
-      "successMessage": "Couleur de fond appliquée avec succès !"
+      "successMessage": "Couleur de fond appliquée avec succès"
     },
     "textColor": {
       "uploadLabel": "Téléverser le fichier PDF",
@@ -2659,7 +2660,7 @@
       "thresholdLabel": "Seuil de luminosité",
       "thresholdHint": "Ajustez pour contrôler quels pixels sont affectés",
       "applyButton": "Appliquer la couleur du texte",
-      "successMessage": "Couleur du texte appliquée avec succès !"
+      "successMessage": "Couleur du texte appliquée avec succès"
     },
     "stamps": {
       "uploadLabel": "Téléverser le fichier PDF",
@@ -2673,7 +2674,7 @@
       "saveButton": "Enregistrer le PDF tamponné",
       "viewerNotReady": "La visionneuse n'est pas prête. Veuillez attendre que le PDF se charge.",
       "saveFailed": "Échec de l'enregistrement du PDF tamponné. Veuillez réessayer.",
-      "successMessage": "Timbres ajoutés avec succès !"
+      "successMessage": "Timbres ajoutés avec succès"
     },
     "removeAnnotations": {
       "uploadLabel": "Téléverser le fichier PDF",
@@ -2681,7 +2682,7 @@
       "optionsTitle": "Options de suppression",
       "removeAllLabel": "Supprimer toutes les annotations (commentaires, surbrillances, liens, etc.)",
       "processButton": "Supprimer les annotations",
-      "successMessage": "Annotations supprimées avec succès !",
+      "successMessage": "Annotations supprimées avec succès",
       "removeComments": "Supprimer les Commentaires",
       "removeHighlights": "Supprimer les Surlignages",
       "removeLinks": "Supprimer les Liens"
@@ -2690,7 +2691,7 @@
       "uploadLabel": "Téléverser le fichier PDF",
       "uploadDescription": "Faites glisser et déposez un formulaire PDF.",
       "saveButton": "Enregistrer le formulaire",
-      "successMessage": "Formulaire enregistré avec succès !"
+      "successMessage": "Formulaire enregistré avec succès"
     },
     "formCreator": {
       "uploadLabel": "Téléverser le fichier PDF",
@@ -2720,7 +2721,7 @@
       "noFieldsYet": "Aucun champ ajouté pour le moment. Cliquez sur le PDF pour ajouter des champs de formulaire.",
       "page": "Page {number}",
       "createButton": "Créer le formulaire",
-      "successMessage": "Formulaire créé avec succès !",
+      "successMessage": "Formulaire créé avec succès",
       "formOptions": "Options de formulaire",
       "flattenForm": "Aplatir le formulaire",
       "flattenFormHint": "Rendre les champs de formulaire non modifiables (convertis en contenu statique)",
@@ -2805,7 +2806,7 @@
       "uploadDescription": "Glissez-déposez un fichier PDF.",
       "optionsTitle": "Options de détection",
       "removeButton": "Appliquer et supprimer les pages vierges",
-      "successMessage": "Pages vierges supprimées avec succès !",
+      "successMessage": "Pages vierges supprimées avec succès",
       "analyzingPages": "Lecture de pages et calcul de l'entropie des informations...",
       "sensitivity": "Seuil de sensibilité (0-100)",
       "sensitivityHint": "Une sensibilité plus élevée est plus indulgente, ce qui rend les pages présentant de légers bruits de numérisation/filigranes facilement marquées comme vierges. Les pages vierges recommandées sont grisées avec une barre diagonale rouge. Cliquez directement sur les cartes pour les remplacer : forcer la conservation ou forcer la suppression.",
@@ -2821,7 +2822,7 @@
       "uploadDescription": "Glissez-déposez un fichier PDF.",
       "optionsTitle": "Options de la table des matières",
       "generateButton": "Générer une table des matières",
-      "successMessage": "Table des matières générée avec succès !",
+      "successMessage": "Table des matières générée avec succès",
       "options": "Options de la table des matières",
       "tocTitle": "Titre de la table des matières",
       "tocTitlePlaceholder": "Saisissez le titre de la table des matières...",
@@ -2830,7 +2831,7 @@
       "addBookmark": "Ajouter une entrée de table des matières aux favoris",
       "bookmarkRequired": "Cet outil génère une table des matières cliquable à partir des signets PDF existants. Veuillez vous assurer que votre PDF contient des signets avant d'utiliser cet outil. Vous pouvez ajouter des signets à l'aide de l'outil Modifier les signets.",
       "generate": "Générer une table des matières",
-      "success": "Table des matières générée avec succès !"
+      "success": "Table des matières générée avec succès"
     },
     "markdownToPdf": {
       "uploadLabel": "Télécharger un fichier Markdown",
@@ -2848,7 +2849,7 @@
       "gfmLabel": "Activer GitHub Flavored Markdown (tableaux, listes de tâches, etc.)",
       "syntaxHighlightLabel": "Activer la coloration syntaxique pour les blocs de code",
       "convertButton": "Convertir en PDF",
-      "successMessage": "PDF créé avec succès ! Cliquez sur télécharger pour l'enregistrer."
+      "successMessage": "PDF créé avec succès. Cliquez sur télécharger pour l'enregistrer."
     },
     "pdfToDocx": {
       "uploadLabel": "Téléverser le fichier PDF",
@@ -2857,7 +2858,7 @@
       "preserveFormatting": "Conserver le formatage",
       "extractImages": "Extraire des images",
       "convertButton": "Convertir en DOCX",
-      "successMessage": "Votre PDF a été converti en DOCX avec succès ! Cliquez sur le bouton de téléchargement pour enregistrer votre fichier."
+      "successMessage": "Votre PDF a été converti en DOCX avec succès. Cliquez sur le bouton de téléchargement pour enregistrer votre fichier."
     },
     "pdfToMarkdown": {
       "uploadLabel": "Téléverser le fichier PDF",
@@ -2871,7 +2872,7 @@
       "convertButton": "Convertir en Markdown",
       "previewTab": "Aperçu",
       "sourceTab": "Source Markdown",
-      "successMessage": "Votre PDF a été converti en Markdown avec succès ! Cliquez sur le bouton de téléchargement pour enregistrer votre fichier.",
+      "successMessage": "Votre PDF a été converti en Markdown avec succès. Cliquez sur le bouton de téléchargement pour enregistrer votre fichier.",
       "failed": "Échec de la conversion du PDF en Markdown."
     },
     "pdfToExcel": {
@@ -2881,7 +2882,7 @@
       "detectTables": "Détection automatique des tableaux",
       "extractNote": "Les tableaux de chaque page seront extraits dans des feuilles séparées du fichier Excel.",
       "convertButton": "Convertir en Excel",
-      "successTitle": "Conversion réussie !",
+      "successTitle": "Conversion réussie",
       "successMessage": "Les tableaux de votre PDF ont été extraits vers Excel."
     },
     "pdfToPptx": {
@@ -2895,62 +2896,62 @@
       "highSet": "Haute (200 DPI - meilleure qualité)",
       "veryHighSet": "Très haute (300 DPI - meilleure qualité)",
       "convertButton": "Convertir en PowerPoint",
-      "successTitle": "Conversion réussie !",
+      "successTitle": "Conversion réussie",
       "successMessage": "Votre PDF a été converti en PowerPoint. Chaque page est maintenant une diapositive avec des images de qualité optimale."
     },
     "wordToPdf": {
       "uploadLabel": "Télécharger un document Word",
       "uploadDescription": "Glissez-déposez un document Word (.docx) ici, ou cliquez pour parcourir.",
       "convertButton": "Convertir en PDF",
-      "successMessage": "Votre document Word a été converti en PDF avec succès !"
+      "successMessage": "Votre document Word a été converti en PDF avec succès"
     },
     "psdToPdf": {
       "uploadLabel": "Télécharger un fichier PSD",
       "uploadDescription": "Glissez-déposez un fichier PSD (Photoshop) ici, ou cliquez pour parcourir.",
       "convertButton": "Convertir en PDF",
-      "successMessage": "PSD converti en PDF avec succès ! Cliquez sur le bouton de téléchargement pour enregistrer votre fichier."
+      "successMessage": "PSD converti en PDF avec succès. Cliquez sur le bouton de téléchargement pour enregistrer votre fichier."
     },
     "excelToPdf": {
       "uploadLabel": "Télécharger un fichier Excel",
       "uploadDescription": "Glissez-déposez un fichier Excel (.xlsx) ici, ou cliquez pour parcourir.",
       "convertButton": "Convertir en PDF",
-      "successMessage": "Votre fichier Excel a été converti en PDF avec succès !"
+      "successMessage": "Votre fichier Excel a été converti en PDF avec succès"
     },
     "pptxToPdf": {
       "uploadLabel": "Télécharger un fichier PowerPoint",
       "uploadDescription": "Glissez-déposez un fichier PowerPoint (.pptx) ici, ou cliquez pour parcourir.",
       "convertButton": "Convertir en PDF",
-      "successMessage": "Votre fichier PowerPoint a été converti en PDF avec succès !"
+      "successMessage": "Votre fichier PowerPoint a été converti en PDF avec succès"
     },
     "xpsToPdf": {
       "uploadLabel": "Télécharger un fichier XPS",
       "uploadDescription": "Glissez-déposez un fichier XPS ici, ou cliquez pour parcourir.",
       "convertButton": "Convertir en PDF",
-      "successMessage": "Votre fichier XPS a été converti en PDF avec succès !"
+      "successMessage": "Votre fichier XPS a été converti en PDF avec succès"
     },
     "rtfToPdf": {
       "uploadLabel": "Télécharger un fichier RTF",
       "uploadDescription": "Glissez-déposez un fichier RTF ici, ou cliquez pour parcourir.",
       "convertButton": "Convertir en PDF",
-      "successMessage": "Votre fichier RTF a été converti en PDF avec succès !"
+      "successMessage": "Votre fichier RTF a été converti en PDF avec succès"
     },
     "epubToPdf": {
       "uploadLabel": "Télécharger un fichier EPUB",
       "uploadDescription": "Glissez-déposez un livre électronique EPUB ici, ou cliquez pour parcourir.",
       "convertButton": "Convertir en PDF",
-      "successMessage": "Votre EPUB file a été converti en PDF avec succès !"
+      "successMessage": "Votre EPUB file a été converti en PDF avec succès"
     },
     "mobiToPdf": {
       "uploadLabel": "Télécharger un fichier MOBI",
       "uploadDescription": "Glissez-déposez un livre électronique MOBI/AZW ici, ou cliquez pour parcourir.",
       "convertButton": "Convertir en PDF",
-      "successMessage": "Votre MOBI file a été converti en PDF avec succès !"
+      "successMessage": "Votre MOBI file a été converti en PDF avec succès"
     },
     "fb2ToPdf": {
       "uploadLabel": "Télécharger des fichiers FB2",
       "uploadDescription": "Glissez-déposez des livres électroniques FB2 ici, ou cliquez pour parcourir. Prend en charge plusieurs fichiers.",
       "convertButton": "Convertir en PDF",
-      "successMessage": "Vos fichiers FB2 ont été convertis en PDF avec succès !"
+      "successMessage": "Vos fichiers FB2 ont été convertis en PDF avec succès"
     },
     "djvuToPdf": {
       "uploadLabel": "Télécharger un fichier DJVU",
@@ -2961,8 +2962,8 @@
       "qualityLabel": "Qualité d'image",
       "qualityHint": "Qualité de compression JPEG pour les pages",
       "convertButton": "Convertir en PDF",
-      "successTitle": "Conversion réussie !",
-      "successMessage": "Votre fichier DJVU a été converti en PDF avec succès !"
+      "successTitle": "Conversion réussie",
+      "successMessage": "Votre fichier DJVU a été converti en PDF avec succès"
     },
     "deskewPdf": {
       "uploadLabel": "Télécharger des fichiers PDF numérisés",
@@ -2975,7 +2976,7 @@
       "dpiDesc": "Un DPI plus élevé offre une détection plus précise mais prend plus de temps.",
       "processButton": "Redresser les PDF",
       "downloadAllZip": "Tout télécharger en ZIP",
-      "successMessage": "Redressement réussi des fichiers PDF !"
+      "successMessage": "Redressement réussi des fichiers PDF"
     },
     "pdfBooklet": {
       "uploadLabel": "Téléverser le fichier PDF",
@@ -2993,7 +2994,7 @@
       "previewLabel": "Aperçu de la mise en page",
       "previewDesc": "Cet aperçu montre comment les pages seront disposées sur chaque feuille.",
       "createButton": "Créer un livret",
-      "successMessage": "Livret créé avec succès ! Cliquez sur télécharger pour l'enregistrer."
+      "successMessage": "Livret créé avec succès. Cliquez sur télécharger pour l'enregistrer."
     },
     "rasterizePdf": {
       "uploadLabel": "Téléverser le fichier PDF",
@@ -3006,7 +3007,7 @@
       "pageRangeDesc": "Laissez vide pour convertir toutes les pages.",
       "bgColorLabel": "Couleur de fond",
       "convertButton": "Pixelliser",
-      "successMessage": "Pixellisation terminée ! Cliquez sur télécharger pour enregistrer votre fichier."
+      "successMessage": "Pixellisation terminée. Cliquez sur télécharger pour enregistrer votre fichier."
     },
     "emailToPdf": {
       "uploadLabel": "Télécharger un fichier d'e-mail",
@@ -3018,7 +3019,7 @@
       "includeAttachmentsLabel": "Inclure la liste des pièces jointes",
       "timezoneLabel": "Fuseau horaire",
       "convertButton": "Convertir en PDF",
-      "successMessage": "E-mail converti avec succès !"
+      "successMessage": "E-mail converti avec succès"
     },
     "cbzToPdf": {
       "uploadLabel": "Télécharger un fichier CBZ",
@@ -3028,7 +3029,7 @@
       "qualityLabel": "Qualité d'image",
       "preserveAspectLabel": "Préserver le ratio d'aspect",
       "convertButton": "Convertir en PDF",
-      "successMessage": "Bande dessinée convertie avec succès !"
+      "successMessage": "Bande dessinée convertie avec succès"
     },
     "pdfToPdfa": {
       "uploadLabel": "Téléverser les fichiers PDF",
@@ -3040,7 +3041,7 @@
       "flattenTransparencyLabel": "Aplatir la transparence (requis pour le PDF/A-1b)",
       "convertButton": "Convertir en PDF/A",
       "downloadAllZip": "Tout télécharger en ZIP",
-      "successMessage": "Conversion réussie des fichiers en PDF/A !"
+      "successMessage": "Conversion réussie des fichiers en PDF/A"
     },
     "fontToOutline": {
       "uploadLabel": "Téléverser les fichiers PDF",
@@ -3052,7 +3053,7 @@
       "pageRange": "Plage de pages",
       "convertButton": "Convertir les polices en contours",
       "downloadAllZip": "Tout télécharger en ZIP",
-      "successMessage": "Conversion réussie des fichiers !"
+      "successMessage": "Conversion réussie des fichiers"
     },
     "extractTables": {
       "uploadLabel": "Téléverser le fichier PDF",
@@ -3064,7 +3065,7 @@
       "minRowsLabel": "Lignes min.",
       "includePageNumbersLabel": "Inclure les numéros de page dans la sortie",
       "extractButton": "Extraire les tableaux",
-      "successMessage": "Tableaux extraits avec succès ! Cliquez sur télécharger pour les enregistrer."
+      "successMessage": "Tableaux extraits avec succès. Cliquez sur télécharger pour les enregistrer."
     },
     "ocgManager": {
       "uploadLabel": "Téléverser le fichier PDF",
@@ -3072,7 +3073,7 @@
       "layersTitle": "Calques PDF",
       "noLayers": "Ce PDF n'a pas de calques (OCG).",
       "addLayerLabel": "Ajouter un nouveau calque",
-      "successMessage": "Modifications de calque enregistrées avec succès !"
+      "successMessage": "Modifications de calque enregistrées avec succès"
     },
     "pdfReader": {
       "uploadLabel": "Ouvrir un fichier PDF",
@@ -3112,7 +3113,7 @@
       "warningText": "La biffure est permanente. Une fois appliquée, le contenu d'origine ne peut pas être récupéré.",
       "redactButton": "Biffer {count} sélectionné(s)",
       "redactFailed": "Échec de l'application des biffures.",
-      "successMessage": "Texte sélectionné biffé avec succès ! Cliquez sur télécharger pour l'enregistrer.",
+      "successMessage": "Texte sélectionné biffé avec succès. Cliquez sur télécharger pour l'enregistrer.",
       "previewTitle": "Aperçu",
       "pagesWithMatches": "Pages avec des correspondances :",
       "selectedMatch": "Sélectionné",
@@ -3123,7 +3124,7 @@
       "uploadDescription": "Faites glisser et déposez un fichier PDF ici pour une simulation de pliage 3D.",
       "optionsTitle": "Options d'imposition et de pliage",
       "processButton": "Appliquer l'imposition",
-      "successMessage": "PDF pliant imposé généré avec succès !",
+      "successMessage": "PDF pliant imposé généré avec succès",
       "foldingMode": "Schéma de pliage",
       "simulate3D": "Simulation de pliage 3D",
       "sheetProgress": "Feuille {current} de {total}"
@@ -3133,7 +3134,7 @@
       "uploadDescription": "Faites glisser et déposez un PDF ici pour extraire le plan et les graphiques pour la reconstruction des diapositives.",
       "optionsTitle": "Options de reconstruction de diapositives",
       "processButton": "Reconstruire les diapositives (PPTX)",
-      "successMessage": "Reconstruction de diapositive réussie ! Cliquez pour télécharger le fichier PPTX.",
+      "successMessage": "Reconstruction de diapositive réussie. Cliquez pour télécharger le fichier PPTX.",
       "outlineExtracting": "Analyser la structure du document et en extraire les contours...",
       "chartExtracting": "Numérisation et isolement de graphiques et de tableaux vectoriels sous forme d'images..."
     },
@@ -3142,7 +3143,7 @@
       "uploadDescription": "Glissez-deposez un PDF avec AcroForm ici pour concevoir les règles de dépendance des champs.",
       "optionsTitle": "Configuration logique du formulaire",
       "processButton": "Injecter la logique et enregistrer",
-      "successMessage": "Logique AcroJS injectée avec succès ! Formulaire intelligent généré.",
+      "successMessage": "Logique AcroJS injectée avec succès. Formulaire intelligent généré.",
       "canvasTitle": "Concepteur logique de nœuds effet verre dépoli",
       "compileError": "Échec de compilation de la logique AcroJS. Veuillez inspecter les nœuds reliés."
     },
@@ -3151,7 +3152,7 @@
       "uploadDescription": "Faites glisser et déposez votre livre électronique PDF ici pour optimiser le contraste du papier e-Ink.",
       "optionsTitle": "Optimiseur de contraste e-Ink",
       "processButton": "Optimiser et mettre en gras le texte",
-      "successMessage": "Optimisation du PDF e-Ink terminée ! La taille du fichier a été réduite avec succès.",
+      "successMessage": "Optimisation du PDF e-Ink terminée. La taille du fichier a été réduite avec succès.",
       "binarizationThreshold": "Seuil de binarisation Otsu",
       "dilationAmount": "Caractère gras (dilatation) Rayon"
     },
@@ -3160,7 +3161,7 @@
       "uploadDescription": "Faites glisser et déposez votre PDF ici pour appliquer un sceau de cire 3D et un verrou de certificat.",
       "optionsTitle": "Sceau de cire et sécurité des certificats",
       "processButton": "Exécuter la signature du sceau de cire",
-      "successMessage": "Impression de sceau de cire 3D et cryptage basé sur un certificat appliqués avec succès !",
+      "successMessage": "Impression de sceau de cire 3D et cryptage basé sur un certificat appliqués avec succès",
       "waxColor": "Style de sceau de cire",
       "signCoordinates": "Emplacement des signatures"
     },
@@ -3169,70 +3170,70 @@
       "uploadDescription": "Faites glisser et déposez le recto et le verso des passeports/cartes d'identité pour composer une copie A4.",
       "optionsTitle": "Options d'imposition d'identité",
       "processButton": "Composer une mise en page A4",
-      "successMessage": "Passeport/ID composé avec succès !"
+      "successMessage": "Passeport/ID composé avec succès"
     },
     "annotationExporter": {
       "uploadLabel": "Télécharger un PDF annoté",
       "uploadDescription": "Faites glisser et déposez le PDF ici pour extraire les faits saillants, les commentaires et le carnet de notes.",
       "optionsTitle": "Options d'extraction d'annotations",
       "processButton": "Extraire le bloc-notes",
-      "successMessage": "Annotations PDF extraites avec succès !"
+      "successMessage": "Annotations PDF extraites avec succès"
     },
     "batchWatermarkRemover": {
       "uploadLabel": "Télécharger un PDF filigrané",
       "uploadDescription": "Faites glisser et déposez le PDF ici pour purger physiquement les filigranes d'arrière-plan.",
       "optionsTitle": "Options de suppression de filigrane",
       "processButton": "Purger les filigranes",
-      "successMessage": "Filigranes physiquement purgés avec succès !"
+      "successMessage": "Filigranes physiquement purgés avec succès"
     },
     "smartDataRedactor": {
       "uploadLabel": "Télécharger un PDF pour rédiger",
       "uploadDescription": "Faites glisser et déposez le PDF ici pour numériser et rédiger automatiquement les données de confidentialité.",
       "optionsTitle": "Règles de rédaction intelligentes",
       "processButton": "Expurger les données sensibles",
-      "successMessage": "Données de confidentialité PDF supprimées avec succès !"
+      "successMessage": "Données de confidentialité PDF supprimées avec succès"
     },
     "bookmarksAutoGenerator": {
       "uploadLabel": "Téléverser le PDF",
       "uploadDescription": "Faites glisser et déposez le PDF ici pour générer automatiquement des signets à partir de la structure.",
       "optionsTitle": "Options de génération de signets",
       "processButton": "Déduire et injecter des signets",
-      "successMessage": "Signets injectés avec succès dans la structure PDF Outline !"
+      "successMessage": "Signets injectés avec succès dans la structure PDF Outline"
     },
     "batchBarcodeInjector": {
       "uploadLabel": "Téléverser le PDF",
       "uploadDescription": "Faites glisser et déposez le PDF ici pour tamponner par lots les QR/codes-barres.",
       "optionsTitle": "Options de tampon de précision des codes-barres",
       "processButton": "Codes-barres d’injection par lots",
-      "successMessage": "Codes-barres/QR d'actifs injectés avec succès !"
+      "successMessage": "Codes-barres/QR d'actifs injectés avec succès"
     },
     "signatureInkOptimizer": {
       "uploadLabel": "Télécharger la photo de signature/cachet",
       "uploadDescription": "Faites glisser et déposez les photos de signature pour extraire la couche d’encre PNG transparente.",
       "optionsTitle": "Paramètres du purificateur d'encre",
       "processButton": "Purifier les signatures d'encre",
-      "successMessage": "Fond de signature/tampon manuscrit filtré avec succès !"
+      "successMessage": "Fond de signature/tampon manuscrit filtré avec succès"
     },
     "deadLinkDebugger": {
       "uploadLabel": "Télécharger un PDF pour déboguer",
       "uploadDescription": "Faites glisser et déposez le PDF ici pour sonder les hyperliens interactifs.",
       "optionsTitle": "Paramètres de recherche et de redirection des liens hypertexte",
       "processButton": "Liens hypertextes des sondes",
-      "successMessage": "Liens hypertextes vérifiés et corrigés avec succès !"
+      "successMessage": "Liens hypertextes vérifiés et corrigés avec succès"
     },
     "interactiveTocGenerator": {
       "uploadLabel": "Téléverser le PDF",
       "uploadDescription": "Faites glisser et déposez le PDF ici pour compiler automatiquement la table des matières interactive.",
       "optionsTitle": "Options d'insertion d'index de table des matières",
       "processButton": "Générer une table des matières interactive",
-      "successMessage": "Page TOC interactive et ancres bidirectionnelles tissées avec succès !"
+      "successMessage": "Page TOC interactive et ancres bidirectionnelles tissées avec succès"
     },
     "globalInvoiceParser": {
       "uploadLabel": "Télécharger la facture étrangère PDF",
       "uploadDescription": "Faites glisser et déposez le PDF de la facture ici pour appliquer automatiquement le grand livre d'échange.",
       "optionsTitle": "Options de taux de change",
       "processButton": "Traduire et convertir une facture",
-      "successMessage": "Facture étrangère traduite et registre de conversion local tamponné avec succès !"
+      "successMessage": "Facture étrangère traduite et registre de conversion local tamponné avec succès"
     }
   }
 }

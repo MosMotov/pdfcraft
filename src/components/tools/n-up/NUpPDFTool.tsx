@@ -440,7 +440,7 @@ export function NUpPDFTool({ className = '' }: NUpPDFToolProps) {
           <div className="mt-6 p-4 rounded-xl bg-gradient-to-br from-[hsl(var(--color-muted))] to-[hsl(var(--color-background))] border border-[hsl(var(--color-border))]">
             <div className="flex items-center gap-2 mb-4">
               <div className="w-2 h-2 rounded-full bg-[hsl(var(--color-primary))]"></div>
-              <h4 className="text-sm font-semibold text-[hsl(var(--color-foreground))]">
+              <h4 className="text-sm font-medium text-[hsl(var(--color-foreground))]">
                 {tTools('nUpPdf.layoutPreview') || 'Layout Preview'}
               </h4>
             </div>
@@ -456,7 +456,7 @@ export function NUpPDFTool({ className = '' }: NUpPDFToolProps) {
                   }}
                 >
                   {/* Page label */}
-                  <div className="absolute -top-2.5 left-3 px-2 py-0.5 text-[10px] font-medium bg-[hsl(var(--color-primary))] text-white rounded">
+                  <div className="absolute -top-2.5 left-3 px-2 py-0.5 text-[10px] font-medium bg-[hsl(var(--color-primary))] text-[hsl(var(--color-primary-foreground))] rounded">
                     {pageSize}
                   </div>
 
@@ -470,7 +470,7 @@ export function NUpPDFTool({ className = '' }: NUpPDFToolProps) {
                     {Array.from({ length: actualPagesPerSheet }).map((_, idx) => (
                       <div
                         key={idx}
-                        className="bg-gradient-to-br from-[hsl(var(--color-primary)/0.1)] to-[hsl(var(--color-primary)/0.05)] border border-[hsl(var(--color-primary)/0.2)] rounded flex items-center justify-center text-xs font-bold text-[hsl(var(--color-primary))] shadow-inner"
+                        className="bg-[hsl(var(--color-primary)/0.08)] border border-[hsl(var(--color-primary)/0.2)] rounded flex items-center justify-center text-xs font-mono text-[hsl(var(--color-primary))]"
                       >
                         {idx + 1}
                       </div>
@@ -489,11 +489,11 @@ export function NUpPDFTool({ className = '' }: NUpPDFToolProps) {
                 {/* Main stats */}
                 <div className="grid grid-cols-2 gap-2">
                   <div className="p-3 rounded-lg bg-white dark:bg-[hsl(var(--color-card))] border border-[hsl(var(--color-border))] shadow-sm">
-                    <div className="text-2xl font-bold text-[hsl(var(--color-primary))]">{gridCols} × {gridRows}</div>
+                    <div className="text-2xl font-medium text-[hsl(var(--color-primary))]">{gridCols} × {gridRows}</div>
                     <div className="text-xs text-[hsl(var(--color-muted-foreground))]">{tTools('nUpPdf.gridLabel')}</div>
                   </div>
                   <div className="p-3 rounded-lg bg-white dark:bg-[hsl(var(--color-card))] border border-[hsl(var(--color-border))] shadow-sm">
-                    <div className="text-2xl font-bold text-[hsl(var(--color-foreground))]">{outputSheets}</div>
+                    <div className="text-2xl font-medium text-[hsl(var(--color-foreground))]">{outputSheets}</div>
                     <div className="text-xs text-[hsl(var(--color-muted-foreground))]">{tTools('nUpPdf.outputPages')}</div>
                   </div>
                 </div>
@@ -576,7 +576,7 @@ export function NUpPDFTool({ className = '' }: NUpPDFToolProps) {
           role="status"
         >
           <p className="text-sm font-medium">
-            {tTools('nUpPdf.successMessage') || 'N-Up PDF created successfully! Click the download button to save your file.'}
+            {tTools('nUpPdf.successMessage') || 'N-Up PDF created. Click the download button to save your file.'}
           </p>
         </div>
       )}

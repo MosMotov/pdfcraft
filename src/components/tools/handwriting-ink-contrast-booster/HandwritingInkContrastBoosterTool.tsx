@@ -9,7 +9,7 @@ import { Button } from '@/components/ui/Button';
 import { Card } from '@/components/ui/Card';
 import { boostHandwritingInkContrast, type HandwritingInkContrastBoosterOptions } from '@/lib/pdf/processors/handwriting-ink-contrast-booster';
 import type { ProcessOutput } from '@/types/pdf';
-import { Sliders, Sparkles, RefreshCw, Eye, Percent, EyeOff } from 'lucide-react';
+import { Sliders, RefreshCw, Eye, Percent, EyeOff } from 'lucide-react';
 
 export interface HandwritingInkContrastBoosterToolProps {
   className?: string;
@@ -116,10 +116,10 @@ export function HandwritingInkContrastBoosterTool({ className = '' }: Handwritin
       {file && (
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8">
           <div className="lg:col-span-8 space-y-4">
-            <Card variant="outlined" className="p-6 bg-zinc-50 dark:bg-zinc-950/40 relative overflow-hidden rounded-[2rem] min-h-[380px] flex flex-col justify-between border-2 border-dashed border-zinc-200 dark:border-zinc-800">
-              <div className="flex items-center justify-between pb-3 border-b border-zinc-200 dark:border-zinc-800">
-                <span className="text-xs font-bold text-zinc-500 flex items-center gap-1.5">
-                  <Eye className="w-4 h-4 text-primary animate-pulse" />
+            <Card variant="outlined" className="p-6 bg-[hsl(var(--color-muted))] relative overflow-hidden rounded-2xl min-h-[380px] flex flex-col justify-between">
+              <div className="flex items-center justify-between pb-3 border-b border-[hsl(var(--color-border))]">
+                <span className="text-xs font-medium text-[hsl(var(--color-muted-foreground))] flex items-center gap-1.5">
+                  <Eye className="w-4 h-4" />
                   {t('handwritingInkContrastBooster.magnifierTitle')}
                 </span>
                 <Button variant="ghost" size="sm" onClick={handleClear} disabled={status === 'processing'}>
@@ -127,7 +127,7 @@ export function HandwritingInkContrastBoosterTool({ className = '' }: Handwritin
                 </Button>
               </div>
 
-              {/* The magical interactive magnifying contrast lens */}
+              {/* Interactive contrast lens */}
               <div 
                 ref={imageContainerRef}
                 onMouseMove={handleMouseMove}
@@ -142,11 +142,11 @@ export function HandwritingInkContrastBoosterTool({ className = '' }: Handwritin
                   {/* Moldy shadow patch */}
                   <div className="absolute w-24 h-24 bg-zinc-500/20 rounded-full blur-xl top-8 left-8" />
                   
-                  <div className="space-y-1.5 z-10 text-center text-zinc-400">
-                    <span className="text-sm font-serif font-black italic block text-zinc-700 dark:text-zinc-300">
+                  <div className="space-y-1.5 z-10 text-center text-[hsl(var(--color-muted-foreground))]">
+                    <span className="text-sm font-serif font-medium italic block text-[hsl(var(--color-foreground))]">
                       {t('handwritingInkContrastBooster.inkTitle')}
                     </span>
-                    <span className="text-[10px] text-zinc-400 block font-mono">
+                    <span className="text-[10px] text-[hsl(var(--color-muted-foreground))] block font-mono">
                       {t('handwritingInkContrastBooster.bleachHelp')}
                     </span>
                   </div>
@@ -154,15 +154,14 @@ export function HandwritingInkContrastBoosterTool({ className = '' }: Handwritin
                   {/* Contrast booster magnifying lens window */}
                   {isHovered && (
                     <div 
-                      className="absolute w-24 h-24 rounded-full border-2 border-primary bg-white dark:bg-zinc-950 shadow-2xl flex items-center justify-center overflow-hidden pointer-events-none transform -translate-x-12 -translate-y-12 z-30"
+                      className="absolute w-24 h-24 rounded-full border-2 border-primary bg-[hsl(var(--color-card))] shadow-md flex items-center justify-center overflow-hidden pointer-events-none transform -translate-x-12 -translate-y-12 z-30"
                       style={{ 
                         left: `${lensPosition.x}%`, 
                         top: `${lensPosition.y}%`,
-                        boxShadow: '0 0 15px rgba(var(--primary), 0.3)'
                       }}
                     >
-                      <div className="text-center font-serif font-black italic text-primary scale-125">
-                        Pure Ink
+                      <div className="text-center font-serif font-medium italic text-primary scale-125">
+                        Pure ink
                       </div>
                     </div>
                   )}
@@ -172,11 +171,11 @@ export function HandwritingInkContrastBoosterTool({ className = '' }: Handwritin
           </div>
 
           <div className="lg:col-span-4 space-y-6">
-            <Card variant="default" className="p-6 bg-white/40 dark:bg-black/30 backdrop-blur-md border border-zinc-200/50 dark:border-zinc-850 rounded-[2rem] shadow-xl flex flex-col justify-between min-h-[380px]">
+            <Card variant="default" className="p-6 rounded-2xl flex flex-col justify-between min-h-[380px]">
               <div className="space-y-6">
-                <div className="border-b border-zinc-150 dark:border-zinc-800 pb-3 flex items-center gap-2">
-                  <Sliders className="w-5 h-5 text-primary" />
-                  <h3 className="text-sm font-black text-zinc-800 dark:text-zinc-200">{t('handwritingInkContrastBooster.optionsTitle')}</h3>
+                <div className="border-b border-[hsl(var(--color-border))] pb-3 flex items-center gap-2">
+                  <Sliders className="w-4 h-4 text-[hsl(var(--color-muted-foreground))]" />
+                  <h3 className="text-sm font-medium text-[hsl(var(--color-foreground))]">{t('handwritingInkContrastBooster.optionsTitle')}</h3>
                 </div>
 
                 <div className="space-y-4 text-xs">
@@ -185,7 +184,7 @@ export function HandwritingInkContrastBoosterTool({ className = '' }: Handwritin
                     <select
                       value={inkType}
                       onChange={(e) => setInkType(e.target.value as any)}
-                      className="w-full text-xs bg-white dark:bg-zinc-950 border border-zinc-200 dark:border-zinc-800 rounded-xl p-3"
+                      className="w-full text-xs bg-[hsl(var(--color-background))] border border-[hsl(var(--color-border))] rounded-lg p-3"
                     >
                       {t('handwritingInkContrastBooster.typeAuto')}
                       {t('handwritingInkContrastBooster.typeDarkInk')}
@@ -194,9 +193,9 @@ export function HandwritingInkContrastBoosterTool({ className = '' }: Handwritin
                   </div>
 
                   <div className="space-y-1">
-                    <label className="text-zinc-500 font-bold flex justify-between">
+                    <label className="text-[hsl(var(--color-muted-foreground))] font-medium flex justify-between">
                       {t('handwritingInkContrastBooster.bleachThreshold')}
-                      <span className="font-mono text-primary font-bold">{threshold}</span>
+                      <span className="font-mono tabular-nums text-[hsl(var(--color-foreground))] font-medium">{threshold}</span>
                     </label>
                     <input
                       type="range"
@@ -204,14 +203,14 @@ export function HandwritingInkContrastBoosterTool({ className = '' }: Handwritin
                       max="245"
                       value={threshold}
                       onChange={(e) => setThreshold(parseInt(e.target.value))}
-                      className="w-full h-1.5 bg-zinc-200 dark:bg-zinc-800 rounded-lg appearance-none cursor-pointer accent-primary"
+                      className="w-full h-1.5 bg-[hsl(var(--color-muted))] rounded-lg appearance-none cursor-pointer accent-primary"
                     />
                   </div>
 
                   <div className="space-y-1">
-                    <label className="text-zinc-500 font-bold flex justify-between">
+                    <label className="text-[hsl(var(--color-muted-foreground))] font-medium flex justify-between">
                       {t('handwritingInkContrastBooster.strokeContrast')}
-                      <span className="font-mono text-primary font-bold">{contrast.toFixed(1)}x</span>
+                      <span className="font-mono tabular-nums text-[hsl(var(--color-foreground))] font-medium">{contrast.toFixed(1)}x</span>
                     </label>
                     <input
                       type="range"
@@ -220,27 +219,27 @@ export function HandwritingInkContrastBoosterTool({ className = '' }: Handwritin
                       step="0.1"
                       value={contrast}
                       onChange={(e) => setContrast(parseFloat(e.target.value))}
-                      className="w-full h-1.5 bg-zinc-200 dark:bg-zinc-800 rounded-lg appearance-none cursor-pointer accent-primary"
+                      className="w-full h-1.5 bg-[hsl(var(--color-muted))] rounded-lg appearance-none cursor-pointer accent-primary"
                     />
                   </div>
                 </div>
               </div>
 
-              <div className="pt-6 border-t border-zinc-150 dark:border-zinc-800 mt-6">
+              <div className="pt-6 border-t border-[hsl(var(--color-border))] mt-6">
                 {status === 'complete' && resultBlob ? (
                   <DownloadButton
                     file={resultBlob}
                     filename={`${file.name.replace(/\.[^/.]+$/, '')}_ink_boosted.png`}
                     variant="primary"
                     size="lg"
-                    className="w-full py-4 font-bold shadow-lg shadow-primary/25 rounded-2xl"
+                    className="w-full py-4 font-medium"
                     showFileSize
                   />
                 ) : (
                   <Button
                     variant="primary"
                     size="lg"
-                    className="w-full py-4 font-bold rounded-2xl flex items-center justify-center gap-2"
+                    className="w-full py-4 font-medium flex items-center justify-center gap-2"
                     onClick={handleOptimize}
                     disabled={status === 'processing'}
                   >

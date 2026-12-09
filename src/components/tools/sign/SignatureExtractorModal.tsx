@@ -4,6 +4,7 @@ import React, { useState, useRef, useEffect, useCallback } from 'react';
 import { Modal } from '@/components/ui/Modal';
 import { Button } from '@/components/ui/Button';
 import { Card } from '@/components/ui/Card';
+import { FileText, ChevronLeft, ChevronRight, MapPin, Loader2 } from 'lucide-react';
 import {
   scanPdfForSignatures,
   renderPdfPage,
@@ -312,7 +313,7 @@ export function SignatureExtractorModal({
         });
       }
 
-      setStatusMessage('已成功存入签名库！当前签名工具已准备就绪。');
+      setStatusMessage('已存入签名库。当前签名工具已准备就绪。');
       setTimeout(() => {
         handleModalClose();
       }, 1200);
@@ -330,7 +331,7 @@ export function SignatureExtractorModal({
     try {
       const filename = `${signatureName.trim() || 'signature'}_transparent.png`;
       await saveBlobFile(extractedResult.blob, filename);
-      setStatusMessage('透明签名 PNG 已开始下载！');
+      setStatusMessage('透明签名 PNG 已开始下载');
     } catch (err) {
       console.error('Failed to download PNG:', err);
       setError('下载签名图片失败');
@@ -349,7 +350,7 @@ export function SignatureExtractorModal({
             'image/png': extractedResult.blob,
           }),
         ]);
-        setStatusMessage('透明签名已成功复制到剪贴板！');
+        setStatusMessage('透明签名已复制到剪贴板');
       } else {
         setError('当前浏览器环境不支持直接复制图片到剪贴板，请使用下载功能');
       }
@@ -370,8 +371,8 @@ export function SignatureExtractorModal({
       <div className="space-y-4 max-h-[80vh] overflow-y-auto pr-1">
         {/* Step 1: Upload signed PDF */}
         {!file && (
-          <div className="py-8 px-4 text-center border-2 border-dashed border-[hsl(var(--color-border))] rounded-[var(--radius-lg)] hover:border-blue-500 transition-colors bg-[hsl(var(--color-muted)/0.2)]">
-            <div className="w-16 h-16 mx-auto mb-4 flex items-center justify-center rounded-full bg-blue-100 text-blue-600">
+          <div className="py-8 px-4 text-center border-2 border-dashed border-[hsl(var(--color-border))] rounded-[var(--radius-lg)] hover:border-[hsl(var(--color-primary))] transition-colors bg-[hsl(var(--color-muted)/0.2)]">
+            <div className="w-16 h-16 mx-auto mb-4 flex items-center justify-center rounded-2xl bg-[hsl(var(--color-muted))] text-[hsl(var(--color-muted-foreground))]">
               <svg className="w-8 h-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                 <path
                   strokeLinecap="round"
@@ -381,11 +382,11 @@ export function SignatureExtractorModal({
                 />
               </svg>
             </div>
-            <h3 className="text-lg font-semibold text-[hsl(var(--color-foreground))] mb-1">
+            <h3 className="text-lg font-medium text-[hsl(var(--color-foreground))] mb-1">
               上传已签署的 PDF 文件
             </h3>
             <p className="text-sm text-[hsl(var(--color-muted-foreground))] max-w-md mx-auto mb-5">
-              支持自动提取 Adobe Acrobat 等各类工具签署的数字签名、电子印章与手写签名，自动剔除纸张白底，生成高精透明签名并存入签名库。
+              支持自动提取 Adobe Acrobat 等各类工具签署的数字签名、电子印章与手写签名，自动剔除纸张白底，生成透明签名并存入签名库。
             </p>
 
             <label className="inline-flex">
@@ -398,7 +399,7 @@ export function SignatureExtractorModal({
                   if (f) handleFileChange(f);
                 }}
               />
-              <span className="cursor-pointer inline-flex items-center gap-2 px-5 py-2.5 rounded-[var(--radius-md)] bg-blue-600 text-white font-medium hover:bg-blue-700 shadow-sm transition">
+              <span className="cursor-pointer inline-flex items-center gap-2 px-4 py-2 rounded-[var(--radius-md)] bg-[hsl(var(--color-primary))] text-[hsl(var(--color-primary-foreground))] font-medium hover:bg-[hsl(var(--color-primary)/0.9)] transition-colors">
                 <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-8l-4-4m0 0L8 8m4-4v12" />
                 </svg>
@@ -429,11 +430,12 @@ export function SignatureExtractorModal({
             {/* Top Toolbar & Detection summary */}
             <div className="flex flex-wrap items-center justify-between gap-3 p-3 bg-[hsl(var(--color-muted)/0.4)] rounded-[var(--radius-md)]">
               <div className="flex items-center gap-2 text-sm text-[hsl(var(--color-foreground))]">
+                <FileText className="w-4 h-4 text-[hsl(var(--color-muted-foreground))] flex-shrink-0" />
                 <span className="font-medium truncate max-w-[220px]" title={file.name}>
-                  📄 {file.name}
+                  {file.name}
                 </span>
-                <span className="text-xs text-[hsl(var(--color-muted-foreground))]">
-                  (共 {pageCount} 页)
+                <span className="slug">
+                  共 {pageCount} 页
                 </span>
               </div>
 
@@ -445,9 +447,10 @@ export function SignatureExtractorModal({
                   disabled={currentPage <= 1 || isLoading}
                   onClick={() => setCurrentPage(p => Math.max(1, p - 1))}
                 >
-                  ◀ 上一页
+                  <ChevronLeft className="w-4 h-4" />
+                  上一页
                 </Button>
-                <span className="text-xs font-medium px-2 py-1 bg-[hsl(var(--color-card))] border border-[hsl(var(--color-border))] rounded">
+                <span className="text-xs font-mono tabular-nums px-2 text-[hsl(var(--color-muted-foreground))]">
                   {currentPage} / {pageCount}
                 </span>
                 <Button
@@ -456,7 +459,8 @@ export function SignatureExtractorModal({
                   disabled={currentPage >= pageCount || isLoading}
                   onClick={() => setCurrentPage(p => Math.min(pageCount, p + 1))}
                 >
-                  下一页 ▶
+                  下一页
+                  <ChevronRight className="w-4 h-4" />
                 </Button>
                 <Button
                   variant="outline"
@@ -471,9 +475,9 @@ export function SignatureExtractorModal({
 
             {/* Detected zones pill list */}
             {detectedZones.length > 0 && (
-              <div className="p-3 bg-blue-50/70 border border-blue-200 rounded-[var(--radius-md)]">
-                <div className="flex items-center gap-2 text-xs font-medium text-blue-800 mb-2">
-                  <svg className="w-4 h-4 text-blue-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <div className="p-3 bg-[hsl(var(--color-muted)/0.4)] border border-[hsl(var(--color-border))] rounded-[var(--radius-md)]">
+                <div className="flex items-center gap-2 text-xs font-medium text-[hsl(var(--color-foreground))] mb-2">
+                  <svg className="w-4 h-4 text-[hsl(var(--color-muted-foreground))]" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
                   </svg>
                   <span>检测到 {detectedZones.length} 处签名/印章区域，点击可快速定位：</span>
@@ -484,13 +488,13 @@ export function SignatureExtractorModal({
                       key={z.id}
                       type="button"
                       onClick={() => handleSelectZone(z)}
-                      className={`text-xs px-2.5 py-1 rounded-full border transition flex items-center gap-1.5 ${
+                      className={`text-xs px-2.5 py-1 rounded-full border transition-colors flex items-center gap-1.5 ${
                         z.pageNumber === currentPage
-                          ? 'bg-blue-600 text-white border-blue-600 shadow-sm'
-                          : 'bg-white text-blue-700 border-blue-300 hover:bg-blue-100'
+                          ? 'bg-[hsl(var(--color-primary))] text-[hsl(var(--color-primary-foreground))] border-[hsl(var(--color-primary))]'
+                          : 'bg-[hsl(var(--color-card))] text-[hsl(var(--color-foreground))] border-[hsl(var(--color-border))] hover:bg-[hsl(var(--color-muted))]'
                       }`}
                     >
-                      <span>📍</span>
+                      <MapPin className="w-4 h-4" />
                       <span>{z.title}</span>
                     </button>
                   ))}
@@ -504,20 +508,20 @@ export function SignatureExtractorModal({
               <div className="lg:col-span-7 flex flex-col space-y-2">
                 <div className="flex items-center justify-between text-xs text-[hsl(var(--color-muted-foreground))]">
                   <span>拖拽鼠标拉框选择要提取的签名区域：</span>
-                  <span className="text-[11px] bg-amber-50 text-amber-700 px-2 py-0.5 rounded border border-amber-200">
-                    💡 提示：选框尽量紧贴笔迹或印章
+                  <span>
+                    提示：选框尽量紧贴笔迹或印章
                   </span>
                 </div>
 
                 <div
                   ref={canvasContainerRef}
-                  className="relative border border-[hsl(var(--color-border))] rounded-[var(--radius-md)] overflow-auto bg-gray-100 max-h-[460px] flex items-center justify-center select-none"
+                  className="relative border border-[hsl(var(--color-border))] rounded-[var(--radius-md)] overflow-auto bg-[hsl(var(--color-muted))] max-h-[460px] flex items-center justify-center select-none"
                   style={{ minHeight: '340px' }}
                 >
                   {isLoading && (
-                    <div className="absolute inset-0 bg-white/70 backdrop-blur-xs flex items-center justify-center z-20">
-                      <div className="flex items-center gap-2 text-sm text-blue-600">
-                        <svg className="animate-spin h-5 w-5 text-blue-600" viewBox="0 0 24 24" fill="none">
+                    <div className="absolute inset-0 bg-[hsl(var(--color-background)/0.7)] flex items-center justify-center z-20">
+                      <div className="flex items-center gap-2 text-sm text-[hsl(var(--color-muted-foreground))]">
+                        <svg className="animate-spin h-5 w-5 text-[hsl(var(--color-primary))]" viewBox="0 0 24 24" fill="none">
                           <circle className="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" strokeWidth="4" />
                           <path className="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8v8H4z" />
                         </svg>
@@ -529,7 +533,7 @@ export function SignatureExtractorModal({
                   <div className="relative inline-block m-auto">
                     <canvas
                       ref={displayCanvasRef}
-                      className="cursor-crosshair max-w-full block shadow-md"
+                      className="cursor-crosshair max-w-full block shadow-sm"
                       onMouseDown={handleMouseDown}
                       onMouseMove={handleMouseMove}
                       onMouseUp={handleMouseUp}
@@ -538,7 +542,7 @@ export function SignatureExtractorModal({
                     {/* Crop Overlay Rect */}
                     {cropRect && displayCanvasRef.current && (
                       <div
-                        className="absolute border-2 border-dashed border-blue-500 bg-blue-500/15 pointer-events-none transition-all shadow-[0_0_0_9999px_rgba(0,0,0,0.35)]"
+                        className="absolute border-2 border-dashed border-[hsl(var(--color-primary))] bg-[hsl(var(--color-primary)/0.15)] pointer-events-none shadow-[0_0_0_9999px_rgba(0,0,0,0.35)]"
                         style={{
                           left: `${(cropRect.x / displayCanvasRef.current.width) * 100}%`,
                           top: `${(cropRect.y / displayCanvasRef.current.height) * 100}%`,
@@ -546,7 +550,7 @@ export function SignatureExtractorModal({
                           height: `${(cropRect.height / displayCanvasRef.current.height) * 100}%`,
                         }}
                       >
-                        <span className="absolute -top-5 left-0 text-[10px] bg-blue-600 text-white px-1.5 py-0.5 rounded shadow">
+                        <span className="absolute -top-5 left-0 text-[10px] bg-[hsl(var(--color-primary))] text-[hsl(var(--color-primary-foreground))] px-1.5 py-0.5 rounded">
                           签名选区
                         </span>
                       </div>
@@ -560,11 +564,11 @@ export function SignatureExtractorModal({
                 <Card variant="outlined" className="p-4 space-y-4 flex-1 flex flex-col justify-between">
                   <div className="space-y-4">
                     <div className="flex items-center justify-between">
-                      <h4 className="text-sm font-semibold text-[hsl(var(--color-foreground))]">
+                      <h4 className="text-sm font-medium text-[hsl(var(--color-foreground))]">
                         透明化提取预览
                       </h4>
                       {isExtracting && (
-                        <span className="text-[11px] text-blue-600 animate-pulse">正在处理...</span>
+                        <span className="inline-flex items-center gap-1 text-xs text-[hsl(var(--color-muted-foreground))]"><Loader2 className="w-4 h-4 animate-spin" />正在处理...</span>
                       )}
                     </div>
 
@@ -585,7 +589,7 @@ export function SignatureExtractorModal({
                         <img
                           src={extractedResult.dataUrl}
                           alt="Extracted Signature Preview"
-                          className="max-h-full max-w-full object-contain drop-shadow-sm select-none"
+                          className="max-h-full max-w-full object-contain select-none"
                         />
                       ) : (
                         <span className="text-xs text-gray-400">请在左侧框选签名</span>
@@ -615,23 +619,23 @@ export function SignatureExtractorModal({
                         <button
                           type="button"
                           onClick={() => setColorMode('original')}
-                          className={`p-1.5 rounded border text-left transition flex items-center gap-1.5 ${
+                          className={`p-2 rounded-md border text-left transition-colors flex items-center gap-2 ${
                             colorMode === 'original'
-                              ? 'border-blue-500 bg-blue-50 text-blue-700 font-medium'
-                              : 'border-[hsl(var(--color-border))] hover:bg-gray-50'
+                              ? 'border-[hsl(var(--color-primary))] bg-[hsl(var(--color-primary)/0.05)] text-[hsl(var(--color-foreground))]'
+                              : 'border-[hsl(var(--color-border))] hover:bg-[hsl(var(--color-muted))]'
                           }`}
                         >
-                          <span className="w-3 h-3 rounded-full bg-gradient-to-tr from-blue-500 to-red-500 inline-block" />
+                          <span className="w-3 h-3 rounded-full border border-[hsl(var(--color-muted-foreground))] inline-block" />
                           <span>保持原色</span>
                         </button>
 
                         <button
                           type="button"
                           onClick={() => setColorMode('black')}
-                          className={`p-1.5 rounded border text-left transition flex items-center gap-1.5 ${
+                          className={`p-2 rounded-md border text-left transition-colors flex items-center gap-2 ${
                             colorMode === 'black'
-                              ? 'border-blue-500 bg-blue-50 text-blue-700 font-medium'
-                              : 'border-[hsl(var(--color-border))] hover:bg-gray-50'
+                              ? 'border-[hsl(var(--color-primary))] bg-[hsl(var(--color-primary)/0.05)] text-[hsl(var(--color-foreground))]'
+                              : 'border-[hsl(var(--color-border))] hover:bg-[hsl(var(--color-muted))]'
                           }`}
                         >
                           <span className="w-3 h-3 rounded-full bg-gray-900 inline-block" />
@@ -641,10 +645,10 @@ export function SignatureExtractorModal({
                         <button
                           type="button"
                           onClick={() => setColorMode('blue')}
-                          className={`p-1.5 rounded border text-left transition flex items-center gap-1.5 ${
+                          className={`p-2 rounded-md border text-left transition-colors flex items-center gap-2 ${
                             colorMode === 'blue'
-                              ? 'border-blue-500 bg-blue-50 text-blue-700 font-medium'
-                              : 'border-[hsl(var(--color-border))] hover:bg-gray-50'
+                              ? 'border-[hsl(var(--color-primary))] bg-[hsl(var(--color-primary)/0.05)] text-[hsl(var(--color-foreground))]'
+                              : 'border-[hsl(var(--color-border))] hover:bg-[hsl(var(--color-muted))]'
                           }`}
                         >
                           <span className="w-3 h-3 rounded-full bg-blue-800 inline-block" />
@@ -654,10 +658,10 @@ export function SignatureExtractorModal({
                         <button
                           type="button"
                           onClick={() => setColorMode('seal_red')}
-                          className={`p-1.5 rounded border text-left transition flex items-center gap-1.5 ${
+                          className={`p-2 rounded-md border text-left transition-colors flex items-center gap-2 ${
                             colorMode === 'seal_red'
-                              ? 'border-blue-500 bg-blue-50 text-blue-700 font-medium'
-                              : 'border-[hsl(var(--color-border))] hover:bg-gray-50'
+                              ? 'border-[hsl(var(--color-primary))] bg-[hsl(var(--color-primary)/0.05)] text-[hsl(var(--color-foreground))]'
+                              : 'border-[hsl(var(--color-border))] hover:bg-[hsl(var(--color-muted))]'
                           }`}
                         >
                           <span className="w-3 h-3 rounded-full bg-red-600 inline-block" />
@@ -671,7 +675,7 @@ export function SignatureExtractorModal({
                       <div>
                         <div className="flex justify-between text-xs text-[hsl(var(--color-muted-foreground))] mb-1">
                           <span>去白底灵敏度：</span>
-                          <span className="font-mono text-gray-700">{threshold}</span>
+                          <span className="font-mono tabular-nums text-[hsl(var(--color-foreground))]">{threshold}</span>
                         </div>
                         <input
                           type="range"
@@ -680,14 +684,14 @@ export function SignatureExtractorModal({
                           step="1"
                           value={threshold}
                           onChange={(e) => setThreshold(Number(e.target.value))}
-                          className="w-full accent-blue-600"
+                          className="w-full accent-[hsl(var(--color-primary))]"
                         />
                       </div>
 
                       <div>
                         <div className="flex justify-between text-xs text-[hsl(var(--color-muted-foreground))] mb-1">
                           <span>边缘抗锯齿平滑：</span>
-                          <span className="font-mono text-gray-700">{smoothness}</span>
+                          <span className="font-mono tabular-nums text-[hsl(var(--color-foreground))]">{smoothness}</span>
                         </div>
                         <input
                           type="range"
@@ -696,7 +700,7 @@ export function SignatureExtractorModal({
                           step="1"
                           value={smoothness}
                           onChange={(e) => setSmoothness(Number(e.target.value))}
-                          className="w-full accent-blue-600"
+                          className="w-full accent-[hsl(var(--color-primary))]"
                         />
                       </div>
                     </div>
@@ -713,7 +717,7 @@ export function SignatureExtractorModal({
                       <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" />
                       </svg>
-                      <span>一键存入签名库</span>
+                      <span>存入签名库</span>
                     </Button>
 
                     <div className="grid grid-cols-2 gap-2">

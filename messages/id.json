@@ -36,7 +36,7 @@
   },
   "common": {
     "brand": "PDFCraft",
-    "tagline": "Alat PDF Profesional - Gratis & Pribadi",
+    "tagline": "Alat PDF yang berjalan di browser Anda",
     "navigation": {
       "home": "Rumah",
       "tools": "Alat",
@@ -129,7 +129,7 @@
       "finish": "Selesai",
       "skip": "Lewati",
       "stepOf": "dari",
-      "welcomeTitle": "Selamat Datang di PDFCraft!",
+      "welcomeTitle": "Selamat Datang di PDFCraft",
       "welcomeMessage": "Apakah Anda ingin tur singkat untuk mempelajari cara menggunakan alat PDF kami? Hanya butuh satu menit.",
       "helpButton": "Tur Bantuan"
     },
@@ -179,7 +179,7 @@
       "uploadDescription": "Menggunakan pencocokan tepi transformasi Hough untuk mendeteksi sumbu kisi dan meluruskan halaman tanpa penurunan kualitas agar sejajar secara horizontal dengan sempurna.",
       "optionsTitle": "Pengaturan Penyelaras Kemiringan",
       "processButton": "Jalankan Penyelaras Kemiringan Fisik",
-      "successMessage": "Sumbu hasil pemindaian dokumen berhasil diselaraskan secara horizontal!",
+      "successMessage": "Sumbu hasil pemindaian dokumen berhasil diselaraskan secara horizontal",
       "compassTitle": "Penyelaras Tepi Giroskop",
       "clearButton": "Bersihkan",
       "gyroHelp": "Atur opsi deteksi di sebelah kanan. Sensor giroskop sedang menyelaraskan halaman secara horizontal.",
@@ -194,7 +194,7 @@
       "uploadDescription": "Membagi lipatan tengah secara cerdas dan mengalirkan kolom kiri dan kanan secara vertikal menjadi tata letak satu kolom yang nyaman dibaca.",
       "optionsTitle": "Pengaturan Tata Letak Alir Ulang",
       "processButton": "Jalankan Alir Ulang Tanpa Penurunan Kualitas",
-      "successMessage": "Alur dua kolom makalah akademik berhasil diubah menjadi satu kolom!",
+      "successMessage": "Alur dua kolom makalah akademik berhasil diubah menjadi satu kolom",
       "previewTitle": "Tampilan Simulasi Halaman Lipat 3D",
       "clearButton": "Bersihkan",
       "splitRatio": "Rasio Pergeseran Lipatan Tengah",
@@ -207,7 +207,7 @@
       "uploadDescription": "Skala dan luruskan ukuran halaman yang bervariasi (seperti A3, Letter, faktur khusus) ke dimensi lembar tata letak target yang seragam.",
       "optionsTitle": "Pengaturan Ukuran Seragam",
       "processButton": "Satukan Tata Letak Dimensi",
-      "successMessage": "Berbagai ukuran halaman PDF berhasil disatukan ke ukuran standar!",
+      "successMessage": "Berbagai ukuran halaman PDF berhasil disatukan ke ukuran standar",
       "magnifierTitle": "Baki Halaman Multi-Ukuran Seragam 3D",
       "clearButton": "Bersihkan",
       "loadedFiles": "{count} dokumen multi-ukuran dimuat",
@@ -225,7 +225,7 @@
       "uploadDescription": "Menerapkan peningkatan histogram CLAHE lokal untuk memutihkan bayangan bernoda dan meningkatkan ketajaman tanda tangan biru/hitam serta tinta stempel merah.",
       "optionsTitle": "Pengaturan Peningkat Kontras Tinta",
       "processButton": "Jalankan Pemutihan Latar Belakang",
-      "successMessage": "Kontras goresan tangan dan stempel merah berhasil dimurnikan!",
+      "successMessage": "Kontras goresan tangan dan stempel merah berhasil dimurnikan",
       "magnifierTitle": "Lensa Kontras Bercahaya (Seret untuk membersihkan noda kertas)",
       "clearButton": "Bersihkan",
       "inkTitle": "Tinta Tangan / Tanda Tangan",
@@ -242,7 +242,7 @@
       "uploadDescription": "Masukkan total halaman dan densitas kertas (GSM) untuk memodelkan dan menghitung lebar mm punggung jilid serta menyusun tata letak lipatan cetak.",
       "optionsTitle": "Pengaturan Punggung Buku Penjilidan",
       "processButton": "Kompilasi Sampul Lipatan Penjilid",
-      "successMessage": "Ketebalan jilid punggung buku dihitung dan amplop garis lipat berhasil dibuat!",
+      "successMessage": "Ketebalan jilid punggung buku dihitung dan amplop garis lipat berhasil dibuat",
       "magnifierTitle": "Model Lipatan Penjilidan Buku 3D (Seret mouse untuk memutar)",
       "spineWidthText": "Perkiraan Ketebalan Punggung Buku: {width} mm",
       "spineTextLabel": "Teks Ukiran Punggung Buku",
@@ -260,7 +260,7 @@
       "uploadDescription": "Klik di mana saja pada lembar pratinjau untuk menambatkan tag tanda tangan interaktif yang menyala dan bookmark panduan indeks gulir.",
       "optionsTitle": "Pengaturan Penambatan Interaktif",
       "processButton": "Suntikkan Panduan Radar Tanda Tangan",
-      "successMessage": "Jangkar tanda tangan interaktif dan penunjuk navigasi berhasil digabungkan!",
+      "successMessage": "Jangkar tanda tangan interaktif dan penunjuk navigasi berhasil digabungkan",
       "anchorLabelDefault": "Tanda Tangan di Sini / Klik untuk Menempatkan",
       "magnifierTitle": "Dek Jangkar Radar Perjanjian (Klik pratinjau untuk menempatkan tanda tangan)",
       "clearButton": "Bersihkan",
@@ -272,7 +272,7 @@
       "uploadDescription": "Menulis ulang matriks viewport MediaBox. Mengiris wilayah lokal secara fisik tanpa merender gambar menjadi buram, mempertahankan vektor yang jelas.",
       "optionsTitle": "Pengaturan Pemotong Laser Tanpa Kerugian",
       "processButton": "Iris Matriks Lokal Tanpa Kerugian",
-      "successMessage": "Bagian gambar beresolusi tinggi berhasil dipotong tanpa penurunan kualitas!",
+      "successMessage": "Bagian gambar beresolusi tinggi berhasil dipotong tanpa penurunan kualitas",
       "magnifierTitle": "Matriks Pangkas Laser (Seret dan skala batas pangkasan)",
       "clearButton": "Bersihkan",
       "targetPageLabel": "Halaman Target Irisan",
@@ -284,7 +284,7 @@
       "uploadDescription": "Meregangkan batas kertas tanpa penurunan kualitas untuk menggabungkan kisi 200pt, garis buku catatan bergaris, oretan tata letak Cornell di samping margin slide.",
       "optionsTitle": "Pengaturan Kanvas Coretan",
       "processButton": "Gabungkan Kanvas Coretan",
-      "successMessage": "Kisi draf berhasil digabungkan di samping margin halaman!",
+      "successMessage": "Kisi draf berhasil digabungkan di samping margin halaman",
       "previewTitle": "Pratinjau Coretan Lipat 3D (Klik untuk beralih animasi lipat)",
       "foldPad": "Ciutkan Lipatan",
       "unfoldPad": "Buka Lipatan",
@@ -302,7 +302,7 @@
       "uploadDescription": "Atur kisi foto KTP pada lembar cetak kertas foto standar 5\"/6\" dengan presisi dan tanda potong garis putus-putus fisik.",
       "optionsTitle": "Pengaturan Ubin Pracetak",
       "processButton": "Lakukan Pracetak Matriks Ubin",
-      "successMessage": "Pracetak matriks foto paspor dan tanda potong berhasil dibubuhkan!",
+      "successMessage": "Pracetak matriks foto paspor dan tanda potong berhasil dibubuhkan",
       "previewTitle": "Meja Kartu Kayu Sebelum Cetak (Kerapatan Penyelarasan Magnetik)",
       "clearButton": "Bersihkan",
       "photoSpecLabel": "Spesifikasi Foto Target",
@@ -318,7 +318,7 @@
       "uploadDescription": "Menganalisis jumlah faktur dan menghitung nilai tukar secara otomatis secara lokal, menghasilkan kartu buku besar nilai tukar lokal yang premium.",
       "optionsTitle": "Pengaturan Konversi Faktur Global",
       "processButton": "Jalankan Analisis & Konversi Faktur",
-      "successMessage": "Buku besar nilai tukar berhasil dicap pada faktur luar negeri!",
+      "successMessage": "Buku besar nilai tukar berhasil dicap pada faktur luar negeri",
       "previewTitle": "Sandtable Akun Konversi Faktur Cerdas",
       "clearButton": "Bersihkan",
       "convertedSuccess": "Berhasil dikonversi",
@@ -337,7 +337,7 @@
       "uploadDescription": "Menerima file gambar PDF atau JPG/PNG. Sistem akan menyelaraskan dan menyusunnya ke halaman tata letak A4 standar.",
       "optionsTitle": "Pengaturan Ubin Kartu Identitas",
       "processButton": "Buat Lembar Ubin KTP",
-      "successMessage": "Kartu identitas berhasil diatur ke dalam lembar A4 standar!",
+      "successMessage": "Kartu identitas berhasil diatur ke dalam lembar A4 standar",
       "previewTitle": "Dek Pratinjau Tata Letak KTP (Kisi tata letak penjeratan magnetik)",
       "clearButton": "Bersihkan",
       "frontLabel": "DEPAN (Wajah)",
@@ -355,7 +355,7 @@
       "uploadDescription": "Secara otomatis mendeserialisasi aliran markup PDF, mengekstrak sorotan neon dan catatan komentar ke dalam ringkasan terstruktur.",
       "optionsTitle": "Pemfilteran Ekstraksi Markup",
       "processButton": "Ekstrak Catatan Ringkasan PDF",
-      "successMessage": "Semua sorotan dan catatan komentar berhasil diekstrak!",
+      "successMessage": "Semua sorotan dan catatan komentar berhasil diekstrak",
       "previewTitle": "Dek Pratinjau Ringkasan Ekstraksi",
       "clearButton": "Bersihkan",
       "formatLabel": "Format Dokumen Ekspor",
@@ -373,7 +373,7 @@
       "uploadDescription": "Menemukan pola latar belakang dan tanda teks yang berulang, menghapus aliran konten tanda air dengan tetap mempertahankan vektor fisik.",
       "optionsTitle": "Parameter Pembersihan Tanda Air",
       "processButton": "Jalankan Pembersihan Aliran",
-      "successMessage": "Semua lapisan latar belakang tanda air yang cocok berhasil dihapus!",
+      "successMessage": "Semua lapisan latar belakang tanda air yang cocok berhasil dihapus",
       "previewTitle": "Kotak Pasir Presisi Penghapusan Tanda Air",
       "clearButton": "Bersihkan",
       "emptyStateDescription": "Identifikasi kata kunci aliran konten Tj/TJ dan bersihkan tata letak latar belakang yang berulang secara otomatis, dengan tetap menjaga resolusi vektor mentah.",
@@ -386,7 +386,7 @@
       "uploadDescription": "Menggunakan pencocokan regex. Secara otomatis menemukan email, nomor telepon, dan kartu identitas, serta menempatkan blok hitam tebal untuk mengaburkan data.",
       "optionsTitle": "Pengaturan Filter Redaksi",
       "processButton": "Jalankan Redaksi Privasi",
-      "successMessage": "Semua data privasi sensitif berhasil disamarkan dan dibersihkan!",
+      "successMessage": "Semua data privasi sensitif berhasil disamarkan dan dibersihkan",
       "previewTitle": "Meja Pratinjau Redaksi Data Privasi",
       "clearButton": "Bersihkan",
       "emptyStateDescription": "Temukan dan kaburkan kategori sensitif target, bersihkan aliran teks glyph terkait sepenuhnya dari PDF.",
@@ -401,7 +401,7 @@
       "uploadDescription": "Menyelidiki ketebalan teks dan perbedaan tinggi halaman untuk mengurai indeks bab secara cerdas, menyuntikkan struktur garis besar ke dalam PDF Biner.",
       "optionsTitle": "Strategi Garis Besar Bookmark Otomatis",
       "processButton": "Buat Bookmark Garis Besar",
-      "successMessage": "Garis besar bookmark bab dihitung dan berhasil disuntikkan!",
+      "successMessage": "Garis besar bookmark bab dihitung dan berhasil disuntikkan",
       "previewTitle": "Pohon Hierarki Garis Besar Dinamis 3D",
       "clearButton": "Bersihkan",
       "emptyStateDescription": "Memeriksa ukuran font judul dan tag hierarkis seperti 'Bab 1' untuk menyusun bilah sisi navigasi bookmark yang dapat diperluas secara mendalam.",
@@ -416,7 +416,7 @@
       "uploadDescription": "Menerima daftar tautan atau aset teks, menyusun kode QR / kode batang untuk dihamparkan pada koordinat halaman yang ditentukan.",
       "optionsTitle": "Parameter Hamparan Kode Batang Batch",
       "processButton": "Posisikan & Suntikkan Kode Batang Batch",
-      "successMessage": "Kumpulan kode QR / kode batang berhasil disuntikkan!",
+      "successMessage": "Kumpulan kode QR / kode batang berhasil disuntikkan",
       "previewTitle": "Ruang Kerja Kisi Penyelarasan Kode Batang Visual",
       "clearButton": "Bersihkan",
       "gridLabel": "Titik asal berada di sudut kiri bawah (X: {xPos}pt, Y: {yPos}pt)",
@@ -432,7 +432,7 @@
       "uploadDescription": "Menerapkan ekstraksi krominan untuk menghilangkan detail bayangan kertas gelap dan memutihkan latar belakang berjamur, mempertahankan stempel dengan fidelitas tinggi.",
       "optionsTitle": "Parameter Ambang Batas Ekstraksi Tinta",
       "processButton": "Ekstrak Stempel Fidelitas Tinggi",
-      "successMessage": "Latar belakang tanda tangan dan stempel berhasil dibersihkan!",
+      "successMessage": "Latar belakang tanda tangan dan stempel berhasil dibersihkan",
       "previewTitle": "Dek Ekstraksi Stempel Tanda Tangan",
       "clearButton": "Bersihkan",
       "emptyStateDescription": "Geser faktor pemurnian untuk memutihkan piksel bayangan lembar abu-abu dan memperjelas stempel merah fidelitas tinggi.",
@@ -448,7 +448,7 @@
       "uploadDescription": "Menelusuri struktur halaman internal untuk memeriksa pemicu Tindakan /URI, menjalankan pemeriksaan tautan langsung dan penggantian pengalihan.",
       "optionsTitle": "Opsi Verifikasi Tautan",
       "processButton": "Mulai Diagnosis Tautan",
-      "successMessage": "Tautan mati berhasil didiagnosis dan diganti!",
+      "successMessage": "Tautan mati berhasil didiagnosis dan diganti",
       "previewTitle": "Peta Pohon Diagnostik Tautan Interaktif",
       "clearButton": "Bersihkan",
       "detectingText": "Memeriksa status jangkauan URL...",
@@ -462,7 +462,7 @@
       "uploadDescription": "Mengurai tajuk untuk memformat tata letak lembar indeks depan yang elegan, mengikat pemicu tautan jangkar GoTo interaktif ke header.",
       "optionsTitle": "Opsi Daftar Isi Dua Sisi",
       "processButton": "Suntikkan Daftar Isi Interaktif Dua Arah",
-      "successMessage": "Halaman depan Daftar Isi Interaktif berhasil digabungkan!",
+      "successMessage": "Halaman depan Daftar Isi Interaktif berhasil digabungkan",
       "previewTitle": "Pratinjau Simulasi Daftar Isi Interaktif Terlipat",
       "clearButton": "Bersihkan",
       "emptyStateDescription": "Buat lembar daftar isi yang elegan dan dapat ditautkan sambil menambatkan panduan penunjuk lompatan 'Kembali ke Daftar Isi' pada margin lembar.",
@@ -554,23 +554,23 @@
       "nextPage": "Berikutnya",
       "prevPair": "Pasangan Halaman Sebelomnya",
       "pagePairIndex": "Halaman {current} dari {total}",
-      "insertedPage": "📂 Halaman yang Disisipkan",
-      "deletedPage": "❌ Halaman yang Dihapus",
-      "detectedDiff": "⚠️ Terdeteksi {percent}% perbedaan semantik",
-      "noDiff": "✅ Tidak Ada Perbedaan (Identik)",
+      "insertedPage": "Halaman yang Disisipkan",
+      "deletedPage": "Halaman yang Dihapus",
+      "detectedDiff": "Terdeteksi {percent}% perbedaan semantik",
+      "noDiff": "Tidak Ada Perbedaan (Identik)",
       "fullscreenTooltip": "Alihkan Perbandingan Layar Penuh",
       "nextPair": "Pasangan Halaman Berikutnya",
       "originalVersion": " (Asli)",
       "pageIndex": "Halaman {page}",
-      "removedText": "❌ Teks yang dihapus",
-      "modifiedText": "⚠️ Teks dimodifikasi",
-      "paragraphMovedRight": "➡️ Paragraf bergeser ke bawah",
-      "insertedPageTitle": "📂 Halaman yang Disisipkan",
+      "removedText": "Teks yang dihapus",
+      "modifiedText": "Teks dimodifikasi",
+      "paragraphMovedRight": "Paragraf bergeser ke bawah",
+      "insertedPageTitle": "Halaman yang Disisipkan",
       "insertedPageDesc": "Halaman ini ditambahkan dalam dokumen yang dimodifikasi. Versi asli tidak memiliki tata letak yang sesuai, diselaraskan secara otomatis.",
       "modifiedVersion": " (Dimodifikasi)",
-      "addedText": "💚 Teks yang ditambahkan",
+      "addedText": "Teks yang ditambahkan",
       "paragraphMovedLeft": "⬅️ Paragraf bergeser dari bagian sebelumnya",
-      "deletedPageTitle": "❌ Halaman yang Dihapus",
+      "deletedPageTitle": "Halaman yang Dihapus",
       "deletedPageDesc": "Halaman ini sepenuhnya dihapus dalam dokumen yang dimodifikasi. Diselaraskan dengan pengisi kosong untuk menjaga alur halaman berikutnya."
     },
     "compress": {
@@ -592,9 +592,9 @@
       "optimizeGraphics": "Optimalkan aset grafis yang disematkan",
       "clearMetadata": "Hapus metadata penulis dan editor sepenuhnya",
       "processingButton": "Mengoptimalkan aliran tata letak...",
-      "successTitle": "Optimasi Selesai!",
+      "successTitle": "Optimasi Selesai",
       "zipDownload": "Unduh ZIP ({count} file)",
-      "successDone": "Dokumen PDF dioptimalkan secara lokal!",
+      "successDone": "Dokumen PDF dioptimalkan secara lokal",
       "sizeInfo": "Ukuran Asli: {size} MB • Berhasil membersihkan fragmen usang dan aliran metadata di penyimpanan lokal."
     },
     "deepSanitize": {
@@ -612,7 +612,7 @@
       "clearAnnotationsDesc": "Menghapus permanen tautan, kotak komentar, dan anotasi goresan",
       "processButton": "Jalankan Sanitasi Mendalam",
       "riskReport": "Laporan Risiko Keamanan yang Ditemukan:",
-      "successTitle": "Sanitasi Mendalam Selesai!",
+      "successTitle": "Sanitasi Mendalam Selesai",
       "successDesc": "Menghapus semua metadata XMP, catatan edit, PieceInfo, dan lapisan konten opsional (OCG). Tabel xref sepenuhnya dibangun kembali."
     },
     "editPdf": {
@@ -682,8 +682,8 @@
       "startOcr": "Mulai Pengenalan Karakter",
       "advantageTitle": "Keunggulan PDF Dua Lapisan:",
       "advantageDesc": "PDF dapat dicari yang direkonstruksi menyematkan lapisan teks tak terlihat yang sejajar sempurna di atas piksel yang dipindai. Mempertahankan tampilan asli sambil mengaktifkan penyorotan teks penuh, pencarian, dan penyalinan.",
-      "successTitle": "Pengenalan OCR Selesai!",
-      "successSearchablePdf": "PDF dapat dicari berhasil dibuat! Lembar yang dipindai dilapisi dengan teks interaktif. Sorot dan cari dengan bebas.",
+      "successTitle": "Pengenalan OCR Selesai",
+      "successSearchablePdf": "PDF dapat dicari berhasil dibuat. Lembar yang dipindai dilapisi dengan teks interaktif. Sorot dan cari dengan bebas.",
       "successText": "Struktur teks biasa berhasil diekstrak. Pratinjau teks ditampilkan di bawah.",
       "previewTitle": "Pratinjau Aliran Teks yang Diekstrak"
     },
@@ -711,7 +711,7 @@
       "loopOverlayLabel": "C. Pengulangan Loop (Loop Dokumen Overlay yang Lebih Pendek)",
       "loopOverlayDesc": "Mengulangi dokumen overlay secara loop jika lebih pendek dari dokumen utama. Jika tidak dicentang, halaman yang tersisa dibiarkan kosong.",
       "processButton": "Jalankan Overlay Lapisan",
-      "successMessage": "🎉 Lapisan PDF berhasil dilapisi! Klik unduh di atas untuk menyimpan."
+      "successMessage": "Lapisan PDF berhasil dilapisi. Klik unduh di atas untuk menyimpan."
     },
     "pageLabels": {
       "errorMetadata": "Gagal mengurai metadata PDF. File mungkin rusak.",
@@ -741,7 +741,7 @@
       "prefixPlaceholder": "misal. Appendix-, A-",
       "startValueLabel": "Nilai Awal",
       "processButton": "Suntikkan PageLabels",
-      "successMessage": "🎉 PageLabels berhasil disuntikkan! Buka di penampil profesional untuk memeriksa bilah sisi.",
+      "successMessage": "PageLabels berhasil disuntikkan. Buka di penampil profesional untuk memeriksa bilah sisi.",
       "previewTitle": "Pratinjau Aliran Urutan Label Halaman Waktu Nyata",
       "algorithmTitle": "Logika Tumpang Tindih Batas & Prioritas:",
       "algorithmDesc": "Lencana di bawah ini menampilkan tata letak label yang dihitung. Lencana berwarna di samping setiap indeks halaman mewakili tata letak yang terlihat di bidang pencarian pembaca.",
@@ -785,7 +785,7 @@
       "einkGreyscale": "Optimalisasi e-Ink",
       "einkGreyscaleDesc": "Menghilangkan saturasi halaman ke skala abu-abu 16 tingkat yang cepat untuk meningkatkan penyegaran kertas elektronik.",
       "processButton": "Susun Paket Komik CBZ",
-      "successMessage": "🎉 CBZ Komik berhasil disusun! metadata.opf dan ComicInfo.xml disuntikkan. Siap diunduh."
+      "successMessage": "CBZ Komik berhasil disusun. metadata.opf dan ComicInfo.xml disuntikkan. Siap diunduh."
     },
     "pdfToSlide": {
       "themeLabel": "Skema Tema Latar Belakang PPT",
@@ -827,10 +827,10 @@
       "tipDesc": "Dokumen TIFF multi-halaman bergulir dengan lancar di Photoshop atau Acrobat, namun tetap berupa bitmap raster. Untuk teks dan garis vektor, kami merekomendasikan setidaknya",
       "tipRecommend": "300 DPI",
       "processButton": "Jalankan Pengemasan TIFF Multi-Halaman",
-      "successMessage": "🎉 TIFF multi-halaman file tunggal berhasil disusun! Siap diunduh."
+      "successMessage": "TIFF multi-halaman file tunggal berhasil disusun. Siap diunduh."
     },
     "removeBlankPages": {
-      "pagesCount": "{count} halaman • {size} MB",
+      "pagesCount": "{count} halaman · {size} MB",
       "summaryTitle": "Metrik Sanitasi",
       "totalLabel": "Total: {count} halaman",
       "blankLabel": "Dihapus: {count} halaman",
@@ -877,7 +877,7 @@
       "inputTip": "Sudut akan dinormalisasi secara otomatis ke [-180°, 180°] saat kehilangan fokus atau dikirimkan.",
       "processingButton": "Memutar halaman...",
       "processButton": "Putar {count} Halaman yang Diratakan",
-      "successMessage": "🎉 Halaman PDF berhasil diputar! Klik unduh di atas untuk menyimpan.",
+      "successMessage": "Halaman PDF berhasil diputar. Klik unduh di atas untuk menyimpan.",
       "previewTitle": "Ruang Kerja Papan Halaman Interaktif",
       "previewHelp": "Klik miniatur halaman untuk memilih • Seret pengontrol untuk menyelaraskan dengan halus",
       "loadingPreview": "Mendekompresi dan memuat halaman PDF...",
@@ -925,7 +925,7 @@
       "checking": "Memeriksa pembaruan...",
       "errorTitle": "Tidak dapat memeriksa pembaruan",
       "retry": "Coba lagi",
-      "latest": "Anda sudah menggunakan versi terbaru!",
+      "latest": "Anda sudah menggunakan versi terbaru",
       "latestDesc": "PDFCraft saat ini berada pada versi terbaru ({version}).",
       "available": "Versi Baru Tersedia",
       "currentVersion": "Versi Saat Ini",
@@ -944,13 +944,13 @@
       "newVersionBadge": "Versi Baru",
       "toastPrompt": "Versi baru telah tersedia dengan peningkatan stabilitas dan fitur inti. Perbarui sekarang untuk pengalaman terbaik.",
       "viewDetails": "Perbarui Sekarang / Lihat Detail",
-      "mirrorDownload": "⚡ Unduhan Mirror Cepat",
+      "mirrorDownload": "Unduhan Mirror Cepat",
       "copyLink": "Salin tautan",
       "copyMirrorLink": "Salin tautan mirror",
       "openingBrowser": "Membuka peramban...",
-      "downloadStartedNotice": "Unduhan dimulai di browser! Jika belum mulai, salin tautan dan tempel di peramban Anda.",
+      "downloadStartedNotice": "Unduhan dimulai di browser. Jika belum mulai, salin tautan dan tempel di peramban Anda.",
       "downloadFailedNotice": "Tidak dapat membuka browser secara otomatis. Silakan salin tautan dan unduh secara manual.",
-      "linkCopied": "Tautan unduhan berhasil disalin!"
+      "linkCopied": "Tautan unduhan berhasil disalin"
     }
   },
   "toolsPage": {
@@ -1084,7 +1084,7 @@
       },
       "accessible": {
         "title": "Dapat Diakses di Mana Saja",
-        "description": "Tersedia dalam 9 bahasa dan berfungsi di perangkat apa pun dengan browser modern. Tidak diperlukan instalasi."
+        "description": "Tersedia dalam 18 bahasa dan berfungsi di perangkat apa pun dengan browser modern. Tidak diperlukan instalasi."
       },
       "free": {
         "title": "Gratis Selamanya",
@@ -1143,7 +1143,7 @@
       "title": "Kirim Pesan",
       "description": "Isi formulir di bawah ini dan kami akan segera menghubungi Anda.",
       "success": {
-        "title": "Pesan Terkirim!",
+        "title": "Pesan Terkirim",
         "description": "Terima kasih telah menghubungi kami. Kami akan membalas dalam 24-48 jam.",
         "button": "Kirim Pesan Lain"
       },
@@ -1212,10 +1212,11 @@
   },
   "home": {
     "hero": {
-      "title": "Alat PDF Profesional",
+      "title": "Edit, gabungkan, dan konversi PDF tanpa mengunggahnya",
       "highlight": "Alat Profesional",
-      "subtitle": "Pemrosesan PDF gratis, pribadi, dan kuat di browser Anda",
-      "cta": "Mulai Sekarang"
+      "subtitle": "{count} alat yang berjalan di browser Anda. File Anda tetap di perangkat Anda.",
+      "cta": "Lihat alat",
+      "onDevice": "di perangkat ini"
     },
     "features": {
       "privacy": {
@@ -1233,12 +1234,12 @@
     },
     "popularTools": {
       "badge": "Paling Populer",
-      "title": "Alat PDF Populer",
-      "description": "Alat yang paling sering digunakan untuk membantu Anda menyelesaikan pekerjaan lebih cepat."
+      "title": "Alat populer",
+      "description": "Alat yang paling sering dipakai"
     },
     "categoriesSection": {
-      "title": "Jelajahi Semua Kategori Alat",
-      "description": "{count}+ alat PDF profesional yang diatur berdasarkan kategori",
+      "title": "Jelajahi per kategori",
+      "description": "{count} alat dalam enam kelompok",
       "toolsCount": "{count} alat"
     },
     "categoriesDescription": {
@@ -1307,7 +1308,7 @@
     "description": "Deskripsi",
     "optional": "opsional",
     "enterDescription": "Masukkan deskripsi...",
-    "workflowComplete": "Alur kerja berhasil diselesaikan!",
+    "workflowComplete": "Alur kerja berhasil diselesaikan",
     "downloadResults": "Unduh Hasil",
     "emptyTitle": "Buat Alur Kerja Anda",
     "emptyDescription": "Seret alat dari sidebar untuk membangun pipa pemrosesan PDF Anda. Hubungkan node untuk menentukan urutan pemrosesan.",
@@ -1470,7 +1471,7 @@
     "useCases": "Kasus Penggunaan",
     "faq": "Pertanyaan yang Sering Diajukan",
     "comingSoon": "Alat ini akan segera hadir.",
-    "successTitle": "Konversi Berhasil!",
+    "successTitle": "Konversi Berhasil",
     "favorite": {
       "add": "Tambahkan ke Favorit",
       "remove": "Hapus dari Favorit",
@@ -1494,7 +1495,7 @@
       "optionsTitle": "Opsi Penggabungan",
       "preserveBookmarks": "Pertahankan penanda (buat penanda untuk setiap file)",
       "mergeButton": "Gabungkan PDF",
-      "successMessage": "PDF berhasil digabungkan! Klik tombol unduh untuk menyimpan file Anda."
+      "successMessage": "PDF berhasil digabungkan. Klik tombol unduh untuk menyimpan file Anda."
     },
     "gridCombine": {
       "uploadLabel": "Unggah File PDF",
@@ -1510,7 +1511,7 @@
       "addBorder": "Tambah batas",
       "borderColor": "Warna Batas",
       "combineButton": "Kombinasikan PDF",
-      "successMessage": "PDF berhasil dikombinasikan! Klik tombol unduh untuk menyimpan file Anda.",
+      "successMessage": "PDF berhasil dikombinasikan. Klik tombol unduh untuk menyimpan file Anda.",
       "layoutPreview": "Pratinjau Tata Letak",
       "columns": "kolom",
       "rows": "baris",
@@ -1562,7 +1563,7 @@
       "pagesLabel": "halaman",
       "sheetsLabel": "lembar",
       "perSheetLabel": "per lembar",
-      "successMessage": "PDF N-Up berhasil dibuat! Klik tombol unduh untuk menyimpan file Anda."
+      "successMessage": "PDF N-Up berhasil dibuat. Klik tombol unduh untuk menyimpan file Anda."
     },
     "splitPdf": {
       "uploadLabel": "Unggah File PDF",
@@ -1594,7 +1595,7 @@
       "pagePreviewTitle": "Pilih Halaman",
       "splitButton": "Pisah PDF",
       "resultsTitle": "Hasil Terpisah",
-      "successMessage": "PDF berhasil dipisah! Klik tombol unduh untuk menyimpan file Anda.",
+      "successMessage": "PDF berhasil dipisah. Klik tombol unduh untuk menyimpan file Anda.",
       "modeVisualShort": "Pilih Visual",
       "modeBookmarksShort": "Bookmark",
       "modeNTimesShort": "Pisah N Bagian",
@@ -1610,7 +1611,7 @@
       "deleteButton": "Hapus Halaman",
       "pageRange": "Rentang Halaman",
       "pageRangePlaceholder": "misal, 1, 3-5, 8",
-      "successMessage": "Halaman berhasil dihapus! Klik tombol unduh untuk menyimpan file Anda."
+      "successMessage": "Halaman berhasil dihapus. Klik tombol unduh untuk menyimpan file Anda."
     },
     "extractPages": {
       "uploadLabel": "Unggah File PDF",
@@ -1620,7 +1621,7 @@
       "pageRange": "Rentang Halaman",
       "pageRangePlaceholder": "misal, 1-5, 8, 10-12",
       "extractButton": "Ekstrak Halaman",
-      "successMessage": "Halaman berhasil diekstrak! Klik tombol unduh untuk menyimpan file Anda."
+      "successMessage": "Halaman berhasil diekstrak. Klik tombol unduh untuk menyimpan file Anda."
     },
     "posterizePdf": {
       "uploadLabel": "Unggah File PDF",
@@ -1638,7 +1639,7 @@
       "pageRangePlaceholder": "misal, 1-5, 8, 10-15 (biarkan kosong untuk semua halaman)",
       "previewInfo": "Setiap halaman akan dibagi menjadi {rows}×{cols} = {total} ubin.",
       "createButton": "Posterkan PDF",
-      "successMessage": "PDF berhasil diposterkan! Klik tombol unduh untuk menyimpan file Anda."
+      "successMessage": "PDF berhasil diposterkan. Klik tombol unduh untuk menyimpan file Anda."
     },
     "digitalSign": {
       "uploadLabel": "Unggah PDF untuk Ditandatangani",
@@ -1675,7 +1676,7 @@
       "textColorLabel": "Warna Teks",
       "textSizeLabel": "Ukuran Teks",
       "signButton": "Tandatangani PDF",
-      "successMessage": "PDF berhasil ditandatangani! Tanda tangan dapat diverifikasi di pembaca PDF mana pun.",
+      "successMessage": "PDF berhasil ditandatangani. Tanda tangan dapat diverifikasi di pembaca PDF mana pun.",
       "errorFetch": "Gagal mengambil rantai sertifikat. Periksa koneksi internet Anda dan coba lagi.",
       "errorParse": "Gagal mengurai sertifikat",
       "errorPEM": "Gagal membaca file PEM.",
@@ -1742,7 +1743,7 @@
       "numberOfPages": "Jumlah halaman",
       "insertPosition": "Sisipkan pada posisi",
       "processButton": "Terapkan Perubahan",
-      "successMessage": "PDF berhasil diproses! Klik tombol unduh untuk menyimpan file Anda."
+      "successMessage": "PDF berhasil diproses. Klik tombol unduh untuk menyimpan file Anda."
     },
     "viewMetadata": {
       "uploadLabel": "Unggah File PDF",
@@ -1764,7 +1765,7 @@
       "isLinearized": "Dilinierkan (Tampilan Web Cepat)",
       "customMetadata": "Metadata Tambahan",
       "exportJson": "Ekspor sebagai JSON",
-      "successMessage": "Metadata berhasil diekstrak! Anda dapat mengekspornya sebagai JSON jika diperlukan."
+      "successMessage": "Metadata berhasil diekstrak. Anda dapat mengekspornya sebagai JSON jika diperlukan."
     },
     "editMetadata": {
       "uploadLabel": "Unggah File PDF",
@@ -1786,7 +1787,7 @@
       "saveButton": "Simpan Metadata",
       "editAnother": "Edit PDF Lain",
       "modificationNote": "Tanggal modifikasi akan diperbarui secara otomatis saat Anda menyimpan.",
-      "successMessage": "Metadata berhasil diperbarui! Klik tombol unduh untuk menyimpan file Anda."
+      "successMessage": "Metadata berhasil diperbarui. Klik tombol unduh untuk menyimpan file Anda."
     },
     "editPdf": {
       "uploadLabel": "Unggah PDF untuk Diedit",
@@ -1797,7 +1798,7 @@
       "saveDownload": "Simpan & Unduh",
       "saveError": "Gagal menyimpan PDF. Silakan gunakan tombol ekspor di bilah alat.",
       "savingMessage": "Menyimpan PDF dengan anotasi...",
-      "successMessage": "PDF berhasil disimpan! Klik tombol unduh untuk menyimpan file yang Anda edit.",
+      "successMessage": "PDF berhasil disimpan. Klik tombol unduh untuk menyimpan file yang Anda edit.",
       "redactWarningTitle": "Mode Redaksi Aktif",
       "redactWarningDescription": "Pilih area untuk menghapus konten secara permanen. Konten yang disensor tidak dapat dipulihkan setelah disimpan.",
       "toolbar": {
@@ -1855,8 +1856,8 @@
       "batchMode": "Bagi menjadi beberapa PDF",
       "imagesPerPdf": "Gambar per PDF",
       "batchModeHint": "Akan membuat {pdfCount} file PDF, dikemas sebagai arsip ZIP.",
-      "batchSuccessMessage": "Berhasil membuat {pdfCount} file PDF dari {imageCount} gambar! Klik tombol unduh untuk menyimpan arsip ZIP Anda.",
-      "successMessage": "Gambar berhasil dikonversi ke PDF! Klik tombol unduh untuk menyimpan file Anda."
+      "batchSuccessMessage": "Berhasil membuat {pdfCount} file PDF dari {imageCount} gambar. Klik tombol unduh untuk menyimpan arsip ZIP Anda.",
+      "successMessage": "Gambar berhasil dikonversi ke PDF. Klik tombol unduh untuk menyimpan file Anda."
     },
     "compressPdf": {
       "uploadLabel": "Unggah File PDF",
@@ -1886,8 +1887,8 @@
       "optimizeImages": "Optimalkan gambar yang disematkan",
       "removeMetadata": "Hapus metadata (judul, penulis, dll.)",
       "compressButton": "Kompres PDF",
-      "successMessage": "PDF berhasil dikompres!",
-      "batchSuccessMessage": "Semua file PDF berhasil dikompres!",
+      "successMessage": "PDF berhasil dikompres",
+      "batchSuccessMessage": "Semua file PDF berhasil dikompres",
       "downloadAllZip": "Unduh Semua sebagai ZIP",
       "originalSize": "Asli:",
       "compressedSize": "Terkompresi:",
@@ -1903,7 +1904,7 @@
       "instruction4": "Klik \"Simpan PDF Ditandatangani\" di bawah jika sudah selesai",
       "flattenOption": "Ratakan tanda tangan (direkomendasikan - membuat tanda tangan permanen)",
       "saveButton": "Simpan PDF Ditandatangani",
-      "successMessage": "PDF berhasil ditandatangani!"
+      "successMessage": "PDF berhasil ditandatangani"
     },
     "cropPdf": {
       "uploadLabel": "Unggah File PDF",
@@ -1911,7 +1912,7 @@
       "pages": "halaman",
       "applyToAll": "Terapkan ke semua halaman",
       "cropButton": "Crop PDF",
-      "successMessage": "PDF berhasil dicrop!",
+      "successMessage": "PDF berhasil dicrop",
       "zoomIn": "Perbesar",
       "zoomOut": "Perkecil",
       "resetZoom": "Reset Zoom",
@@ -1934,7 +1935,7 @@
       "reorderHint": "Seret dan lepas halaman untuk menyusun ulang. Gunakan panah untuk memindahkan halaman ke atas atau ke bawah.",
       "orderChanged": "Urutan halaman telah diubah. Klik \"Terapkan Perubahan\" untuk menyimpan.",
       "applyButton": "Terapkan Perubahan",
-      "successMessage": "Halaman PDF berhasil ditata ulang! Klik tombol unduh untuk menyimpan file Anda.",
+      "successMessage": "Halaman PDF berhasil ditata ulang. Klik tombol unduh untuk menyimpan file Anda.",
       "duplicatePage": "Duplikat",
       "deletePage": "Hapus",
       "cannotDeleteLast": "Tidak dapat menghapus halaman terakhir"
@@ -1944,7 +1945,7 @@
       "uploadDescription": "Seret dan letakkan file PDF untuk diperbaiki.",
       "filesTitle": "File untuk Diperbaiki",
       "repairButton": "Perbaiki PDF",
-      "successMessage": "PDF berhasil diperbaiki!"
+      "successMessage": "PDF berhasil diperbaiki"
     },
     "dividePages": {
       "uploadLabel": "Unggah File PDF",
@@ -1957,7 +1958,7 @@
       "grid3x3": "Kisi 3×3",
       "previewInfo": "Setiap halaman akan dibagi berdasarkan opsi yang dipilih.",
       "divideButton": "Bagi Halaman",
-      "successMessage": "Halaman berhasil dibagi!"
+      "successMessage": "Halaman berhasil dibagi"
     },
     "extractAttachments": {
       "uploadLabel": "Unggah File PDF",
@@ -1966,7 +1967,7 @@
       "extractButton": "Ekstrak Lampiran",
       "extractedTitle": "Lampiran yang Diekstraksi",
       "downloadAll": "Unduh Semua",
-      "successMessage": "Lampiran berhasil diekstraksi!"
+      "successMessage": "Lampiran berhasil diekstraksi"
     },
     "extractImages": {
       "uploadLabel": "Unggah File PDF",
@@ -1982,7 +1983,7 @@
       "downloadAll": "Unduh Semua",
       "downloadZip": "Unduh sebagai ZIP",
       "page": "Halaman",
-      "successMessage": "Gambar berhasil diekstraksi! Klik untuk mengunduh gambar satu per satu atau gunakan \"Unduh sebagai ZIP\".",
+      "successMessage": "Gambar berhasil diekstraksi. Klik untuk mengunduh gambar satu per satu atau gunakan \"Unduh sebagai ZIP\".",
       "optionsTitle": "Pengaturan",
       "format": "Format Output",
       "minSize": "Ukuran Minimal (px)"
@@ -1991,7 +1992,7 @@
       "uploadLabel": "Unggah File PDF",
       "uploadDescription": "Seret dan letakkan file PDF di sini, atau klik untuk memilih.",
       "passwordTitle": "Pengaturan Kata Sandi",
-      "privacyNotice": "🔒 Kata sandi Anda diproses secara lokal dan tidak pernah dikirim ke server mana pun.",
+      "privacyNotice": "Kata sandi Anda diproses secara lokal dan tidak pernah dikirim ke server mana pun.",
       "userPasswordLabel": "Kata Sandi Pengguna (untuk membuka dokumen)",
       "userPasswordPlaceholder": "Masukkan kata sandi untuk membuka PDF",
       "userPasswordHint": "Diperlukan untuk membuka dan melihat PDF.",
@@ -2007,19 +2008,19 @@
       "permAccessibility": "Izinkan Aksesibilitas",
       "permAssembly": "Izinkan Perakitan",
       "encryptButton": "Enkripsi PDF",
-      "successMessage": "PDF berhasil dienkripsi!",
+      "successMessage": "PDF berhasil dienkripsi",
       "successHint": "Ingatlah untuk menyimpan kata sandi Anda dengan aman."
     },
     "decryptPdf": {
       "uploadLabel": "Unggah File PDF",
       "uploadDescription": "Seret dan letakkan file PDF yang dienkripsi.",
       "passwordTitle": "Masukkan Kata Sandi",
-      "privacyNotice": "🔒 Kata sandi Anda diproses secara lokal dan tidak pernah dikirim ke server mana pun.",
+      "privacyNotice": "Kata sandi Anda diproses secara lokal dan tidak pernah dikirim ke server mana pun.",
       "passwordLabel": "Kata Sandi PDF",
       "passwordPlaceholder": "Masukkan kata sandi PDF",
       "passwordHint": "Biarkan kosong jika PDF hanya memiliki batasan kata sandi pemilik.",
       "decryptButton": "Dekripsi PDF",
-      "successMessage": "PDF berhasil didekripsi!",
+      "successMessage": "PDF berhasil didekripsi",
       "successHint": "PDF sekarang tidak terkunci dan dapat dibuka tanpa kata sandi.",
       "invalidPassword": "Kata sandi yang Anda masukkan salah. Silakan periksa dan coba lagi."
     },
@@ -2031,7 +2032,7 @@
       "hint": "Klik tombol rotasi pada setiap halaman untuk memutar satu per satu, atau gunakan tombol di atas untuk memutar semua halaman.",
       "rotateAll": "Putar Semua Halaman",
       "rotateButton": "Putar PDF",
-      "successMessage": "Halaman PDF berhasil diputar! Klik tombol unduh untuk menyimpan file Anda.",
+      "successMessage": "Halaman PDF berhasil diputar. Klik tombol unduh untuk menyimpan file Anda.",
       "angle": "Sudut",
       "rotateRight": "Putar Kanan 90°",
       "rotateLeft": "Putar Kiri 90°",
@@ -2049,7 +2050,7 @@
       "applyToAll": "Terapkan ke Semua",
       "rotateButton": "Putar PDF",
       "rotatedCount": "({count} halaman diatur)",
-      "successMessage": "Rotasi berhasil diselesaikan! Klik tombol unduh untuk menyimpan file Anda."
+      "successMessage": "Rotasi berhasil diselesaikan. Klik tombol unduh untuk menyimpan file Anda."
     },
     "addBlankPage": {
       "uploadLabel": "Unggah File PDF",
@@ -2065,7 +2066,7 @@
       "pageSize": "Ukuran Halaman",
       "matchSource": "File Sumber Cocok",
       "addButton": "Tambah Halaman Kosong",
-      "successMessage": "Halaman kosong berhasil ditambahkan! Klik tombol unduh untuk menyimpan file Anda."
+      "successMessage": "Halaman kosong berhasil ditambahkan. Klik tombol unduh untuk menyimpan file Anda."
     },
     "reversePages": {
       "uploadLabel": "Unggah File PDF",
@@ -2073,7 +2074,7 @@
       "infoTitle": "Balikkan Urutan Halaman",
       "infoDescription": "Ini akan membalikkan urutan semua halaman dalam PDF Anda. Halaman terakhir akan menjadi yang pertama, dan seterusnya.",
       "reverseButton": "Balikkan Halaman",
-      "successMessage": "Urutan halaman berhasil dibalik! Klik tombol unduh untuk menyimpan file Anda."
+      "successMessage": "Urutan halaman berhasil dibalik. Klik tombol unduh untuk menyimpan file Anda."
     },
     "alternateMerge": {
       "uploadLabel": "Unggah File PDF",
@@ -2086,7 +2087,7 @@
       "howItWorks": "Cara kerja:",
       "howItWorksDescription": "Halaman disisipkan secara bergantian: Halaman 1 dari File 1, Halaman 1 dari File 2, Halaman 2 dari File 1, Halaman 2 dari File 2, dan seterusnya. Jika dokumen memiliki jumlah halaman berbeda, halaman tambahan akan ditambahkan di akhir.",
       "mergeButton": "Sisipkan PDF Bergantian",
-      "successMessage": "PDF berhasil disisipkan bergantian! Klik tombol unduh untuk menyimpan file Anda."
+      "successMessage": "PDF berhasil disisipkan bergantian. Klik tombol unduh untuk menyimpan file Anda."
     },
     "combineSinglePage": {
       "uploadLabel": "Unggah File PDF",
@@ -2102,7 +2103,7 @@
       "separatorColor": "Warna Pemisah",
       "previewInfo": "{pages} halaman akan digabungkan menjadi 1 halaman {orientation} berkelanjutan.",
       "combineButton": "Gabungkan Halaman",
-      "successMessage": "Halaman berhasil digabungkan! Klik tombol unduh untuk menyimpan file Anda."
+      "successMessage": "Halaman berhasil digabungkan. Klik tombol unduh untuk menyimpan file Anda."
     },
     "addAttachments": {
       "pdfFileTitle": "1. Pilih File PDF",
@@ -2118,7 +2119,7 @@
       "pageRange": "Rentang Halaman",
       "pageRangeHint": "Tentukan halaman mana yang akan dilampiri file.",
       "addButton": "Tambah Lampiran",
-      "successMessage": "Lampiran berhasil ditambahkan! Klik tombol unduh untuk menyimpan file Anda."
+      "successMessage": "Lampiran berhasil ditambahkan. Klik tombol unduh untuk menyimpan file Anda."
     },
     "editAttachments": {
       "uploadLabel": "Unggah File PDF",
@@ -2133,7 +2134,7 @@
       "selectAtLeastOne": "Silakan pilih setidaknya satu lampiran untuk dihapus.",
       "attachmentCount": "lampiran",
       "saveButton": "Simpan Perubahan",
-      "successMessage": "Lampiran berhasil dihapus! Klik tombol unduh untuk menyimpan file Anda."
+      "successMessage": "Lampiran berhasil dihapus. Klik tombol unduh untuk menyimpan file Anda."
     },
     "comparePdfs": {
       "file1Label": "PDF Pertama (Asli)",
@@ -2153,7 +2154,7 @@
       "pageOverview": "Ikhtisar Halaman",
       "fullscreen": "Layar Penuh",
       "exitFullscreen": "Keluar dari Layar Penuh",
-      "successMessage": "Perbandingan selesai! Gunakan mode tampilan dan navigasi halaman untuk menjelajahi perbedaan."
+      "successMessage": "Perbandingan selesai. Gunakan mode tampilan dan navigasi halaman untuk menjelajahi perbedaan."
     },
     "pdfToZip": {
       "uploadLabel": "Unggah File PDF",
@@ -2187,7 +2188,7 @@
       "preserveLineBreaks": "Pertahankan pemisah baris",
       "wrapLines": "Bungkus baris panjang",
       "convertButton": "Konversi ke PDF",
-      "successMessage": "Teks berhasil dikonversi ke PDF! Klik tombol unduh untuk menyimpan file Anda."
+      "successMessage": "Teks berhasil dikonversi ke PDF. Klik tombol unduh untuk menyimpan file Anda."
     },
     "txtToPdf": {
       "uploadLabel": "Unggah File Teks",
@@ -2202,7 +2203,7 @@
       "preserveLineBreaks": "Pertahankan pemisah baris",
       "wrapLines": "Bungkus baris panjang",
       "convertButton": "Konversi ke PDF",
-      "successMessage": "Teks berhasil dikonversi ke PDF! Klik tombol unduh untuk menyimpan file Anda.",
+      "successMessage": "Teks berhasil dikonversi ke PDF. Klik tombol unduh untuk menyimpan file Anda.",
       "modeUpload": "Unggah File",
       "modeText": "Masukkan Teks",
       "enterText": "Masukkan Teks",
@@ -2228,7 +2229,7 @@
       "uploadLabel": "Unggah File JSON",
       "uploadDescription": "Seret dan letakkan file JSON.",
       "convertButton": "Konversi ke PDF",
-      "successMessage": "JSON berhasil dikonversi ke PDF!"
+      "successMessage": "JSON berhasil dikonversi ke PDF"
     },
     "pdfToImage": {
       "uploadLabel": "Unggah File PDF",
@@ -2253,7 +2254,7 @@
       "convertButton": "Konversikan ke Gambar",
       "downloadZip": "Unduh Semua sebagai ZIP",
       "previewTitle": "Gambar yang Dikonversi",
-      "successMessage": "PDF berhasil dikonversi menjadi gambar!"
+      "successMessage": "PDF berhasil dikonversi menjadi gambar"
     },
     "pdfToSvg": {
       "uploadLabel": "Unggah File PDF",
@@ -2268,7 +2269,7 @@
       "downloadZip": "Unduh Semua sebagai ZIP",
       "previewTitle": "SVG yang dikonversi",
       "previewPage": "Halaman",
-      "successMessage": "PDF berhasil dikonversi ke SVG! Klik pada thumbnail untuk melihat pratinjau atau mengunduh file satu per satu."
+      "successMessage": "PDF berhasil dikonversi ke SVG. Klik pada thumbnail untuk melihat pratinjau atau mengunduh file satu per satu."
     },
     "pdfToGreyscale": {
       "uploadLabel": "Unggah File PDF",
@@ -2286,7 +2287,7 @@
       "pageRangePlaceholder": "misal, 1-3, 5, 7",
       "pageRangeHint": "Biarkan kosong untuk semua halaman",
       "convertButton": "Konversi ke Skala Abu-abu",
-      "successMessage": "PDF berhasil dikonversi ke skala abu-abu!"
+      "successMessage": "PDF berhasil dikonversi ke skala abu-abu"
     },
     "pdfToJson": {
       "uploadLabel": "Unggah File PDF",
@@ -2302,7 +2303,7 @@
       "pageRangeHint": "Biarkan kosong untuk semua halaman",
       "previewTitle": "Pratinjau JSON",
       "convertButton": "Ekstrak ke JSON",
-      "successMessage": "PDF berhasil diekstrak ke JSON! Klik tombol unduh untuk menyimpan file Anda."
+      "successMessage": "PDF berhasil diekstrak ke JSON. Klik tombol unduh untuk menyimpan file Anda."
     },
     "ocrPdf": {
       "uploadLabel": "Unggah File PDF",
@@ -2322,7 +2323,7 @@
       "pageRangeHint": "Biarkan kosong untuk semua halaman",
       "processButton": "Mulai OCR",
       "previewTitle": "Pratinjau Teks yang Diekstrak",
-      "successMessage": "OCR berhasil diselesaikan! Klik tombol unduh untuk menyimpan file Anda.",
+      "successMessage": "OCR berhasil diselesaikan. Klik tombol unduh untuk menyimpan file Anda.",
       "infoTitle": "Tentang OCR",
       "infoText": "OCR (Optical Character Recognition) mengekstrak teks dari dokumen terpindai dan gambar. Untuk hasil terbaik, gunakan pindaian berkualitas tinggi dan pilih bahasa yang benar."
     },
@@ -2335,7 +2336,7 @@
       "useObjectStreams": "Gunakan aliran objek untuk kompresi yang lebih baik",
       "useObjectStreamsDesc": "Direkomendasikan untuk ukuran file yang lebih kecil. Nonaktifkan untuk kompatibilitas maksimum dengan pembaca PDF yang lebih lama.",
       "linearizeButton": "Linearisasi PDF",
-      "successMessage": "PDF berhasil dilinearisasi!",
+      "successMessage": "PDF berhasil dilinearisasi",
       "filesProcessed": "File:",
       "pages": "Halaman:",
       "originalSize": "Asli:",
@@ -2364,7 +2365,7 @@
       "orientation": "Orientasi",
       "standardSize": "Ukuran Standar",
       "showingFirst50": "Menampilkan 50 halaman pertama. Unduh JSON untuk data lengkap.",
-      "successMessage": "Dimensi berhasil dianalisis!"
+      "successMessage": "Dimensi berhasil dianalisis"
     },
     "removeRestrictions": {
       "uploadLabel": "Unggah File PDF",
@@ -2376,7 +2377,7 @@
       "info": "Alat ini menghapus pembatasan kata sandi pemilik yang mencegah pencetakan, penyalinan, dan pengeditan. Alat ini berfungsi pada PDF dengan pembatasan izin tetapi tidak dapat menghapus kata sandi pengguna yang diperlukan untuk membuka dokumen.",
       "warning": "Hanya gunakan alat ini pada PDF yang Anda miliki atau memiliki izin untuk memodifikasi. Menghapus pembatasan dari materi berhak cipta tanpa izin dapat melanggar hukum hak cipta.",
       "removeButton": "Hapus Pembatasan",
-      "successMessage": "Pembatasan berhasil dihapus!",
+      "successMessage": "Pembatasan berhasil dihapus",
       "originalSize": "Ukuran Asli:",
       "newSize": "Ukuran Baru:",
       "successHint": "PDF sekarang dapat dicetak, disalin, dan diedit tanpa pembatasan.",
@@ -2394,7 +2395,7 @@
       "removeMetadata": "Hapus Metadata",
       "removeAnnotations": "Hapus Anotasi",
       "sanitizeButton": "Bersihkan PDF",
-      "successMessage": "PDF berhasil dibersihkan!",
+      "successMessage": "PDF berhasil dibersihkan",
       "removedItems": "Dihapus:"
     },
     "flattenPdf": {
@@ -2404,7 +2405,7 @@
       "flattenForms": "Ratakan Bidang Formulir",
       "flattenAnnotations": "Ratakan Anotasi",
       "flattenButton": "Ratakan PDF",
-      "successMessage": "PDF berhasil diratakan!"
+      "successMessage": "PDF berhasil diratakan"
     },
     "removeMetadata": {
       "uploadLabel": "Unggah File PDF",
@@ -2422,7 +2423,7 @@
       "creationDate": "Tanggal Pembuatan",
       "modificationDate": "Tanggal Modifikasi",
       "removeButton": "Hapus Metadata",
-      "successMessage": "Metadata berhasil dihapus!",
+      "successMessage": "Metadata berhasil dihapus",
       "removedFields": "Dihapus:"
     },
     "changePermissions": {
@@ -2430,7 +2431,7 @@
       "uploadDescription": "Seret dan letakkan file PDF di sini, atau klik untuk memilih.",
       "optionsTitle": "Izin Dokumen",
       "passwordTitle": "Pengaturan Kata Sandi",
-      "privacyNotice": "🔒 Kata sandi Anda diproses secara lokal dan tidak pernah dikirim ke server mana pun.",
+      "privacyNotice": "Kata sandi Anda diproses secara lokal dan tidak pernah dikirim ke server mana pun.",
       "currentPasswordLabel": "Kata Sandi Saat Ini (jika PDF dienkripsi)",
       "currentPasswordPlaceholder": "Masukkan kata sandi saat ini",
       "currentPasswordHint": "Diperlukan jika PDF sudah dilindungi kata sandi.",
@@ -2460,7 +2461,7 @@
       "allowAssembly": "Izinkan Perakitan",
       "allowAssemblyDesc": "Pengguna dapat menyisipkan, menghapus, atau memutar halaman",
       "applyButton": "Terapkan Izin",
-      "successMessage": "Izin berhasil diperbarui!",
+      "successMessage": "Izin berhasil diperbarui",
       "successHint": "Untuk penegakan izin penuh, enkripsi PDF dengan kata sandi pemilik.",
       "invalidPassword": "Kata sandi saat ini yang Anda masukkan salah. Silakan periksa dan coba lagi.",
       "passwordRequired": "PDF ini dilindungi kata sandi. Silakan masukkan kata sandi saat ini untuk melanjutkan."
@@ -2488,7 +2489,7 @@
       "orientLandscape": "Lanskap",
       "maintainAspectRatio": "Pertahankan rasio aspek",
       "applyButton": "Perbaiki Ukuran Halaman",
-      "successMessage": "Ukuran halaman berhasil diperbaiki!"
+      "successMessage": "Ukuran halaman berhasil diperbaiki"
     },
     "bookmark": {
       "uploadLabel": "Unggah File PDF",
@@ -2499,7 +2500,7 @@
       "noBookmarks": "Belum ada bookmark. Klik 'Tambahkan Bookmark' untuk membuatnya.",
       "hint": "Klik bookmark untuk melihat pratinjau halamannya. Gunakan +/✎/× untuk menambah anak, mengedit, atau menghapus.",
       "saveButton": "Simpan Bookmark",
-      "successMessage": "Bookmark berhasil disimpan!",
+      "successMessage": "Bookmark berhasil disimpan",
       "sort": "Menyortir",
       "sortByPage": "Urutkan berdasarkan nomor halaman",
       "extractExisting": "Ekstrak Bookmark yang Ada",
@@ -2543,7 +2544,7 @@
       "firstPageSkipped": "Halaman pertama akan dilewati",
       "previewText": "Pratinjau: \"{teks}\"",
       "addButton": "Tambahkan Nomor Halaman",
-      "successMessage": "Nomor halaman berhasil ditambahkan!",
+      "successMessage": "Nomor halaman berhasil ditambahkan",
       "zoomIn": "Perbesar",
       "zoomOut": "Perkecil",
       "zoomReset": "Setel Ulang Zoom",
@@ -2591,7 +2592,7 @@
       "unsupportedImage": "Format gambar tidak didukung. Silakan gunakan PNG atau JPG.",
       "failed": "Gagal menambahkan tanda air.",
       "addButton": "Tambah Tanda Air",
-      "successMessage": "Tanda air berhasil ditambahkan!",
+      "successMessage": "Tanda air berhasil ditambahkan",
       "repeatTitle": "Ulangi Tanda Air",
       "repeatEnable": "Terapkan tanda air berulang di seluruh halaman",
       "repeatSpacingX": "Jarak Horisontal",
@@ -2634,20 +2635,20 @@
       "preview": "Pratinjau",
       "previewHint": "Masukkan teks header atau footer untuk melihat pratinjau",
       "addButton": "Tambah Header & Footer",
-      "successMessage": "Header & footer berhasil ditambahkan!"
+      "successMessage": "Header & footer berhasil ditambahkan"
     },
     "invertColors": {
       "uploadLabel": "Unggah File PDF",
       "uploadDescription": "Seret dan letakkan file PDF.",
       "invertButton": "Balikkan Warna",
-      "successMessage": "Warna berhasil dibalik!"
+      "successMessage": "Warna berhasil dibalik"
     },
     "backgroundColor": {
       "uploadLabel": "Unggah File PDF",
       "uploadDescription": "Seret dan letakkan file PDF.",
       "colorLabel": "Warna Latar Belakang",
       "applyButton": "Terapkan Latar Belakang",
-      "successMessage": "Warna latar belakang berhasil diterapkan!"
+      "successMessage": "Warna latar belakang berhasil diterapkan"
     },
     "textColor": {
       "uploadLabel": "Unggah File PDF",
@@ -2659,7 +2660,7 @@
       "thresholdLabel": "Ambang Batas Kecerahan",
       "thresholdHint": "Sesuaikan untuk mengontrol piksel mana yang terpengaruh",
       "applyButton": "Terapkan Warna Teks",
-      "successMessage": "Warna teks berhasil diterapkan!"
+      "successMessage": "Warna teks berhasil diterapkan"
     },
     "stamps": {
       "uploadLabel": "Unggah File PDF",
@@ -2673,7 +2674,7 @@
       "saveButton": "Simpan PDF Terstempel",
       "viewerNotReady": "Penampil belum siap. Silakan tunggu hingga PDF dimuat.",
       "saveFailed": "Gagal menyimpan PDF terstempel. Silakan coba lagi.",
-      "successMessage": "Stempel berhasil ditambahkan!"
+      "successMessage": "Stempel berhasil ditambahkan"
     },
     "removeAnnotations": {
       "uploadLabel": "Unggah File PDF",
@@ -2681,7 +2682,7 @@
       "optionsTitle": "Opsi Penghapusan",
       "removeAllLabel": "Hapus semua anotasi (komentar, highlight, tautan, dll.)",
       "processButton": "Hapus Anotasi",
-      "successMessage": "Anotasi berhasil dihapus!",
+      "successMessage": "Anotasi berhasil dihapus",
       "removeComments": "Hapus Komentar",
       "removeHighlights": "Hapus Sorotan",
       "removeLinks": "Hapus Tautan"
@@ -2690,7 +2691,7 @@
       "uploadLabel": "Unggah File PDF",
       "uploadDescription": "Seret dan lepas formulir PDF.",
       "saveButton": "Simpan Formulir",
-      "successMessage": "Formulir berhasil disimpan!"
+      "successMessage": "Formulir berhasil disimpan"
     },
     "formCreator": {
       "uploadLabel": "Unggah File PDF",
@@ -2720,7 +2721,7 @@
       "noFieldsYet": "Belum ada kolom yang ditambahkan. Klik pada PDF untuk menambahkan bidang formulir.",
       "page": "Halaman {number}",
       "createButton": "Buat Formulir",
-      "successMessage": "Formulir berhasil dibuat!",
+      "successMessage": "Formulir berhasil dibuat",
       "formOptions": "Opsi Formulir",
       "flattenForm": "Bentuk Ratakan",
       "flattenFormHint": "Jadikan bidang formulir tidak dapat diedit (konversi menjadi konten statis)",
@@ -2805,7 +2806,7 @@
       "uploadDescription": "Seret dan letakkan file PDF.",
       "optionsTitle": "Opsi Deteksi",
       "removeButton": "Terapkan & Hapus Halaman Kosong",
-      "successMessage": "Halaman kosong berhasil dihapus!",
+      "successMessage": "Halaman kosong berhasil dihapus",
       "analyzingPages": "Membaca halaman dan menghitung entropi informasi...",
       "sensitivity": "Ambang Batas Sensitivitas (0-100)",
       "sensitivityHint": "Sensitivitas yang lebih tinggi lebih longgar, membuat halaman dengan sedikit derau pemindaian/tanda air mudah ditandai sebagai kosong. Halaman kosong yang direkomendasikan akan diarsir abu-abu dengan garis diagonal merah. Klik kartu secara langsung untuk mengubah: paksa simpan atau paksa hapus.",
@@ -2821,7 +2822,7 @@
       "uploadDescription": "Seret dan letakkan file PDF.",
       "optionsTitle": "Opsi Daftar Isi",
       "generateButton": "Buat Daftar Isi",
-      "successMessage": "Daftar isi berhasil dibuat!",
+      "successMessage": "Daftar isi berhasil dibuat",
       "options": "Opsi Daftar Isi",
       "tocTitle": "Judul Daftar Isi",
       "tocTitlePlaceholder": "Masukkan judul Daftar Isi...",
@@ -2830,7 +2831,7 @@
       "addBookmark": "Tambahkan entri daftar isi ke bookmark",
       "bookmarkRequired": "Alat ini membuat daftar isi yang dapat diklik dari bookmark PDF yang ada. Pastikan PDF Anda memiliki bookmark sebelum menggunakan alat ini. Anda dapat menambahkan bookmark menggunakan alat Edit Bookmark.",
       "generate": "Buat Daftar Isi",
-      "success": "Daftar isi berhasil dibuat!"
+      "success": "Daftar isi berhasil dibuat"
     },
     "markdownToPdf": {
       "uploadLabel": "Unggah File Penurunan Harga",
@@ -2848,7 +2849,7 @@
       "gfmLabel": "Aktifkan GitHub Flavored Markdown (tabel, daftar tugas, dll.)",
       "syntaxHighlightLabel": "Aktifkan penyorotan sintaksis untuk blok kode",
       "convertButton": "Konversi ke PDF",
-      "successMessage": "PDF berhasil dibuat! Klik unduh untuk menyimpan."
+      "successMessage": "PDF berhasil dibuat. Klik unduh untuk menyimpan."
     },
     "pdfToDocx": {
       "uploadLabel": "Unggah File PDF",
@@ -2857,7 +2858,7 @@
       "preserveFormatting": "Pertahankan pemformatan",
       "extractImages": "Ekstrak gambar",
       "convertButton": "Konversikan ke DOCX",
-      "successMessage": "PDF Anda telah berhasil dikonversi ke DOCX! Klik tombol unduh untuk menyimpan file Anda."
+      "successMessage": "PDF Anda telah berhasil dikonversi ke DOCX. Klik tombol unduh untuk menyimpan file Anda."
     },
     "pdfToMarkdown": {
       "uploadLabel": "Unggah File PDF",
@@ -2871,7 +2872,7 @@
       "convertButton": "Konversikan ke Penurunan Harga",
       "previewTab": "Pratinjau",
       "sourceTab": "Sumber Penurunan Harga",
-      "successMessage": "PDF Anda telah berhasil dikonversi ke Markdown! Klik tombol unduh untuk menyimpan file Anda.",
+      "successMessage": "PDF Anda telah berhasil dikonversi ke Markdown. Klik tombol unduh untuk menyimpan file Anda.",
       "failed": "Gagal mengonversi PDF ke Markdown."
     },
     "pdfToExcel": {
@@ -2881,7 +2882,7 @@
       "detectTables": "Deteksi tabel otomatis",
       "extractNote": "Tabel setiap halaman akan diekstraksi ke lembar terpisah di file Excel.",
       "convertButton": "Konversikan ke Excel",
-      "successTitle": "Konversi Berhasil!",
+      "successTitle": "Konversi Berhasil",
       "successMessage": "Tabel PDF Anda telah diekstraksi ke Excel."
     },
     "pdfToPptx": {
@@ -2895,62 +2896,62 @@
       "highSet": "Tinggi (200 DPI - kualitas lebih baik)",
       "veryHighSet": "Sangat Tinggi (300 DPI - kualitas terbaik)",
       "convertButton": "Konversikan ke PowerPoint",
-      "successTitle": "Konversi Berhasil!",
+      "successTitle": "Konversi Berhasil",
       "successMessage": "PDF Anda telah dikonversi ke PowerPoint. Setiap halaman kini menjadi slide dengan gambar berkualitas penuh."
     },
     "wordToPdf": {
       "uploadLabel": "Unggah Dokumen Word",
       "uploadDescription": "Seret dan lepas dokumen Word (.docx) di sini, atau klik untuk menelusuri.",
       "convertButton": "Konversi ke PDF",
-      "successMessage": "Dokumen Word Anda telah berhasil dikonversi ke PDF!"
+      "successMessage": "Dokumen Word Anda telah berhasil dikonversi ke PDF"
     },
     "psdToPdf": {
       "uploadLabel": "Unggah File PSD",
       "uploadDescription": "Seret dan letakkan file PSD (Photoshop) di sini, atau klik untuk menelusuri.",
       "convertButton": "Konversi ke PDF",
-      "successMessage": "PSD berhasil dikonversi ke PDF! Klik tombol unduh untuk menyimpan file Anda."
+      "successMessage": "PSD berhasil dikonversi ke PDF. Klik tombol unduh untuk menyimpan file Anda."
     },
     "excelToPdf": {
       "uploadLabel": "Unggah Berkas Excel",
       "uploadDescription": "Seret dan lepas file Excel (.xlsx) di sini, atau klik untuk menelusuri.",
       "convertButton": "Konversi ke PDF",
-      "successMessage": "File Excel Anda telah berhasil dikonversi ke PDF!"
+      "successMessage": "File Excel Anda telah berhasil dikonversi ke PDF"
     },
     "pptxToPdf": {
       "uploadLabel": "Unggah File PowerPoint",
       "uploadDescription": "Seret dan lepas file PowerPoint (.pptx) di sini, atau klik untuk menelusuri.",
       "convertButton": "Konversi ke PDF",
-      "successMessage": "File PowerPoint Anda telah berhasil dikonversi ke PDF!"
+      "successMessage": "File PowerPoint Anda telah berhasil dikonversi ke PDF"
     },
     "xpsToPdf": {
       "uploadLabel": "Unggah Berkas XPS",
       "uploadDescription": "Seret dan lepas file XPS di sini, atau klik untuk menelusuri.",
       "convertButton": "Konversi ke PDF",
-      "successMessage": "File XPS Anda telah berhasil dikonversi ke PDF!"
+      "successMessage": "File XPS Anda telah berhasil dikonversi ke PDF"
     },
     "rtfToPdf": {
       "uploadLabel": "Unggah Berkas RTF",
       "uploadDescription": "Seret dan lepas file RTF di sini, atau klik untuk menelusuri.",
       "convertButton": "Konversi ke PDF",
-      "successMessage": "File RTF Anda telah berhasil dikonversi ke PDF!"
+      "successMessage": "File RTF Anda telah berhasil dikonversi ke PDF"
     },
     "epubToPdf": {
       "uploadLabel": "Unggah Berkas EPUB",
       "uploadDescription": "Seret dan lepas file e-book EPUB di sini, atau klik untuk menelusuri.",
       "convertButton": "Konversi ke PDF",
-      "successMessage": "File EPUB Anda telah berhasil dikonversi ke PDF!"
+      "successMessage": "File EPUB Anda telah berhasil dikonversi ke PDF"
     },
     "mobiToPdf": {
       "uploadLabel": "Unggah Berkas MOBI",
       "uploadDescription": "Seret dan lepas file e-book MOBI/AZW di sini, atau klik untuk menelusuri.",
       "convertButton": "Konversi ke PDF",
-      "successMessage": "File MOBI Anda telah berhasil dikonversi ke PDF!"
+      "successMessage": "File MOBI Anda telah berhasil dikonversi ke PDF"
     },
     "fb2ToPdf": {
       "uploadLabel": "Unggah File FB2",
       "uploadDescription": "Seret dan lepas file e-book FB2 di sini, atau klik untuk menelusuri. Mendukung banyak file.",
       "convertButton": "Konversi ke PDF",
-      "successMessage": "File FB2 Anda telah berhasil dikonversi ke PDF!"
+      "successMessage": "File FB2 Anda telah berhasil dikonversi ke PDF"
     },
     "djvuToPdf": {
       "uploadLabel": "Unggah File DJVU",
@@ -2961,8 +2962,8 @@
       "qualityLabel": "Kualitas Gambar",
       "qualityHint": "Kualitas kompresi JPEG untuk halaman",
       "convertButton": "Konversi ke PDF",
-      "successTitle": "Konversi Berhasil!",
-      "successMessage": "File DJVU Anda telah berhasil dikonversi ke PDF!"
+      "successTitle": "Konversi Berhasil",
+      "successMessage": "File DJVU Anda telah berhasil dikonversi ke PDF"
     },
     "deskewPdf": {
       "uploadLabel": "Unggah File PDF yang Dipindai",
@@ -2975,7 +2976,7 @@
       "dpiDesc": "DPI yang lebih tinggi memberikan deteksi yang lebih akurat tetapi membutuhkan waktu lebih lama.",
       "processButton": "Koreksi Kemiringan PDF",
       "downloadAllZip": "Unduh Semua sebagai ZIP",
-      "successMessage": "Kemiringan berkas PDF berhasil dikoreksi!"
+      "successMessage": "Kemiringan berkas PDF berhasil dikoreksi"
     },
     "pdfBooklet": {
       "uploadLabel": "Unggah File PDF",
@@ -2993,7 +2994,7 @@
       "previewLabel": "Pratinjau Tata Letak",
       "previewDesc": "Pratinjau ini menunjukkan bagaimana halaman akan disusun pada setiap lembar.",
       "createButton": "Buat Buklet",
-      "successMessage": "Buklet berhasil dibuat! Klik unduh untuk menyimpan."
+      "successMessage": "Buklet berhasil dibuat. Klik unduh untuk menyimpan."
     },
     "rasterizePdf": {
       "uploadLabel": "Unggah File PDF",
@@ -3006,7 +3007,7 @@
       "pageRangeDesc": "Biarkan kosong untuk mengonversi semua halaman.",
       "bgColorLabel": "Warna Latar Belakang",
       "convertButton": "Rasterisasi",
-      "successMessage": "Rasterisasi selesai! Klik unduh untuk menyimpan file Anda."
+      "successMessage": "Rasterisasi selesai. Klik unduh untuk menyimpan file Anda."
     },
     "emailToPdf": {
       "uploadLabel": "Unggah Berkas Email",
@@ -3018,7 +3019,7 @@
       "includeAttachmentsLabel": "Sertakan daftar lampiran",
       "timezoneLabel": "Zona waktu",
       "convertButton": "Konversi ke PDF",
-      "successMessage": "Email berhasil dikonversi!"
+      "successMessage": "Email berhasil dikonversi"
     },
     "cbzToPdf": {
       "uploadLabel": "Unggah File CBZ",
@@ -3028,7 +3029,7 @@
       "qualityLabel": "Kualitas Gambar",
       "preserveAspectLabel": "Pertahankan rasio aspek",
       "convertButton": "Konversi ke PDF",
-      "successMessage": "Komik berhasil dikonversi!"
+      "successMessage": "Komik berhasil dikonversi"
     },
     "pdfToPdfa": {
       "uploadLabel": "Unggah File PDF",
@@ -3040,7 +3041,7 @@
       "flattenTransparencyLabel": "Meratakan transparansi (diperlukan untuk PDF/A-1b)",
       "convertButton": "Konversikan ke PDF/A",
       "downloadAllZip": "Unduh Semua sebagai ZIP",
-      "successMessage": "Berhasil mengonversi file ke PDF/A!"
+      "successMessage": "Berhasil mengonversi file ke PDF/A"
     },
     "fontToOutline": {
       "uploadLabel": "Unggah File PDF",
@@ -3052,7 +3053,7 @@
       "pageRange": "Rentang Halaman",
       "convertButton": "Ubah Font menjadi Garis Besar",
       "downloadAllZip": "Unduh Semua sebagai ZIP",
-      "successMessage": "File berhasil dikonversi!"
+      "successMessage": "File berhasil dikonversi"
     },
     "extractTables": {
       "uploadLabel": "Unggah File PDF",
@@ -3064,7 +3065,7 @@
       "minRowsLabel": "Baris Minimal",
       "includePageNumbersLabel": "Sertakan nomor halaman dalam keluaran",
       "extractButton": "Ekstrak Tabel",
-      "successMessage": "Tabel berhasil diekstraksi! Klik unduh untuk menyimpan."
+      "successMessage": "Tabel berhasil diekstraksi. Klik unduh untuk menyimpan."
     },
     "ocgManager": {
       "uploadLabel": "Unggah File PDF",
@@ -3072,7 +3073,7 @@
       "layersTitle": "Lapisan PDF",
       "noLayers": "PDF ini tidak memiliki lapisan (OCG).",
       "addLayerLabel": "Tambahkan Lapisan Baru",
-      "successMessage": "Perubahan lapisan berhasil disimpan!"
+      "successMessage": "Perubahan lapisan berhasil disimpan"
     },
     "pdfReader": {
       "uploadLabel": "Buka File PDF",
@@ -3112,7 +3113,7 @@
       "warningText": "Redaksi bersifat permanen. Setelah diterapkan, konten asli tidak dapat dipulihkan.",
       "redactButton": "Sensor {count} Terpilih",
       "redactFailed": "Gagal menerapkan sensor data.",
-      "successMessage": "Teks yang dipilih berhasil disensor! Klik unduh untuk menyimpan.",
+      "successMessage": "Teks yang dipilih berhasil disensor. Klik unduh untuk menyimpan.",
       "previewTitle": "Pratinjau",
       "pagesWithMatches": "Halaman yang cocok:",
       "selectedMatch": "Terpilih",
@@ -3123,7 +3124,7 @@
       "uploadDescription": "Seret dan lepas file PDF di sini untuk simulasi pelipatan 3D.",
       "optionsTitle": "Opsi Posisian & Pelipatan",
       "processButton": "Terapkan Posisian",
-      "successMessage": "PDF pelipatan yang diposisikan berhasil dibuat!",
+      "successMessage": "PDF pelipatan yang diposisikan berhasil dibuat",
       "foldingMode": "Skema Pelipatan",
       "simulate3D": "Simulasi Pelipatan 3D",
       "sheetProgress": "Lembar {current} dari {total}"
@@ -3133,7 +3134,7 @@
       "uploadDescription": "Seret dan lepas PDF di sini untuk mengekstrak kerangka dan grafik untuk rekonstruksi slide.",
       "optionsTitle": "Opsi Rekonstruksi Slide",
       "processButton": "Rekonstruksi Slide (PPTX)",
-      "successMessage": "Rekonstruksi slide berhasil! Klik untuk mengunduh file PPTX.",
+      "successMessage": "Rekonstruksi slide berhasil. Klik untuk mengunduh file PPTX.",
       "outlineExtracting": "Menganalisis struktur dokumen dan mengekstrak kerangka...",
       "chartExtracting": "Memindai dan mengisolasi grafik vektor dan tabel sebagai gambar..."
     },
@@ -3142,7 +3143,7 @@
       "uploadDescription": "Seret dan letakkan PDF AcroForm di sini untuk merancang aturan dependen bidang.",
       "optionsTitle": "Konfigurasi Logika Formulir",
       "processButton": "Injeksi Logika & Simpan",
-      "successMessage": "Logika AcroJS berhasil diinjeksi! Formulir pintar dibuat.",
+      "successMessage": "Logika AcroJS berhasil diinjeksi. Formulir pintar dibuat.",
       "canvasTitle": "Desainer Logika Simpul Glassmorphism",
       "compileError": "Gagal mengompilasi logika AcroJS. Silakan periksa simpul alur yang terhubung."
     },
@@ -3151,7 +3152,7 @@
       "uploadDescription": "Seret dan lepas buku elektronik PDF Anda di sini untuk mengoptimalkan kontras kertas e-Ink.",
       "optionsTitle": "Pengoptimasi Kontras e-Ink",
       "processButton": "Optimalkan & Tebalkan Teks",
-      "successMessage": "Optimalisasi PDF e-Ink selesai! Ukuran file berhasil diperkecil.",
+      "successMessage": "Optimalisasi PDF e-Ink selesai. Ukuran file berhasil diperkecil.",
       "binarizationThreshold": "Ambang Batas Binarisasi Otsu",
       "dilationAmount": "Radius Penebalan Karakter (Dilasi)"
     },
@@ -3160,7 +3161,7 @@
       "uploadDescription": "Seret dan lepas PDF Anda di sini untuk menerapkan segel lilin 3D dan penguncian sertifikat.",
       "optionsTitle": "Segel Lilin & Keamanan Sertifikat",
       "processButton": "Eksekusi Tanda Tangan Segel Lilin",
-      "successMessage": "Implan segel lilin 3D dan enkripsi berbasis sertifikat berhasil diterapkan!",
+      "successMessage": "Implan segel lilin 3D dan enkripsi berbasis sertifikat berhasil diterapkan",
       "waxColor": "Gaya Segel Lilin",
       "signCoordinates": "Penempatan Tanda Tangan"
     },
@@ -3169,70 +3170,70 @@
       "uploadDescription": "Seret & lepas sisi depan dan belakang paspor/kartu identitas untuk menyusun salinan A4.",
       "optionsTitle": "Opsi Posisian Kartu Identitas",
       "processButton": "Susun Tata Letak A4",
-      "successMessage": "Paspor/Kartu Identitas berhasil disusun!"
+      "successMessage": "Paspor/Kartu Identitas berhasil disusun"
     },
     "annotationExporter": {
       "uploadLabel": "Unggah PDF Beranotasi",
       "uploadDescription": "Seret & lepas PDF di sini untuk mengekstrak sorotan, komentar, dan buku catatan kerangka.",
       "optionsTitle": "Opsi Ekstraksi Anotasi",
       "processButton": "Ekstrak Buku Catatan",
-      "successMessage": "Anotasi PDF berhasil diekstrak!"
+      "successMessage": "Anotasi PDF berhasil diekstrak"
     },
     "batchWatermarkRemover": {
       "uploadLabel": "Unggah PDF Bertanda Air",
       "uploadDescription": "Seret & lepas PDF di sini untuk menghapus tanda air latar belakang secara fisik.",
       "optionsTitle": "Opsi Penghapusan Tanda Air",
       "processButton": "Bersihkan Tanda Air",
-      "successMessage": "Tanda air berhasil dihapus secara fisik!"
+      "successMessage": "Tanda air berhasil dihapus secara fisik"
     },
     "smartDataRedactor": {
       "uploadLabel": "Unggah PDF untuk Sensor",
       "uploadDescription": "Seret & lepas PDF di sini untuk memindai & menyensor data privasi secara otomatis.",
       "optionsTitle": "Aturan Sensor Cerdas",
       "processButton": "Sensor Data Sensitif",
-      "successMessage": "Data privasi PDF berhasil disensor!"
+      "successMessage": "Data privasi PDF berhasil disensor"
     },
     "bookmarksAutoGenerator": {
       "uploadLabel": "Unggah PDF",
       "uploadDescription": "Seret & lepas PDF di sini untuk membuat bookmark secara otomatis dari struktur.",
       "optionsTitle": "Opsi Pembuatan Bookmark",
       "processButton": "Simpulkan & Masukkan Bookmark",
-      "successMessage": "Bookmark berhasil dimasukkan ke dalam struktur Outline PDF!"
+      "successMessage": "Bookmark berhasil dimasukkan ke dalam struktur Outline PDF"
     },
     "batchBarcodeInjector": {
       "uploadLabel": "Unggah PDF",
       "uploadDescription": "Seret & lepas PDF di sini untuk menyisipkan Kode QR / Barcode secara massal.",
       "optionsTitle": "Opsi Stempel Presisi Barcode",
       "processButton": "Masukkan Barcode Secara Massal",
-      "successMessage": "Barcode/QR Aset berhasil dimasukkan!"
+      "successMessage": "Barcode/QR Aset berhasil dimasukkan"
     },
     "signatureInkOptimizer": {
       "uploadLabel": "Unggah Foto Tanda Tangan/Stempel",
       "uploadDescription": "Seret & lepas foto tanda tangan untuk mengekstrak lapisan tinta PNG transparan.",
       "optionsTitle": "Pengaturan Pemurni Tinta",
       "processButton": "Murnikan Tanda Tangan Tinta",
-      "successMessage": "Latar belakang tanda tangan/stempel tulisan tangan berhasil difilter!"
+      "successMessage": "Latar belakang tanda tangan/stempel tulisan tangan berhasil difilter"
     },
     "deadLinkDebugger": {
       "uploadLabel": "Unggah PDF untuk Debug",
       "uploadDescription": "Seret & lepas PDF di sini untuk memeriksa tautan hiperaktif interaktif.",
       "optionsTitle": "Pengaturan Pemeriksaan & Pengalihan Tautan Hiperaktif",
       "processButton": "Periksa Tautan Hiperaktif",
-      "successMessage": "Tautan hiperaktif berhasil diverifikasi dan diperbaiki!"
+      "successMessage": "Tautan hiperaktif berhasil diverifikasi dan diperbaiki"
     },
     "interactiveTocGenerator": {
       "uploadLabel": "Unggah PDF",
       "uploadDescription": "Seret & lepas PDF di sini untuk menyusun Daftar Isi interaktif secara otomatis.",
       "optionsTitle": "Opsi Penyisipan Indeks Daftar Isi",
       "processButton": "Buat Daftar Isi Interaktif",
-      "successMessage": "Halaman Daftar Isi interaktif & tautan dua arah berhasil dibuat!"
+      "successMessage": "Halaman Daftar Isi interaktif & tautan dua arah berhasil dibuat"
     },
     "globalInvoiceParser": {
       "uploadLabel": "Unggah PDF Faktur Luar Negeri",
       "uploadDescription": "Seret & lepas PDF faktur di sini untuk menerapkan buku besar nilai tukar secara otomatis.",
       "optionsTitle": "Opsi Nilai Tukar",
       "processButton": "Terjemahkan & Konversi Faktur",
-      "successMessage": "Faktur luar negeri berhasil diterjemahkan dan buku besar konversi lokal berhasil dicap!"
+      "successMessage": "Faktur luar negeri berhasil diterjemahkan dan buku besar konversi lokal berhasil dicap"
     }
   }
 }

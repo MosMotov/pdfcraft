@@ -103,10 +103,10 @@ export function PdfDeskewAlignerTool({ className = '' }: PdfDeskewAlignerToolPro
       {file && (
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8">
           <div className="lg:col-span-8 space-y-4">
-            <Card variant="outlined" className="p-6 bg-zinc-50 dark:bg-zinc-950/40 relative overflow-hidden rounded-[2rem] min-h-[380px] flex flex-col justify-between border-2 border-dashed border-zinc-200 dark:border-zinc-800">
-              <div className="flex items-center justify-between pb-3 border-b border-zinc-200 dark:border-zinc-800">
-                <span className="text-xs font-bold text-zinc-500 flex items-center gap-1.5">
-                  <Compass className="w-4 h-4 text-primary animate-spin" style={{ animationDuration: '6s' }} />
+            <Card variant="outlined" className="p-6 bg-[hsl(var(--color-muted))] relative overflow-hidden rounded-2xl min-h-[380px] flex flex-col justify-between">
+              <div className="flex items-center justify-between pb-3 border-b border-[hsl(var(--color-border))]">
+                <span className="text-xs font-medium text-[hsl(var(--color-muted-foreground))] flex items-center gap-1.5">
+                  <Compass className="w-4 h-4" />
                   {t('pdfDeskewAligner.compassTitle')}
                 </span>
                 <Button variant="ghost" size="sm" onClick={handleClear} disabled={status === 'processing'}>
@@ -115,16 +115,16 @@ export function PdfDeskewAlignerTool({ className = '' }: PdfDeskewAlignerToolPro
               </div>
 
               <div className="flex-1 flex flex-col items-center justify-center p-6 relative">
-                <div className="w-36 h-36 border-4 border-primary/20 rounded-full flex items-center justify-center relative shadow-inner">
-                  <div className="absolute inset-2 border border-zinc-300 dark:border-zinc-700 rounded-full border-dashed" />
-                  <div className="absolute w-1.5 h-16 bg-primary rounded-full origin-bottom -translate-y-8 animate-pulse transform" style={{ transform: 'rotate(-4deg)', transition: 'transform 0.5s ease-in-out' }} />
-                  <Compass className="w-10 h-10 text-primary/45 absolute" />
+                <div className="w-36 h-36 border-2 border-[hsl(var(--color-border))] bg-[hsl(var(--color-card))] rounded-full flex items-center justify-center relative">
+                  <div className="absolute inset-2 border border-[hsl(var(--color-border))] rounded-full border-dashed" />
+                  <div className="absolute w-1.5 h-16 bg-primary rounded-full origin-bottom -translate-y-8 transform" style={{ transform: 'rotate(-4deg)', transition: 'transform 0.5s ease-in-out' }} />
+                  <Compass className="w-10 h-10 text-[hsl(var(--color-muted-foreground)/0.5)] absolute" />
                 </div>
                 <div className="max-w-md text-center mt-6 space-y-2">
-                  <h4 className="text-sm font-bold text-zinc-800 dark:text-zinc-200">
+                  <h4 className="text-sm font-medium text-[hsl(var(--color-foreground))]">
                     {file.name}
                   </h4>
-                  <p className="text-xs text-zinc-400">
+                  <p className="text-xs text-[hsl(var(--color-muted-foreground))]">
                     {t('pdfDeskewAligner.gyroHelp')}
                   </p>
                 </div>
@@ -133,23 +133,23 @@ export function PdfDeskewAlignerTool({ className = '' }: PdfDeskewAlignerToolPro
           </div>
 
           <div className="lg:col-span-4 space-y-6">
-            <Card variant="default" className="p-6 bg-white/40 dark:bg-black/30 backdrop-blur-md border border-zinc-200/50 dark:border-zinc-850 rounded-[2rem] shadow-xl flex flex-col justify-between min-h-[380px]">
+            <Card variant="default" className="p-6 rounded-2xl flex flex-col justify-between min-h-[380px]">
               <div className="space-y-6">
-                <div className="border-b border-zinc-150 dark:border-zinc-800 pb-3 flex items-center gap-2">
-                  <Sliders className="w-5 h-5 text-primary" />
-                  <h3 className="text-sm font-black text-zinc-800 dark:text-zinc-200">{t('pdfDeskewAligner.optionsTitle')}</h3>
+                <div className="border-b border-[hsl(var(--color-border))] pb-3 flex items-center gap-2">
+                  <Sliders className="w-4 h-4 text-[hsl(var(--color-muted-foreground))]" />
+                  <h3 className="text-sm font-medium text-[hsl(var(--color-foreground))]">{t('pdfDeskewAligner.optionsTitle')}</h3>
                 </div>
 
                 <div className="space-y-4 text-xs">
                   <div className="space-y-1">
-                    <label className="text-zinc-500 font-bold flex justify-between">
+                    <label className="text-[hsl(var(--color-muted-foreground))] font-medium flex justify-between">
                       {t('pdfDeskewAligner.dpiLabel')}
-                      <span className="font-mono text-primary font-bold">{dpi} DPI</span>
+                      <span className="font-mono tabular-nums text-[hsl(var(--color-foreground))] font-medium">{dpi} DPI</span>
                     </label>
                     <select
                       value={dpi}
                       onChange={(e) => setDpi(parseInt(e.target.value))}
-                      className="w-full text-xs bg-white dark:bg-zinc-950 border border-zinc-200 dark:border-zinc-800 rounded-xl p-3"
+                      className="w-full text-xs bg-[hsl(var(--color-background))] border border-[hsl(var(--color-border))] rounded-lg p-3"
                     >
                       {t('pdfDeskewAligner.dpi72')}
                       {t('pdfDeskewAligner.dpi150')}
@@ -158,9 +158,9 @@ export function PdfDeskewAlignerTool({ className = '' }: PdfDeskewAlignerToolPro
                   </div>
 
                   <div className="space-y-1">
-                    <label className="text-zinc-500 font-bold flex justify-between">
+                    <label className="text-[hsl(var(--color-muted-foreground))] font-medium flex justify-between">
                       {t('pdfDeskewAligner.thresholdLabel')}
-                      <span className="font-mono text-primary font-bold">{threshold}°</span>
+                      <span className="font-mono tabular-nums text-[hsl(var(--color-foreground))] font-medium">{threshold}°</span>
                     </label>
                     <input
                       type="range"
@@ -168,27 +168,27 @@ export function PdfDeskewAlignerTool({ className = '' }: PdfDeskewAlignerToolPro
                       max="30"
                       value={threshold}
                       onChange={(e) => setThreshold(parseInt(e.target.value))}
-                      className="w-full h-1.5 bg-zinc-200 dark:bg-zinc-800 rounded-lg appearance-none cursor-pointer accent-primary"
+                      className="w-full h-1.5 bg-[hsl(var(--color-muted))] rounded-lg appearance-none cursor-pointer accent-primary"
                     />
                   </div>
                 </div>
               </div>
 
-              <div className="pt-6 border-t border-zinc-150 dark:border-zinc-800 mt-6">
+              <div className="pt-6 border-t border-[hsl(var(--color-border))] mt-6">
                 {status === 'complete' && resultBlob ? (
                   <DownloadButton
                     file={resultBlob}
                     filename={`${file.name.replace(/\.[^/.]+$/, '')}_aligned.pdf`}
                     variant="primary"
                     size="lg"
-                    className="w-full py-4 font-bold shadow-lg shadow-primary/25 rounded-2xl"
+                    className="w-full py-4 font-medium"
                     showFileSize
                   />
                 ) : (
                   <Button
                     variant="primary"
                     size="lg"
-                    className="w-full py-4 font-bold rounded-2xl flex items-center justify-center gap-2"
+                    className="w-full py-4 font-medium flex items-center justify-center gap-2"
                     onClick={handleDeskew}
                     disabled={status === 'processing'}
                   >

@@ -24,7 +24,6 @@ import {
   Settings2, 
   Trash2, 
   Check, 
-  Sparkles, 
   HelpCircle,
   ShieldCheck,
   Languages,
@@ -99,7 +98,7 @@ export function OCRPDFTool({ className = '' }: OCRPDFToolProps) {
       if (status === 'processing') {
         time += 0.05;
         
-        ctx.strokeStyle = 'rgba(168, 85, 247, 0.25)'; // Purple mesh
+        ctx.strokeStyle = 'rgba(59, 130, 246, 0.25)'; // Blue ink mesh
         ctx.lineWidth = 1;
 
         const cols = 15;
@@ -143,25 +142,22 @@ export function OCRPDFTool({ className = '' }: OCRPDFToolProps) {
           ctx.stroke();
         }
 
-        // Purple scanner laser line sliding top-to-bottom
+        // Scanner line sliding top-to-bottom
         const laserY = (canvas.height / 2) + (canvas.height / 2.3) * Math.sin(time * 0.7);
         const gradient = ctx.createLinearGradient(0, laserY, canvas.width, laserY);
-        gradient.addColorStop(0, 'rgba(168, 85, 247, 0)');
-        gradient.addColorStop(0.5, 'rgba(168, 85, 247, 0.95)');
-        gradient.addColorStop(1, 'rgba(168, 85, 247, 0)');
+        gradient.addColorStop(0, 'rgba(59, 130, 246, 0)');
+        gradient.addColorStop(0.5, 'rgba(59, 130, 246, 0.9)');
+        gradient.addColorStop(1, 'rgba(59, 130, 246, 0)');
 
         ctx.strokeStyle = gradient;
-        ctx.lineWidth = 4;
-        ctx.shadowColor = 'rgba(168, 85, 247, 0.8)';
-        ctx.shadowBlur = 12;
+        ctx.lineWidth = 2;
         ctx.beginPath();
         ctx.moveTo(10, laserY);
         ctx.lineTo(canvas.width - 10, laserY);
         ctx.stroke();
-        ctx.shadowBlur = 0; // Reset
       } else {
-        // Flat static tech grids in idle state
-        ctx.strokeStyle = 'rgba(255, 255, 255, 0.05)';
+        // Flat static grid in idle state
+        ctx.strokeStyle = 'rgba(113, 113, 122, 0.15)';
         ctx.lineWidth = 0.5;
         for (let x = 0; x < canvas.width; x += 20) {
           ctx.beginPath();
@@ -389,23 +385,23 @@ export function OCRPDFTool({ className = '' }: OCRPDFToolProps) {
       {/* Error Block */}
       {error && (
         <div className="p-4 rounded-2xl bg-red-50 dark:bg-red-950/20 border border-red-200 dark:border-red-900/50 text-red-700 dark:text-red-400">
-          <p className="text-sm font-semibold">{error}</p>
+          <p className="text-sm font-medium">{error}</p>
         </div>
       )}
 
       {/* File metadata bar */}
       {file && (
-        <Card variant="outlined" className="p-4 flex items-center justify-between border-2 border-[hsl(var(--color-primary)/0.25)] rounded-2xl">
+        <Card variant="outlined" className="p-4 flex items-center justify-between rounded-2xl">
           <div className="flex items-center gap-3">
-            <div className="w-10 h-10 rounded-xl bg-[hsl(var(--color-primary)/0.1)] flex items-center justify-center">
-              <svg className="w-5 h-5 text-[hsl(var(--color-primary))]" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+            <div className="w-10 h-10 rounded-lg bg-[hsl(var(--color-muted))] flex items-center justify-center">
+              <svg className="w-5 h-5 text-[hsl(var(--color-muted-foreground))]" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
                 <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
                 <polyline points="14 2 14 8 20 8" />
               </svg>
             </div>
             <div>
-              <p className="font-semibold text-sm text-[hsl(var(--color-foreground))]">{file.file.name}</p>
-              <p className="text-xs text-[hsl(var(--color-muted-foreground))]">{formatSize(file.file.size)}</p>
+              <p className="font-medium text-sm text-[hsl(var(--color-foreground))]">{file.file.name}</p>
+              <p className="slug">{formatSize(file.file.size)}</p>
             </div>
           </div>
           <Button variant="ghost" size="sm" onClick={handleRemoveFile} disabled={isProcessing}>
@@ -420,19 +416,19 @@ export function OCRPDFTool({ className = '' }: OCRPDFToolProps) {
           
           {/* LEFT: OCR Options */}
           <div className="lg:col-span-7 flex flex-col justify-between">
-            <Card variant="default" className="flex-1 p-6 rounded-[2rem] border border-white/20 dark:border-zinc-800/40 bg-white/40 dark:bg-black/30 backdrop-blur-md flex flex-col justify-between shadow-xl space-y-6">
+            <Card variant="default" className="flex-1 p-6 rounded-2xl flex flex-col justify-between space-y-6">
               
               <div className="space-y-4 flex-1">
                 <div className="border-b border-[hsl(var(--color-border))] pb-3">
-                  <h3 className="text-base font-bold text-[hsl(var(--color-foreground))] flex items-center gap-2">
-                    <Settings2 className="w-5 h-5 text-[hsl(var(--color-primary))]" />
+                  <h3 className="text-base font-medium text-[hsl(var(--color-foreground))] flex items-center gap-2">
+                    <Settings2 className="w-4 h-4 text-[hsl(var(--color-muted-foreground))]" />
                     {t('ocr.optionsTitle')}
                   </h3>
                 </div>
 
                 {/* Multi language choice */}
                 <div className="space-y-2">
-                  <label className="text-xs font-bold text-[hsl(var(--color-muted-foreground))] uppercase tracking-wider flex items-center gap-1.5">
+                  <label className="text-xs font-medium text-[hsl(var(--color-muted-foreground))] flex items-center gap-1.5">
                     <Languages className="w-4 h-4" /> {t('ocr.selectLang')}
                   </label>
                   <div className="flex flex-wrap gap-1.5">
@@ -443,10 +439,10 @@ export function OCRPDFTool({ className = '' }: OCRPDFToolProps) {
                         onClick={() => toggleLanguage(lang)}
                         disabled={isProcessing}
                         className={`
-                          px-3 py-1.5 rounded-xl text-xs font-bold transition-all border
+                          px-3 py-1.5 rounded-lg text-xs font-medium transition-colors border
                           ${languages.includes(lang)
-                            ? 'bg-[hsl(var(--color-primary))] text-white border-[hsl(var(--color-primary))]'
-                            : 'bg-white/50 dark:bg-zinc-800/50 text-zinc-600 border-[hsl(var(--color-border))]'
+                            ? 'bg-[hsl(var(--color-primary))] text-[hsl(var(--color-primary-foreground))] border-[hsl(var(--color-primary))]'
+                            : 'bg-[hsl(var(--color-card))] text-[hsl(var(--color-muted-foreground))] border-[hsl(var(--color-border))]'
                           }
                         `}
                       >
@@ -459,7 +455,7 @@ export function OCRPDFTool({ className = '' }: OCRPDFToolProps) {
                 <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
                   {/* Format Output */}
                   <div>
-                    <label className="block text-[11px] font-bold text-[hsl(var(--color-muted-foreground))] uppercase tracking-wider mb-2">
+                    <label className="block text-[11px] font-medium text-[hsl(var(--color-muted-foreground))] mb-2">
                       {t('ocr.outputFormat')}
                     </label>
                     <Select
@@ -476,7 +472,7 @@ export function OCRPDFTool({ className = '' }: OCRPDFToolProps) {
 
                   {/* Resolution scale */}
                   <div>
-                    <label className="block text-[11px] font-bold text-[hsl(var(--color-muted-foreground))] uppercase tracking-wider mb-2">
+                    <label className="block text-[11px] font-medium text-[hsl(var(--color-muted-foreground))] mb-2">
                       {t('ocr.accuracyTitle')}
                     </label>
                     <Select
@@ -492,7 +488,7 @@ export function OCRPDFTool({ className = '' }: OCRPDFToolProps) {
 
                   {/* Range */}
                   <div>
-                    <label className="block text-[11px] font-bold text-[hsl(var(--color-muted-foreground))] uppercase tracking-wider mb-2">
+                    <label className="block text-[11px] font-medium text-[hsl(var(--color-muted-foreground))] mb-2">
                       {t('ocr.specifyPages')}
                     </label>
                     <input
@@ -501,17 +497,17 @@ export function OCRPDFTool({ className = '' }: OCRPDFToolProps) {
                       onChange={(e) => setPageRange(e.target.value)}
                       placeholder={t('ocr.pagesPlaceholder')}
                       disabled={isProcessing}
-                      className="w-full px-3 py-2 rounded-xl border border-[hsl(var(--color-border))] bg-white dark:bg-zinc-800 text-xs focus:ring-1 focus:ring-[hsl(var(--color-primary))]"
+                      className="w-full px-3 py-2 rounded-lg border border-[hsl(var(--color-border))] bg-[hsl(var(--color-background))] text-xs focus:ring-1 focus:ring-[hsl(var(--color-primary))]"
                     />
                   </div>
                 </div>
 
                 {/* Contrast enhancement toggle */}
-                <div className="flex items-center justify-between p-3.5 rounded-2xl bg-white/50 dark:bg-zinc-800/40 border border-[hsl(var(--color-border))] transition-all hover:border-[hsl(var(--color-primary)/0.4)]">
+                <div className="flex items-center justify-between p-4 rounded-xl bg-[hsl(var(--color-muted))] border border-[hsl(var(--color-border))] transition-colors hover:border-[hsl(var(--color-primary)/0.4)]">
                   <div className="space-y-0.5 pr-3">
                     <div className="flex items-center gap-2">
-                      <SlidersHorizontal className="w-4 h-4 text-[hsl(var(--color-primary))]" />
-                      <span className="text-xs font-bold text-[hsl(var(--color-foreground))]">
+                      <SlidersHorizontal className="w-4 h-4 text-[hsl(var(--color-muted-foreground))]" />
+                      <span className="text-xs font-medium text-[hsl(var(--color-foreground))]">
                         {t('ocr.enhanceContrast')}
                       </span>
                     </div>
@@ -527,7 +523,7 @@ export function OCRPDFTool({ className = '' }: OCRPDFToolProps) {
                       disabled={isProcessing}
                       className="sr-only peer"
                     />
-                    <div className="w-9 h-5 bg-zinc-200 dark:bg-zinc-700 peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-zinc-300 after:border after:rounded-full after:h-4 after:w-4 after:transition-all peer-checked:bg-[hsl(var(--color-primary))]"></div>
+                    <div className="w-9 h-5 bg-zinc-200 dark:bg-zinc-700 peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-zinc-300 after:border after:rounded-full after:h-4 after:w-4 after:transition peer-checked:bg-[hsl(var(--color-primary))]"></div>
                   </label>
                 </div>
               </div>
@@ -537,7 +533,7 @@ export function OCRPDFTool({ className = '' }: OCRPDFToolProps) {
                 <Button
                   variant="primary"
                   size="lg"
-                  className="w-full py-4 font-bold shadow-lg flex items-center justify-center gap-2"
+                  className="w-full py-4 font-medium flex items-center justify-center gap-2"
                   onClick={handleOCR}
                   disabled={!canProcess}
                 >
@@ -549,9 +545,9 @@ export function OCRPDFTool({ className = '' }: OCRPDFToolProps) {
             </Card>
           </div>
 
-          {/* RIGHT: 3D Holographic Wireframe Scan visualizer */}
+          {/* RIGHT: scan visualizer */}
           <div className="lg:col-span-5 flex flex-col justify-between">
-            <Card variant="outlined" className="flex-1 p-6 bg-zinc-950 border-2 border-dashed border-[hsl(var(--color-border))] rounded-[2rem] flex flex-col items-center justify-center relative overflow-hidden shadow-inner h-full min-h-[380px]">
+            <Card variant="outlined" className="flex-1 p-6 bg-[hsl(var(--color-muted))] rounded-2xl flex flex-col items-center justify-center relative overflow-hidden h-full min-h-[380px]">
               
               {/* Scan grid canvas */}
               <div className="relative w-full aspect-video flex items-center justify-center z-10">
@@ -559,20 +555,19 @@ export function OCRPDFTool({ className = '' }: OCRPDFToolProps) {
                 {/* Floating alert */}
                 {status === 'processing' && (
                   <div className="absolute inset-0 flex flex-col items-center justify-center pointer-events-none">
-                    <div className="px-3 py-1.5 rounded-full bg-purple-500/10 border border-purple-500/20 text-purple-400 font-bold text-[10px] tracking-widest uppercase animate-pulse">
-                      Analyzing Pixels
+                    <div className="px-3 py-1.5 rounded-full bg-[hsl(var(--color-card))] border border-[hsl(var(--color-border))] text-[hsl(var(--color-muted-foreground))] font-medium text-[10px]">
+                      Analyzing pixels
                     </div>
                   </div>
                 )}
               </div>
 
               {/* Info text box */}
-              <div className="w-full mt-4 bg-zinc-900/50 border border-zinc-800 rounded-2xl p-4 z-20 space-y-1.5">
-                <h4 className="text-[10px] font-black tracking-widest text-purple-400 uppercase flex items-center gap-1.5">
-                  <Sparkles className="w-4 h-4 text-purple-400" />
+              <div className="w-full mt-4 bg-[hsl(var(--color-card))] border border-[hsl(var(--color-border))] rounded-xl p-4 z-20 space-y-1.5">
+                <h4 className="text-xs font-medium text-[hsl(var(--color-foreground))]">
                   {t('ocr.advantageTitle')}
                 </h4>
-                <p className="text-[10px] text-zinc-400 leading-relaxed pl-1">
+                <p className="text-[10px] text-[hsl(var(--color-muted-foreground))] leading-relaxed">
                   {t.rich('ocr.advantageDesc', {
                     b: (chunks) => <b>{chunks}</b>
                   })}
@@ -598,13 +593,13 @@ export function OCRPDFTool({ className = '' }: OCRPDFToolProps) {
 
       {/* Complete Outcomes screen */}
       {status === 'complete' && result && (
-        <Card variant="default" className="p-8 rounded-[2.5rem] bg-white/40 dark:bg-black/30 backdrop-blur-md border border-white/20 dark:border-zinc-800/40 text-center space-y-6 shadow-2xl">
+        <Card variant="default" className="p-8 rounded-2xl text-center space-y-6">
           <div className="w-16 h-16 rounded-full bg-emerald-500/10 text-emerald-500 flex items-center justify-center mx-auto">
             <ShieldCheck className="w-10 h-10" />
           </div>
 
           <div className="space-y-2 max-w-sm mx-auto">
-            <h3 className="text-base font-extrabold text-[hsl(var(--color-foreground))]">{t('ocr.successTitle')}</h3>
+            <h3 className="text-base font-medium text-[hsl(var(--color-foreground))]">{t('ocr.successTitle')}</h3>
             <p className="text-xs text-[hsl(var(--color-muted-foreground))]">
               {outputFormat === 'searchable-pdf' 
                 ? t('ocr.successSearchablePdf') 
@@ -616,21 +611,21 @@ export function OCRPDFTool({ className = '' }: OCRPDFToolProps) {
           {/* Stats Bar */}
           {stats && (
             <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 max-w-lg mx-auto py-1">
-              <div className="p-3 rounded-2xl bg-zinc-100 dark:bg-zinc-800/60 border border-[hsl(var(--color-border))] text-center">
-                <p className="text-[10px] uppercase font-bold text-[hsl(var(--color-muted-foreground))]">{t('ocr.statsPages')}</p>
-                <p className="text-base font-extrabold text-[hsl(var(--color-foreground))]">{stats.pageCount || 1}</p>
+              <div className="p-3 rounded-xl bg-[hsl(var(--color-muted))] border border-[hsl(var(--color-border))] text-center">
+                <p className="text-[10px] font-medium text-[hsl(var(--color-muted-foreground))]">{t('ocr.statsPages')}</p>
+                <p className="text-base font-medium tabular-nums text-[hsl(var(--color-foreground))]">{stats.pageCount || 1}</p>
               </div>
-              <div className="p-3 rounded-2xl bg-zinc-100 dark:bg-zinc-800/60 border border-[hsl(var(--color-border))] text-center">
-                <p className="text-[10px] uppercase font-bold text-[hsl(var(--color-muted-foreground))]">{t('ocr.statsWords')}</p>
-                <p className="text-base font-extrabold text-[hsl(var(--color-foreground))]">{stats.totalWords || 0}</p>
+              <div className="p-3 rounded-xl bg-[hsl(var(--color-muted))] border border-[hsl(var(--color-border))] text-center">
+                <p className="text-[10px] font-medium text-[hsl(var(--color-muted-foreground))]">{t('ocr.statsWords')}</p>
+                <p className="text-base font-medium tabular-nums text-[hsl(var(--color-foreground))]">{stats.totalWords || 0}</p>
               </div>
-              <div className="p-3 rounded-2xl bg-zinc-100 dark:bg-zinc-800/60 border border-[hsl(var(--color-border))] text-center">
-                <p className="text-[10px] uppercase font-bold text-[hsl(var(--color-muted-foreground))]">{t('ocr.statsChars')}</p>
-                <p className="text-base font-extrabold text-[hsl(var(--color-foreground))]">{stats.totalChars || 0}</p>
+              <div className="p-3 rounded-xl bg-[hsl(var(--color-muted))] border border-[hsl(var(--color-border))] text-center">
+                <p className="text-[10px] font-medium text-[hsl(var(--color-muted-foreground))]">{t('ocr.statsChars')}</p>
+                <p className="text-base font-medium tabular-nums text-[hsl(var(--color-foreground))]">{stats.totalChars || 0}</p>
               </div>
-              <div className="p-3 rounded-2xl bg-zinc-100 dark:bg-zinc-800/60 border border-[hsl(var(--color-border))] text-center">
-                <p className="text-[10px] uppercase font-bold text-[hsl(var(--color-muted-foreground))]">{t('ocr.statsConfidence')}</p>
-                <p className="text-base font-extrabold text-emerald-600 dark:text-emerald-400">{stats.avgConfidence || 92}%</p>
+              <div className="p-3 rounded-xl bg-[hsl(var(--color-muted))] border border-[hsl(var(--color-border))] text-center">
+                <p className="text-[10px] font-medium text-[hsl(var(--color-muted-foreground))]">{t('ocr.statsConfidence')}</p>
+                <p className="text-base font-medium tabular-nums text-[hsl(var(--color-foreground))]">{stats.avgConfidence ? `${stats.avgConfidence}%` : "—"}</p>
               </div>
             </div>
           )}
@@ -644,7 +639,7 @@ export function OCRPDFTool({ className = '' }: OCRPDFToolProps) {
               }`}
               variant="primary"
               size="lg"
-              className="flex-1 font-bold shadow-lg min-w-[140px]"
+              className="flex-1 font-medium min-w-[140px]"
               showFileSize
             />
 
@@ -653,7 +648,7 @@ export function OCRPDFTool({ className = '' }: OCRPDFToolProps) {
                 variant="secondary"
                 size="lg"
                 onClick={handleOpenInEditor}
-                className="flex-1 font-bold border-2 border-[hsl(var(--color-primary)/0.4)] text-[hsl(var(--color-primary))] hover:bg-[hsl(var(--color-primary)/0.08)] flex items-center justify-center gap-2 min-w-[160px]"
+                className="flex-1 font-medium border-2 border-[hsl(var(--color-primary)/0.4)] text-[hsl(var(--color-primary))] hover:bg-[hsl(var(--color-primary)/0.08)] flex items-center justify-center gap-2 min-w-[160px]"
               >
                 <ExternalLink className="w-4 h-4" />
                 {t('ocr.openInEditor')}
@@ -665,7 +660,7 @@ export function OCRPDFTool({ className = '' }: OCRPDFToolProps) {
                 variant="outline"
                 size="lg"
                 onClick={handleCopy}
-                className="font-bold flex items-center justify-center gap-2"
+                className="font-medium flex items-center justify-center gap-2"
               >
                 {copied ? <CheckCheck className="w-4 h-4 text-emerald-500" /> : <Copy className="w-4 h-4" />}
                 {copied ? t('ocr.copied') : t('ocr.copyText')}
@@ -677,14 +672,14 @@ export function OCRPDFTool({ className = '' }: OCRPDFToolProps) {
 
       {/* Pure text/JSON preview box */}
       {textPreview && (
-        <Card variant="outlined" size="lg" className="rounded-3xl shadow-sm space-y-3">
+        <Card variant="outlined" size="lg" className="rounded-2xl shadow-sm space-y-3">
           <div className="flex items-center justify-between border-b border-[hsl(var(--color-border))] pb-3">
             <div className="flex items-center gap-2">
-              <FileText className="w-4 h-4 text-[hsl(var(--color-primary))]" />
-              <h3 className="text-sm font-bold text-[hsl(var(--color-foreground))]">
+              <FileText className="w-4 h-4 text-[hsl(var(--color-muted-foreground))]" />
+              <h3 className="text-sm font-medium text-[hsl(var(--color-foreground))]">
                 {t('ocr.previewTitle')}
               </h3>
-              <span className="px-2 py-0.5 rounded-md text-[10px] font-bold bg-zinc-100 dark:bg-zinc-800 text-zinc-600 dark:text-zinc-400 uppercase">
+              <span className="px-2 py-0.5 rounded-md text-[10px] font-mono bg-[hsl(var(--color-muted))] text-[hsl(var(--color-muted-foreground))]">
                 {outputFormat}
               </span>
             </div>
@@ -693,7 +688,7 @@ export function OCRPDFTool({ className = '' }: OCRPDFToolProps) {
               variant="ghost"
               size="sm"
               onClick={handleCopy}
-              className="text-xs font-semibold flex items-center gap-1.5 h-8 px-2.5 text-[hsl(var(--color-primary))]"
+              className="text-xs font-medium flex items-center gap-1.5 h-8 px-2.5 text-[hsl(var(--color-primary))]"
             >
               {copied ? <CheckCheck className="w-3.5 h-3.5 text-emerald-500" /> : <Copy className="w-3.5 h-3.5" />}
               {copied ? t('ocr.copied') : t('ocr.copyText')}

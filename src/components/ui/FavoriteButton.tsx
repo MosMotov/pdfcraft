@@ -21,7 +21,7 @@ export interface FavoriteButtonProps {
 const sizeClasses = {
     sm: {
         button: 'w-7 h-7',
-        icon: 'w-3.5 h-3.5',
+        icon: 'w-4 h-4',
         label: 'text-xs',
     },
     md: {
@@ -68,7 +68,7 @@ export function FavoriteButton({
                 aria-hidden="true"
             >
                 <div
-                    className={`${sizeConfig.button} rounded-full bg-[hsl(var(--color-secondary)/0.3)] flex items-center justify-center`}
+                    className={`${sizeConfig.button} rounded-lg flex items-center justify-center`}
                 >
                     <Star className={`${sizeConfig.icon} text-[hsl(var(--color-muted-foreground)/0.5)]`} />
                 </div>
@@ -86,10 +86,9 @@ export function FavoriteButton({
             type="button"
             onClick={handleClick}
             className={`
-        inline-flex items-center gap-2 
-        transition-all duration-200
+        group inline-flex items-center gap-2
         focus:outline-none focus-visible:ring-2 focus-visible:ring-[hsl(var(--color-ring))] focus-visible:ring-offset-2
-        rounded-full
+        rounded-lg
         ${className}
       `}
             aria-label={favorite ? t('tools.favorite.remove') : t('tools.favorite.add')}
@@ -98,23 +97,20 @@ export function FavoriteButton({
         >
             <div
                 className={`
-          ${sizeConfig.button} 
-          rounded-full 
+          ${sizeConfig.button}
+          rounded-lg
           flex items-center justify-center
-          transition-all duration-200
-          ${favorite
-                        ? 'bg-amber-100 dark:bg-amber-900/30 hover:bg-amber-200 dark:hover:bg-amber-900/50'
-                        : 'bg-[hsl(var(--color-secondary)/0.5)] hover:bg-[hsl(var(--color-secondary))]'
-                    }
+          transition-colors duration-[var(--transition-fast)]
+          group-hover:bg-[hsl(var(--color-muted))]
         `}
             >
                 <Star
                     className={`
-            ${sizeConfig.icon} 
-            transition-all duration-200
+            ${sizeConfig.icon}
+            transition-colors duration-[var(--transition-fast)]
             ${favorite
-                            ? 'text-amber-500 fill-amber-500 scale-110'
-                            : 'text-[hsl(var(--color-muted-foreground))] hover:text-amber-400'
+                            ? 'text-[hsl(var(--color-primary))] fill-current'
+                            : 'text-[hsl(var(--color-muted-foreground))] group-hover:text-[hsl(var(--color-foreground))]'
                         }
           `}
                 />
@@ -122,12 +118,12 @@ export function FavoriteButton({
             {showLabel && (
                 <span
                     className={`
-            ${sizeConfig.label} 
+            ${sizeConfig.label}
             font-medium
-            transition-colors duration-200
+            transition-colors duration-[var(--transition-fast)]
             ${favorite
-                            ? 'text-amber-600 dark:text-amber-400'
-                            : 'text-[hsl(var(--color-muted-foreground))] hover:text-[hsl(var(--color-foreground))]'
+                            ? 'text-[hsl(var(--color-foreground))]'
+                            : 'text-[hsl(var(--color-muted-foreground))] group-hover:text-[hsl(var(--color-foreground))]'
                         }
           `}
                 >

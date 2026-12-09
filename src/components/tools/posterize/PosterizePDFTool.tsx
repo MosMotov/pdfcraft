@@ -447,7 +447,7 @@ export function PosterizePDFTool({ className = '' }: PosterizePDFToolProps) {
           role="status"
         >
           <p className="text-sm font-medium">
-            {tTools('posterizePdf.successMessage') || 'PDF posterized successfully! Click the download button to save your file.'}
+            {tTools('posterizePdf.successMessage') || 'PDF posterized. Click the download button to save your file.'}
           </p>
         </div>
       )}

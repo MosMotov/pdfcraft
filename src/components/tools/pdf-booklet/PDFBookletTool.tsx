@@ -202,7 +202,7 @@ export function PDFBookletTool({ className = '' }: PDFBookletToolProps) {
                                         onClick={() => setPaperSize(size)}
                                         disabled={isProcessing}
                                         className={`
-                      px-4 py-2 rounded-[var(--radius-md)] border text-sm font-medium uppercase
+                      px-4 py-2 rounded-[var(--radius-md)] border text-sm font-medium capitalize
                       transition-colors duration-200
                       ${paperSize === size
                                                 ? 'border-[hsl(var(--color-primary))] bg-[hsl(var(--color-primary))] text-[hsl(var(--color-primary-foreground))]'
@@ -391,7 +391,7 @@ export function PDFBookletTool({ className = '' }: PDFBookletToolProps) {
                     role="status"
                 >
                     <p className="text-sm font-medium">
-                        {tTools('pdfBooklet.successMessage') || 'Booklet created successfully! Click download to save.'}
+                        {tTools('pdfBooklet.successMessage') || 'Booklet created. Click download to save.'}
                     </p>
                 </div>
             )}

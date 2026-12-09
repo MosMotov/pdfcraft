@@ -246,14 +246,14 @@ export function AIPDFReflowerTool({ className = '' }: AIPDFReflowerToolProps) {
 
       {/* Error Block */}
       {error && (
-        <div className="p-4 rounded-2xl bg-red-50 dark:bg-red-950/20 border border-red-200 dark:border-red-900/50 text-red-700 dark:text-red-400 animate-in fade-in">
-          <p className="text-sm font-semibold">{error}</p>
+        <div className="p-4 rounded-2xl bg-red-500/10 border border-red-500/20 text-red-700 dark:text-red-400 animate-in fade-in">
+          <p className="text-sm font-medium">{error}</p>
         </div>
       )}
 
       {/* File metadata status block */}
       {file && (
-        <Card variant="outlined" className="p-4 flex items-center justify-between border-2 border-[hsl(var(--color-primary)/0.25)] rounded-2xl">
+        <Card variant="outlined" className="p-4 flex items-center justify-between rounded-2xl">
           <div className="flex items-center gap-3">
             <svg className="w-10 h-10 text-red-500" viewBox="0 0 24 24" fill="currentColor">
               <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6z" />
@@ -261,11 +261,11 @@ export function AIPDFReflowerTool({ className = '' }: AIPDFReflowerToolProps) {
               <text x="7" y="17" fontSize="6" fill="white" fontWeight="bold">PDF</text>
             </svg>
             <div>
-              <p className="font-semibold text-sm text-[hsl(var(--color-foreground))] truncate max-w-[280px]" title={file.name}>
+              <p className="font-medium text-sm text-[hsl(var(--color-foreground))] truncate max-w-[280px]" title={file.name}>
                 {file.name}
               </p>
-              <p className="text-xs text-[hsl(var(--color-muted-foreground))]">
-                {totalPages > 0 ? `${totalPages} ${t('pdfToCbz.pagesLabel') || 'pages'}` : t('aiPdfReflower.scanningMetadata')} • {(file.size / (1024 * 1024)).toFixed(2)} MB
+              <p className="slug">
+                {totalPages > 0 ? `${totalPages} ${t('pdfToCbz.pagesLabel') || 'pages'}` : t('aiPdfReflower.scanningMetadata')} · {(file.size / (1024 * 1024)).toFixed(2)} MB
               </p>
             </div>
           </div>
@@ -286,10 +286,10 @@ export function AIPDFReflowerTool({ className = '' }: AIPDFReflowerToolProps) {
           
           {/* LEFT: Controls Panel */}
           <div className="lg:col-span-5 space-y-6">
-            <Card variant="default" className="p-6 rounded-[2rem] shadow-xl border border-white/20 dark:border-zinc-800/40 bg-white/40 dark:bg-black/30 backdrop-blur-md space-y-6">
+            <Card variant="default" className="p-6 rounded-2xl space-y-6">
               <div className="border-b border-[hsl(var(--color-border))] pb-3">
-                <h3 className="text-base font-bold text-[hsl(var(--color-foreground))] flex items-center gap-2">
-                  <Settings2 className="w-5 h-5 text-[hsl(var(--color-primary))]" />
+                <h3 className="text-base font-medium text-[hsl(var(--color-foreground))] flex items-center gap-2">
+                  <Settings2 className="w-4 h-4 text-[hsl(var(--color-muted-foreground))]" />
                   {t('aiPdfReflower.optionsTitle')}
                 </h3>
                 <p className="text-xs text-[hsl(var(--color-muted-foreground))] mt-1">
@@ -299,7 +299,7 @@ export function AIPDFReflowerTool({ className = '' }: AIPDFReflowerToolProps) {
 
               {/* Theme selection */}
               <div className="space-y-2">
-                <label className="text-xs font-bold uppercase tracking-wider text-[hsl(var(--color-muted-foreground))] flex items-center gap-1.5">
+                <label className="text-xs font-medium text-[hsl(var(--color-muted-foreground))] flex items-center gap-1.5">
                   <Compass className="w-4 h-4" />
                   {t('aiPdfReflower.themeLabel')}
                 </label>
@@ -313,8 +313,8 @@ export function AIPDFReflowerTool({ className = '' }: AIPDFReflowerToolProps) {
                     <button
                       key={thm.id}
                       onClick={() => setTheme(thm.id as any)}
-                      className={`p-2.5 rounded-xl text-center text-xs font-bold transition-all ${thm.bg} ${
-                        theme === thm.id ? 'ring-2 ring-[hsl(var(--color-primary))] scale-95 shadow-sm' : 'opacity-80 hover:opacity-100'
+                      className={`p-2 rounded-lg text-center text-xs font-medium transition-opacity ${thm.bg} ${
+                        theme === thm.id ? 'ring-2 ring-[hsl(var(--color-primary))]' : 'opacity-80 hover:opacity-100'
                       }`}
                     >
                       {thm.name}
@@ -325,15 +325,15 @@ export function AIPDFReflowerTool({ className = '' }: AIPDFReflowerToolProps) {
 
               {/* Font Size adjustments */}
               <div className="space-y-2">
-                <label className="text-xs font-bold uppercase tracking-wider text-[hsl(var(--color-muted-foreground))] flex items-center justify-between">
+                <label className="text-xs font-medium text-[hsl(var(--color-muted-foreground))] flex items-center justify-between">
                   <span className="flex items-center gap-1.5"><Type className="w-4 h-4" /> {t('aiPdfReflower.fontSizeLabel')}</span>
-                  <span className="font-mono font-bold text-xs">{fontSize}px</span>
+                  <span className="font-mono tabular-nums text-xs">{fontSize}px</span>
                 </label>
                 <div className="flex items-center gap-4">
                   <Button
                     variant="secondary"
                     size="sm"
-                    className="flex-1 font-bold"
+                    className="flex-1 font-medium"
                     onClick={() => setFontSize(Math.max(12, fontSize - 1))}
                   >
                     A-
@@ -344,12 +344,12 @@ export function AIPDFReflowerTool({ className = '' }: AIPDFReflowerToolProps) {
                     max="28"
                     value={fontSize}
                     onChange={(e) => setFontSize(Number(e.target.value))}
-                    className="flex-[2] h-1.5 bg-zinc-200 dark:bg-zinc-700 rounded-lg appearance-none cursor-pointer"
+                    className="flex-[2] h-1 bg-[hsl(var(--color-border))] rounded-lg appearance-none cursor-pointer accent-[hsl(var(--color-primary))]"
                   />
                   <Button
                     variant="secondary"
                     size="sm"
-                    className="flex-1 font-bold"
+                    className="flex-1 font-medium"
                     onClick={() => setFontSize(Math.min(28, fontSize + 1))}
                   >
                     A+
@@ -359,29 +359,29 @@ export function AIPDFReflowerTool({ className = '' }: AIPDFReflowerToolProps) {
 
               {/* Export Panel with Pulley Pull-rope effect */}
               <div className="border-t border-[hsl(var(--color-border))] pt-6 space-y-4 relative">
-                <label className="text-xs font-bold uppercase tracking-wider text-[hsl(var(--color-muted-foreground))] flex items-center gap-1.5">
+                <label className="text-xs font-medium text-[hsl(var(--color-muted-foreground))] flex items-center gap-1.5">
                   <Download className="w-4 h-4" />
                   {t('aiPdfReflower.pullToExport')}
                 </label>
                 
                 <div className="grid grid-cols-3 gap-2">
-                  <Button variant="secondary" className="text-xs font-bold flex flex-col gap-1 py-4" onClick={() => handleExportFormat('markdown')}>
-                    <FileText className="w-4 h-4 text-emerald-500" />
+                  <Button variant="secondary" className="text-xs font-medium flex flex-col gap-1 py-4" onClick={() => handleExportFormat('markdown')}>
+                    <FileText className="w-4 h-4 text-[hsl(var(--color-muted-foreground))]" />
                     Markdown
                   </Button>
-                  <Button variant="secondary" className="text-xs font-bold flex flex-col gap-1 py-4" onClick={() => handleExportFormat('epub')}>
-                    <BookOpen className="w-4 h-4 text-amber-500" />
-                    EPUB Ebook
+                  <Button variant="secondary" className="text-xs font-medium flex flex-col gap-1 py-4" onClick={() => handleExportFormat('epub')}>
+                    <BookOpen className="w-4 h-4 text-[hsl(var(--color-muted-foreground))]" />
+                    EPUB
                   </Button>
-                  <Button variant="secondary" className="text-xs font-bold flex flex-col gap-1 py-4" onClick={() => handleExportFormat('json')}>
-                    <AlignLeft className="w-4 h-4 text-blue-500" />
-                    Structured JSON
+                  <Button variant="secondary" className="text-xs font-medium flex flex-col gap-1 py-4" onClick={() => handleExportFormat('json')}>
+                    <AlignLeft className="w-4 h-4 text-[hsl(var(--color-muted-foreground))]" />
+                    JSON
                   </Button>
                 </div>
 
-                {/* 3D Physical pull rope visual item for wow effect */}
+                {/* Pull cord (exports Markdown) */}
                 <div className="flex flex-col items-center mt-6 pt-4 relative group">
-                  <div className="w-1 bg-zinc-300 dark:bg-zinc-700 h-16 rounded-full relative transition-all duration-300 transform group-hover:h-20" 
+                  <div className="w-1 bg-[hsl(var(--color-border))] h-16 rounded-full relative transition-transform duration-300" 
                        style={{ 
                          transform: isPulling ? 'translateY(15px) scaleY(0.8)' : 'translateY(0) scaleY(1)'
                        }}
@@ -389,27 +389,22 @@ export function AIPDFReflowerTool({ className = '' }: AIPDFReflowerToolProps) {
                     {/* Ring puller */}
                     <div 
                       onClick={() => handleExportFormat('markdown')}
-                      className={`absolute bottom-0 -left-3.5 w-8 h-8 rounded-full border-4 border-amber-500/80 bg-amber-500/25 flex items-center justify-center cursor-pointer shadow-lg hover:scale-110 active:scale-95 transition-all ${
-                        isPulling ? 'animate-ping' : ''
-                      }`}
+                      className="absolute bottom-0 -left-3.5 w-8 h-8 rounded-full border-4 border-[hsl(var(--color-muted-foreground)/0.5)] bg-[hsl(var(--color-muted))] flex items-center justify-center cursor-pointer active:scale-[0.98] transition-transform"
                     >
-                      <div className="w-2.5 h-2.5 rounded-full bg-amber-500" />
+                      <div className="w-2 h-2 rounded-full bg-[hsl(var(--color-muted-foreground))]" />
                     </div>
                   </div>
-                  <span className="text-[10px] text-zinc-400 dark:text-zinc-500 mt-2 tracking-wider">{t('aiPdfReflower.pullToExportHint')}</span>
+                  <span className="text-xs text-[hsl(var(--color-muted-foreground))] mt-2">{t('aiPdfReflower.pullToExportHint')}</span>
                 </div>
               </div>
             </Card>
           </div>
 
-          {/* RIGHT: 3D Perspective Phone Simulator */}
+          {/* RIGHT: phone preview */}
           <div className="lg:col-span-7 flex justify-center">
             
-            {/* Phone Outer container with custom CSS perspective perspective-[1200px] */}
-            <div className="relative w-[340px] h-[640px] rounded-[3.5rem] p-3.5 bg-zinc-800 shadow-[0_30px_70px_rgba(0,0,0,0.45)] border-4 border-zinc-700/80 transform rotate-y-6 hover:rotate-y-0 transition-transform duration-500 group overflow-hidden">
-              
-              {/* Glossy glare reflection overlay */}
-              <div className="absolute inset-0 bg-gradient-to-tr from-transparent via-white/5 to-transparent pointer-events-none z-20" />
+            {/* Phone frame */}
+            <div className="relative w-[340px] h-[640px] rounded-[3.5rem] p-3 bg-zinc-800 shadow-lg border-4 border-zinc-700/80 overflow-hidden">
 
               {/* Speaker / Camera Notch */}
               <div className="absolute top-6 left-1/2 -translate-x-1/2 w-32 h-6 bg-black rounded-full z-30 flex items-center justify-center">
@@ -418,15 +413,12 @@ export function AIPDFReflowerTool({ className = '' }: AIPDFReflowerToolProps) {
               </div>
 
               {/* Screen Content */}
-              <div className={`w-full h-full rounded-[2.8rem] overflow-hidden pt-10 pb-6 transition-all duration-300 relative border flex flex-col ${getThemeClass()}`}>
+              <div className={`w-full h-full rounded-[2.75rem] overflow-hidden pt-10 pb-6 transition-colors duration-300 relative border flex flex-col ${getThemeClass()}`}>
                 
                 {/* Simulated Header */}
-                <div className="px-5 pb-3 border-b border-inherit flex items-center justify-between text-xs font-bold opacity-60">
-                  <span>AI Reflow Reader</span>
-                  <span className="flex items-center gap-1.5">
-                    <span>Page {paragraphs[0]?.pageNum || 1}</span>
-                    <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse" />
-                  </span>
+                <div className="px-5 pb-3 border-b border-inherit flex items-center justify-between text-xs font-medium opacity-60">
+                  <span>Reflow reader</span>
+                  <span className="tabular-nums">Page {paragraphs[0]?.pageNum || 1}</span>
                 </div>
 
                 {/* Main Scrollable View */}
@@ -435,19 +427,19 @@ export function AIPDFReflowerTool({ className = '' }: AIPDFReflowerToolProps) {
                     switch (p.type) {
                       case 'h1':
                         return (
-                          <h1 key={idx} className="font-extrabold text-lg mt-4 mb-2 border-l-4 border-amber-500 pl-2 leading-snug">
+                          <h1 key={idx} className="font-medium text-lg mt-4 mb-2 border-l-2 border-current pl-2 leading-snug">
                             {p.text}
                           </h1>
                         );
                       case 'h2':
                         return (
-                          <h2 key={idx} className="font-bold text-base mt-3 mb-1 leading-snug">
+                          <h2 key={idx} className="font-medium text-base mt-3 mb-1 leading-snug">
                             {p.text}
                           </h2>
                         );
                       case 'h3':
                         return (
-                          <h3 key={idx} className="font-bold text-sm mt-2 mb-1 leading-snug opacity-90">
+                          <h3 key={idx} className="font-medium text-sm mt-2 mb-1 leading-snug opacity-90">
                             {p.text}
                           </h3>
                         );
@@ -468,7 +460,7 @@ export function AIPDFReflowerTool({ className = '' }: AIPDFReflowerToolProps) {
                 </div>
 
                 {/* Simulated Bottom Navigation */}
-                <div className="pt-2 border-t border-inherit flex items-center justify-center text-[10px] font-bold opacity-40">
+                <div className="pt-2 border-t border-inherit flex items-center justify-center text-[11px] font-medium opacity-40">
                   <span>PDFCraft Mobile Reflower v1.0</span>
                 </div>
 

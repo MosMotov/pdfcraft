@@ -36,7 +36,7 @@
   },
   "common": {
     "brand": "PDFCraft",
-    "tagline": "Instrumente PDF Profesionale - Gratuite și Private",
+    "tagline": "Instrumente PDF care rulează în browser",
     "navigation": {
       "home": "Acasă",
       "tools": "Instrumente",
@@ -129,7 +129,7 @@
       "finish": "Finalizează",
       "skip": "Omite",
       "stepOf": "din",
-      "welcomeTitle": "Bine ai venit la PDFCraft!",
+      "welcomeTitle": "Bine ai venit la PDFCraft",
       "welcomeMessage": "Dorești un tur scurt pentru a învăța cum să folosești instrumentele noastre PDF? Durează doar un minut.",
       "helpButton": "Tur de Ajutor"
     },
@@ -179,7 +179,7 @@
       "uploadDescription": "Utilizează potrivirea marginilor prin transformarea Hough pentru a detecta axa grilei și a îndrepta paginile fără pierderi, asigurând o aliniere orizontală perfectă.",
       "optionsTitle": "Setări aliniere înclinare",
       "processButton": "Execută alinierea fizică a înclinării",
-      "successMessage": "Axele scanate ale documentului au fost aliniate orizontal cu succes!",
+      "successMessage": "Axele scanate ale documentului au fost aliniate orizontal cu succes",
       "compassTitle": "Aliniator de margini giroscopic",
       "clearButton": "Curăță",
       "gyroHelp": "Setați opțiunile de detectare în dreapta. Senzorii giroscopici aliniază paginile orizontal.",
@@ -194,7 +194,7 @@
       "uploadDescription": "Împarte inteligent pliul din mijloc și redistribuie coloanele din stânga și dreapta pe verticală într-un aspect lizibil cu o singură coloană.",
       "optionsTitle": "Setări de redistribuire a aspectului",
       "processButton": "Execută redistribuirea fără pierderi",
-      "successMessage": "Fluxul pe două coloane al lucrării academice a fost redistribuit cu succes pe o singură coloană!",
+      "successMessage": "Fluxul pe două coloane al lucrării academice a fost redistribuit cu succes pe o singură coloană",
       "previewTitle": "Vizualizare simulare pagină pliată 3D",
       "clearButton": "Curăță",
       "splitRatio": "Raport de decalaj al pliului din mijloc",
@@ -207,7 +207,7 @@
       "uploadDescription": "Scalați și centrați pagini de diverse dimensiuni (cum ar fi A3, Letter, facturi personalizate) la dimensiuni uniforme ale colii de machetă.",
       "optionsTitle": "Setări de redimensionare uniformă",
       "processButton": "Unificarea dimensiunilor machetei",
-      "successMessage": "Paginile PDF cu dimensiuni diferite au fost unificate cu succes la o dimensiune standard!",
+      "successMessage": "Paginile PDF cu dimensiuni diferite au fost unificate cu succes la o dimensiune standard",
       "magnifierTitle": "Tavă 3D pentru pagini uniforme de dimensiuni multiple",
       "clearButton": "Curăță",
       "loadedFiles": "S-au încărcat {count} documente cu dimensiuni multiple",
@@ -225,7 +225,7 @@
       "uploadDescription": "Aplică îmbunătățirea locală a histogramei CLAHE pentru a albi umbrele pătate și pentru a intensifica puternic semnăturile albastre/negre și cerneala roșie a ștampilei.",
       "optionsTitle": "Setări de amplificare a contrastului cernelii",
       "processButton": "Execută înălbirea fundalului",
-      "successMessage": "Contrastul liniilor scrise de mână și al ștampilei roșii a fost purificat cu succes!",
+      "successMessage": "Contrastul liniilor scrise de mână și al ștampilei roșii a fost purificat cu succes",
       "magnifierTitle": "Lentilă de contrast iluminată (Trageți pentru a curăța petele de pe hârtie)",
       "clearButton": "Curăță",
       "inkTitle": "Cerneală olografă / Semnături",
@@ -242,7 +242,7 @@
       "uploadDescription": "Introduceți numărul total de pagini și densitatea hârtiei (GSM) pentru a modela și calcula lățimea în mm a cotorului de legare și pentru a compila aspectul cutelor de imprimare.",
       "optionsTitle": "Setări cotor pentru legarea cărților",
       "processButton": "Compilați coperta pentru legarea cărților",
-      "successMessage": "Grosimea cotorului de legare a fost calculată și coperta cu linii de pliere a fost generată cu succes!",
+      "successMessage": "Grosimea cotorului de legare a fost calculată și coperta cu linii de pliere a fost generată cu succes",
       "magnifierTitle": "Model 3D de pliere pentru legarea cărților (Trageți cu mouse-ul pentru a roti)",
       "spineWidthText": "Grosime estimată cotor: {width} mm",
       "spineTextLabel": "Text gravat pe cotor",
@@ -260,7 +260,7 @@
       "uploadDescription": "Faceți clic oriunde pe foaia de previzualizare pentru a ancora etichete interactive strălucitoare „semnează aici” și semne de carte ghid pentru indexul de derulare.",
       "optionsTitle": "Setări etichetă de ancorare interactivă",
       "processButton": "Introduceți ghidul radar pentru semnătură",
-      "successMessage": "Ancorele interactive pentru semnătură și indicatoarele de navigare au fost integrate cu succes!",
+      "successMessage": "Ancorele interactive pentru semnătură și indicatoarele de navigare au fost integrate cu succes",
       "anchorLabelDefault": "Semnați aici / Faceți clic pentru a plasa",
       "magnifierTitle": "Panou de ancorare radar acord (Faceți clic pe previzualizare pentru a plasa semnăturile)",
       "clearButton": "Curăță",
@@ -272,7 +272,7 @@
       "uploadDescription": "Rescrie matricea ferestrei de vizualizare MediaBox. Decupează fizic regiunile locale fără redare în imagini neclare, păstrând vectorii clari.",
       "optionsTitle": "Setări pentru decuparea laser fără pierderi",
       "processButton": "Decupează matricea locală fără pierderi",
-      "successMessage": "Secțiunea desenului de înaltă rezoluție a fost decupată fără pierderi!",
+      "successMessage": "Secțiunea desenului de înaltă rezoluție a fost decupată fără pierderi",
       "magnifierTitle": "Matrice de decupare laser (Trageți și scalați marginile vizuale)",
       "clearButton": "Curăță",
       "targetPageLabel": "Pagina țintă pentru decupat",
@@ -284,7 +284,7 @@
       "uploadDescription": "Extinde marginea hârtiei fără pierderi pentru a îmbina o grilă de 200 pt, linii de caiet liniate sau schițe de aspect Cornell alături de marginile diapozitivelor.",
       "optionsTitle": "Setări pânză schițe",
       "processButton": "Îmbinați pânza pentru schițe",
-      "successMessage": "Grilele de schițe au fost îmbinate cu succes alături de marginile paginii!",
+      "successMessage": "Grilele de schițe au fost îmbinate cu succes alături de marginile paginii",
       "previewTitle": "Previzualizare schițe pliate 3D (Faceți clic pentru a comuta animația de pliere)",
       "foldPad": "Restrânge plierea",
       "unfoldPad": "Extinde plierea",
@@ -302,7 +302,7 @@
       "uploadDescription": "Aranjați grilele de fotografii de buletin pe hârtie foto standard de 5\"/6\" cu precizie și marcaje fizice de tăiere punctate.",
       "optionsTitle": "Setări de aranjare prepress",
       "processButton": "Execută prepress matrice aranjare",
-      "successMessage": "Prepress-ul matricei de fotografii de pașaport și marcajele de tăiere au fost aplicate cu succes!",
+      "successMessage": "Prepress-ul matricei de fotografii de pașaport și marcajele de tăiere au fost aplicate cu succes",
       "previewTitle": "Masă de aranjare din lemn pre-flight (Aliniere magnetică automată)",
       "clearButton": "Curăță",
       "photoSpecLabel": "Specificații fotografie țintă",
@@ -318,7 +318,7 @@
       "uploadDescription": "Analizează valoarea facturii și calculează automat rata de schimb local, generând un card de registru de schimb valutar localizat premium.",
       "optionsTitle": "Setări globale de conversie a facturii",
       "processButton": "Execută analiza și conversia facturii",
-      "successMessage": "Registrul ratei de schimb a fost ștampilat pe factura străină cu succes!",
+      "successMessage": "Registrul ratei de schimb a fost ștampilat pe factura străină cu succes",
       "previewTitle": "Plan de simulare a contului convertit de factură inteligentă",
       "clearButton": "Curăță",
       "convertedSuccess": "Convertit cu succes",
@@ -337,7 +337,7 @@
       "uploadDescription": "Acceptă fișiere PDF sau imagini JPG/PNG. Sistemul le va alinia și compila pe o pagină de aspect A4 standard.",
       "optionsTitle": "Setări de aranjare carduri de identitate",
       "processButton": "Generează foaia de aranjare buletine",
-      "successMessage": "Cardurile de identitate au fost aranjate cu succes pe o foaie A4 standard!",
+      "successMessage": "Cardurile de identitate au fost aranjate cu succes pe o foaie A4 standard",
       "previewTitle": "Panou de previzualizare aspect buletine (Grile de aspect cu aliniere magnetică)",
       "clearButton": "Curăță",
       "frontLabel": "FAȚĂ (Față)",
@@ -355,7 +355,7 @@
       "uploadDescription": "Deserializează automat fluxurile de marcaje PDF, extragând evidențierile fluorescente și notele de comentarii în rezumate structurate.",
       "optionsTitle": "Filtrare extragere marcaje",
       "processButton": "Extrageți nota de rezumat PDF",
-      "successMessage": "Toate evidențierile și notele comentatorilor au fost extrase cu succes!",
+      "successMessage": "Toate evidențierile și notele comentatorilor au fost extrase cu succes",
       "previewTitle": "Panou previzualizare rezumat extragere",
       "clearButton": "Curăță",
       "formatLabel": "Format document exportat",
@@ -373,7 +373,7 @@
       "uploadDescription": "Localizează modelele de fundal repetate și marcajele de text, eliminând fluxurile de conținut ale filigranului cu păstrarea vectorilor fizici.",
       "optionsTitle": "Parametri de curățare a filigranului",
       "processButton": "Execută curățarea fluxului",
-      "successMessage": "Toate straturile de fundal cu filigran potrivite au fost eliminate cu succes!",
+      "successMessage": "Toate straturile de fundal cu filigran potrivite au fost eliminate cu succes",
       "previewTitle": "Sandbox de precizie pentru eliminarea filigranului",
       "clearButton": "Curăță",
       "emptyStateDescription": "Identifică cuvintele cheie din fluxul de conținut Tj/TJ și curăță automat aspectele repetate de fundal, păstrând rezoluția nativă a vectorilor.",
@@ -386,7 +386,7 @@
       "uploadDescription": "Utilizează potrivirea prin regex. Descoperă automat e-mailuri, numere de telefon și ID-uri, aplicând blocuri negre opace pentru a ascunde datele.",
       "optionsTitle": "Setări filtre de redactare",
       "processButton": "Execută redactarea confidențialității",
-      "successMessage": "Toate datele confidențiale sensibile au fost mascate și eliminate cu succes!",
+      "successMessage": "Toate datele confidențiale sensibile au fost mascate și eliminate cu succes",
       "previewTitle": "Masă de previzualizare redactare date confidențiale",
       "clearButton": "Curăță",
       "emptyStateDescription": "Descoperă și ascunde categoriile sensibile vizate, eliminând complet fluxurile de text ale glyph-urilor corespunzătoare din PDF.",
@@ -401,7 +401,7 @@
       "uploadDescription": "Examinează dimensiunea textului și diferențele de înălțime ale paginii pentru a analiza inteligent indicii capitolelor, injectând structuri de contur în fișierul PDF binar.",
       "optionsTitle": "Strategii automate de structurare a semnelor de carte",
       "processButton": "Generează semne de carte pentru structură",
-      "successMessage": "Structura semnelor de carte pentru capitole a fost calculată și injectată cu succes!",
+      "successMessage": "Structura semnelor de carte pentru capitole a fost calculată și injectată cu succes",
       "previewTitle": "Arbore ierarhic de contur dinamic 3D",
       "clearButton": "Curăță",
       "emptyStateDescription": "Inspectează dimensiunea fontului titlului și etichetele ierarhice precum „Capitolul 1” pentru a compila bare laterale de navigare cu semne de carte extensibile.",
@@ -416,7 +416,7 @@
       "uploadDescription": "Primește o listă de linkuri sau active text, compilând coduri QR / coduri de bare pentru a le suprapune pe coordonatele specificate ale paginii.",
       "optionsTitle": "Parametri suprapunere cod de bare în lot",
       "processButton": "Poziționați și injectați coduri de bare în lot",
-      "successMessage": "Loturile de coduri QR / coduri de bare au fost injectate cu succes!",
+      "successMessage": "Loturile de coduri QR / coduri de bare au fost injectate cu succes",
       "previewTitle": "Spațiu de lucru pentru grila de aliniere vizuală a codurilor de bare",
       "clearButton": "Curăță",
       "gridLabel": "Originea este în colțul din stânga jos (X: {xPos}pt, Y: {yPos}pt)",
@@ -432,7 +432,7 @@
       "uploadDescription": "Aplică extragerea crominanței pentru a elimina detaliile umbrelor hârtiei întunecate și pentru a înălbi fundalul pătat, păstrând ștampilele cu fidelitate ridicată.",
       "optionsTitle": "Parametri prag de extragere a cernelii",
       "processButton": "Extrageți ștampila cu fidelitate ridicată",
-      "successMessage": "Fundalul semnăturii și al ștampilei a fost eliminat cu succes!",
+      "successMessage": "Fundalul semnăturii și al ștampilei a fost eliminat cu succes",
       "previewTitle": "Panou de extragere a ștampilei cu semnătură",
       "clearButton": "Curăță",
       "emptyStateDescription": "Glisați factorii de purificare pentru a înălbi pixelii de umbră ai foii gri și pentru a evidenția ștampilele roșii cu fidelitate ridicată.",
@@ -448,7 +448,7 @@
       "uploadDescription": "Parcurge structurile paginii interne pentru a testa declanșatorii acțiunii /URI, executând verificarea legăturilor active și anularea redirecționărilor.",
       "optionsTitle": "Opțiuni de verificare a hyperlinkurilor",
       "processButton": "Inițiați diagnosticarea legăturilor",
-      "successMessage": "Legăturile inactive au fost diagnosticate și anulate cu succes!",
+      "successMessage": "Legăturile inactive au fost diagnosticate și anulate cu succes",
       "previewTitle": "Hartă ierarhică de diagnosticare a hyperlinkurilor interactive",
       "clearButton": "Curăță",
       "detectingText": "Se verifică starea de accesibilitate a URL-ului...",
@@ -462,7 +462,7 @@
       "uploadDescription": "Analizează titlurile pentru a formata aspecte elegante ale foilor de index frontal, legând declanșatorii de legături de ancorare interactive GoTo de anteturi.",
       "optionsTitle": "Opțiuni pentru cuprins cu două fețe",
       "processButton": "Injectați cuprinsul interactiv bidirecțional",
-      "successMessage": "Pagina frontală a cuprinsului interactiv a fost îmbinată cu succes!",
+      "successMessage": "Pagina frontală a cuprinsului interactiv a fost îmbinată cu succes",
       "previewTitle": "Previzualizare simulare cuprins pliat interactiv",
       "clearButton": "Curăță",
       "emptyStateDescription": "Construiește o foaie elegantă de cuprins cu legături active, ancorând ghidajele „Înapoi la cuprins” pe marginile foii.",
@@ -554,23 +554,23 @@
       "nextPage": "Următor",
       "prevPair": "Perechea de pagini anterioară",
       "pagePairIndex": "Pagina {current} din {total}",
-      "insertedPage": "📂 Pagină inserată",
-      "deletedPage": "❌ Pagină ștearsă",
-      "detectedDiff": "⚠️ S-a detectat {percent}% diferență semantică",
-      "noDiff": "✅ Nicio diferență (Identic)",
+      "insertedPage": "Pagină inserată",
+      "deletedPage": "Pagină ștearsă",
+      "detectedDiff": "S-a detectat {percent}% diferență semantică",
+      "noDiff": "Nicio diferență (Identic)",
       "fullscreenTooltip": "Comutare comparare pe tot ecranul",
       "nextPair": "Perechea de pagini următoare",
       "originalVersion": " (Original)",
       "pageIndex": "Pagina {page}",
-      "removedText": "❌ Text șters",
-      "modifiedText": "⚠️ Text modificat",
-      "paragraphMovedRight": "➡️ Paragraf mutat în jos",
-      "insertedPageTitle": "📂 Pagină inserată",
+      "removedText": "Text șters",
+      "modifiedText": "Text modificat",
+      "paragraphMovedRight": "Paragraf mutat în jos",
+      "insertedPageTitle": "Pagină inserată",
       "insertedPageDesc": "Această pagină a fost adăugată în documentul modificat. Versiunea originală nu are o machetă corespunzătoare, fiind aliniată automat.",
       "modifiedVersion": " (Modificat)",
-      "addedText": "💚 Text adăugat",
+      "addedText": "Text adăugat",
       "paragraphMovedLeft": "⬅️ Paragraf mutat din secțiunea precedentă",
-      "deletedPageTitle": "❌ Pagină ștearsă",
+      "deletedPageTitle": "Pagină ștearsă",
       "deletedPageDesc": "Această pagină a fost ștearsă complet în documentul modificat. Aliniată cu o completare goală pentru a păstra fluxurile de pagini ulterioare."
     },
     "compress": {
@@ -592,9 +592,9 @@
       "optimizeGraphics": "Optimizarea elementelor grafice încorporate",
       "clearMetadata": "Eliminarea completă a metadatelor despre autor și editor",
       "processingButton": "Se optimizează fluxul de date al machetei...",
-      "successTitle": "Optimizare finalizată!",
+      "successTitle": "Optimizare finalizată",
       "zipDownload": "Descărcați ZIP ({count} fișiere)",
-      "successDone": "Documentul PDF a fost optimizat local!",
+      "successDone": "Documentul PDF a fost optimizat local",
       "sizeInfo": "Dimensiune inițială: {size} MB • S-au curățat fragmentele învechite și fluxurile de metadate local."
     },
     "deepSanitize": {
@@ -612,7 +612,7 @@
       "clearAnnotationsDesc": "Șterge definitiv hyperlinkurile, casetele de comentarii și adnotările de desen",
       "processButton": "Execută dezinfectarea profundă",
       "riskReport": "Raport privind riscurile de securitate descoperite:",
-      "successTitle": "Dezinfectarea profundă s-a finalizat!",
+      "successTitle": "Dezinfectarea profundă s-a finalizat",
       "successDesc": "S-au șters toate metadatele XMP, înregistrările de editare, PieceInfo și straturile vizibile opționale (OCG). Tabelul xref a fost reconstruit complet."
     },
     "editPdf": {
@@ -682,8 +682,8 @@
       "startOcr": "Porniți recunoașterea caracterelor",
       "advantageTitle": "Avantajele PDF-ului cu strat dublu:",
       "advantageDesc": "PDF-ul căutabil reconstruit încorporează un strat de text invizibil, aliniat perfect peste pixelii scanați. Păstrează aspectul original permițând în același timp evidențierea, căutarea și copierea textului complet.",
-      "successTitle": "Recunoașterea OCR s-a finalizat!",
-      "successSearchablePdf": "PDF căutabil generat! Foile scanate sunt suprapuse cu text interactiv. Evidențiați și căutați liber.",
+      "successTitle": "Recunoașterea OCR s-a finalizat",
+      "successSearchablePdf": "PDF căutabil generat. Foile scanate sunt suprapuse cu text interactiv. Evidențiați și căutați liber.",
       "successText": "Structurile de text simplu au fost extrase cu succes. Previzoalizarea textului este afișată mai jos.",
       "previewTitle": "Previzualizare flux de text extras"
     },
@@ -711,7 +711,7 @@
       "loopOverlayLabel": "C. Repetare în buclă (Repetă documentul de suprapunere mai scurt)",
       "loopOverlayDesc": "Repetă în buclă documentul de suprapunere dacă este mai scurt decât documentul de bază. Dacă este nebifat, paginile rămase rămân necompletate.",
       "processButton": "Execută suprapunerea straturilor",
-      "successMessage": "🎉 Straturile PDF au fost suprapuse cu succes! Faceți clic pe descărcare de mai sus pentru a salva."
+      "successMessage": "Straturile PDF au fost suprapuse cu succes. Faceți clic pe descărcare de mai sus pentru a salva."
     },
     "pageLabels": {
       "errorMetadata": "Eroare la analizarea metadatelor PDF. Fișierul ar putea fi corupt.",
@@ -741,7 +741,7 @@
       "prefixPlaceholder": "ex. Appendix-, A-",
       "startValueLabel": "Valoarea de pornire",
       "processButton": "Injectați PageLabels",
-      "successMessage": "🎉 PageLabels s-au injectat cu succes! Deschideți într-un vizualizator profesional pentru a inspecta bara laterală.",
+      "successMessage": "PageLabels s-au injectat cu succes. Deschideți într-un vizualizator profesional pentru a inspecta bara laterală.",
       "previewTitle": "Previzualizare în timp real a secvenței etichetelor paginii",
       "algorithmTitle": "Logică de prioritate și suprapunere a limitelor:",
       "algorithmDesc": "Insignele de mai jos afișează aspectele calculate ale etichetelor. Insigna colorată de lângă fiecare index de pagină reprezintă aspectul vizibil în câmpurile de căutare ale cititorului.",
@@ -785,7 +785,7 @@
       "einkGreyscale": "Optimizare e-Ink",
       "einkGreyscaleDesc": "Desaturează paginile la o scară rapidă de gri cu 16 niveluri pentru a îmbunătăți rata de reîmprospătare a ecranelor e-paper.",
       "processButton": "Compilați pachetul de benzi desenate CBZ",
-      "successMessage": "🎉 Banda desenată CBZ a fost compilată cu succes! metadata.opf și ComicInfo.xml au fost injectate. Descărcare disponibilă."
+      "successMessage": "Banda desenată CBZ a fost compilată cu succes. metadata.opf și ComicInfo.xml au fost injectate. Descărcare disponibilă."
     },
     "pdfToSlide": {
       "themeLabel": "Schemă temă fundal PPT",
@@ -827,10 +827,10 @@
       "tipDesc": "Documentele TIFF multi-pagină se derulează ușor în Photoshop sau Acrobat, dar rămân bitmap-uri rasterizate. Pentru text și linii vectoriale, recomandăm cel puțin",
       "tipRecommend": "300 DPI",
       "processButton": "Execută împachetarea TIFF-ului multi-pagină",
-      "successMessage": "🎉 TIFF-ul multi-pagină într-un singur fișier a fost compilat cu succes! Descărcare disponibilă."
+      "successMessage": "TIFF-ul multi-pagină într-un singur fișier a fost compilat cu succes. Descărcare disponibilă."
     },
     "removeBlankPages": {
-      "pagesCount": "{count} pagină(e) • {size} MB",
+      "pagesCount": "{count} pagină(e) · {size} MB",
       "summaryTitle": "Metrici de dezinfectare",
       "totalLabel": "Total: {count} pagini",
       "blankLabel": "Șterse: {count} pagini",
@@ -877,7 +877,7 @@
       "inputTip": "Unghiurile se vor normaliza automat la [-180°, 180°] la pierderea focalizării sau la trimitere.",
       "processingButton": "Se rotesc paginile...",
       "processButton": "Rotiți {count} pagini aliniate",
-      "successMessage": "🎉 Paginile PDF au fost rotite cu succes! Faceți clic pe descărcare de mai sus pentru a salva.",
+      "successMessage": "Paginile PDF au fost rotite cu succes. Faceți clic pe descărcare de mai sus pentru a salva.",
       "previewTitle": "Spațiu de lucru pentru panoul interactiv de pagini",
       "previewHelp": "Faceți clic pe miniatura paginii pentru a selecta • Trageți controlerele pentru a regla fin alinierea",
       "loadingPreview": "Se decomprimă și se încarcă paginile PDF...",
@@ -925,7 +925,7 @@
       "checking": "Se caută actualizări...",
       "errorTitle": "Nu s-au putut căuta actualizări",
       "retry": "Reîncearcă",
-      "latest": "Aplicația este la zi!",
+      "latest": "Aplicația este la zi",
       "latestDesc": "PDFCraft este în prezent la cea mai recentă versiune ({version}).",
       "available": "Versiune nouă disponibilă",
       "currentVersion": "Versiunea curentă",
@@ -944,13 +944,13 @@
       "newVersionBadge": "Versiune nouă",
       "toastPrompt": "O nouă versiune este disponibilă cu stabilitate și performanță îmbunătățite. Actualizați acum pentru o experiență optimă.",
       "viewDetails": "Actualizează acum / Vezi detalii",
-      "mirrorDownload": "⚡ Descărcare rapidă mirror",
+      "mirrorDownload": "Descărcare rapidă mirror",
       "copyLink": "Copiază linkul",
       "copyMirrorLink": "Copiază linkul mirror",
       "openingBrowser": "Se deschide browserul...",
-      "downloadStartedNotice": "Descărcarea a început în browser! Dacă nu începe, copiați linkul și inserați-l în browser.",
+      "downloadStartedNotice": "Descărcarea a început în browser. Dacă nu începe, copiați linkul și inserați-l în browser.",
       "downloadFailedNotice": "Nu s-a putut deschide browserul. Copiați linkul și descărcați manual.",
-      "linkCopied": "Linkul de descărcare a fost copiat în clipboard!"
+      "linkCopied": "Linkul de descărcare a fost copiat în clipboard"
     }
   },
   "toolsPage": {
@@ -1084,7 +1084,7 @@
       },
       "accessible": {
         "title": "Accesibil de pretutindeni",
-        "description": "Disponibil în 9 limbi și funcționează pe orice dispozitiv cu un browser modern. Nu este necesară instalarea."
+        "description": "Disponibil în 18 limbi și funcționează pe orice dispozitiv cu un browser modern. Nu este necesară instalarea."
       },
       "free": {
         "title": "Gratuit pentru totdeauna",
@@ -1143,7 +1143,7 @@
       "title": "Trimite-ne un Mesaj",
       "description": "Completează formularul de mai jos și îți vom răspunde cât mai curând posibil.",
       "success": {
-        "title": "Mesaj Trimis!",
+        "title": "Mesaj Trimis",
         "description": "Îți mulțumim că ne-ai contactat. Îți vom răspunde în 24-48 de ore.",
         "button": "Trimite un Alt Mesaj"
       },
@@ -1212,10 +1212,11 @@
   },
   "home": {
     "hero": {
-      "title": "Instrumente PDF Profesionale",
+      "title": "Editează, combină și convertește PDF-uri fără să le încarci",
       "highlight": "Instrumente Profesionale",
-      "subtitle": "Procesare PDF gratuită, privată și puternică în browser-ul tău",
-      "cta": "Începe Acum"
+      "subtitle": "{count} instrumente care rulează în browser. Fișierele rămân pe dispozitivul tău.",
+      "cta": "Vezi instrumentele",
+      "onDevice": "pe acest dispozitiv"
     },
     "features": {
       "privacy": {
@@ -1233,12 +1234,12 @@
     },
     "popularTools": {
       "badge": "Cele Mai Populare",
-      "title": "Instrumente PDF Populare",
-      "description": "Cele mai utilizate instrumente ale noastre pentru a te ajuta să îți termini treaba mai repede."
+      "title": "Instrumente populare",
+      "description": "Instrumentele folosite cel mai des"
     },
     "categoriesSection": {
-      "title": "Explorează Toate Categoriile de Instrumente",
-      "description": "{count}+ instrumente PDF profesionale organizate pe categorii",
+      "title": "Răsfoiește pe categorii",
+      "description": "{count} instrumente în șase grupuri",
       "toolsCount": "{count} instrumente"
     },
     "categoriesDescription": {
@@ -1307,7 +1308,7 @@
     "description": "Descriere",
     "optional": "opțional",
     "enterDescription": "Introdu descrierea...",
-    "workflowComplete": "Flux de lucru finalizat cu succes!",
+    "workflowComplete": "Flux de lucru finalizat cu succes",
     "downloadResults": "Descarcă Rezultatele",
     "emptyTitle": "Creează Fluxul Tău de Lucru",
     "emptyDescription": "Trage instrumentele din bara laterală pentru a construi fluxul tău de procesare PDF. Conectează nodurile pentru a defini ordinea de procesare.",
@@ -1470,7 +1471,7 @@
     "useCases": "Cazuri de utilizare",
     "faq": "Întrebări frecvente",
     "comingSoon": "Acest instrument va veni în curând.",
-    "successTitle": "Conversie reușită!",
+    "successTitle": "Conversie reușită",
     "favorite": {
       "add": "Adăugați la Favorite",
       "remove": "Eliminați din Favorite",
@@ -1494,7 +1495,7 @@
       "optionsTitle": "Opțiuni de îmbinare",
       "preserveBookmarks": "Păstrați semnele de carte (creați semn de carte pentru fiecare fișier)",
       "mergeButton": "Îmbinați PDF-uri",
-      "successMessage": "PDF-urile au fost îmbinate cu succes! Faceți clic pe butonul de descărcare pentru a salva fișierul."
+      "successMessage": "PDF-urile au fost îmbinate cu succes. Faceți clic pe butonul de descărcare pentru a salva fișierul."
     },
     "gridCombine": {
       "uploadLabel": "Încarcă Fișiere PDF",
@@ -1510,7 +1511,7 @@
       "addBorder": "Adaugă chenare",
       "borderColor": "Culoare Chenar",
       "combineButton": "Combină PDF-urile",
-      "successMessage": "PDF-urile au fost combinate cu succes! Fă clic pe butonul de descărcare pentru a salva fișierul.",
+      "successMessage": "PDF-urile au fost combinate cu succes. Fă clic pe butonul de descărcare pentru a salva fișierul.",
       "layoutPreview": "Previzualizare Aspect",
       "columns": "coloane",
       "rows": "rânduri",
@@ -1562,7 +1563,7 @@
       "pagesLabel": "pagini",
       "sheetsLabel": "coli",
       "perSheetLabel": "pe coală",
-      "successMessage": "PDF-ul N-Up a fost creat cu succes! Fă clic pe butonul de descărcare pentru a salva fișierul."
+      "successMessage": "PDF-ul N-Up a fost creat cu succes. Fă clic pe butonul de descărcare pentru a salva fișierul."
     },
     "splitPdf": {
       "uploadLabel": "Încarcă Fișier PDF",
@@ -1594,7 +1595,7 @@
       "pagePreviewTitle": "Selectează Paginile",
       "splitButton": "Divizează PDF",
       "resultsTitle": "Împărțiți rezultatele",
-      "successMessage": "PDF-ul a fost divizat cu succes! Fă clic pe butoanele de descărcare pentru a salva fișierele.",
+      "successMessage": "PDF-ul a fost divizat cu succes. Fă clic pe butoanele de descărcare pentru a salva fișierele.",
       "modeVisualShort": "Selecție Vizuală",
       "modeBookmarksShort": "Marcaje",
       "modeNTimesShort": "Divizare N Părți",
@@ -1610,7 +1611,7 @@
       "deleteButton": "Ștergeți paginile",
       "pageRange": "Interval Pagini",
       "pageRangePlaceholder": "ex: 1, 3-5, 8",
-      "successMessage": "Paginile au fost șterse cu succes! Faceți clic pe butonul de descărcare pentru a salva fișierul."
+      "successMessage": "Paginile au fost șterse cu succes. Faceți clic pe butonul de descărcare pentru a salva fișierul."
     },
     "extractPages": {
       "uploadLabel": "Încărcați fișierul PDF",
@@ -1620,7 +1621,7 @@
       "pageRange": "Interval Pagini",
       "pageRangePlaceholder": "ex: 1-5, 8, 10-12",
       "extractButton": "Extrageți paginile",
-      "successMessage": "Paginile au fost extrase cu succes! Faceți clic pe butonul de descărcare pentru a salva fișierul."
+      "successMessage": "Paginile au fost extrase cu succes. Faceți clic pe butonul de descărcare pentru a salva fișierul."
     },
     "posterizePdf": {
       "uploadLabel": "Încărcați fișierul PDF",
@@ -1638,7 +1639,7 @@
       "pageRangePlaceholder": "de ex., 1-5, 8, 10-15 (lăsați gol pentru toate paginile)",
       "previewInfo": "Fiecare pagină va fi împărțită în {rows}×{cols} = {total} dale.",
       "createButton": "Posterizați PDF",
-      "successMessage": "PDF posterizat cu succes! Faceți clic pe butonul de descărcare pentru a salva fișierul."
+      "successMessage": "PDF posterizat cu succes. Faceți clic pe butonul de descărcare pentru a salva fișierul."
     },
     "digitalSign": {
       "uploadLabel": "Încărcați PDF pentru semnare",
@@ -1675,7 +1676,7 @@
       "textColorLabel": "Culoare Text",
       "textSizeLabel": "Dimensiune text",
       "signButton": "Semnați PDF",
-      "successMessage": "PDF semnat cu succes! Semnătura poate fi verificată în orice cititor PDF.",
+      "successMessage": "PDF semnat cu succes. Semnătura poate fi verificată în orice cititor PDF.",
       "errorFetch": "Eroare la preluarea lanțului de certificate. Verificați conexiunea la internet și încercați din nou.",
       "errorParse": "Eroare la analizarea certificatului",
       "errorPEM": "Eroare la citirea fișierului PEM.",
@@ -1742,7 +1743,7 @@
       "numberOfPages": "Număr de pagini",
       "insertPosition": "Introduceți la poziția",
       "processButton": "Aplică modificările",
-      "successMessage": "PDF procesat cu succes! Faceți clic pe butonul de descărcare pentru a vă salva fișierul."
+      "successMessage": "PDF procesat cu succes. Faceți clic pe butonul de descărcare pentru a vă salva fișierul."
     },
     "viewMetadata": {
       "uploadLabel": "Încărcați fișierul PDF",
@@ -1764,7 +1765,7 @@
       "isLinearized": "Linearizat (Vizualizare web rapidă)",
       "customMetadata": "Metadate suplimentare",
       "exportJson": "Export ca JSON",
-      "successMessage": "Metadatele au fost extrase cu succes! Le puteți exporta ca JSON dacă este necesar."
+      "successMessage": "Metadatele au fost extrase cu succes. Le puteți exporta ca JSON dacă este necesar."
     },
     "editMetadata": {
       "uploadLabel": "Încărcați fișierul PDF",
@@ -1786,7 +1787,7 @@
       "saveButton": "Salvați metadatele",
       "editAnother": "Editați un alt PDF",
       "modificationNote": "Data modificării va fi actualizată automat când salvați.",
-      "successMessage": "Metadatele au fost actualizate cu succes! Faceți clic pe butonul de descărcare pentru a salva fișierul."
+      "successMessage": "Metadatele au fost actualizate cu succes. Faceți clic pe butonul de descărcare pentru a salva fișierul."
     },
     "editPdf": {
       "uploadLabel": "Încărcați PDF pentru editare",
@@ -1797,7 +1798,7 @@
       "saveDownload": "Salvați și descărcați",
       "saveError": "Eroare la salvarea PDF-ului. Vă rugăm să utilizați butonul de export din bara de instrumente.",
       "savingMessage": "Se salvează PDF-ul cu adnotări...",
-      "successMessage": "PDF salvat cu succes! Faceți clic pe butonul de descărcare pentru a salva fișierul editat.",
+      "successMessage": "PDF salvat cu succes. Faceți clic pe butonul de descărcare pentru a salva fișierul editat.",
       "redactWarningTitle": "Modul de redactare activ",
       "redactWarningDescription": "Selectați zonele pentru a elimina definitiv conținutul. Conținutul redactat nu mai poate fi recuperat după salvare.",
       "toolbar": {
@@ -1855,8 +1856,8 @@
       "batchMode": "Împărțiți în mai multe PDF-uri",
       "imagesPerPdf": "Imagini per PDF",
       "batchModeHint": "Se vor crea {pdfCount} fișiere PDF, împachetate ca o arhivă ZIP.",
-      "batchSuccessMessage": "S-au creat cu succes {pdfCount} fișiere PDF din {imageCount} imagini! Faceți clic pe butonul de descărcare pentru a salva arhiva ZIP.",
-      "successMessage": "Imaginile au fost convertite în PDF cu succes! Faceți clic pe butonul de descărcare pentru a salva fișierul."
+      "batchSuccessMessage": "S-au creat cu succes {pdfCount} fișiere PDF din {imageCount} imagini. Faceți clic pe butonul de descărcare pentru a salva arhiva ZIP.",
+      "successMessage": "Imaginile au fost convertite în PDF cu succes. Faceți clic pe butonul de descărcare pentru a salva fișierul."
     },
     "compressPdf": {
       "uploadLabel": "Încărcați fișierele PDF",
@@ -1886,8 +1887,8 @@
       "optimizeImages": "Optimizați imaginile încorporate",
       "removeMetadata": "Eliminați metadatele (titlu, autor etc.)",
       "compressButton": "Comprimați PDF-uri",
-      "successMessage": "PDF comprimat cu succes!",
-      "batchSuccessMessage": "Toate fișierele PDF au fost comprimate cu succes!",
+      "successMessage": "PDF comprimat cu succes",
+      "batchSuccessMessage": "Toate fișierele PDF au fost comprimate cu succes",
       "downloadAllZip": "Descărcați tot ca ZIP",
       "originalSize": "Original:",
       "compressedSize": "Comprimat:",
@@ -1903,7 +1904,7 @@
       "instruction4": "Faceți clic pe „Salvați PDF semnat” de mai jos când ați terminat",
       "flattenOption": "Aplatizați semnătura (recomandat - face semnătura permanentă)",
       "saveButton": "Salvați PDF semnat",
-      "successMessage": "PDF semnat cu succes!"
+      "successMessage": "PDF semnat cu succes"
     },
     "cropPdf": {
       "uploadLabel": "Încărcați fișierul PDF",
@@ -1911,7 +1912,7 @@
       "pages": "pagini",
       "applyToAll": "Aplicați la toate paginile",
       "cropButton": "Decupați PDF",
-      "successMessage": "PDF decupat cu succes!",
+      "successMessage": "PDF decupat cu succes",
       "zoomIn": "Mărire",
       "zoomOut": "Micșorare",
       "resetZoom": "Resetare zoom",
@@ -1934,7 +1935,7 @@
       "reorderHint": "Trageți și plasați paginile pentru a le reordona. Utilizați săgețile pentru a muta paginile în sus sau în jos.",
       "orderChanged": "Ordinea paginilor a fost modificată. Faceți clic pe „Aplicați modificări” pentru a salva.",
       "applyButton": "Aplicați modificări",
-      "successMessage": "Paginile PDF au fost reorganizate cu succes! Faceți clic pe butonul de descărcare pentru a salva fișierul.",
+      "successMessage": "Paginile PDF au fost reorganizate cu succes. Faceți clic pe butonul de descărcare pentru a salva fișierul.",
       "duplicatePage": "Duplicat",
       "deletePage": "Șterge",
       "cannotDeleteLast": "Nu se poate șterge ultima pagină"
@@ -1944,7 +1945,7 @@
       "uploadDescription": "Trageți și plasați fișierele PDF pentru a le repara.",
       "filesTitle": "Fișiere de reparat",
       "repairButton": "Reparați PDF-uri",
-      "successMessage": "PDF reparat cu succes!"
+      "successMessage": "PDF reparat cu succes"
     },
     "dividePages": {
       "uploadLabel": "Încărcați fișierul PDF",
@@ -1957,7 +1958,7 @@
       "grid3x3": "Grilă 3×3",
       "previewInfo": "Fiecare pagină va fi divizată pe baza opțiunii selectate.",
       "divideButton": "Divizați paginile",
-      "successMessage": "Pagini divizate cu succes!"
+      "successMessage": "Pagini divizate cu succes"
     },
     "extractAttachments": {
       "uploadLabel": "Încărcați fișierele PDF",
@@ -1966,7 +1967,7 @@
       "extractButton": "Extrageți atașamente",
       "extractedTitle": "Atașamente extrase",
       "downloadAll": "Descărcați toate",
-      "successMessage": "Atașamentele extrase cu succes!"
+      "successMessage": "Atașamentele extrase cu succes"
     },
     "extractImages": {
       "uploadLabel": "Încărcați fișierele PDF",
@@ -1982,7 +1983,7 @@
       "downloadAll": "Descărcați toate",
       "downloadZip": "Descărcați ca ZIP",
       "page": "Pagina",
-      "successMessage": "Imaginile extrase cu succes! Faceți clic pentru a descărca imagini individuale sau utilizați „Descărcați ca ZIP”.",
+      "successMessage": "Imaginile extrase cu succes. Faceți clic pentru a descărca imagini individuale sau utilizați „Descărcați ca ZIP”.",
       "optionsTitle": "Setări",
       "format": "Format Rezultat",
       "minSize": "Dimensiune minimă (px)"
@@ -1991,7 +1992,7 @@
       "uploadLabel": "Încărcați fișierul PDF",
       "uploadDescription": "Trageți și plasați un fișier PDF aici, sau faceți clic pentru a răsfoi.",
       "passwordTitle": "Setări parolă",
-      "privacyNotice": "🔒 Parolele dvs. sunt procesate local și nu sunt trimise niciodată la un server.",
+      "privacyNotice": "Parolele dvs. sunt procesate local și nu sunt trimise niciodată la un server.",
       "userPasswordLabel": "Parolă utilizator (pentru deschiderea documentului)",
       "userPasswordPlaceholder": "Introduceți parola pentru a deschide PDF-ul",
       "userPasswordHint": "Necesară pentru a deschide și vizualiza PDF-ul.",
@@ -2007,19 +2008,19 @@
       "permAccessibility": "Permiteți accesibilitatea",
       "permAssembly": "Permiteți asamblarea",
       "encryptButton": "Criptați PDF-ul",
-      "successMessage": "PDF criptat cu succes!",
+      "successMessage": "PDF criptat cu succes",
       "successHint": "Nu uitați să vă salvați parolele în siguranță."
     },
     "decryptPdf": {
       "uploadLabel": "Încărcați fișierul PDF",
       "uploadDescription": "Trageți și plasați un fișier PDF criptat.",
       "passwordTitle": "Introduceți parola",
-      "privacyNotice": "🔒 Parola dvs. este procesată local și nu este trimisă niciodată la un server.",
+      "privacyNotice": "Parola dvs. este procesată local și nu este trimisă niciodată la un server.",
       "passwordLabel": "Parolă PDF",
       "passwordPlaceholder": "Introduceți parola PDF-ului",
       "passwordHint": "Lăsați gol dacă PDF-ul are doar restricții de parolă pentru proprietar.",
       "decryptButton": "Decriptați PDF-ul",
-      "successMessage": "PDF decriptat cu succes!",
+      "successMessage": "PDF decriptat cu succes",
       "successHint": "PDF-ul este acum deblocat și poate fi deschis fără parolă.",
       "invalidPassword": "Parola pe care ați introdus-o este incorectă. Vă rugăm să verificați și să încercați din nou."
     },
@@ -2031,7 +2032,7 @@
       "hint": "Faceți clic pe butoanele de rotire de pe fiecare pagină pentru a le roti individual sau utilizați butoanele de mai sus pentru a roti toate paginile.",
       "rotateAll": "Rotiți toate paginile",
       "rotateButton": "Rotiți PDF",
-      "successMessage": "Paginile PDF au fost rotite cu succes! Faceți clic pe butonul de descărcare pentru a salva fișierul.",
+      "successMessage": "Paginile PDF au fost rotite cu succes. Faceți clic pe butonul de descărcare pentru a salva fișierul.",
       "angle": "Unghi",
       "rotateRight": "Rotiți la dreapta 90°",
       "rotateLeft": "Rotiți la stânga 90°",
@@ -2049,7 +2050,7 @@
       "applyToAll": "Aplicați la toate",
       "rotateButton": "Rotiți PDF",
       "rotatedCount": "({count} pagină/pagini setate)",
-      "successMessage": "Rotire finalizată cu succes! Faceți clic pe butonul de descărcare pentru a salva fișierul."
+      "successMessage": "Rotire finalizată cu succes. Faceți clic pe butonul de descărcare pentru a salva fișierul."
     },
     "addBlankPage": {
       "uploadLabel": "Încărcați fișierul PDF",
@@ -2065,7 +2066,7 @@
       "pageSize": "Dimensiune pagină",
       "matchSource": "Potriviți fișierul sursă",
       "addButton": "Adăugați pagini goale",
-      "successMessage": "Pagini goale adăugate cu succes! Faceți clic pe butonul de descărcare pentru a salva fișierul."
+      "successMessage": "Pagini goale adăugate cu succes. Faceți clic pe butonul de descărcare pentru a salva fișierul."
     },
     "reversePages": {
       "uploadLabel": "Încărcați fișierul PDF",
@@ -2073,7 +2074,7 @@
       "infoTitle": "Inversați ordinea paginilor",
       "infoDescription": "Această acțiune va inversa ordinea tuturor paginilor din PDF. Ultima pagină va deveni prima și așa mai departe.",
       "reverseButton": "Inversați paginile",
-      "successMessage": "Ordinea paginilor a fost inversată cu succes! Faceți clic pe butonul de descărcare pentru a salva fișierul."
+      "successMessage": "Ordinea paginilor a fost inversată cu succes. Faceți clic pe butonul de descărcare pentru a salva fișierul."
     },
     "alternateMerge": {
       "uploadLabel": "Încărcați fișierele PDF",
@@ -2086,7 +2087,7 @@
       "howItWorks": "Cum funcționează:",
       "howItWorksDescription": "Paginile sunt îmbinate alternativ: Pagina 1 din Fișierul 1, Pagina 1 din Fișierul 2, Pagina 2 din Fișierul 1, Pagina 2 din Fișierul 2 și așa mai departe. Dacă documentele au număr diferit de pagini, paginile suplimentare sunt adăugate la sfârșit.",
       "mergeButton": "Îmbinați alternativ PDF-uri",
-      "successMessage": "PDF-urile au fost îmbinate alternativ cu succes! Faceți clic pe butonul de descărcare pentru a salva fișierul."
+      "successMessage": "PDF-urile au fost îmbinate alternativ cu succes. Faceți clic pe butonul de descărcare pentru a salva fișierul."
     },
     "combineSinglePage": {
       "uploadLabel": "Încărcați fișierul PDF",
@@ -2102,7 +2103,7 @@
       "separatorColor": "Culoare separator",
       "previewInfo": "{pages} pagini vor fi combinate într-o singură pagină continuă {orientation}.",
       "combineButton": "Combinați paginile",
-      "successMessage": "Paginile au fost combinate cu succes! Faceți clic pe butonul de descărcare pentru a salva fișierul."
+      "successMessage": "Paginile au fost combinate cu succes. Faceți clic pe butonul de descărcare pentru a salva fișierul."
     },
     "addAttachments": {
       "pdfFileTitle": "1. Selectați fișierul PDF",
@@ -2118,7 +2119,7 @@
       "pageRange": "Interval pagini",
       "pageRangeHint": "Specificați paginile la care doriți să atașați fișiere.",
       "addButton": "Adăugați atașamente",
-      "successMessage": "Atașamentele au fost adăugate cu succes! Faceți clic pe butonul de descărcare pentru a salva fișierul."
+      "successMessage": "Atașamentele au fost adăugate cu succes. Faceți clic pe butonul de descărcare pentru a salva fișierul."
     },
     "editAttachments": {
       "uploadLabel": "Încărcați fișierul PDF",
@@ -2133,7 +2134,7 @@
       "selectAtLeastOne": "Vă rugăm să selectați cel puțin un atașament de eliminat.",
       "attachmentCount": "atașament(e)",
       "saveButton": "Salvați modificările",
-      "successMessage": "Atașamentele au fost eliminate cu succes! Faceți clic pe butonul de descărcare pentru a salva fișierul."
+      "successMessage": "Atașamentele au fost eliminate cu succes. Faceți clic pe butonul de descărcare pentru a salva fișierul."
     },
     "comparePdfs": {
       "file1Label": "Primul PDF (Original)",
@@ -2153,7 +2154,7 @@
       "pageOverview": "Prezentare generală a paginii",
       "fullscreen": "Ecran complet",
       "exitFullscreen": "Ieșire ecran complet",
-      "successMessage": "Compararea este finalizată! Utilizați modurile de vizualizare și navigarea în pagină pentru a explora diferențele."
+      "successMessage": "Compararea este finalizată. Utilizați modurile de vizualizare și navigarea în pagină pentru a explora diferențele."
     },
     "pdfToZip": {
       "uploadLabel": "Încărcați fișierele PDF",
@@ -2187,7 +2188,7 @@
       "preserveLineBreaks": "Păstrați întreruperile de rând",
       "wrapLines": "Încadrați rândurile lungi (Word wrap)",
       "convertButton": "Convertiți în PDF",
-      "successMessage": "Textul a fost convertit în PDF cu succes! Faceți clic pe butonul de descărcare pentru a salva fișierul."
+      "successMessage": "Textul a fost convertit în PDF cu succes. Faceți clic pe butonul de descărcare pentru a salva fișierul."
     },
     "txtToPdf": {
       "uploadLabel": "Încărcați fișiere text",
@@ -2202,7 +2203,7 @@
       "preserveLineBreaks": "Păstrați întreruperile de rând",
       "wrapLines": "Încadrați rândurile lungi (Word wrap)",
       "convertButton": "Convertiți în PDF",
-      "successMessage": "Textul a fost convertit în PDF cu succes! Faceți clic pe butonul de descărcare pentru a salva fișierul.",
+      "successMessage": "Textul a fost convertit în PDF cu succes. Faceți clic pe butonul de descărcare pentru a salva fișierul.",
       "modeUpload": "Încărcați fișiere",
       "modeText": "Introduceți text",
       "enterText": "Introduceți text",
@@ -2228,7 +2229,7 @@
       "uploadLabel": "Încărcați fișier JSON",
       "uploadDescription": "Trageți și plasați un fișier JSON.",
       "convertButton": "Convertiți în PDF",
-      "successMessage": "JSON convertit în PDF cu succes!"
+      "successMessage": "JSON convertit în PDF cu succes"
     },
     "pdfToImage": {
       "uploadLabel": "Încărcați fișierul PDF",
@@ -2253,7 +2254,7 @@
       "convertButton": "Convertiți în imagini",
       "downloadZip": "Descărcați tot ca ZIP",
       "previewTitle": "Imagini convertite",
-      "successMessage": "PDF convertit în imagini cu succes!"
+      "successMessage": "PDF convertit în imagini cu succes"
     },
     "pdfToSvg": {
       "uploadLabel": "Încărcați fișierul PDF",
@@ -2268,7 +2269,7 @@
       "downloadZip": "Descărcați tot ca ZIP",
       "previewTitle": "SVG-uri convertite",
       "previewPage": "Pagina",
-      "successMessage": "PDF convertit în SVG cu succes! Faceți clic pe miniaturi pentru a previzualiza sau descărca fișiere individuale."
+      "successMessage": "PDF convertit în SVG cu succes. Faceți clic pe miniaturi pentru a previzualiza sau descărca fișiere individuale."
     },
     "pdfToGreyscale": {
       "uploadLabel": "Încărcați fișierul PDF",
@@ -2286,7 +2287,7 @@
       "pageRangePlaceholder": "ex., 1-3, 5, 7",
       "pageRangeHint": "Lăsați gol pentru toate paginile",
       "convertButton": "Convertiți în tonuri de gri",
-      "successMessage": "PDF convertit în tonuri de gri cu succes!"
+      "successMessage": "PDF convertit în tonuri de gri cu succes"
     },
     "pdfToJson": {
       "uploadLabel": "Încărcați fișierul PDF",
@@ -2302,7 +2303,7 @@
       "pageRangeHint": "Lăsați gol pentru toate paginile",
       "previewTitle": "Previzualizare JSON",
       "convertButton": "Extrageți în JSON",
-      "successMessage": "PDF extras în JSON cu succes! Faceți clic pe butonul de descărcare pentru a salva fișierul."
+      "successMessage": "PDF extras în JSON cu succes. Faceți clic pe butonul de descărcare pentru a salva fișierul."
     },
     "ocrPdf": {
       "uploadLabel": "Încărcați fișierul PDF",
@@ -2322,7 +2323,7 @@
       "pageRangeHint": "Lăsați gol pentru toate paginile",
       "processButton": "Porniți OCR",
       "previewTitle": "Previzualizare text extras",
-      "successMessage": "OCR finalizat cu succes! Faceți clic pe butonul de descărcare pentru a salva fișierul.",
+      "successMessage": "OCR finalizat cu succes. Faceți clic pe butonul de descărcare pentru a salva fișierul.",
       "infoTitle": "Despre OCR",
       "infoText": "OCR (Optical Character Recognition) extrage textul din documentele scanate și imagini. Pentru cele mai bune rezultate, utilizați scanări de înaltă calitate și selectați limba(ile) corectă(e)."
     },
@@ -2335,7 +2336,7 @@
       "useObjectStreams": "Utilizați fluxuri de obiecte pentru o compresie mai bună",
       "useObjectStreamsDesc": "Recomandat pentru dimensiuni mai mici de fișiere. Dezactivați pentru compatibilitate maximă cu cititoarele PDF mai vechi.",
       "linearizeButton": "Liniarizare PDF",
-      "successMessage": "PDF liniarizat cu succes!",
+      "successMessage": "PDF liniarizat cu succes",
       "filesProcessed": "Fișiere:",
       "pages": "Pagini:",
       "originalSize": "Original:",
@@ -2364,7 +2365,7 @@
       "orientation": "Orientare",
       "standardSize": "Dimensiune standard",
       "showingFirst50": "Se afișează primele 50 de pagini. Descărcați JSON pentru date complete.",
-      "successMessage": "Dimensiuni analizate cu succes!"
+      "successMessage": "Dimensiuni analizate cu succes"
     },
     "removeRestrictions": {
       "uploadLabel": "Încărcați fișierul PDF",
@@ -2376,7 +2377,7 @@
       "info": "Acest instrument elimină restricțiile privind parola proprietarului care împiedică imprimarea, copierea și editarea. Funcționează pe PDF-uri cu restricții de permisiune, dar nu poate elimina parolele de utilizator necesare pentru a deschide documentul.",
       "warning": "Utilizați acest instrument numai pe PDF-uri pe care le dețineți sau pe care aveți permisiunea de a le modifica. Eliminarea restricțiilor din materialele protejate de drepturi de autor fără autorizare poate încălca legile privind drepturile de autor.",
       "removeButton": "Elimină restricțiile",
-      "successMessage": "Restricțiile au fost eliminate cu succes!",
+      "successMessage": "Restricțiile au fost eliminate cu succes",
       "originalSize": "Dimensiune originală:",
       "newSize": "Dimensiune nouă:",
       "successHint": "PDF-ul poate fi acum imprimat, copiat și editat fără restricții.",
@@ -2394,7 +2395,7 @@
       "removeMetadata": "Elimină metadatele",
       "removeAnnotations": "Elimină adnotările",
       "sanitizeButton": "Igienizează PDF",
-      "successMessage": "PDF igienizat cu succes!",
+      "successMessage": "PDF igienizat cu succes",
       "removedItems": "Eliminate:"
     },
     "flattenPdf": {
@@ -2404,7 +2405,7 @@
       "flattenForms": "Aplatizați câmpurile de formular",
       "flattenAnnotations": "Aplatizați adnotările",
       "flattenButton": "Aplatizare PDF",
-      "successMessage": "PDF aplatizat cu succes!"
+      "successMessage": "PDF aplatizat cu succes"
     },
     "removeMetadata": {
       "uploadLabel": "Încărcați fișierul PDF",
@@ -2422,7 +2423,7 @@
       "creationDate": "Data creării",
       "modificationDate": "Data modificării",
       "removeButton": "Elimină metadatele",
-      "successMessage": "Metadatele au fost eliminate cu succes!",
+      "successMessage": "Metadatele au fost eliminate cu succes",
       "removedFields": "Eliminate:"
     },
     "changePermissions": {
@@ -2430,7 +2431,7 @@
       "uploadDescription": "Trageți și plasați un fișier PDF aici, sau faceți clic pentru a răsfoi.",
       "optionsTitle": "Permisiuni document",
       "passwordTitle": "Setări parolă",
-      "privacyNotice": "🔒 Parolele dumneavoastră sunt procesate local și nu sunt trimise niciodată la niciun server.",
+      "privacyNotice": "Parolele dumneavoastră sunt procesate local și nu sunt trimise niciodată la niciun server.",
       "currentPasswordLabel": "Parola curentă (dacă PDF-ul este criptat)",
       "currentPasswordPlaceholder": "Introduceți parola curentă",
       "currentPasswordHint": "Necesară dacă PDF-ul este deja protejat prin parolă.",
@@ -2460,7 +2461,7 @@
       "allowAssembly": "Permite asamblarea",
       "allowAssemblyDesc": "Utilizatorii pot insera, șterge sau roti pagini",
       "applyButton": "Aplică permisiunile",
-      "successMessage": "Permisiuni actualizate cu succes!",
+      "successMessage": "Permisiuni actualizate cu succes",
       "successHint": "Pentru o aplicare completă a permisiunilor, criptați PDF-ul cu o parolă de proprietar.",
       "invalidPassword": "Parola curentă pe care ați introdus-o este incorectă. Vă rugăm să verificați și să încercați din nou.",
       "passwordRequired": "Acest PDF este protejat prin parolă. Vă rugăm să introduceți parola curentă pentru a continua."
@@ -2488,7 +2489,7 @@
       "orientLandscape": "Peisaj",
       "maintainAspectRatio": "Menține raportul de aspect",
       "applyButton": "Remediază dimensiunile paginilor",
-      "successMessage": "Dimensiunile paginilor au fost remediate cu succes!"
+      "successMessage": "Dimensiunile paginilor au fost remediate cu succes"
     },
     "bookmark": {
       "uploadLabel": "Încărcați fișierul PDF",
@@ -2499,7 +2500,7 @@
       "noBookmarks": "Încă nu există marcaje. Faceți clic pe „Adăugați marcaj” pentru a crea unul.",
       "hint": "Faceți clic pe un marcaj pentru a previzualiza pagina acestuia. Folosiți +/✎/× pentru a adăuga un copil, edita sau șterge.",
       "saveButton": "Salvați marcaje",
-      "successMessage": "Marcaje salvate cu succes!",
+      "successMessage": "Marcaje salvate cu succes",
       "sort": "Sorta",
       "sortByPage": "Sortați după numărul paginii",
       "extractExisting": "Extrageți marcajele existente",
@@ -2543,7 +2544,7 @@
       "firstPageSkipped": "Prima pagină va fi omisă",
       "previewText": "Previzualizare: „{text}”",
       "addButton": "Adăugați numere de pagină",
-      "successMessage": "Numerele paginilor adăugate cu succes!",
+      "successMessage": "Numerele paginilor adăugate cu succes",
       "zoomIn": "Măriți",
       "zoomOut": "Micșorați",
       "zoomReset": "Resetați zoomul",
@@ -2591,7 +2592,7 @@
       "unsupportedImage": "Format de imagine neacceptat. Vă rugăm să utilizați PNG sau JPG.",
       "failed": "Nu s-a putut adăuga filigranul.",
       "addButton": "Adaugă filigran",
-      "successMessage": "Filigranul a fost adăugat cu succes!",
+      "successMessage": "Filigranul a fost adăugat cu succes",
       "repeatTitle": "Repetați filigran",
       "repeatEnable": "Aplicați filigranul în mozaic pe întreaga pagină",
       "repeatSpacingX": "Spațiere orizontală",
@@ -2634,20 +2635,20 @@
       "preview": "Previzualizare",
       "previewHint": "Introduceți textul pentru antet sau subsol pentru a vedea previzualizarea",
       "addButton": "Adaugă antet și subsol",
-      "successMessage": "Antetul și subsolul au fost adăugate cu succes!"
+      "successMessage": "Antetul și subsolul au fost adăugate cu succes"
     },
     "invertColors": {
       "uploadLabel": "Încărcați fișierul PDF",
       "uploadDescription": "Trageți și plasați un fișier PDF.",
       "invertButton": "Inversează culorile",
-      "successMessage": "Culorile au fost inversate cu succes!"
+      "successMessage": "Culorile au fost inversate cu succes"
     },
     "backgroundColor": {
       "uploadLabel": "Încărcați fișierul PDF",
       "uploadDescription": "Trageți și plasați un fișier PDF.",
       "colorLabel": "Culoare Fundal",
       "applyButton": "Aplică fundalul",
-      "successMessage": "Culoarea de fundal a fost aplicată cu succes!"
+      "successMessage": "Culoarea de fundal a fost aplicată cu succes"
     },
     "textColor": {
       "uploadLabel": "Încărcați fișierul PDF",
@@ -2659,7 +2660,7 @@
       "thresholdLabel": "Prag luminozitate",
       "thresholdHint": "Ajustați pentru a controla pixelii afectați",
       "applyButton": "Aplică culoarea textului",
-      "successMessage": "Culoarea textului a fost aplicată cu succes!"
+      "successMessage": "Culoarea textului a fost aplicată cu succes"
     },
     "stamps": {
       "uploadLabel": "Încărcați fișierul PDF",
@@ -2673,7 +2674,7 @@
       "saveButton": "Salvează PDF-ul ștampilat",
       "viewerNotReady": "Vizualizatorul nu este pregătit. Vă rugăm să așteptați încărcarea PDF-ului.",
       "saveFailed": "Nu s-a putut salva PDF-ul ștampilat. Vă rugăm să încercați din nou.",
-      "successMessage": "Ștampilele au fost adăugate cu succes!"
+      "successMessage": "Ștampilele au fost adăugate cu succes"
     },
     "removeAnnotations": {
       "uploadLabel": "Încărcați fișierul PDF",
@@ -2681,7 +2682,7 @@
       "optionsTitle": "Opțiuni de eliminare",
       "removeAllLabel": "Elimină toate adnotările (comentarii, evidențieri, link-uri, etc.)",
       "processButton": "Elimină Adnotările",
-      "successMessage": "Adnotările au fost eliminate cu succes!",
+      "successMessage": "Adnotările au fost eliminate cu succes",
       "removeComments": "Elimină Comentariile",
       "removeHighlights": "Elimină Evidențierile",
       "removeLinks": "Elimină Link-urile"
@@ -2690,7 +2691,7 @@
       "uploadLabel": "Încărcați fișierul PDF",
       "uploadDescription": "Trageți și plasați un formular PDF.",
       "saveButton": "Salvează formularul",
-      "successMessage": "Formularul a fost salvat cu succes!"
+      "successMessage": "Formularul a fost salvat cu succes"
     },
     "formCreator": {
       "uploadLabel": "Încărcați fișierul PDF",
@@ -2720,7 +2721,7 @@
       "noFieldsYet": "Nu au fost adăugate câmpuri încă. Faceți clic pe PDF pentru a adăuga câmpuri de formular.",
       "page": "Pagina {number}",
       "createButton": "Creați formular",
-      "successMessage": "Formular creat cu succes!",
+      "successMessage": "Formular creat cu succes",
       "formOptions": "Opțiuni de formular",
       "flattenForm": "Aplatizați forma",
       "flattenFormHint": "Faceți câmpurile de formular needitabile (se convertesc în conținut static)",
@@ -2805,7 +2806,7 @@
       "uploadDescription": "Trageți și plasați un fișier PDF.",
       "optionsTitle": "Opțiuni de detectare",
       "removeButton": "Aplicați și eliminați paginile goale",
-      "successMessage": "Paginile goale au fost eliminate cu succes!",
+      "successMessage": "Paginile goale au fost eliminate cu succes",
       "analyzingPages": "Se citesc paginile și se calculează entropia informațională...",
       "sensitivity": "Prag de sensibilitate (0-100)",
       "sensitivityHint": "Sensibilitatea mai mare este mai permisivă, paginile cu zgomot ușor de scanare/filigrane fiind marcate ușor ca goale. Paginile goale recomandate sunt estompate cu o bară diagonală roșie. Faceți clic direct pe carduri pentru a modifica decizia: forțați păstrarea sau forțați ștergerea.",
@@ -2821,7 +2822,7 @@
       "uploadDescription": "Trageți și plasați un fișier PDF.",
       "optionsTitle": "Opțiuni TOC",
       "generateButton": "Generează TOC",
-      "successMessage": "Tabelul de materii a fost generat cu succes!",
+      "successMessage": "Tabelul de materii a fost generat cu succes",
       "options": "Opțiuni TOC",
       "tocTitle": "Titlu TOC",
       "tocTitlePlaceholder": "Introduceți titlul cuprinsului...",
@@ -2830,7 +2831,7 @@
       "addBookmark": "Adăugați intrarea TOC la semne de carte",
       "bookmarkRequired": "Acest instrument generează un cuprins pe care se poate face clic din semnele de carte PDF existente. Vă rugăm să vă asigurați că PDF-ul are semne de carte înainte de a utiliza acest instrument. Puteți adăuga semne de carte folosind instrumentul Editare semne de carte.",
       "generate": "Generează cuprinsul",
-      "success": "Tabelul de materii a fost generat cu succes!"
+      "success": "Tabelul de materii a fost generat cu succes"
     },
     "markdownToPdf": {
       "uploadLabel": "Încărcați fișierul Markdown",
@@ -2848,7 +2849,7 @@
       "gfmLabel": "Activați Markdown cu arome GitHub (tabele, liste de activități etc.)",
       "syntaxHighlightLabel": "Activați evidențierea sintaxelor pentru blocurile de cod",
       "convertButton": "Convertiți în PDF",
-      "successMessage": "PDF creat cu succes! Faceți clic pe descărcare pentru a salva."
+      "successMessage": "PDF creat cu succes. Faceți clic pe descărcare pentru a salva."
     },
     "pdfToDocx": {
       "uploadLabel": "Încărcați fișierul PDF",
@@ -2857,7 +2858,7 @@
       "preserveFormatting": "Păstrează formatarea",
       "extractImages": "Extrage imagini",
       "convertButton": "Convertiți în DOCX",
-      "successMessage": "PDF-ul dvs. a fost convertit cu succes în DOCX! Faceți clic pe butonul de descărcare pentru a salva fișierul."
+      "successMessage": "PDF-ul dvs. a fost convertit cu succes în DOCX. Faceți clic pe butonul de descărcare pentru a salva fișierul."
     },
     "pdfToMarkdown": {
       "uploadLabel": "Încărcați fișierul PDF",
@@ -2871,7 +2872,7 @@
       "convertButton": "Convertiți în Markdown",
       "previewTab": "Previzualizare",
       "sourceTab": "Sursa Markdown",
-      "successMessage": "PDF-ul dvs. a fost convertit cu succes în Markdown! Faceți clic pe butonul de descărcare pentru a salva fișierul.",
+      "successMessage": "PDF-ul dvs. a fost convertit cu succes în Markdown. Faceți clic pe butonul de descărcare pentru a salva fișierul.",
       "failed": "Nu s-a putut converti PDF în Markdown."
     },
     "pdfToExcel": {
@@ -2881,7 +2882,7 @@
       "detectTables": "Detectează tabele automat",
       "extractNote": "Tabelele fiecărei pagini vor fi extrase în foi separate în fișierul Excel.",
       "convertButton": "Convertiți în Excel",
-      "successTitle": "Conversie reușită!",
+      "successTitle": "Conversie reușită",
       "successMessage": "Tabelele dumneavoastră PDF au fost extrase în Excel."
     },
     "pdfToPptx": {
@@ -2895,62 +2896,62 @@
       "highSet": "Ridicat (200 DPI - calitate mai bună)",
       "veryHighSet": "Foarte ridicat (300 DPI - cea mai bună calitate)",
       "convertButton": "Convertiți în PowerPoint",
-      "successTitle": "Conversie reușită!",
+      "successTitle": "Conversie reușită",
       "successMessage": "PDF-ul dvs. a fost convertit în PowerPoint. Fiecare pagină este acum un diapozitiv cu imagini de calitate completă."
     },
     "wordToPdf": {
       "uploadLabel": "Încărcați document Word",
       "uploadDescription": "Trageți și plasați un document Word (.docx) aici sau faceți clic pentru a răsfoi.",
       "convertButton": "Convertiți în PDF",
-      "successMessage": "Documentul dvs. Word a fost convertit cu succes în PDF!"
+      "successMessage": "Documentul dvs. Word a fost convertit cu succes în PDF."
     },
     "psdToPdf": {
       "uploadLabel": "Încărcați fișierul PSD",
       "uploadDescription": "Trageți și plasați un fișier PSD (Photoshop) aici sau faceți clic pentru a răsfoi.",
       "convertButton": "Convertiți în PDF",
-      "successMessage": "PSD convertit în PDF cu succes! Faceți clic pe butonul de descărcare pentru a salva fișierul."
+      "successMessage": "PSD convertit în PDF cu succes. Faceți clic pe butonul de descărcare pentru a salva fișierul."
     },
     "excelToPdf": {
       "uploadLabel": "Încărcați fișierul Excel",
       "uploadDescription": "Trageți și plasați un fișier Excel (.xlsx) aici sau faceți clic pentru a răsfoi.",
       "convertButton": "Convertiți în PDF",
-      "successMessage": "Fișierul dvs. Excel a fost convertit cu succes în PDF!"
+      "successMessage": "Fișierul dvs. Excel a fost convertit cu succes în PDF."
     },
     "pptxToPdf": {
       "uploadLabel": "Încărcați fișierul PowerPoint",
       "uploadDescription": "Trageți și plasați un fișier PowerPoint (.pptx) aici sau faceți clic pentru a răsfoi.",
       "convertButton": "Convertiți în PDF",
-      "successMessage": "Fișierul dvs. PowerPoint a fost convertit cu succes în PDF!"
+      "successMessage": "Fișierul dvs. PowerPoint a fost convertit cu succes în PDF."
     },
     "xpsToPdf": {
       "uploadLabel": "Încărcați fișierul XPS",
       "uploadDescription": "Trageți și plasați un fișier XPS aici sau faceți clic pentru a răsfoi.",
       "convertButton": "Convertiți în PDF",
-      "successMessage": "Fișierul dvs. XPS a fost convertit cu succes în PDF!"
+      "successMessage": "Fișierul dvs. XPS a fost convertit cu succes în PDF."
     },
     "rtfToPdf": {
       "uploadLabel": "Încărcați fișierul RTF",
       "uploadDescription": "Trageți și plasați un fișier RTF aici sau faceți clic pentru a răsfoi.",
       "convertButton": "Convertiți în PDF",
-      "successMessage": "Fișierul dvs. RTF a fost convertit cu succes în PDF!"
+      "successMessage": "Fișierul dvs. RTF a fost convertit cu succes în PDF."
     },
     "epubToPdf": {
       "uploadLabel": "Încărcați fișierul EPUB",
       "uploadDescription": "Trageți și plasați un fișier de carte electronică EPUB aici sau faceți clic pentru a răsfoi.",
       "convertButton": "Convertiți în PDF",
-      "successMessage": "Fișierul dvs. EPUB a fost convertit cu succes în PDF!"
+      "successMessage": "Fișierul dvs. EPUB a fost convertit cu succes în PDF."
     },
     "mobiToPdf": {
       "uploadLabel": "Încărcați fișierul MOBI",
       "uploadDescription": "Trageți și plasați un fișier de carte electronică MOBI/AZW aici sau faceți clic pentru a răsfoi.",
       "convertButton": "Convertiți în PDF",
-      "successMessage": "Fișierul dvs. MOBI a fost convertit cu succes în PDF!"
+      "successMessage": "Fișierul dvs. MOBI a fost convertit cu succes în PDF."
     },
     "fb2ToPdf": {
       "uploadLabel": "Încărcați fișiere FB2",
       "uploadDescription": "Trageți și plasați fișierele de cărți electronice FB2 aici sau faceți clic pentru a răsfoi. Suportă mai multe fișiere.",
       "convertButton": "Convertiți în PDF",
-      "successMessage": "Fișierele dvs. FB2 au fost convertite cu succes în PDF!"
+      "successMessage": "Fișierele dvs. FB2 au fost convertite cu succes în PDF."
     },
     "djvuToPdf": {
       "uploadLabel": "Încărcați fișierul DJVU",
@@ -2961,8 +2962,8 @@
       "qualityLabel": "Calitate Imagine",
       "qualityHint": "Calitatea compresiei JPEG pentru pagini",
       "convertButton": "Convertiți în PDF",
-      "successTitle": "Conversie reușită!",
-      "successMessage": "Fișierul dvs. DJVU a fost convertit cu succes în PDF!"
+      "successTitle": "Conversie reușită",
+      "successMessage": "Fișierul dvs. DJVU a fost convertit cu succes în PDF."
     },
     "deskewPdf": {
       "uploadLabel": "Încărcați fișiere PDF scanate",
@@ -2975,7 +2976,7 @@
       "dpiDesc": "DPI mai mare oferă o detectare mai precisă, dar durează mai mult.",
       "processButton": "Corectați înclinarea PDF-urilor",
       "downloadAllZip": "Descărcați tot ca ZIP",
-      "successMessage": "Înclinarea fișierelor PDF a fost corectată cu succes!"
+      "successMessage": "Înclinarea fișierelor PDF a fost corectată cu succes"
     },
     "pdfBooklet": {
       "uploadLabel": "Încărcați fișierul PDF",
@@ -2993,7 +2994,7 @@
       "previewLabel": "Previzualizare aspect",
       "previewDesc": "Această previzualizare arată cum vor fi aranjate paginile pe fiecare foaie.",
       "createButton": "Creați o broșură",
-      "successMessage": "Broșură creată cu succes! Faceți clic pe descărcare pentru a salva."
+      "successMessage": "Broșură creată cu succes. Faceți clic pe descărcare pentru a salva."
     },
     "rasterizePdf": {
       "uploadLabel": "Încărcați fișierul PDF",
@@ -3006,7 +3007,7 @@
       "pageRangeDesc": "Lăsați gol pentru a converti toate paginile.",
       "bgColorLabel": "Culoare Fundal",
       "convertButton": "Rasterizați",
-      "successMessage": "Rasterizare finalizată! Faceți clic pe descărcare pentru a salva fișierul."
+      "successMessage": "Rasterizare finalizată. Faceți clic pe descărcare pentru a salva fișierul."
     },
     "emailToPdf": {
       "uploadLabel": "Încărcați fișierul de e-mail",
@@ -3018,7 +3019,7 @@
       "includeAttachmentsLabel": "Includeți lista de atașamente",
       "timezoneLabel": "fus orar",
       "convertButton": "Convertiți în PDF",
-      "successMessage": "E-mailul a fost convertit cu succes!"
+      "successMessage": "E-mailul a fost convertit cu succes"
     },
     "cbzToPdf": {
       "uploadLabel": "Încărcați fișierul CBZ",
@@ -3028,7 +3029,7 @@
       "qualityLabel": "Calitate Imagine",
       "preserveAspectLabel": "Păstrați raportul de aspect",
       "convertButton": "Convertiți în PDF",
-      "successMessage": "Comic convertit cu succes!"
+      "successMessage": "Comic convertit cu succes"
     },
     "pdfToPdfa": {
       "uploadLabel": "Încărcați fișierele PDF",
@@ -3040,7 +3041,7 @@
       "flattenTransparencyLabel": "Aplatizare transparență (necesar pentru PDF/A-1b)",
       "convertButton": "Convertiți în PDF/A",
       "downloadAllZip": "Descărcați tot ca ZIP",
-      "successMessage": "Fișier(e) convertite cu succes în PDF/A!"
+      "successMessage": "Fișier(e) convertite cu succes în PDF/A"
     },
     "fontToOutline": {
       "uploadLabel": "Încărcați fișierele PDF",
@@ -3052,7 +3053,7 @@
       "pageRange": "Interval Pagini",
       "convertButton": "Convertiți fonturile în contururi",
       "downloadAllZip": "Descărcați tot ca ZIP",
-      "successMessage": "Fișier(e) convertit(e) cu succes!"
+      "successMessage": "Fișier(e) convertit(e) cu succes"
     },
     "extractTables": {
       "uploadLabel": "Încărcați fișierul PDF",
@@ -3064,7 +3065,7 @@
       "minRowsLabel": "Rânduri minime",
       "includePageNumbersLabel": "Includeți numerele paginilor în ieșire",
       "extractButton": "Extrageți tabele",
-      "successMessage": "Tabelele extrase cu succes! Faceți clic pe descărcare pentru a salva."
+      "successMessage": "Tabelele extrase cu succes. Faceți clic pe descărcare pentru a salva."
     },
     "ocgManager": {
       "uploadLabel": "Încărcați fișierul PDF",
@@ -3072,7 +3073,7 @@
       "layersTitle": "Straturi PDF",
       "noLayers": "Acest PDF nu are straturi (OCG).",
       "addLayerLabel": "Adăugați un strat nou",
-      "successMessage": "Modificările stratului au fost salvate cu succes!"
+      "successMessage": "Modificările stratului au fost salvate cu succes"
     },
     "pdfReader": {
       "uploadLabel": "Deschideți fișierul PDF",
@@ -3112,7 +3113,7 @@
       "warningText": "Redactarea este permanentă. Odată aplicat, conținutul original nu poate fi recuperat.",
       "redactButton": "Anonimizați {count} elemente selectate",
       "redactFailed": "Aplicarea anonimizării a eșuat.",
-      "successMessage": "Textul selectat a fost anonimizat cu succes! Faceți clic pe descărcare pentru a salva.",
+      "successMessage": "Textul selectat a fost anonimizat cu succes. Faceți clic pe descărcare pentru a salva.",
       "previewTitle": "Previzualizare",
       "pagesWithMatches": "Pagini cu potriviri:",
       "selectedMatch": "Selectat",
@@ -3123,7 +3124,7 @@
       "uploadDescription": "Trageți și plasați un fișier PDF aici pentru simularea plierii 3D.",
       "optionsTitle": "Opțiuni de impunere și pliere",
       "processButton": "Aplică impunerea",
-      "successMessage": "PDF-ul de pliere impus a fost generat cu succes!",
+      "successMessage": "PDF-ul de pliere impus a fost generat cu succes",
       "foldingMode": "Schemă de pliere",
       "simulate3D": "Simulare de pliere 3D",
       "sheetProgress": "Foaia {current} din {total}"
@@ -3133,7 +3134,7 @@
       "uploadDescription": "Trageți și plasați un PDF aici pentru a extrage schița și diagramele pentru reconstrucția diapozitivelor.",
       "optionsTitle": "Opțiuni de reconstrucție a diapozitivelor",
       "processButton": "Reconstruiește diapozitivele (PPTX)",
-      "successMessage": "Reconstrucția diapozitivelor a reușit! Faceți clic pentru a descărca fișierul PPTX.",
+      "successMessage": "Reconstrucția diapozitivelor a reușit. Faceți clic pentru a descărca fișierul PPTX.",
       "outlineExtracting": "Se analizează structura documentului și se extrag schițele...",
       "chartExtracting": "Se scanează și se izolează diagramele vectoriale și tabelele ca imagini..."
     },
@@ -3142,7 +3143,7 @@
       "uploadDescription": "Trageți și plasați un PDF AcroForm aici pentru a crea reguli de dependență a câmpurilor.",
       "optionsTitle": "Configurația logicii formularului",
       "processButton": "Injectați logica și salvați",
-      "successMessage": "Logica AcroJS a fost injectată cu succes! S-a generat formularul inteligent.",
+      "successMessage": "Logica AcroJS a fost injectată cu succes. S-a generat formularul inteligent.",
       "canvasTitle": "Designer de noduri logice transparente",
       "compileError": "Nu s-a putut compila logica AcroJS. Vă rugăm să verificați fluxul conectat."
     },
@@ -3151,7 +3152,7 @@
       "uploadDescription": "Trageți și plasați e-book-ul PDF aici pentru a optimiza contrastul pentru e-Ink.",
       "optionsTitle": "Optimizator de contrast e-Ink",
       "processButton": "Optimizează și îngroașă textul",
-      "successMessage": "Optimizarea PDF-ului pentru e-Ink este finalizată! Dimensiunea fișierului a fost redusă cu succes.",
+      "successMessage": "Optimizarea PDF-ului pentru e-Ink este finalizată. Dimensiunea fișierului a fost redusă cu succes.",
       "binarizationThreshold": "Prag de binarizare Otsu",
       "dilationAmount": "Raza de îngroșare a caracterelor (dilatare)"
     },
@@ -3160,7 +3161,7 @@
       "uploadDescription": "Trageți și plasați PDF-ul aici pentru a aplica un sigiliu de ceară 3D și o blocare cu certificat.",
       "optionsTitle": "Securitate cu sigiliu de ceară și certificat",
       "processButton": "Execută semnătura cu sigiliu de ceară",
-      "successMessage": "Amprenta sigiliului de ceară 3D și criptarea pe bază de certificat au fost aplicate cu succes!",
+      "successMessage": "Amprenta sigiliului de ceară 3D și criptarea pe bază de certificat au fost aplicate cu succes",
       "waxColor": "Stil sigiliu de ceară",
       "signCoordinates": "Plasarea semnăturii"
     },
@@ -3169,70 +3170,70 @@
       "uploadDescription": "Trageți și plasați ambele fețe ale pașaportului/cărții de identitate pentru a compune o copie A4.",
       "optionsTitle": "Opțiuni de impunere a actelor de identitate",
       "processButton": "Compune macheta A4",
-      "successMessage": "Pașaportul/actul de identitate a fost compus cu succes!"
+      "successMessage": "Pașaportul/actul de identitate a fost compus cu succes"
     },
     "annotationExporter": {
       "uploadLabel": "Încărcați PDF adnotat",
       "uploadDescription": "Trageți și plasați PDF-ul aici pentru a extrage evidențierile, comentariile și carnetul de schițe.",
       "optionsTitle": "Opțiuni de extragere a adnotărilor",
       "processButton": "Extrage carnetul de note",
-      "successMessage": "Adnotările PDF au fost extrase cu succes!"
+      "successMessage": "Adnotările PDF au fost extrase cu succes"
     },
     "batchWatermarkRemover": {
       "uploadLabel": "Încărcați PDF cu filigran",
       "uploadDescription": "Trageți și plasați PDF-ul aici pentru a elimina fizic filigranul de fundal.",
       "optionsTitle": "Opțiuni de eliminare a filigranului",
       "processButton": "Elimină filigranul",
-      "successMessage": "Filigranele au fost eliminate fizic cu succes!"
+      "successMessage": "Filigranele au fost eliminate fizic cu succes"
     },
     "smartDataRedactor": {
       "uploadLabel": "Încărcați PDF pentru redactare",
       "uploadDescription": "Trageți și plasați PDF-ul aici pentru a scana și redacta automat datele confidențiale.",
       "optionsTitle": "Reguli de redactare inteligentă",
       "processButton": "Redactează datele sensibile",
-      "successMessage": "Datele confidențiale din PDF au fost redactate cu succes!"
+      "successMessage": "Datele confidențiale din PDF au fost redactate cu succes"
     },
     "bookmarksAutoGenerator": {
       "uploadLabel": "Încărcați PDF",
       "uploadDescription": "Trageți și plasați PDF-ul aici pentru a genera automat semne de carte din structură.",
       "optionsTitle": "Opțiuni de generare a semnelor de carte",
       "processButton": "Deduceți și introduceți semne de carte",
-      "successMessage": "Semnele de carte au fost introduse cu succes în structura de schiță a PDF-ului!"
+      "successMessage": "Semnele de carte au fost introduse cu succes în structura de schiță a PDF-ului"
     },
     "batchBarcodeInjector": {
       "uploadLabel": "Încărcați PDF",
       "uploadDescription": "Trageți și plasați PDF-ul aici pentru a ștampila în masă coduri QR / coduri de bare.",
       "optionsTitle": "Opțiuni de ștampilare de precizie a codurilor de bare",
       "processButton": "Injectează codurile de bare în masă",
-      "successMessage": "Codurile de bare/QR de active au fost injectate cu succes!"
+      "successMessage": "Codurile de bare/QR de active au fost injectate cu succes"
     },
     "signatureInkOptimizer": {
       "uploadLabel": "Încărcați fotografia cu semnătura/ștampila",
       "uploadDescription": "Trageți și plasați fotografiile cu semnături pentru a extrage stratul transparent de cerneală PNG.",
       "optionsTitle": "Setări pentru purificatorul de cerneală",
       "processButton": "Purifică semnăturile cu cerneală",
-      "successMessage": "Fundalul semnăturii/ștampilei scrise de mână a fost filtrat cu succes!"
+      "successMessage": "Fundalul semnăturii/ștampilei scrise de mână a fost filtrat cu succes"
     },
     "deadLinkDebugger": {
       "uploadLabel": "Încărcați PDF pentru depanare",
       "uploadDescription": "Trageți și plasați PDF-ul aici pentru a testa hyperlinkurile interactive.",
       "optionsTitle": "Setări pentru testarea și redirecționarea hyperlinkurilor",
       "processButton": "Testează hyperlinkurile",
-      "successMessage": "Hyperlinkurile au fost verificate și remediate cu succes!"
+      "successMessage": "Hyperlinkurile au fost verificate și remediate cu succes"
     },
     "interactiveTocGenerator": {
       "uploadLabel": "Încărcați PDF",
       "uploadDescription": "Trageți și plasați PDF-ul aici pentru a compila automat cuprinsul interactiv.",
       "optionsTitle": "Opțiuni de introducere a indexului TOC",
       "processButton": "Generează TOC interactiv",
-      "successMessage": "Pagina TOC interactivă și ancorările bidirecționale au fost create cu succes!"
+      "successMessage": "Pagina TOC interactivă și ancorările bidirecționale au fost create cu succes"
     },
     "globalInvoiceParser": {
       "uploadLabel": "Încărcați PDF factură străină",
       "uploadDescription": "Trageți și plasați PDF-ul cu factura aici pentru a aplica automat registrul de schimb valutar.",
       "optionsTitle": "Opțiuni rate de schimb",
       "processButton": "Traduce și convertește factura",
-      "successMessage": "Factura străină a fost tradusă și registrul de conversie local a fost ștampilat cu succes!"
+      "successMessage": "Factura străină a fost tradusă și registrul de conversie local a fost ștampilat cu succes"
     }
   }
 }

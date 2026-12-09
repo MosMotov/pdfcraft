@@ -43,13 +43,10 @@ export default function PrivacyPageClient({ locale }: PrivacyPageClientProps) {
       
       <main className="flex-1">
         {/* Hero Section */}
-        <section className="bg-gradient-to-br from-[hsl(var(--color-primary)/0.1)] via-[hsl(var(--color-background))] to-[hsl(var(--color-secondary)/0.1)] py-16">
+        <section className="pt-28 pb-12 md:pt-36 md:pb-16">
           <div className="container mx-auto px-4">
-            <div className="max-w-3xl mx-auto text-center">
-              <div className="inline-flex items-center justify-center w-16 h-16 rounded-full bg-green-100 mb-6">
-                <Shield className="h-8 w-8 text-green-600" />
-              </div>
-              <h1 className="text-4xl md:text-5xl font-bold text-[hsl(var(--color-foreground))] mb-6">
+            <div className="max-w-3xl mx-auto">
+              <h1 className="font-display text-[40px] md:text-[52px] leading-[1.08] text-[hsl(var(--color-foreground))] mb-4">
                 Privacy Policy
               </h1>
               <p className="text-lg text-[hsl(var(--color-muted-foreground))]">
@@ -61,17 +58,15 @@ export default function PrivacyPageClient({ locale }: PrivacyPageClientProps) {
         </section>
 
         {/* Privacy Highlights */}
-        <section className="py-12 bg-[hsl(var(--color-muted)/0.3)]">
+        <section className="py-12 border-t border-[hsl(var(--color-border))]">
           <div className="container mx-auto px-4">
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
               {privacyHighlights.map((item, index) => {
                 const Icon = item.icon;
                 return (
-                  <Card key={index} className="p-6 text-center" hover>
-                    <div className="inline-flex items-center justify-center w-12 h-12 rounded-full bg-green-100 mb-4">
-                      <Icon className="h-6 w-6 text-green-600" />
-                    </div>
-                    <h3 className="font-semibold text-[hsl(var(--color-foreground))] mb-2">
+                  <Card key={index} className="p-6">
+                    <Icon className="h-5 w-5 mb-4 text-[hsl(var(--color-foreground))]" strokeWidth={1.5} aria-hidden="true" />
+                    <h3 className="font-medium text-[hsl(var(--color-foreground))] mb-2">
                       {item.title}
                     </h3>
                     <p className="text-sm text-[hsl(var(--color-muted-foreground))]">
@@ -92,7 +87,7 @@ export default function PrivacyPageClient({ locale }: PrivacyPageClientProps) {
                 Last updated: December 2024
               </p>
 
-              <h2 className="text-2xl font-bold text-[hsl(var(--color-foreground))] mt-8 mb-4">
+              <h2 className="text-2xl font-medium text-[hsl(var(--color-foreground))] mt-8 mb-4">
                 1. Introduction
               </h2>
               <p className="text-[hsl(var(--color-muted-foreground))] mb-4">
@@ -100,7 +95,7 @@ export default function PrivacyPageClient({ locale }: PrivacyPageClientProps) {
                 This Privacy Policy explains how we handle your information when you use our PDF tools.
               </p>
 
-              <h2 className="text-2xl font-bold text-[hsl(var(--color-foreground))] mt-8 mb-4">
+              <h2 className="text-2xl font-medium text-[hsl(var(--color-foreground))] mt-8 mb-4">
                 2. How Our Service Works
               </h2>
               <p className="text-[hsl(var(--color-muted-foreground))] mb-4">
@@ -113,10 +108,10 @@ export default function PrivacyPageClient({ locale }: PrivacyPageClientProps) {
                 <li>Your files remain on your device at all times</li>
               </ul>
 
-              <h2 className="text-2xl font-bold text-[hsl(var(--color-foreground))] mt-8 mb-4">
+              <h2 className="text-2xl font-medium text-[hsl(var(--color-foreground))] mt-8 mb-4">
                 3. Information We Collect
               </h2>
-              <h3 className="text-xl font-semibold text-[hsl(var(--color-foreground))] mt-6 mb-3">
+              <h3 className="text-xl font-medium text-[hsl(var(--color-foreground))] mt-6 mb-3">
                 3.1 Your Files
               </h3>
               <p className="text-[hsl(var(--color-muted-foreground))] mb-4">
@@ -124,7 +119,7 @@ export default function PrivacyPageClient({ locale }: PrivacyPageClientProps) {
                 are processed entirely within your browser. They are never transmitted to our servers.
               </p>
 
-              <h3 className="text-xl font-semibold text-[hsl(var(--color-foreground))] mt-6 mb-3">
+              <h3 className="text-xl font-medium text-[hsl(var(--color-foreground))] mt-6 mb-3">
                 3.2 Usage Data
               </h3>
               <p className="text-[hsl(var(--color-muted-foreground))] mb-4">
@@ -140,7 +135,7 @@ export default function PrivacyPageClient({ locale }: PrivacyPageClientProps) {
                 This data is aggregated and anonymized. It cannot be used to identify you personally.
               </p>
 
-              <h2 className="text-2xl font-bold text-[hsl(var(--color-foreground))] mt-8 mb-4">
+              <h2 className="text-2xl font-medium text-[hsl(var(--color-foreground))] mt-8 mb-4">
                 4. Local Storage
               </h2>
               <p className="text-[hsl(var(--color-muted-foreground))] mb-4">
@@ -155,7 +150,7 @@ export default function PrivacyPageClient({ locale }: PrivacyPageClientProps) {
                 This data is stored only on your device and is not transmitted to us.
               </p>
 
-              <h2 className="text-2xl font-bold text-[hsl(var(--color-foreground))] mt-8 mb-4">
+              <h2 className="text-2xl font-medium text-[hsl(var(--color-foreground))] mt-8 mb-4">
                 5. Cookies
               </h2>
               <p className="text-[hsl(var(--color-muted-foreground))] mb-4">
@@ -169,7 +164,7 @@ export default function PrivacyPageClient({ locale }: PrivacyPageClientProps) {
                 We do not use tracking cookies or advertising cookies.
               </p>
 
-              <h2 className="text-2xl font-bold text-[hsl(var(--color-foreground))] mt-8 mb-4">
+              <h2 className="text-2xl font-medium text-[hsl(var(--color-foreground))] mt-8 mb-4">
                 6. Third-Party Services
               </h2>
               <p className="text-[hsl(var(--color-muted-foreground))] mb-4">
@@ -182,7 +177,7 @@ export default function PrivacyPageClient({ locale }: PrivacyPageClientProps) {
                 <li>External file processing services</li>
               </ul>
 
-              <h2 className="text-2xl font-bold text-[hsl(var(--color-foreground))] mt-8 mb-4">
+              <h2 className="text-2xl font-medium text-[hsl(var(--color-foreground))] mt-8 mb-4">
                 7. Data Security
               </h2>
               <p className="text-[hsl(var(--color-muted-foreground))] mb-4">
@@ -195,7 +190,7 @@ export default function PrivacyPageClient({ locale }: PrivacyPageClientProps) {
                 <li>Using secure networks when handling sensitive documents</li>
               </ul>
 
-              <h2 className="text-2xl font-bold text-[hsl(var(--color-foreground))] mt-8 mb-4">
+              <h2 className="text-2xl font-medium text-[hsl(var(--color-foreground))] mt-8 mb-4">
                 8. Your Rights
               </h2>
               <p className="text-[hsl(var(--color-muted-foreground))] mb-4">
@@ -204,7 +199,7 @@ export default function PrivacyPageClient({ locale }: PrivacyPageClientProps) {
                 preferences stored by {t('common.brand')}.
               </p>
 
-              <h2 className="text-2xl font-bold text-[hsl(var(--color-foreground))] mt-8 mb-4">
+              <h2 className="text-2xl font-medium text-[hsl(var(--color-foreground))] mt-8 mb-4">
                 9. Children&apos;s Privacy
               </h2>
               <p className="text-[hsl(var(--color-muted-foreground))] mb-4">
@@ -212,7 +207,7 @@ export default function PrivacyPageClient({ locale }: PrivacyPageClientProps) {
                 any information from children.
               </p>
 
-              <h2 className="text-2xl font-bold text-[hsl(var(--color-foreground))] mt-8 mb-4">
+              <h2 className="text-2xl font-medium text-[hsl(var(--color-foreground))] mt-8 mb-4">
                 10. Changes to This Policy
               </h2>
               <p className="text-[hsl(var(--color-muted-foreground))] mb-4">
@@ -220,7 +215,7 @@ export default function PrivacyPageClient({ locale }: PrivacyPageClientProps) {
                 by posting the new Privacy Policy on this page and updating the &quot;Last updated&quot; date.
               </p>
 
-              <h2 className="text-2xl font-bold text-[hsl(var(--color-foreground))] mt-8 mb-4">
+              <h2 className="text-2xl font-medium text-[hsl(var(--color-foreground))] mt-8 mb-4">
                 11. Contact Us
               </h2>
               <p className="text-[hsl(var(--color-muted-foreground))] mb-4">
@@ -232,16 +227,16 @@ export default function PrivacyPageClient({ locale }: PrivacyPageClientProps) {
         </section>
 
         {/* Privacy Badge */}
-        <section className="py-12 bg-[hsl(var(--color-muted)/0.3)]">
+        <section className="py-12 border-t border-[hsl(var(--color-border))]">
           <div className="container mx-auto px-4">
-            <div className="max-w-2xl mx-auto text-center">
-              <div className="inline-flex items-center gap-3 px-6 py-4 bg-green-50 border border-green-200 rounded-lg">
-                <Shield className="h-8 w-8 text-green-600" />
+            <div className="max-w-3xl mx-auto">
+              <div className="inline-flex items-center gap-3 px-5 py-4 surface-card rounded-xl">
+                <Shield className="h-5 w-5 text-[hsl(var(--color-success))]" strokeWidth={1.5} aria-hidden="true" />
                 <div className="text-left">
-                  <p className="font-semibold text-green-800">
+                  <p className="font-medium text-[hsl(var(--color-foreground))]">
                     {t('common.footer.privacyBadge')}
                   </p>
-                  <p className="text-sm text-green-600">
+                  <p className="text-sm text-[hsl(var(--color-muted-foreground))]">
                     Your documents are processed securely in your browser
                   </p>
                 </div>

@@ -36,7 +36,7 @@ export function ImportAppendToolOptions({
       return (
         <div className="space-y-4">
           <div className="rounded-xl border border-border/70 bg-card p-4 space-y-3">
-            <label className="text-xs font-semibold text-muted-foreground uppercase tracking-wider block">
+            <label className="text-xs font-medium text-muted-foreground block">
               {isZh ? 'Markdown 转 PDF 排版参数' : 'Markdown to PDF Settings'}
             </label>
             <div className="grid grid-cols-2 gap-3 text-xs">
@@ -98,7 +98,7 @@ export function ImportAppendToolOptions({
       return (
         <div className="space-y-4">
           <div className="rounded-xl border border-border/70 bg-card p-4 space-y-3">
-            <label className="text-xs font-semibold text-muted-foreground uppercase tracking-wider block">
+            <label className="text-xs font-medium text-muted-foreground block">
               {isZh ? 'JSON 结构体转 PDF 参数' : 'JSON to PDF Settings'}
             </label>
             <div className="grid grid-cols-2 gap-3 text-xs">
@@ -147,7 +147,7 @@ export function ImportAppendToolOptions({
       return (
         <div className="space-y-4">
           <div className="rounded-xl border border-border/70 bg-card p-4 space-y-3">
-            <label className="text-xs font-semibold text-muted-foreground uppercase tracking-wider block">
+            <label className="text-xs font-medium text-muted-foreground block">
               {isZh ? '纯文本 TXT 排版参数' : 'Text to PDF Settings'}
             </label>
             <div className="grid grid-cols-2 gap-3 text-xs">
@@ -187,7 +187,7 @@ export function ImportAppendToolOptions({
       return (
         <div className="space-y-4">
           <div className="rounded-xl border border-border/70 bg-card p-4 space-y-3">
-            <label className="text-xs font-semibold text-muted-foreground uppercase tracking-wider block">
+            <label className="text-xs font-medium text-muted-foreground block">
               {isZh ? '电子邮件 EML 转 PDF 参数' : 'Email to PDF Settings'}
             </label>
             <div className="space-y-2 text-xs">
@@ -222,13 +222,13 @@ export function ImportAppendToolOptions({
       return (
         <div className="space-y-4">
           <div className="rounded-xl border border-border/70 bg-card p-4 space-y-3">
-            <label className="text-xs font-semibold text-muted-foreground uppercase tracking-wider block">
+            <label className="text-xs font-medium text-muted-foreground block">
               {isZh ? '漫画归档 CBZ 转 PDF' : 'CBZ to PDF Settings'}
             </label>
             <div className="space-y-1.5">
               <div className="flex justify-between text-xs">
                 <span>{isZh ? '图片压缩画质' : 'Image Quality'}</span>
-                <span className="font-semibold text-primary">{Math.round(quality * 100)}%</span>
+                <span className="font-medium text-primary">{Math.round(quality * 100)}%</span>
               </div>
               <input
                 type="range"
@@ -260,7 +260,7 @@ export function ImportAppendToolOptions({
       return (
         <div className="space-y-4">
           <div className="rounded-xl border border-border/70 bg-card p-4 space-y-3">
-            <label className="text-xs font-semibold text-muted-foreground uppercase tracking-wider block">
+            <label className="text-xs font-medium text-muted-foreground block">
               {isZh ? 'DJVU 古籍扫描转 PDF' : 'DJVU to PDF Settings'}
             </label>
             <div className="space-y-1.5">
@@ -287,13 +287,13 @@ export function ImportAppendToolOptions({
       return (
         <div className="space-y-4">
           <div className="rounded-xl border border-border/70 bg-card p-4 space-y-3">
-            <label className="text-xs font-semibold text-muted-foreground uppercase tracking-wider block">
+            <label className="text-xs font-medium text-muted-foreground block">
               {isZh ? 'Photoshop PSD 转 PDF' : 'PSD to PDF Settings'}
             </label>
             <div className="space-y-1.5">
               <div className="flex justify-between text-xs">
                 <span>{isZh ? '页边距留白' : 'Margin'}</span>
-                <span className="font-semibold text-primary">{margin} pt</span>
+                <span className="font-medium text-primary">{margin} pt</span>
               </div>
               <input
                 type="range"
@@ -337,7 +337,7 @@ export function ImportAppendToolOptions({
       return (
         <div className="space-y-4">
           <div className="rounded-xl border border-border/70 bg-card p-4 space-y-3">
-            <label className="text-xs font-semibold text-muted-foreground uppercase tracking-wider block">
+            <label className="text-xs font-medium text-muted-foreground block">
               {isZh ? '添加附件嵌入参数' : 'Add Attachments Settings'}
             </label>
             <div className="space-y-2 text-xs">
@@ -352,9 +352,9 @@ export function ImportAppendToolOptions({
                       key={l.id}
                       type="button"
                       onClick={() => onChange('attachmentLevel', l.id)}
-                      className={`py-1.5 px-2 rounded-lg border text-center font-medium transition-all ${
+                      className={`py-1.5 px-2 rounded-lg border text-center font-medium transition ${
                         attachmentLevel === l.id
-                          ? 'border-primary bg-primary/10 text-primary font-bold'
+                          ? 'border-primary bg-primary/10 text-primary font-medium'
                           : 'border-border text-muted-foreground hover:bg-muted'
                       }`}
                     >
@@ -400,7 +400,7 @@ export function ImportAppendToolOptions({
       return (
         <div className="space-y-4">
           <div className="rounded-xl border border-border/70 bg-card p-4 space-y-3">
-            <label className="text-xs font-semibold text-muted-foreground uppercase tracking-wider block">
+            <label className="text-xs font-medium text-muted-foreground block">
               {isZh ? '管理与编辑附件选项' : 'Manage Attachments Settings'}
             </label>
             <div className="space-y-2 text-xs">
@@ -418,9 +418,9 @@ export function ImportAppendToolOptions({
                         onChange('action', a.id);
                         if (a.id === 'purge-all') onChange('removeAll', true);
                       }}
-                      className={`py-1.5 px-2 rounded-lg border text-center font-medium transition-all ${
+                      className={`py-1.5 px-2 rounded-lg border text-center font-medium transition ${
                         action === a.id
-                          ? 'border-primary bg-primary/10 text-primary font-bold'
+                          ? 'border-primary bg-primary/10 text-primary font-medium'
                           : 'border-border text-muted-foreground hover:bg-muted'
                       }`}
                     >

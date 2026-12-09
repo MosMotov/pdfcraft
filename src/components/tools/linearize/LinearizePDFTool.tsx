@@ -347,7 +347,7 @@ export function LinearizePDFTool({ className = '' }: LinearizePDFToolProps) {
           role="status"
         >
           <p className="text-sm font-medium mb-2">
-            {tTools('linearizePdf.successMessage') || 'PDF linearized successfully!'}
+            {tTools('linearizePdf.successMessage') || 'PDF linearized'}
           </p>
           <div className="grid grid-cols-2 md:grid-cols-4 gap-4 text-sm">
             {stats.filesProcessed && stats.filesProcessed > 1 && (

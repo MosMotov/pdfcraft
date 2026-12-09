@@ -14,6 +14,7 @@ import {
     parseSearchTerms,
 } from '@/lib/pdf/processors/find-and-redact';
 import { loadPdfjs } from '@/lib/pdf/loader';
+import { ChevronLeft, ChevronRight } from 'lucide-react';
 
 export interface FindAndRedactToolProps {
     className?: string;
@@ -430,7 +431,7 @@ export function FindAndRedactTool({ className = '' }: FindAndRedactToolProps) {
                                             }
                                         }}
                                         placeholder={tTools('searchInputPlaceholder')}
-                                        className="w-full px-4 py-3 border rounded-lg bg-white dark:bg-gray-800 border-gray-300 dark:border-gray-600 text-gray-900 dark:text-gray-100 focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-all"
+                                        className="w-full px-4 py-3 border rounded-lg bg-white dark:bg-gray-800 border-gray-300 dark:border-gray-600 text-gray-900 dark:text-gray-100 focus:ring-2 focus:ring-blue-500 focus:border-transparent transition"
                                         disabled={isProcessing || isSearching}
                                     />
                                     <div className="absolute right-2 top-1/2 -translate-y-1/2">
@@ -569,8 +570,9 @@ export function FindAndRedactTool({ className = '' }: FindAndRedactToolProps) {
                                                 size="sm"
                                                 onClick={() => setPreviewPage(Math.max(1, previewPage - 1))}
                                                 disabled={previewPage <= 1}
+                                                aria-label={t('buttons.previous')}
                                             >
-                                                ←
+                                                <ChevronLeft className="w-4 h-4" />
                                             </Button>
                                             <span className="text-sm text-gray-600 dark:text-gray-400 min-w-[60px] text-center">
                                                 {previewPage} / {totalPages}
@@ -580,8 +582,9 @@ export function FindAndRedactTool({ className = '' }: FindAndRedactToolProps) {
                                                 size="sm"
                                                 onClick={() => setPreviewPage(Math.min(totalPages, previewPage + 1))}
                                                 disabled={previewPage >= totalPages}
+                                                aria-label={t('buttons.next')}
                                             >
-                                                →
+                                                <ChevronRight className="w-4 h-4" />
                                             </Button>
                                             <select
                                                 value={previewScale}
@@ -673,7 +676,7 @@ export function FindAndRedactTool({ className = '' }: FindAndRedactToolProps) {
                                             <div className="flex flex-wrap gap-1.5">
                                                 <button
                                                     onClick={() => setSelectedPage('all')}
-                                                    className={`px-2 py-1 text-xs rounded-full border transition-all ${selectedPage === 'all'
+                                                    className={`px-2 py-1 text-xs rounded-full border transition ${selectedPage === 'all'
                                                         ? 'bg-blue-600 text-white border-blue-600'
                                                         : 'bg-white dark:bg-gray-800 text-gray-700 dark:text-gray-300 border-gray-300 dark:border-gray-600 hover:border-blue-400'
                                                         }`}
@@ -691,7 +694,7 @@ export function FindAndRedactTool({ className = '' }: FindAndRedactToolProps) {
                                                                 setSelectedPage(page);
                                                                 setPreviewPage(page);
                                                             }}
-                                                            className={`px-2 py-1 text-xs rounded-full border transition-all ${isSelected
+                                                            className={`px-2 py-1 text-xs rounded-full border transition ${isSelected
                                                                 ? 'bg-blue-600 text-white border-blue-600'
                                                                 : 'bg-white dark:bg-gray-800 text-gray-700 dark:text-gray-300 border-gray-300 dark:border-gray-600 hover:border-blue-400'
                                                                 }`}

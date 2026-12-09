@@ -359,7 +359,7 @@ export function PSDToPDFTool({ className = '' }: PSDToPDFToolProps) {
                                 onDragEnd={handleDragEnd}
                                 className={`
                   relative group rounded-[var(--radius-md)] border overflow-hidden
-                  transition-all duration-200
+                  transition duration-200
                   ${draggedIndex === index ? 'opacity-50 border-dashed' : ''}
                   ${dragOverIndex === index ? 'border-[hsl(var(--color-primary))] ring-2 ring-[hsl(var(--color-primary)/0.2)]' : 'border-[hsl(var(--color-border))]'}
                   ${!isProcessing ? 'cursor-grab hover:border-[hsl(var(--color-primary)/0.5)]' : ''}
@@ -374,7 +374,7 @@ export function PSDToPDFTool({ className = '' }: PSDToPDFToolProps) {
                                             <polyline points="14 2 14 8 20 8" />
                                             <path d="M10 13v-1.5a1.5 1.5 0 0 0-3 0V13" />
                                         </svg>
-                                        <span className="text-xs font-bold mt-1">PSD</span>
+                                        <span className="text-xs font-medium mt-1">PSD</span>
                                     </div>
                                 </div>
 
@@ -550,7 +550,7 @@ export function PSDToPDFTool({ className = '' }: PSDToPDFToolProps) {
                     role="status"
                 >
                     <p className="text-sm font-medium">
-                        {tTools('imageToPdf.successMessage') || 'PDF created successfully! Click the download button to save your file.'}
+                        {tTools('imageToPdf.successMessage') || 'PDF created. Click the download button to save your file.'}
                     </p>
                 </div>
             )}

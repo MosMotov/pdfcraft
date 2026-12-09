@@ -50,13 +50,13 @@ export interface BatchProcessingPanelProps {
 const FileStatusIcon: React.FC<{ status: BatchFile['status'] }> = ({ status }) => {
   switch (status) {
     case 'pending':
-      return <Files className="h-4 w-4 text-gray-400" aria-hidden="true" />;
+      return <Files className="h-4 w-4 text-[hsl(var(--color-muted-foreground))]" aria-hidden="true" />;
     case 'processing':
-      return <Loader2 className="h-4 w-4 text-blue-500 animate-spin" aria-hidden="true" />;
+      return <Loader2 className="h-4 w-4 text-[hsl(var(--color-primary))] animate-spin" aria-hidden="true" />;
     case 'completed':
-      return <CheckCircle className="h-4 w-4 text-green-500" aria-hidden="true" />;
+      return <CheckCircle className="h-4 w-4 text-[hsl(var(--color-success))]" aria-hidden="true" />;
     case 'error':
-      return <AlertCircle className="h-4 w-4 text-red-500" aria-hidden="true" />;
+      return <AlertCircle className="h-4 w-4 text-[hsl(var(--color-destructive))]" aria-hidden="true" />;
     default:
       return null;
   }
@@ -264,7 +264,7 @@ export const BatchProcessingPanel: React.FC<BatchProcessingPanelProps> = ({
                   <div className="mt-1">
                     <div className="h-1 bg-[hsl(var(--color-background))] rounded-full overflow-hidden">
                       <div
-                        className="h-full bg-[hsl(var(--color-primary))] transition-all"
+                        className="h-full bg-[hsl(var(--color-primary))] transition"
                         style={{ width: `${file.progress}%` }}
                         role="progressbar"
                         aria-valuenow={file.progress}
@@ -309,7 +309,7 @@ export const BatchProcessingPanel: React.FC<BatchProcessingPanelProps> = ({
           </div>
           <div className="h-2 bg-[hsl(var(--color-muted))] rounded-full overflow-hidden">
             <div
-              className="h-full bg-[hsl(var(--color-primary))] transition-all"
+              className="h-full bg-[hsl(var(--color-primary))] transition"
               style={{ width: `${overallProgress}%` }}
             />
           </div>
@@ -379,13 +379,13 @@ export const BatchProcessingPanel: React.FC<BatchProcessingPanelProps> = ({
       {files.length > 0 && !isProcessing && (completedCount > 0 || errorCount > 0) && (
         <div className="mt-4 flex items-center gap-4 text-sm">
           {completedCount > 0 && (
-            <span className="flex items-center gap-1 text-green-600">
+            <span className="flex items-center gap-1 text-[hsl(var(--color-success))]">
               <CheckCircle className="h-4 w-4" aria-hidden="true" />
               {completedCount} {translations.completed}
             </span>
           )}
           {errorCount > 0 && (
-            <span className="flex items-center gap-1 text-red-600">
+            <span className="flex items-center gap-1 text-[hsl(var(--color-destructive))]">
               <AlertCircle className="h-4 w-4" aria-hidden="true" />
               {errorCount} {translations.error}
             </span>

@@ -522,8 +522,8 @@ export const FileUploader: React.FC<FileUploaderProps> = ({
     relative flex flex-col items-center justify-center
     w-full min-h-[250px] p-10
     border-2 border-dashed
-    rounded-[2rem]
-    transition-all duration-300
+    rounded-2xl
+    transition-colors duration-200
     cursor-pointer
     group
   `;
@@ -532,14 +532,11 @@ export const FileUploader: React.FC<FileUploaderProps> = ({
   const stateStyles = disabled
     ? 'border-[hsl(var(--color-muted))] bg-[hsl(var(--color-muted)/0.3)] cursor-not-allowed opacity-50'
     : isDragging
-      ? 'border-[hsl(var(--color-primary))] bg-[hsl(var(--color-primary)/0.05)] scale-[1.01] shadow-2xl shadow-primary/10'
+      ? 'border-[hsl(var(--color-primary))] bg-[hsl(var(--color-primary)/0.05)]'
       : `
-      border-[hsl(var(--color-border))] 
-      bg-[hsl(var(--color-card)/0.5)] 
-      hover:border-[hsl(var(--color-primary))] 
-      hover:bg-[hsl(var(--color-background))] 
-      hover:shadow-xl hover:shadow-[hsl(var(--color-primary)/0.05)]
-      glass-card
+      border-[hsl(var(--color-border))]
+      bg-[hsl(var(--color-card))]
+      hover:border-[hsl(var(--color-primary))]
     `;
 
   return (
@@ -569,21 +566,16 @@ export const FileUploader: React.FC<FileUploaderProps> = ({
         disabled={disabled}
       />
 
-      {/* Decorative background blob */}
-      <div className="absolute inset-0 overflow-hidden rounded-[2rem] pointer-events-none opacity-0 group-hover:opacity-100 transition-opacity duration-500">
-        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-64 h-64 bg-[hsl(var(--color-primary)/0.03)] rounded-full blur-3xl" />
-      </div>
-
       {/* Upload icon */}
       <div className={`
-        mb-6 p-4 rounded-full transition-transform duration-300 group-hover:scale-110
-        ${isDragging ? 'bg-[hsl(var(--color-primary)/0.1)] text-[hsl(var(--color-primary))]' : 'bg-[hsl(var(--color-muted))] text-[hsl(var(--color-muted-foreground))] group-hover:bg-[hsl(var(--color-primary)/0.1)] group-hover:text-[hsl(var(--color-primary))]'}
+        mb-6 p-4 rounded-xl transition-colors duration-200
+        ${isDragging ? 'bg-[hsl(var(--color-primary)/0.1)] text-[hsl(var(--color-primary))]' : 'bg-[hsl(var(--color-muted))] text-[hsl(var(--color-muted-foreground))] group-hover:text-[hsl(var(--color-foreground))]'}
       `}>
-        <UploadCloud className="w-10 h-10" aria-hidden="true" />
+        <UploadCloud className="w-8 h-8" strokeWidth={1.5} aria-hidden="true" />
       </div>
 
       {/* Label */}
-      <p className="text-xl font-semibold text-[hsl(var(--color-foreground))] mb-3 text-center">
+      <p className="text-xl font-medium text-[hsl(var(--color-foreground))] mb-3 text-center">
         {label || t('buttons.upload')}
       </p>
 
@@ -592,7 +584,7 @@ export const FileUploader: React.FC<FileUploaderProps> = ({
         {description || (
           <>
             <p className="mb-2">{t('fileUploader.dragDrop')}</p>
-            <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[hsl(var(--color-muted)/0.5)] text-xs font-medium">
+            <div className="inline-flex items-center gap-1 text-xs">
               <span className="opacity-70">{t('fileUploader.support')}:</span>
               <span>{accept && accept.length > 0 ? accept.join(', ') : t('fileUploader.paste')}</span>
               {maxSize && maxSize !== Infinity && (
@@ -608,7 +600,7 @@ export const FileUploader: React.FC<FileUploaderProps> = ({
       {/* File info hints - only show when multiple files allowed */}
       {multiple && (
         <div className="mt-6 flex flex-wrap gap-2 justify-center">
-          <span className="text-xs px-2 py-1 rounded-md bg-[hsl(var(--color-muted))] text-[hsl(var(--color-muted-foreground))]">
+          <span className="text-xs font-mono tabular-nums text-[hsl(var(--color-muted-foreground))]">
             Max files: {maxFiles}
           </span>
         </div>
@@ -616,11 +608,11 @@ export const FileUploader: React.FC<FileUploaderProps> = ({
 
       {/* Drag overlay */}
       {isDragging && (
-        <div className="absolute inset-0 flex flex-col items-center justify-center bg-[hsl(var(--color-background)/0.9)] backdrop-blur-sm rounded-[2rem] z-10 transition-opacity duration-200">
-          <div className="p-4 rounded-full bg-[hsl(var(--color-primary)/0.1)] text-[hsl(var(--color-primary))] mb-4 motion-safe:animate-bounce">
-            <Plus className="w-8 h-8" />
+        <div className="absolute inset-0 flex flex-col items-center justify-center bg-[hsl(var(--color-background)/0.9)] rounded-2xl z-10 transition-opacity duration-200">
+          <div className="p-4 rounded-xl bg-[hsl(var(--color-primary)/0.1)] text-[hsl(var(--color-primary))] mb-4">
+            <Plus className="w-8 h-8" strokeWidth={1.5} />
           </div>
-          <p className="text-xl font-bold text-[hsl(var(--color-primary))]">
+          <p className="text-xl font-medium text-[hsl(var(--color-primary))]">
             {t('fileUploader.dropToUpload')}
           </p>
         </div>
@@ -629,7 +621,7 @@ export const FileUploader: React.FC<FileUploaderProps> = ({
       {/* Decryption Password Prompt Modal */}
       {encryptCurrentIndex !== -1 && (
         <div 
-          className="fixed inset-0 z-50 flex items-center justify-center bg-black/60 backdrop-blur-md animate-in fade-in duration-300 cursor-default"
+          className="fixed inset-0 z-50 flex items-center justify-center bg-black/60 animate-in fade-in duration-300 cursor-default"
           onClick={(e) => {
             e.stopPropagation();
             e.preventDefault();
@@ -648,7 +640,7 @@ export const FileUploader: React.FC<FileUploaderProps> = ({
           `}</style>
           
           <div 
-            className={`bg-[hsl(var(--color-card))] border border-white/10 dark:border-zinc-800/40 p-6 rounded-[2rem] max-w-sm w-full shadow-2xl mx-4 transition-all duration-300 transform scale-100 ${
+            className={`bg-[hsl(var(--color-card))] border border-[hsl(var(--color-border))] p-6 rounded-2xl max-w-sm w-full shadow-xl mx-4 ${
               shouldShake ? 'modal-shake' : ''
             }`}
             onClick={(e) => {
@@ -658,17 +650,17 @@ export const FileUploader: React.FC<FileUploaderProps> = ({
           >
             <div className="flex flex-col items-center text-center">
               {/* Lock Circle Icon */}
-              <div className="p-4 rounded-full bg-red-500/10 text-red-500 mb-4 animate-pulse">
-                <Lock className="w-8 h-8" />
+              <div className="p-3 rounded-xl bg-[hsl(var(--color-muted))] text-[hsl(var(--color-muted-foreground))] mb-4">
+                <Lock className="w-6 h-6" strokeWidth={1.5} />
               </div>
               
-              <h3 className="text-lg font-bold text-[hsl(var(--color-foreground))] mb-1">
+              <h3 className="text-lg font-medium text-[hsl(var(--color-foreground))] mb-1">
                 {t('fileUploader.encryptedTitle')}
               </h3>
               
               <p className="text-xs text-[hsl(var(--color-muted-foreground))] mb-4 max-w-[280px] break-all leading-relaxed">
                 {t('fileUploader.enterPasswordHelp')}
-                <span className="font-semibold text-[hsl(var(--color-foreground))]">{encryptPendingFiles[encryptCurrentIndex]?.name}</span>
+                <span className="font-medium text-[hsl(var(--color-foreground))]">{encryptPendingFiles[encryptCurrentIndex]?.name}</span>
               </p>
               
               {/* Form */}
@@ -685,12 +677,12 @@ export const FileUploader: React.FC<FileUploaderProps> = ({
                     onChange={(e) => setPassword(e.target.value)}
                     autoFocus
                     disabled={isDecrypting}
-                    className="w-full px-4 py-2.5 rounded-[var(--radius-md)] bg-[hsl(var(--color-muted)/0.4)] border border-[hsl(var(--color-input))] text-sm text-[hsl(var(--color-foreground))] placeholder:text-zinc-400 focus:outline-none focus:ring-2 focus:ring-[hsl(var(--color-primary))] focus:border-transparent transition-all"
+                    className="w-full px-4 py-2 rounded-[var(--radius-md)] bg-[hsl(var(--color-muted)/0.4)] border border-[hsl(var(--color-input))] text-sm text-[hsl(var(--color-foreground))] placeholder:text-[hsl(var(--color-muted-foreground))] focus:outline-none focus:ring-2 focus:ring-[hsl(var(--color-primary))] focus:border-transparent transition"
                   />
                 </div>
                 
                 {decryptError && (
-                  <p className="text-xs text-red-500 font-semibold animate-in fade-in">
+                  <p className="text-xs text-red-500 font-medium animate-in fade-in">
                     {decryptError}
                   </p>
                 )}
@@ -701,14 +693,14 @@ export const FileUploader: React.FC<FileUploaderProps> = ({
                     type="button"
                     onClick={handleDecryptCancel}
                     disabled={isDecrypting}
-                    className="flex-1 px-4 py-2 text-xs font-semibold rounded-[var(--radius-md)] border border-[hsl(var(--color-border))] hover:bg-[hsl(var(--color-muted))] text-[hsl(var(--color-foreground))] transition-colors disabled:opacity-50"
+                    className="flex-1 px-4 py-2 text-xs font-medium rounded-[var(--radius-md)] border border-[hsl(var(--color-border))] hover:bg-[hsl(var(--color-muted))] text-[hsl(var(--color-foreground))] transition-colors disabled:opacity-50"
                   >
                     {t('fileUploader.cancelButton')}
                   </button>
                   <button
                     type="submit"
                     disabled={isDecrypting || !password}
-                    className="flex-1 px-4 py-2 text-xs font-semibold rounded-[var(--radius-md)] bg-[hsl(var(--color-primary))] hover:bg-[hsl(var(--color-primary-hover))] text-[hsl(var(--color-primary-foreground))] transition-colors flex items-center justify-center gap-1.5 disabled:opacity-50 disabled:cursor-not-allowed"
+                    className="flex-1 px-4 py-2 text-xs font-medium rounded-[var(--radius-md)] bg-[hsl(var(--color-primary))] hover:bg-[hsl(var(--color-primary-hover))] text-[hsl(var(--color-primary-foreground))] transition-colors flex items-center justify-center gap-1.5 disabled:opacity-50 disabled:cursor-not-allowed"
                   >
                     {isDecrypting ? (
                       <>

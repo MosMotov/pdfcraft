@@ -36,7 +36,7 @@
   },
   "common": {
     "brand": "PDFCraft",
-    "tagline": "プロフェッショナルPDFツール - 無料＆プライベート",
+    "tagline": "ブラウザで動くPDFツール",
     "navigation": {
       "home": "家",
       "tools": "ツール",
@@ -129,7 +129,7 @@
       "finish": "完了",
       "skip": "スキップ",
       "stepOf": "/",
-      "welcomeTitle": "PDFCraftへようこそ！",
+      "welcomeTitle": "PDFCraftへようこそ",
       "welcomeMessage": "PDFツールの使い方を学ぶクイックツアーはいかがですか？1分程度で完了します。",
       "helpButton": "ヘルプツアー"
     },
@@ -179,7 +179,7 @@
       "uploadDescription": "ハフ変換のエッジフィッティングを利用してグリッド軸を検出し、ページを無劣化で補正して完全に水平に整列させます。",
       "optionsTitle": "傾き補正アライナー設定",
       "processButton": "物理傾き補正を実行",
-      "successMessage": "ドキュメントのスキャン軸が正常に水平に整列されました！",
+      "successMessage": "ドキュメントのスキャン軸が正常に水平に整列されました",
       "compassTitle": "ジャイロスコープエッジアライナー",
       "clearButton": "クリア",
       "gyroHelp": "右側で検出オプションを設定します。ジャイロスコープのプローブがページを水平に整列しています。",
@@ -194,7 +194,7 @@
       "uploadDescription": "中央の余白をインテリジェントに分割し、左右のカラムを垂直に流し込んで、読みやすい1カラムのレイアウトに変換します。",
       "optionsTitle": "リフローレイアウト設定",
       "processButton": "无劣化リフローを実行",
-      "successMessage": "学術論文の2カラム構成が正常に1カラムにリフローされました！",
+      "successMessage": "学術論文の2カラム構成が正常に1カラムにリフローされました",
       "previewTitle": "3D折りたたみページシミュレーション表示",
       "clearButton": "クリア",
       "splitRatio": "中央余白オフセット比率",
@@ -207,7 +207,7 @@
       "uploadDescription": "さまざまなページサイズ（A3、レター、カスタム請求書など）を、統一されたターゲットレイアウトシートの寸法にスケーリングして中央揃えします。",
       "optionsTitle": "サイズ統一設定",
       "processButton": "レイアウト寸法を統一",
-      "successMessage": "異なるサイズのPDFページが標準サイズに正常に統一されました！",
+      "successMessage": "異なるサイズのPDFページが標準サイズに正常に統一されました",
       "magnifierTitle": "3D統一マルチサイズページトレイ",
       "clearButton": "クリア",
       "loadedFiles": "{count} 個の複数サイズドキュメントが読み込まれました",
@@ -225,7 +225,7 @@
       "uploadDescription": "局所的なCLAHEヒストグラム強調を適用して黄ばみや影を漂白し、青/黒の署名と赤の捺印のコントラストを大幅に向上させます。",
       "optionsTitle": "インクコントラスト強調設定",
       "processButton": "背景漂白を実行",
-      "successMessage": "手書きの筆跡と赤の捺印のコントラストが正常に浄化されました！",
+      "successMessage": "手書きの筆跡と赤の捺印のコントラストが正常に浄化されました",
       "magnifierTitle": "照明付きコントラストレンズ (ドラッグしてカビやシミを除去)",
       "clearButton": "クリア",
       "inkTitle": "手書きインク / 署名",
@@ -242,7 +242,7 @@
       "uploadDescription": "総ページ数と紙の坪量 (GSM) を入力して、製本時の背表紙の幅 (mm) をモデリングおよび計算し、印刷用折り目レイアウトをコンパイルします。",
       "optionsTitle": "ブックバインダー背表紙設定",
       "processButton": "製本折り目カバーを作成",
-      "successMessage": "背表紙の製本厚さが計算され、折り線付きカバーが正常に生成されました！",
+      "successMessage": "背表紙の製本厚さが計算され、折り線付きカバーが正常に生成されました",
       "magnifierTitle": "3D製本折り目モデル (マウスドラッグで回転)",
       "spineWidthText": "予想される背幅: {width} mm",
       "spineTextLabel": "背表紙の刻印テキスト",
@@ -260,7 +260,7 @@
       "uploadDescription": "プレビューシートの任意の場所をクリックして、インタラクティブな「ここに署名」タグとスクロール可能なインデックスガイドブックマークを配置します。",
       "optionsTitle": "インタラクティブアンカー設定",
       "processButton": "シグネチャレーダーガイドを注入",
-      "successMessage": "インタラクティブな署名アンカーとナビゲーションポインターが正常に組み込まれました！",
+      "successMessage": "インタラクティブな署名アンカーとナビゲーションポインターが正常に組み込まれました",
       "anchorLabelDefault": "ここに署名 / クリックして配置",
       "magnifierTitle": "合意書レーダーアンカーデッキ (プレビューをクリックして署名を配置)",
       "clearButton": "クリア",
@@ -272,7 +272,7 @@
       "uploadDescription": "MediaBoxビューポートマトリクスを書き換えます。不鮮明な画像にレンダリングすることなく、ローカル領域を物理的にスライスし、クリアなベクターを維持します。",
       "optionsTitle": "無劣化レーザースライサー設定",
       "processButton": "局所無劣化マトリクスを切り出し",
-      "successMessage": "高解像度の図面の特定部分が無劣化で切り出されました！",
+      "successMessage": "高解像度の図面の特定部分が無劣化で切り出されました",
       "magnifierTitle": "レーザークロップマトリクス (切り取り境界線をドラッグ＆スケール)",
       "clearButton": "クリア",
       "targetPageLabel": "対象のスライス対象ページ",
@@ -284,7 +284,7 @@
       "uploadDescription": "ページの余白を無劣化で拡張し、スライドの横に200ptのグリッド、罫線ノート、またはコーネル式レイアウトの下書き領域を結合します。",
       "optionsTitle": "ノートキャンバス設定",
       "processButton": "ノートキャンバスを結合",
-      "successMessage": "ページの余白に下書き用グリッドが正常に結合されました！",
+      "successMessage": "ページの余白に下書き用グリッドが正常に結合されました",
       "previewTitle": "3D折りたたみノートプレビュー (クリックで折りたたみアニメーションを切り替え)",
       "foldPad": "折りたたむ",
       "unfoldPad": "広げる",
@@ -302,7 +302,7 @@
       "uploadDescription": "証明写真を標準の5インチ/6インチ印画紙プリントシートに精密にマトリクス配置し、破線の物理的な裁断マークを付けます。",
       "optionsTitle": "プリプレスタイル配置設定",
       "processButton": "タイルマトリクス・プリプレスを実行",
-      "successMessage": "パスポート写真のマトリクス配置と裁断マークが正常に作成されました！",
+      "successMessage": "パスポート写真のマトリクス配置と裁断マークが正常に作成されました",
       "previewTitle": "木製プリフライトカードデスク (磁気アライメント吸着)",
       "clearButton": "クリア",
       "photoSpecLabel": "対象写真の仕様",
@@ -318,7 +318,7 @@
       "uploadDescription": "インボイスの金額情報をインテリジェントに分析し、ローカルで為替レートを自動換算します。美しくデザインされた現地通貨への換算・記帳カードをレンダリングします。",
       "optionsTitle": "グローバルインボイス為替換算設定",
       "processButton": "インボイス分析＆為替換算を実行",
-      "successMessage": "外貨インボイスに為替換算記帳スタンプが正常に適用されました！",
+      "successMessage": "外貨インボイスに為替換算記帳スタンプが正常に適用されました",
       "previewTitle": "インボイス為替換算の記帳プレビュー",
       "clearButton": "クリア",
       "convertedSuccess": "為替換算成功",
@@ -337,7 +337,7 @@
       "uploadDescription": "PDFまたはJPG/PNG画像ファイルに対応。システムが標準のA4レイアウトページに整列して合成します。",
       "optionsTitle": "IDカードのレイアウト設定",
       "processButton": "IDタイルシートを生成",
-      "successMessage": "IDカードが標準のA4シートに正常に配置されました！",
+      "successMessage": "IDカードが標準のA4シートに正常に配置されました",
       "previewTitle": "IDレイアウトプレビューデッキ (磁気吸着レイアウトグリッド)",
       "clearButton": "クリア",
       "frontLabel": "表面 (FRONT)",
@@ -355,7 +355,7 @@
       "uploadDescription": "PDFのマークアップストリームを自動的にデシリアライズし、蛍光ペンのハイライトやコメントメモを構造化された概要として抽出します。",
       "optionsTitle": "マークアップ抽出のフィルタリング",
       "processButton": "PDF概要メモを抽出",
-      "successMessage": "すべてのハイライトとコメントメモが正常に抽出されました！",
+      "successMessage": "すべてのハイライトとコメントメモが正常に抽出されました",
       "previewTitle": "抽出概要プレビューデッキ",
       "clearButton": "クリア",
       "formatLabel": "エクスポート文書形式",
@@ -373,7 +373,7 @@
       "uploadDescription": "繰り返される背景パターンやテキストマーカーを検出し、元のベクター解像度を保持したまま透かしコンテンツストリームをご除去します。",
       "optionsTitle": "透かし除去のパラメータ",
       "processButton": "ストリームのパージを実行",
-      "successMessage": "一致するすべての透かし背景レイヤーが正常にパージされました！",
+      "successMessage": "一致するすべての透かし背景レイヤーが正常にパージされました",
       "previewTitle": "透かし除去高精度サンドボックス",
       "clearButton": "クリア",
       "emptyStateDescription": "Tj/TJコンテンツストリームのキーワードを識別し、繰り返される背景レイアウトを自動的にクリーンアップし、元のベクター解像度を維持します。",
@@ -386,7 +386,7 @@
       "uploadDescription": "正規表現マッチングを採用。メールアドレス、電話番号、IDを自动的に検出し、黒いマスクでデータを隠します。",
       "optionsTitle": "墨消しフィルター設定",
       "processButton": "プライバシー墨消しを実行",
-      "successMessage": "すべての機密プライバシーデータが正常にマスクおよびパージされました！",
+      "successMessage": "すべての機密プライバシーデータが正常にマスクおよびパージされました",
       "previewTitle": "个人情報墨消しサンドテーブル",
       "clearButton": "クリア",
       "emptyStateDescription": "対象の機密カテゴリを検出して隠し、対応するグリフテキストストリームをPDFから完全にクリアします。",
@@ -401,7 +401,7 @@
       "uploadDescription": "テキストのウェイトとページの高さの違いをスキャンして章のインデックスをインテリジェントに解析し、PDFバイナリにしおり構造を注入します。",
       "optionsTitle": "自動ブックマークしおり戦略",
       "processButton": "しおりのブックマークを生成",
-      "successMessage": "章のブックマークしおりが計算され、正常に注入されました！",
+      "successMessage": "章のブックマークしおりが計算され、正常に注入されました",
       "previewTitle": "3D動的しおり階層ツリー",
       "clearButton": "クリア",
       "emptyStateDescription": "タイトルのフォントサイズや「第1章」のような階層タグを検査し、展開可能な深いブックマークナビゲーションサイドバーをコンパイルします。",
@@ -416,7 +416,7 @@
       "uploadDescription": "リンクアイテムのリストまたはテキストアセットを受け取り、指定されたページ座標にオーバーレイするQRコード/バーコードを生成します。",
       "optionsTitle": "一括バーコードオーバーレイパラメータ",
       "processButton": "一括配置およびバーコード注入",
-      "successMessage": "QRコード/バーコードの一括注入が正常に完了しました！",
+      "successMessage": "QRコード/バーコードの一括注入が正常に完了しました",
       "previewTitle": "ビジュアルバーコード整列グリッドワークスペース",
       "clearButton": "クリア",
       "gridLabel": "原点は左下隅です (X: {xPos}pt, Y: {yPos}pt)",
@@ -432,7 +432,7 @@
       "uploadDescription": "色差抽出を適用して暗い紙の影の細部を取り除き、背景のカビや汚れを漂白して、高精度な印影を保持します。",
       "optionsTitle": "インク抽出しきい値パラメータ",
       "processButton": "高精度な印影を抽出",
-      "successMessage": "署名と捺印の背景が正常にパージされました！",
+      "successMessage": "署名と捺印の背景が正常にパージされました",
       "previewTitle": "署名・捺印抽出デッキ",
       "clearButton": "クリア",
       "emptyStateDescription": "クリーンアップ係数をスライドさせて、グレーの用紙のシャドウピクセルを漂白し、高精度な赤の捺印を強調します。",
@@ -448,7 +448,7 @@
       "uploadDescription": "内部ページ構造を走査して /URI アクションのトリガーを検出し、ライブリンクチェックとリダイレクトの上書きを実行します。",
       "optionsTitle": "ハイパーリンク検証オプション",
       "processButton": "リンク診断を開始",
-      "successMessage": "デッドリンクが診断され、正常に上書きされました！",
+      "successMessage": "デッドリンクが診断され、正常に上書きされました",
       "previewTitle": "インタラクティブ・ハイパーリンク診断ツリーマップ",
       "clearButton": "クリア",
       "detectingText": "URLの接続可能性ステータスを検出中...",
@@ -462,7 +462,7 @@
       "uploadDescription": "見出しを解析して洗練された目次ページレイアウトをフォーマットし、見出しにインタラクティブなGoToアンカーリンクトリガーをバインドします。",
       "optionsTitle": "双方向目次のオプション",
       "processButton": "双方向インタラクティブ目次を注入",
-      "successMessage": "インタラクティブ目次のフロントページが正常に結合されました！",
+      "successMessage": "インタラクティブ目次のフロントページが正常に結合されました",
       "previewTitle": "インタラクティブ目次折りたたみシミュレーションプレビュー",
       "clearButton": "クリア",
       "emptyStateDescription": "洗練されたリンク付きの目次ページを作成し、ページ余白に「目次に戻る」ジャンプポインターガイドをアンカーとして配置します。",
@@ -554,23 +554,23 @@
       "nextPage": "次へ",
       "prevPair": "前のページペア",
       "pagePairIndex": "{total} ページ中 {current} ページ",
-      "insertedPage": "📂 挿入されたページ",
-      "deletedPage": "❌ 削除されたページ",
-      "detectedDiff": "⚠️ {percent}% の意味的な差異が検出されました",
-      "noDiff": "✅ 差異なし (同一)",
+      "insertedPage": "挿入されたページ",
+      "deletedPage": "削除されたページ",
+      "detectedDiff": "{percent}% の意味的な差異が検出されました",
+      "noDiff": "差異なし (同一)",
       "fullscreenTooltip": "全画面比較を切り替え",
       "nextPair": "次のページペア",
       "originalVersion": " (オリジナル)",
       "pageIndex": "第 {page} ページ",
-      "removedText": "❌ 削除されたテキスト",
-      "modifiedText": "⚠️ 修正されたテキスト",
-      "paragraphMovedRight": "➡️ 段落が下方にシフトしました",
-      "insertedPageTitle": "📂 挿入されたページ",
+      "removedText": "削除されたテキスト",
+      "modifiedText": "修正されたテキスト",
+      "paragraphMovedRight": "段落が下方にシフトしました",
+      "insertedPageTitle": "挿入されたページ",
       "insertedPageDesc": "このページは変更されたドキュメントで追加されました。元のバージョンには対応するレイアウトがないため、自動的に整列されます。",
       "modifiedVersion": " (変更版)",
-      "addedText": "💚 追加されたテキスト",
+      "addedText": "追加されたテキスト",
       "paragraphMovedLeft": "⬅️ 段落が前のセクションから移動しました",
-      "deletedPageTitle": "❌ 削除されたページ",
+      "deletedPageTitle": "削除されたページ",
       "deletedPageDesc": "このページは変更されたドキュメントで完全に削除されました。後続のページのフローを維持するために、空白のフィラーと整列されています。"
     },
     "compress": {
@@ -592,9 +592,9 @@
       "optimizeGraphics": "埋め込み画像・グラフィックアセットを最適化",
       "clearMetadata": "作成者や編集ツールなどのメタデータを完全に消去",
       "processingButton": "レイアウトストリームを最適化中...",
-      "successTitle": "最適化が完了しました！",
+      "successTitle": "最適化が完了しました",
       "zipDownload": "ZIPをダウンロード ({count} 個のファイル)",
-      "successDone": "PDFドキュメントがローカルで最適化されました！",
+      "successDone": "PDFドキュメントがローカルで最適化されました",
       "sizeInfo": "オリジナル: {size} MB • ローカルで不要なフラグメントとメタデータストリームをクリーンアップしました。"
     },
     "deepSanitize": {
@@ -612,7 +612,7 @@
       "clearAnnotationsDesc": "ハイパーリンク、コメントボックス、筆跡注釈を完全に削除します",
       "processButton": "詳細サニタイズを実行",
       "riskReport": "検出されたセキュリティリスクレポート:",
-      "successTitle": "詳細サニタイズが完了しました！",
+      "successTitle": "詳細サニタイズが完了しました",
       "successDesc": "すべてのXMPメタデータ、編集記録、PieceInfo、およびオプション表示レイヤー(OCG)を消去しました。クロスリファレンス表(xref)は完全に再構成されました。"
     },
     "editPdf": {
@@ -697,8 +697,8 @@
       "startOcr": "文字認識を開始",
       "advantageTitle": "2層PDFの主な利点:",
       "advantageDesc": "再構築された検索可能なPDFは、スキャンされたピクセルの上に、不可視で完全に整列されたテキストレイヤーを埋め込みます。元の外観を維持しながら、テキスト全体のハイライト、検索、およびコピーが可能になります。",
-      "successTitle": "OCR文字認識が完了しました！",
-      "successSearchablePdf": "検索可能なPDFが生成されました！スキャンされたシートにインタラクティブなテキストがオーバーレイされています。自由にハイライトや検索を行えます。",
+      "successTitle": "OCR文字認識が完了しました",
+      "successSearchablePdf": "検索可能なPDFが生成されました。スキャンされたシートにインタラクティブなテキストがオーバーレイされています。自由にハイライトや検索を行えます。",
       "successText": "プレーンテキスト構造が正常に抽出されました。以下にテキストのプレビューが表示されます。",
       "previewTitle": "抽出されたテキストストリームのプレビュー"
     },
@@ -726,7 +726,7 @@
       "loopOverlayLabel": "C. 繰り返しループ (ベースより短いオーバーレイドキュメントをループ)",
       "loopOverlayDesc": "オーバーレイドキュメントがベースドキュメントより短い場合、ループして繰り返します。オフの場合、残りのページは空白のままになります。",
       "processButton": "レイヤーオーバーレイを実行",
-      "successMessage": "🎉 PDFレイヤーの重ね合わせが正常に完了しました！上のダウンロードをクリックして保存してください。"
+      "successMessage": "PDFレイヤーの重ね合わせが正常に完了しました。上のダウンロードをクリックして保存してください。"
     },
     "pageLabels": {
       "errorMetadata": "PDFメタデータの解析に失敗しました。ファイルが破損している可能性があります。",
@@ -756,7 +756,7 @@
       "prefixPlaceholder": "例：Appendix-, A-",
       "startValueLabel": "開始値",
       "processButton": "ページラベルを注入",
-      "successMessage": "🎉 ページラベルが正常に注入されました！プロ仕様のビューアで開いてサイドバーを確認してください。",
+      "successMessage": "ページラベルが正常に注入されました。プロ仕様のビューアで開いてサイドバーを確認してください。",
       "previewTitle": "ページラベルシーケンスのリアルタイムプレビュー",
       "algorithmTitle": "優先順位と境界オーバーレイのロジック:",
       "algorithmDesc": "以下のバッジは計算されたラベルのレイアウトを示しています。各ページインデックスの横にある色付きバッジは、リーダーの検索フィールドで表示されるレイアウトを表します。",
@@ -800,7 +800,7 @@
       "einkGreyscale": "電子ペーパー（E-ink）最適化",
       "einkGreyscaleDesc": "E-inkデバイスの書き換え速度を向上させるため、ページを素早く16段階のグレースケールに減色します。",
       "processButton": "CBZコミックパッケージをコンパイル",
-      "successMessage": "🎉 コミックCBZが正常にコンパイルされました！ metadata.opf と ComicInfo.xml が注入されました。ダウンロード可能です。"
+      "successMessage": "コミックCBZが正常にコンパイルされました。 metadata.opf と ComicInfo.xml が注入されました。ダウンロード可能です。"
     },
     "pdfToSlide": {
       "themeLabel": "PPT背景テーマ設定",
@@ -842,10 +842,10 @@
       "tipDesc": "マルチページTIFF文書は、PhotoshopやAcrobat内でスムーズにスクロールできますが、ラスタービットマップイメージのままです。テキストやベクター線を鮮明に保つには、少なくとも次の解像度を推奨します。",
       "tipRecommend": "300 DPI",
       "processButton": "マルチページTIFFパッケージングを実行",
-      "successMessage": "🎉 単一ファイルのマルチページTIFFが正常にコンパイルされました！ダウンロード可能です。"
+      "successMessage": "単一ファイルのマルチページTIFFが正常にコンパイルされました。ダウンロード可能です。"
     },
     "removeBlankPages": {
-      "pagesCount": "{count} ページ • {size} MB",
+      "pagesCount": "{count} ページ · {size} MB",
       "summaryTitle": "クリーンアップメトリクス",
       "totalLabel": "合计: {count} ページ",
       "blankLabel": "削除対象: {count} ページ",
@@ -892,7 +892,7 @@
       "inputTip": "入力ヒント: 任意の角度を入力できます。フォーカスアウト時またはエンターキー押下時に、[-180°, 180°]の範囲に自動的に正規化されます。",
       "processingButton": "ページを回転中...",
       "processButton": "調整済みの {count} ページを回転する",
-      "successMessage": "🎉 PDFページの回転が正常に保存されました！上のダウンロードボタンをクリックして保存してください。",
+      "successMessage": "PDFページの回転が正常に保存されました。上のダウンロードボタンをクリックして保存してください。",
       "previewTitle": "インタラクティブページボードワークスペース",
       "previewHelp": "サムネイルをクリックして選択 • コントローラーをドラッグしてアライメントを微調整",
       "loadingPreview": "PDFページを解凍して読み込み中...",
@@ -940,7 +940,7 @@
       "checking": "更新を確認しています...",
       "errorTitle": "更新を確認できませんでした",
       "retry": "再試行",
-      "latest": "最新バージョンです！",
+      "latest": "最新バージョンです",
       "latestDesc": "PDFCraft は現在最新バージョン ({version}) です。",
       "available": "新しいバージョンが利用可能です",
       "currentVersion": "現在のバージョン",
@@ -959,13 +959,13 @@
       "newVersionBadge": "新バージョン",
       "toastPrompt": "新しいバージョンがリリースされました。安定性と機能が向上しています。今すぐ更新することをお勧めします。",
       "viewDetails": "今すぐ更新 / 詳細を表示",
-      "mirrorDownload": "⚡ 高速ミラーダウンロード",
+      "mirrorDownload": "高速ミラーダウンロード",
       "copyLink": "リンクをコピー",
       "copyMirrorLink": "ミラーリンクをコピー",
       "openingBrowser": "ブラウザを開いています...",
-      "downloadStartedNotice": "ブラウザでダウンロードを開始しました！開始されない場合はリンクをコピーして手動で開いてください。",
+      "downloadStartedNotice": "ブラウザでダウンロードを開始しました。開始されない場合はリンクをコピーして手動で開いてください。",
       "downloadFailedNotice": "ブラウザを自動で開けませんでした。リンクをコピーしてブラウザに貼り付けてください。",
-      "linkCopied": "ダウンロードリンクをクリップボードにコピーしました！"
+      "linkCopied": "ダウンロードリンクをクリップボードにコピーしました"
     }
   },
   "toolsPage": {
@@ -1099,7 +1099,7 @@
       },
       "accessible": {
         "title": "どこからでもアクセス可能",
-        "description": "9つの言語で利用可能で、モダンブラウザを搭載したあらゆるデバイスで動作します。インストールは一切不要です。"
+        "description": "18言語で利用可能で、モダンブラウザを搭載したあらゆるデバイスで動作します。インストールは一切不要です。"
       },
       "free": {
         "title": "永久無料",
@@ -1158,7 +1158,7 @@
       "title": "メッセージを送る",
       "description": "以下のフォームにご記入ください。できるだけ早くご連絡いたします。",
       "success": {
-        "title": "メッセージが送信されました！",
+        "title": "メッセージが送信されました",
         "description": "お問い合わせいただきありがとうございます。24〜48時間以内にご連絡いたします。",
         "button": "別のメッセージを送る"
       },
@@ -1227,10 +1227,11 @@
   },
   "home": {
     "hero": {
-      "title": "プロフェッショナルPDFツール",
+      "title": "PDFをアップロードせずに編集・結合・変換",
       "highlight": "プロフェッショナルツール",
-      "subtitle": "ブラウザで無料で使える、プライバシー重視の強力なPDF処理ツール",
-      "cta": "始める"
+      "subtitle": "ブラウザで動く{count}個のツール。ファイルはお使いのデバイスから出ません。",
+      "cta": "ツール一覧",
+      "onDevice": "このデバイス上"
     },
     "features": {
       "privacy": {
@@ -1248,12 +1249,12 @@
     },
     "popularTools": {
       "badge": "最も人気",
-      "title": "人気のPDFツール",
-      "description": "作業を効率化するために最も使用されているツール。"
+      "title": "よく使われるツール",
+      "description": "利用の多いツール"
     },
     "categoriesSection": {
-      "title": "すべてのツールカテゴリを見る",
-      "description": "カテゴリ別に整理された{count}以上のプロフェッショナルPDFツール",
+      "title": "カテゴリから探す",
+      "description": "6つのグループに{count}個のツール",
       "toolsCount": "{count} ツール"
     },
     "categoriesDescription": {
@@ -1322,7 +1323,7 @@
     "description": "概要説明",
     "optional": "任意",
     "enterDescription": "説明を入力...",
-    "workflowComplete": "ワークフローが正常に完了しました！",
+    "workflowComplete": "ワークフローが正常に完了しました",
     "downloadResults": "結果をダウンロード",
     "emptyTitle": "ワークフローを作成",
     "emptyDescription": "サイドバーからツールをドラッグしてPDF処理パイプラインを構築。ノードを接続して処理順序を定義。",
@@ -1485,7 +1486,7 @@
     "useCases": "使用例",
     "faq": "よくある質問",
     "comingSoon": "このツールは近日公開予定です。",
-    "successTitle": "変換が成功しました!",
+    "successTitle": "変換が成功しました",
     "favorite": {
       "add": "お気に入りに追加",
       "remove": "お気に入りから削除",
@@ -1525,7 +1526,7 @@
       "addBorder": "枠線を追加",
       "borderColor": "枠線の色",
       "combineButton": "PDFを結合",
-      "successMessage": "PDFが正常に結合されました！ダウンロードボタンをクリックして保存してください。",
+      "successMessage": "PDFが正常に結合されました。ダウンロードボタンをクリックして保存してください。",
       "layoutPreview": "レイアウトプレビュー",
       "columns": "列",
       "rows": "行",
@@ -1577,7 +1578,7 @@
       "pagesLabel": "ページ",
       "sheetsLabel": "シート",
       "perSheetLabel": "ページ/シート",
-      "successMessage": "N-Up PDFが正常に作成されました！ダウンロードボタンをクリックしてファイルを保存してください。"
+      "successMessage": "N-Up PDFが正常に作成されました。ダウンロードボタンをクリックしてファイルを保存してください。"
     },
     "splitPdf": {
       "uploadLabel": "PDFファイルをアップロード",
@@ -1609,7 +1610,7 @@
       "pagePreviewTitle": "ページを選択",
       "splitButton": "PDFを分割",
       "resultsTitle": "分割結果",
-      "successMessage": "PDFの分割が完了しました！ダウンロードボタンをクリックしてファイルを保存してください。",
+      "successMessage": "PDFの分割が完了しました。ダウンロードボタンをクリックしてファイルを保存してください。",
       "modeVisualShort": "視覚的選択",
       "modeBookmarksShort": "ブックマーク",
       "modeNTimesShort": "N分割",
@@ -1757,7 +1758,7 @@
       "numberOfPages": "追加するページ数",
       "insertPosition": "挿入位置",
       "processButton": "変更を適用する",
-      "successMessage": "PDFの処理が正常に完了しました！「ダウンロード」ボタンをクリックしてファイルを保存してください。"
+      "successMessage": "PDFの処理が正常に完了しました。「ダウンロード」ボタンをクリックしてファイルを保存してください。"
     },
     "viewMetadata": {
       "uploadLabel": "PDFファイルをアップロード",
@@ -1870,8 +1871,8 @@
       "batchMode": "複数のPDFに分割出力する",
       "imagesPerPdf": "PDFあたりの画像数",
       "batchModeHint": "{pdfCount}個のPDFファイルが作成され、ZIP形式で圧縮・アーカイブされます。",
-      "batchSuccessMessage": "{imageCount}枚の画像から{pdfCount}個のPDFファイルが正常に作成されました！「ダウンロード」ボタンをクリックしてZIPファイルを保存してください。",
-      "successMessage": "画像は無事PDFに変換されました！ダウンロード ボタンをクリックしてファイルを保存します。"
+      "batchSuccessMessage": "{imageCount}枚の画像から{pdfCount}個のPDFファイルが正常に作成されました。「ダウンロード」ボタンをクリックしてZIPファイルを保存してください。",
+      "successMessage": "画像は無事PDFに変換されました。ダウンロード ボタンをクリックしてファイルを保存します。"
     },
     "compressPdf": {
       "uploadLabel": "PDFファイルをアップロード",
@@ -1959,7 +1960,7 @@
       "uploadDescription": "PDF ファイルをドラッグ アンド ドロップして修復します。",
       "filesTitle": "修復するファイル",
       "repairButton": "PDFを修復する",
-      "successMessage": "PDFが正常に修復されました！"
+      "successMessage": "PDFが正常に修復されました"
     },
     "dividePages": {
       "uploadLabel": "PDFファイルをアップロード",
@@ -1972,7 +1973,7 @@
       "grid3x3": "3×3グリッド",
       "previewInfo": "各ページは、選択したオプションに基づいて分割されます。",
       "divideButton": "ページを分割する",
-      "successMessage": "無事にページ分割できました！"
+      "successMessage": "無事にページ分割できました"
     },
     "extractAttachments": {
       "uploadLabel": "PDFファイルをアップロード",
@@ -1997,7 +1998,7 @@
       "downloadAll": "すべてダウンロード",
       "downloadZip": "ZIP形式でダウンロード",
       "page": "ページ",
-      "successMessage": "画像の抽出に成功しました!クリックして個々の画像をダウンロードするか、「ZIP としてダウンロード」を使用します。",
+      "successMessage": "画像の抽出に成功しました。クリックして個々の画像をダウンロードするか、「ZIP としてダウンロード」を使用します。",
       "optionsTitle": "設定",
       "format": "出力形式",
       "minSize": "最小サイズ (px)"
@@ -2006,7 +2007,7 @@
       "uploadLabel": "PDFファイルをアップロード",
       "uploadDescription": "PDFファイルをここにドラッグ＆ドロップするか、クリックして選択してください。",
       "passwordTitle": "パスワード設定",
-      "privacyNotice": "🔒 パスワードはローカルで処理され、サーバーに送信されることはありません。",
+      "privacyNotice": "パスワードはローカルで処理され、サーバーに送信されることはありません。",
       "userPasswordLabel": "ユーザーパスワード (文書を開くため)",
       "userPasswordPlaceholder": "PDFを開くにはパスワードを入力してください",
       "userPasswordHint": "PDFを開いて表示するために必要です。",
@@ -2022,19 +2023,19 @@
       "permAccessibility": "アクセシビリティを許可する",
       "permAssembly": "アセンブリを許可する",
       "encryptButton": "PDFを暗号化する",
-      "successMessage": "PDFは正常に暗号化されました！",
+      "successMessage": "PDFは正常に暗号化されました",
       "successHint": "パスワードは必ず安全に保存してください。"
     },
     "decryptPdf": {
       "uploadLabel": "PDFファイルをアップロード",
       "uploadDescription": "暗号化された PDF ファイルをドラッグ アンド ドロップします。",
       "passwordTitle": "パスワードを入力してください",
-      "privacyNotice": "🔒 パスワードはローカルで処理され、サーバーに送信されることはありません。",
+      "privacyNotice": "パスワードはローカルで処理され、サーバーに送信されることはありません。",
       "passwordLabel": "PDFパスワード",
       "passwordPlaceholder": "PDFのパスワードを入力してください",
       "passwordHint": "PDF に所有者パスワード制限のみがある場合は、空白のままにします。",
       "decryptButton": "PDF を復号化する",
-      "successMessage": "PDFの復号化に成功しました！",
+      "successMessage": "PDFの復号化に成功しました",
       "successHint": "PDF のロックが解除され、パスワードなしで開くことができます。",
       "invalidPassword": "入力したパスワードが間違っています。確認してもう一度お試しください。"
     },
@@ -2046,7 +2047,7 @@
       "hint": "各ページの回転ボタンをクリックして個別に回転するか、上のボタンを使用してすべてのページを回転します。",
       "rotateAll": "すべてのページを回転",
       "rotateButton": "PDFを回転する",
-      "successMessage": "PDFページの回転に成功しました！ダウンロードボタンをクリックして保存してください。",
+      "successMessage": "PDFページの回転に成功しました。ダウンロードボタンをクリックして保存してください。",
       "angle": "回転角度",
       "rotateRight": "右に90°回転",
       "rotateLeft": "左に90°回転",
@@ -2064,7 +2065,7 @@
       "applyToAll": "すべてに適用",
       "rotateButton": "PDFを回転する",
       "rotatedCount": "({count} ページセット)",
-      "successMessage": "回転が正常に完了しました！ダウンロード ボタンをクリックしてファイルを保存します。"
+      "successMessage": "回転が正常に完了しました。ダウンロード ボタンをクリックしてファイルを保存します。"
     },
     "addBlankPage": {
       "uploadLabel": "PDFファイルをアップロード",
@@ -2168,7 +2169,7 @@
       "pageOverview": "ページ概要",
       "fullscreen": "フルスクリーン",
       "exitFullscreen": "全画面表示を終了する",
-      "successMessage": "比較完了！表示モードとページ ナビゲーションを使用して、違いを調べてください。"
+      "successMessage": "比較完了。表示モードとページ ナビゲーションを使用して、違いを調べてください。"
     },
     "pdfToZip": {
       "uploadLabel": "PDFファイルをアップロード",
@@ -2350,7 +2351,7 @@
       "useObjectStreams": "圧縮率向上のためにオブジェクトストリームを使用する",
       "useObjectStreamsDesc": "ファイルサイズを小さくするためにお勧めします。古いPDFリーダーとの互換性を最大限に確保する場合は無効にしてください。",
       "linearizeButton": "PDFをリニアライズする",
-      "successMessage": "PDFのリニアライズが正常に完了しました！",
+      "successMessage": "PDFのリニアライズが正常に完了しました",
       "filesProcessed": "ファイル：",
       "pages": "ページ数：",
       "originalSize": "元のサイズ：",
@@ -2379,7 +2380,7 @@
       "orientation": "方向",
       "standardSize": "標準サイズ",
       "showingFirst50": "最初の50ページのみ表示しています。すべてのデータを確認するにはJSONをダウンロードしてください。",
-      "successMessage": "寸法の分析が成功しました！"
+      "successMessage": "寸法の分析が成功しました"
     },
     "removeRestrictions": {
       "uploadLabel": "PDFファイルをアップロード",
@@ -2391,7 +2392,7 @@
       "info": "このツールは、印刷、コピー、編集を制限している権限パスワード（オーナーパスワード）による制限を解除します。アクセス制限が設定されたPDFに対して有効ですが、ドキュメントを開くために必要な「閲覧パスワード（ユーザーパスワード）」を解除することはできません。",
       "warning": "このツールは、ご自身が所有しているか、または変更する権限があるPDFファイルに対してのみ使用してください。無許可で著作権保護されたコンテンツの制限を解除することは、著作権法に違反する可能性があります。",
       "removeButton": "制限を解除する",
-      "successMessage": "PDFの制限が正常に解除されました！",
+      "successMessage": "PDFの制限が正常に解除されました",
       "originalSize": "元のサイズ：",
       "newSize": "新しいファイルサイズ：",
       "successHint": "このPDFは制限なしで印刷、コピー、および編集が可能になりました。",
@@ -2409,7 +2410,7 @@
       "removeMetadata": "メタデータの削除",
       "removeAnnotations": "注釈の削除",
       "sanitizeButton": "PDFをサニタイズする",
-      "successMessage": "PDFのサニタイズが正常に完了しました！",
+      "successMessage": "PDFのサニタイズが正常に完了しました",
       "removedItems": "削除された項目："
     },
     "flattenPdf": {
@@ -2419,7 +2420,7 @@
       "flattenForms": "フォームフィールドのフラット化",
       "flattenAnnotations": "注釈のフラット化",
       "flattenButton": "PDFをフラット化する",
-      "successMessage": "PDFのフラット化が正常に完了しました！"
+      "successMessage": "PDFのフラット化が正常に完了しました"
     },
     "removeMetadata": {
       "uploadLabel": "PDFファイルをアップロード",
@@ -2437,7 +2438,7 @@
       "creationDate": "作成日時",
       "modificationDate": "更新日時",
       "removeButton": "メタデータを削除する",
-      "successMessage": "メタデータの削除が正常に完了しました！",
+      "successMessage": "メタデータの削除が正常に完了しました",
       "removedFields": "削除されたフィールド："
     },
     "changePermissions": {
@@ -2445,7 +2446,7 @@
       "uploadDescription": "PDFファイルをここにドラッグ＆ドロップするか、クリックして選択してください。",
       "optionsTitle": "ドキュメントのアクセス権限",
       "passwordTitle": "パスワード設定",
-      "privacyNotice": "🔒 パスワードはローカル環境で処理され、サーバーに送信されることはありません。",
+      "privacyNotice": "パスワードはローカル環境で処理され、サーバーに送信されることはありません。",
       "currentPasswordLabel": "現在のパスワード（PDFが暗号化されている場合）",
       "currentPasswordPlaceholder": "現在のパスワードを入力してください",
       "currentPasswordHint": "PDFがすでにパスワードで保護されている場合は入力が必要です。",
@@ -2475,7 +2476,7 @@
       "allowAssembly": "アセンブリを許可する",
       "allowAssemblyDesc": "ユーザーはページの挿入、削除、回転ができます",
       "applyButton": "権限を適用する",
-      "successMessage": "アクセス権限が正常に更新されました！",
+      "successMessage": "アクセス権限が正常に更新されました",
       "successHint": "権限制限を完全に適用するには、オーナーパスワードを設定してPDFを暗号化してください。",
       "invalidPassword": "入力された現在のパスワードが正しくありません。確認してもう一度お試しください。",
       "passwordRequired": "このPDFはパスワードで保護されています。処理を進めるには現在のパスワードを入力してください。"
@@ -2503,7 +2504,7 @@
       "orientLandscape": "横向き",
       "maintainAspectRatio": "縦横比を維持する",
       "applyButton": "ページサイズを修正する",
-      "successMessage": "ページサイズが正常に修正されました！"
+      "successMessage": "ページサイズが正常に修正されました"
     },
     "bookmark": {
       "uploadLabel": "PDFファイルをアップロード",
@@ -2606,7 +2607,7 @@
       "unsupportedImage": "サポートされていない画像形式です。PNGまたはJPGを使用してください。",
       "failed": "透かしの追加に失敗しました。",
       "addButton": "透かしを追加する",
-      "successMessage": "透かしが正常に追加されました！",
+      "successMessage": "透かしが正常に追加されました",
       "repeatTitle": "透かしを繰り返す",
       "repeatEnable": "ページ全体にタイル透かしを入れる",
       "repeatSpacingX": "水平方向の間隔",
@@ -2649,20 +2650,20 @@
       "preview": "プレビュー",
       "previewHint": "プレビューを表示するにはヘッダーまたはフッターのテキストを入力してください",
       "addButton": "ヘッダー＆フッターを追加",
-      "successMessage": "ヘッダーとフッターが正常に追加されました！"
+      "successMessage": "ヘッダーとフッターが正常に追加されました"
     },
     "invertColors": {
       "uploadLabel": "PDFファイルをアップロード",
       "uploadDescription": "PDFファイルをドラッグ＆ドロップしてください。",
       "invertButton": "色を反転する",
-      "successMessage": "色の反転が正常に完了しました！"
+      "successMessage": "色の反転が正常に完了しました"
     },
     "backgroundColor": {
       "uploadLabel": "PDFファイルをアップロード",
       "uploadDescription": "PDFファイルをドラッグ＆ドロップしてください。",
       "colorLabel": "背景色",
       "applyButton": "背景色を適用する",
-      "successMessage": "背景色が正常に適用されました！"
+      "successMessage": "背景色が正常に適用されました"
     },
     "textColor": {
       "uploadLabel": "PDFファイルをアップロード",
@@ -2674,7 +2675,7 @@
       "thresholdLabel": "輝度しきい値",
       "thresholdHint": "影響を受けるピクセルを制御するために調整します",
       "applyButton": "テキスト色を適用する",
-      "successMessage": "テキスト色が正常に適用されました！"
+      "successMessage": "テキスト色が正常に適用されました"
     },
     "stamps": {
       "uploadLabel": "PDFファイルをアップロード",
@@ -2688,7 +2689,7 @@
       "saveButton": "スタンプ付きPDFを保存",
       "viewerNotReady": "ビューアの準備ができていません。PDFがロードされるまでお待ちください。",
       "saveFailed": "スタンプ付きPDFの保存に失敗しました。もう一度お試しください。",
-      "successMessage": "スタンプが正常に追加されました！"
+      "successMessage": "スタンプが正常に追加されました"
     },
     "removeAnnotations": {
       "uploadLabel": "PDFファイルをアップロード",
@@ -2696,7 +2697,7 @@
       "optionsTitle": "削除オプション",
       "removeAllLabel": "すべての注釈を削除（コメント、ハイライト、リンクなど）",
       "processButton": "注釈を削除",
-      "successMessage": "注釈が正常に削除されました！",
+      "successMessage": "注釈が正常に削除されました",
       "removeComments": "コメントを削除",
       "removeHighlights": "ハイライトを削除",
       "removeLinks": "リンクを削除"
@@ -2705,7 +2706,7 @@
       "uploadLabel": "PDFファイルをアップロード",
       "uploadDescription": "ここにPDFフォームをドラッグ＆ドロップしてください。",
       "saveButton": "フォームを保存",
-      "successMessage": "フォームが正常に保存されました！"
+      "successMessage": "フォームが正常に保存されました"
     },
     "formCreator": {
       "uploadLabel": "PDFファイルをアップロード",
@@ -2820,7 +2821,7 @@
       "uploadDescription": "PDFファイルをドラッグ＆ドロップしてください。",
       "optionsTitle": "検出オプション",
       "removeButton": "空白ページの適用と削除",
-      "successMessage": "白紙ページが正常に削除されました！",
+      "successMessage": "白紙ページが正常に削除されました",
       "analyzingPages": "ページを読み込み、情報エントロピーを計算しています...",
       "sensitivity": "感度しきい値 (0-100)",
       "sensitivityHint": "感度が高いほど判定基準が緩くなり、スキャン時のわずかなノイズや透かしがあるページでも白紙として検出されやすくなります。推奨される白紙ページは、赤い斜線が入った状態でグレーアウト表示されます。各カードをクリックして、強制保持（Force Keep）または強制削除（Force Delete）に上書きできます。",
@@ -2836,7 +2837,7 @@
       "uploadDescription": "PDFファイルをドラッグ＆ドロップしてください。",
       "optionsTitle": "目次オプション",
       "generateButton": "目次を生成する",
-      "successMessage": "目次が正常に生成されました！",
+      "successMessage": "目次が正常に生成されました",
       "options": "目次オプション",
       "tocTitle": "目次のタイトル",
       "tocTitlePlaceholder": "目次のタイトルを入力してください...",
@@ -2845,7 +2846,7 @@
       "addBookmark": "目次項目をブックマークに追加する",
       "bookmarkRequired": "このツールは、既存のPDFブックマークからクリック可能な目次を生成します。このツールを使用する前に、PDFにブックマークが含まれていることを確認してください。「ブックマークの編集」ツールを使用してブックマークを追加できます。",
       "generate": "目次を生成",
-      "success": "目次が正常に生成されました！"
+      "success": "目次が正常に生成されました"
     },
     "markdownToPdf": {
       "uploadLabel": "マークダウンファイルをアップロードする",
@@ -2896,7 +2897,7 @@
       "detectTables": "表を自動検出する",
       "extractNote": "各ページの表は Excel ファイルの別のシートに抽出されます。",
       "convertButton": "Excelに変換",
-      "successTitle": "変換が成功しました!",
+      "successTitle": "変換が成功しました",
       "successMessage": "PDF テーブルが Excel に抽出されました。"
     },
     "pdfToPptx": {
@@ -2910,7 +2911,7 @@
       "highSet": "高 (200 DPI - より良い品質)",
       "veryHighSet": "非常に高い (300 DPI - 最高品質)",
       "convertButton": "PowerPoint に変換",
-      "successTitle": "変換が成功しました!",
+      "successTitle": "変換が成功しました",
       "successMessage": "PDF が PowerPoint に変換されました。各ページはフル品質の画像を含むスライドになりました。"
     },
     "wordToPdf": {
@@ -2923,7 +2924,7 @@
       "uploadLabel": "PSDファイルをアップロードする",
       "uploadDescription": "PSD (Photoshop) ファイルをここにドラッグ アンド ドロップするか、クリックして参照します。",
       "convertButton": "PDFに変換",
-      "successMessage": "PSDをPDFに変換しました!ダウンロード ボタンをクリックしてファイルを保存します。"
+      "successMessage": "PSDをPDFに変換しました。ダウンロード ボタンをクリックしてファイルを保存します。"
     },
     "excelToPdf": {
       "uploadLabel": "Excelファイルをアップロードする",
@@ -2976,7 +2977,7 @@
       "qualityLabel": "画像品質",
       "qualityHint": "ページの JPEG 圧縮品質",
       "convertButton": "PDFに変換",
-      "successTitle": "変換が成功しました!",
+      "successTitle": "変換が成功しました",
       "successMessage": "DJVU ファイルは正常に PDF に変換されました。"
     },
     "deskewPdf": {
@@ -3021,7 +3022,7 @@
       "pageRangeDesc": "すべてのページを変換するには、空のままにします。",
       "bgColorLabel": "背景色",
       "convertButton": "ラスタライズ",
-      "successMessage": "ラスタライズ完了！ 「ダウンロード」をクリックしてファイルを保存します。"
+      "successMessage": "ラスタライズ完了。 「ダウンロード」をクリックしてファイルを保存します。"
     },
     "emailToPdf": {
       "uploadLabel": "電子メールファイルをアップロードする",
@@ -3138,7 +3139,7 @@
       "uploadDescription": "3D折紙シミュレーションを実行するPDFファイルをここにドラッグ＆ドロップしてください。",
       "optionsTitle": "面付け＆折り方オプション",
       "processButton": "面付けを適用する",
-      "successMessage": "面付けされた折りシミュレーション用PDFが正常に生成されました！",
+      "successMessage": "面付けされた折りシミュレーション用PDFが正常に生成されました",
       "foldingMode": "折り方スキーム",
       "simulate3D": "3D折紙シミュレーション",
       "sheetProgress": "用紙 {current} / {total}"
@@ -3148,7 +3149,7 @@
       "uploadDescription": "PDFをここにドラッグ＆ドロップして、大綱と図表を抽出し、スライドに再構成します。",
       "optionsTitle": "スライド再構築オプション",
       "processButton": "スライド（PPTX）に再構成する",
-      "successMessage": "スライドの再構成が成功しました！クリックしてPPTXファイルをダウンロードしてください。",
+      "successMessage": "スライドの再構成が成功しました。クリックしてPPTXファイルをダウンロードしてください。",
       "outlineExtracting": "ドキュメント構造を分析し、大綱を抽出しています...",
       "chartExtracting": "スキャンしてベクターチャートや表を画像として切り出しています..."
     },
@@ -3157,7 +3158,7 @@
       "uploadDescription": "AcroFormフォームを含むPDFをドラッグ＆ドロップして、フィールドの依存ロジックを設計します。",
       "optionsTitle": "フォームロジック設定",
       "processButton": "ロジックを注入して保存",
-      "successMessage": "AcroJSロジックの注入に成功しました！スマートフォームが生成されました。",
+      "successMessage": "AcroJSロジックの注入に成功しました。スマートフォームが生成されました。",
       "canvasTitle": "グラスモフィズムノードロジックデザイナー",
       "compileError": "AcroJSロジックのコンパイルに失敗しました。接続されたフローを確認してください。"
     },
@@ -3166,7 +3167,7 @@
       "uploadDescription": "電子ペーパー（e-Ink）のコントラストを最適化するために、PDFの電子書籍をここにドラッグ＆ドロップしてください。",
       "optionsTitle": "e-Inkコントラスト最適化",
       "processButton": "最適化＆テキストの太字化",
-      "successMessage": "e-Ink向けPDF最適化が完了しました！ファイルサイズが正常に縮小されました。",
+      "successMessage": "e-Ink向けPDF最適化が完了しました。ファイルサイズが正常に縮小されました。",
       "binarizationThreshold": "大津の二値化しきい値",
       "dilationAmount": "文字太字化（膨張）半径"
     },
@@ -3175,7 +3176,7 @@
       "uploadDescription": "PDFファイルをここにドラッグ＆ドロップして、3Dワックスシールとデジタル証明書ロックを適用します。",
       "optionsTitle": "ワックスシール＆証明書セキュリティ",
       "processButton": "ワックスシール署名を実行する",
-      "successMessage": "3Dワックスシール捺印および証明書暗号化が正常に適用されました！",
+      "successMessage": "3Dワックスシール捺印および証明書暗号化が正常に適用されました",
       "waxColor": "ワックスシールのスタイル（色）",
       "signCoordinates": "署名の配置座標"
     },
@@ -3184,70 +3185,70 @@
       "uploadDescription": "パスポートや身分証明書の両面（表・裏）の画像をここにドラッグ＆ドロップして、A4のコピー（面付け）を作成します。",
       "optionsTitle": "身分証面付けオプション",
       "processButton": "A4レイアウトに合成する",
-      "successMessage": "パスポート/身分証明書が正常に合成されました！"
+      "successMessage": "パスポート/身分証明書が正常に合成されました"
     },
     "annotationExporter": {
       "uploadLabel": "注釈付きPDFのアップロード",
       "uploadDescription": "PDFファイルをここにドラッグ＆ドロップして、ハイライト、コメント、アウトラインノートを抽出します。",
       "optionsTitle": "注釈抽出オプション",
       "processButton": "ノートを抽出する",
-      "successMessage": "PDFの注釈が正常に抽出されました！"
+      "successMessage": "PDFの注釈が正常に抽出されました"
     },
     "batchWatermarkRemover": {
       "uploadLabel": "透かし入りPDFのアップロード",
       "uploadDescription": "PDFファイルをここにドラッグ＆ドロップして、背景の透かしを物理的に一括消去します。",
       "optionsTitle": "透かし削除オプション",
       "processButton": "透かしを消去する",
-      "successMessage": "背景の透かしが正常に物理消去されました！"
+      "successMessage": "背景の透かしが正常に物理消去されました"
     },
     "smartDataRedactor": {
       "uploadLabel": "黒塗り（墨消し）するPDFのアップロード",
       "uploadDescription": "PDFファイルをここにドラッグ＆ドロップして、個人情報や機密データを自動でスキャンし黒塗り（墨消し）します。",
       "optionsTitle": "スマート黒塗りルール",
       "processButton": "機密データを黒塗りする",
-      "successMessage": "PDFの個人情報・機密データが正常に黒塗り（墨消し）されました！"
+      "successMessage": "PDFの個人情報・機密データが正常に黒塗り（墨消し）されました"
     },
     "bookmarksAutoGenerator": {
       "uploadLabel": "PDFをアップロード",
       "uploadDescription": "PDFファイルをここにドラッグ＆ドロップして、ドキュメント構造からしおり（ブックマーク）を自動生成します。",
       "optionsTitle": "しおり自動生成オプション",
       "processButton": "しおりを推論・挿入する",
-      "successMessage": "PDFのしおり（ブックマーク）構造が正常に挿入されました！"
+      "successMessage": "PDFのしおり（ブックマーク）構造が正常に挿入されました"
     },
     "batchBarcodeInjector": {
       "uploadLabel": "PDFをアップロード",
       "uploadDescription": "QRコードやバーコードを一括挿入（スタンプ）するには、ここにPDFをドラッグ＆ドロップしてください。",
       "optionsTitle": "バーコード精密スタンプオプション",
       "processButton": "バーコードの一括スタンプを実行",
-      "successMessage": "資産管理用バーコード/QRコードが正常に一括挿入されました！"
+      "successMessage": "資産管理用バーコード/QRコードが正常に一括挿入されました"
     },
     "signatureInkOptimizer": {
       "uploadLabel": "手書き署名/印章写真のアップロード",
       "uploadDescription": "署名や印章の写真から、背景を透過させたPNGインクレイヤーを抽出します。",
       "optionsTitle": "インク浄化フィルター設定",
       "processButton": "手書き署名の背景を透過処理する",
-      "successMessage": "手書き署名・印章の背景のノイズ除去と透過処理が正常に完了しました！"
+      "successMessage": "手書き署名・印章の背景のノイズ除去と透過処理が正常に完了しました"
     },
     "deadLinkDebugger": {
       "uploadLabel": "リンクデバッグ対象PDFのアップロード",
       "uploadDescription": "PDFファイルをここにドラッグ＆ドロップして、内部および外部ハイパーリンクを調査します。",
       "optionsTitle": "ハイパーリンク調査＆リダイレクト設定",
       "processButton": "全ハイパーリンクの検証を開始",
-      "successMessage": "すべてのハイパーリンクの検証と修復が正常に完了しました！"
+      "successMessage": "すべてのハイパーリンクの検証と修復が正常に完了しました"
     },
     "interactiveTocGenerator": {
       "uploadLabel": "PDFをアップロード",
       "uploadDescription": "PDFファイルをここにドラッグ＆ドロップして、インタラクティブ（クリック可能）な目次を自動生成・追加します。",
       "optionsTitle": "インタラクティブ目次挿入オプション",
       "processButton": "インタラクティブな目次を生成する",
-      "successMessage": "クリック可能な目次ページと双方向の移動リンクが正常に挿入されました！"
+      "successMessage": "クリック可能な目次ページと双方向の移動リンクが正常に挿入されました"
     },
     "globalInvoiceParser": {
       "uploadLabel": "海外インボイス（外貨発票）のアップロード",
       "uploadDescription": "外貨建てのインボイスPDFをここにドラッグ＆ドロップして、為替レートの換算と記帳カードのスタンプを行います。",
       "optionsTitle": "外貨換算レートオプション",
       "processButton": "インボイスの翻訳と為替換算を実行",
-      "successMessage": "インボイスの翻訳と現地通貨換算の元帳スタンプが正常に適用されました！"
+      "successMessage": "インボイスの翻訳と現地通貨換算の元帳スタンプが正常に適用されました"
     }
   }
 }

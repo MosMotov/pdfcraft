@@ -1,6 +1,7 @@
 'use client';
 
 import React, { useState, useCallback, useRef, useEffect } from 'react';
+import { FileText } from 'lucide-react';
 import { useTranslations } from 'next-intl';
 import { FileUploader } from '../FileUploader';
 import { ProcessingProgress, ProcessingStatus } from '../ProcessingProgress';
@@ -459,15 +460,13 @@ export function SplitPDFTool({ className = '' }: SplitPDFToolProps) {
         <Card variant="outlined">
           <div className="flex items-center justify-between">
             <div className="flex items-center gap-3">
-              <svg className="w-10 h-10 text-red-500" viewBox="0 0 24 24" fill="currentColor">
-                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6z" />
-                <path d="M14 2v6h6" fill="white" />
-                <text x="7" y="17" fontSize="6" fill="white" fontWeight="bold">PDF</text>
-              </svg>
+              <div className="w-10 h-10 rounded-lg bg-[hsl(var(--color-muted))] flex items-center justify-center text-[hsl(var(--color-muted-foreground))]">
+                <FileText className="w-5 h-5" />
+              </div>
               <div>
                 <p className="font-medium text-[hsl(var(--color-foreground))]">{file.name}</p>
-                <p className="text-sm text-[hsl(var(--color-muted-foreground))]">
-                  {formatSize(file.size)} • {totalPages} {totalPages === 1 ? 'page' : 'pages'}
+                <p className="slug">
+                  {formatSize(file.size)} · {totalPages} {totalPages === 1 ? 'page' : 'pages'}
                 </p>
               </div>
             </div>
@@ -502,23 +501,23 @@ export function SplitPDFTool({ className = '' }: SplitPDFToolProps) {
                   type="button"
                   onClick={() => setSplitMode('ranges')}
                   disabled={isProcessing}
-                  className={`group relative flex flex-col items-center p-4 rounded-xl border-2 transition-all duration-200 ${splitMode === 'ranges'
-                    ? 'border-[hsl(var(--color-primary))] bg-[hsl(var(--color-primary)/0.05)] shadow-md'
+                  className={`group relative flex flex-col items-center p-4 rounded-xl border-2 transition-colors duration-200 ${splitMode === 'ranges'
+                    ? 'border-[hsl(var(--color-primary))] bg-[hsl(var(--color-primary)/0.05)]'
                     : 'border-[hsl(var(--color-border))] hover:border-[hsl(var(--color-primary)/0.5)] hover:bg-[hsl(var(--color-muted)/0.3)]'
                     }`}
                 >
-                  <div className={`w-10 h-10 rounded-full flex items-center justify-center mb-2 transition-colors ${splitMode === 'ranges' ? 'bg-[hsl(var(--color-primary))] text-white' : 'bg-[hsl(var(--color-muted))] text-[hsl(var(--color-muted-foreground))] group-hover:bg-[hsl(var(--color-primary)/0.2)]'
+                  <div className={`w-10 h-10 rounded-lg flex items-center justify-center mb-2 bg-[hsl(var(--color-muted))] transition-colors ${splitMode === 'ranges' ? 'text-[hsl(var(--color-foreground))]' : 'text-[hsl(var(--color-muted-foreground))]'
                     }`}>
                     <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 6h16M4 10h16M4 14h16M4 18h16" />
                     </svg>
                   </div>
-                  <span className={`text-sm font-medium text-center ${splitMode === 'ranges' ? 'text-[hsl(var(--color-primary))]' : 'text-[hsl(var(--color-foreground))]'}`}>
+                  <span className="text-sm font-medium text-center text-[hsl(var(--color-foreground))]">
                     {tTools('splitPdf.modeRanges')?.replace(' (Default)', '') || 'Page Range'}
                   </span>
                   {splitMode === 'ranges' && (
                     <div className="absolute -top-1 -right-1 w-5 h-5 rounded-full bg-[hsl(var(--color-primary))] flex items-center justify-center">
-                      <svg className="w-3 h-3 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                      <svg className="w-3 h-3 text-[hsl(var(--color-primary-foreground))]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={3} d="M5 13l4 4L19 7" />
                       </svg>
                     </div>
@@ -530,23 +529,23 @@ export function SplitPDFTool({ className = '' }: SplitPDFToolProps) {
                   type="button"
                   onClick={() => setSplitMode('even-odd')}
                   disabled={isProcessing}
-                  className={`group relative flex flex-col items-center p-4 rounded-xl border-2 transition-all duration-200 ${splitMode === 'even-odd'
-                    ? 'border-[hsl(var(--color-primary))] bg-[hsl(var(--color-primary)/0.05)] shadow-md'
+                  className={`group relative flex flex-col items-center p-4 rounded-xl border-2 transition-colors duration-200 ${splitMode === 'even-odd'
+                    ? 'border-[hsl(var(--color-primary))] bg-[hsl(var(--color-primary)/0.05)]'
                     : 'border-[hsl(var(--color-border))] hover:border-[hsl(var(--color-primary)/0.5)] hover:bg-[hsl(var(--color-muted)/0.3)]'
                     }`}
                 >
-                  <div className={`w-10 h-10 rounded-full flex items-center justify-center mb-2 transition-colors ${splitMode === 'even-odd' ? 'bg-[hsl(var(--color-primary))] text-white' : 'bg-[hsl(var(--color-muted))] text-[hsl(var(--color-muted-foreground))] group-hover:bg-[hsl(var(--color-primary)/0.2)]'
+                  <div className={`w-10 h-10 rounded-lg flex items-center justify-center mb-2 bg-[hsl(var(--color-muted))] transition-colors ${splitMode === 'even-odd' ? 'text-[hsl(var(--color-foreground))]' : 'text-[hsl(var(--color-muted-foreground))]'
                     }`}>
                     <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M8 7h12M8 12h8m-8 5h12" />
                     </svg>
                   </div>
-                  <span className={`text-sm font-medium text-center ${splitMode === 'even-odd' ? 'text-[hsl(var(--color-primary))]' : 'text-[hsl(var(--color-foreground))]'}`}>
+                  <span className="text-sm font-medium text-center text-[hsl(var(--color-foreground))]">
                     {tTools('splitPdf.modeEvenOdd')?.replace('Split by ', '') || 'Even/Odd'}
                   </span>
                   {splitMode === 'even-odd' && (
                     <div className="absolute -top-1 -right-1 w-5 h-5 rounded-full bg-[hsl(var(--color-primary))] flex items-center justify-center">
-                      <svg className="w-3 h-3 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                      <svg className="w-3 h-3 text-[hsl(var(--color-primary-foreground))]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={3} d="M5 13l4 4L19 7" />
                       </svg>
                     </div>
@@ -558,23 +557,23 @@ export function SplitPDFTool({ className = '' }: SplitPDFToolProps) {
                   type="button"
                   onClick={() => setSplitMode('every-page')}
                   disabled={isProcessing}
-                  className={`group relative flex flex-col items-center p-4 rounded-xl border-2 transition-all duration-200 ${splitMode === 'every-page'
-                    ? 'border-[hsl(var(--color-primary))] bg-[hsl(var(--color-primary)/0.05)] shadow-md'
+                  className={`group relative flex flex-col items-center p-4 rounded-xl border-2 transition-colors duration-200 ${splitMode === 'every-page'
+                    ? 'border-[hsl(var(--color-primary))] bg-[hsl(var(--color-primary)/0.05)]'
                     : 'border-[hsl(var(--color-border))] hover:border-[hsl(var(--color-primary)/0.5)] hover:bg-[hsl(var(--color-muted)/0.3)]'
                     }`}
                 >
-                  <div className={`w-10 h-10 rounded-full flex items-center justify-center mb-2 transition-colors ${splitMode === 'every-page' ? 'bg-[hsl(var(--color-primary))] text-white' : 'bg-[hsl(var(--color-muted))] text-[hsl(var(--color-muted-foreground))] group-hover:bg-[hsl(var(--color-primary)/0.2)]'
+                  <div className={`w-10 h-10 rounded-lg flex items-center justify-center mb-2 bg-[hsl(var(--color-muted))] transition-colors ${splitMode === 'every-page' ? 'text-[hsl(var(--color-foreground))]' : 'text-[hsl(var(--color-muted-foreground))]'
                     }`}>
                     <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
                     </svg>
                   </div>
-                  <span className={`text-sm font-medium text-center ${splitMode === 'every-page' ? 'text-[hsl(var(--color-primary))]' : 'text-[hsl(var(--color-foreground))]'}`}>
+                  <span className="text-sm font-medium text-center text-[hsl(var(--color-foreground))]">
                     {tTools('splitPdf.modeEveryPage')?.replace('Split All Pages into Separate Files', 'Every Page') || 'Every Page'}
                   </span>
                   {splitMode === 'every-page' && (
                     <div className="absolute -top-1 -right-1 w-5 h-5 rounded-full bg-[hsl(var(--color-primary))] flex items-center justify-center">
-                      <svg className="w-3 h-3 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                      <svg className="w-3 h-3 text-[hsl(var(--color-primary-foreground))]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={3} d="M5 13l4 4L19 7" />
                       </svg>
                     </div>
@@ -586,23 +585,23 @@ export function SplitPDFTool({ className = '' }: SplitPDFToolProps) {
                   type="button"
                   onClick={() => setSplitMode('visual')}
                   disabled={isProcessing}
-                  className={`group relative flex flex-col items-center p-4 rounded-xl border-2 transition-all duration-200 ${splitMode === 'visual'
-                    ? 'border-[hsl(var(--color-primary))] bg-[hsl(var(--color-primary)/0.05)] shadow-md'
+                  className={`group relative flex flex-col items-center p-4 rounded-xl border-2 transition-colors duration-200 ${splitMode === 'visual'
+                    ? 'border-[hsl(var(--color-primary))] bg-[hsl(var(--color-primary)/0.05)]'
                     : 'border-[hsl(var(--color-border))] hover:border-[hsl(var(--color-primary)/0.5)] hover:bg-[hsl(var(--color-muted)/0.3)]'
                     }`}
                 >
-                  <div className={`w-10 h-10 rounded-full flex items-center justify-center mb-2 transition-colors ${splitMode === 'visual' ? 'bg-[hsl(var(--color-primary))] text-white' : 'bg-[hsl(var(--color-muted))] text-[hsl(var(--color-muted-foreground))] group-hover:bg-[hsl(var(--color-primary)/0.2)]'
+                  <div className={`w-10 h-10 rounded-lg flex items-center justify-center mb-2 bg-[hsl(var(--color-muted))] transition-colors ${splitMode === 'visual' ? 'text-[hsl(var(--color-foreground))]' : 'text-[hsl(var(--color-muted-foreground))]'
                     }`}>
                     <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 15l-2 5L9 9l11 4-5 2zm0 0l5 5M7.188 2.239l.777 2.897M5.136 7.965l-2.898-.777M13.95 4.05l-2.122 2.122m-5.657 5.656l-2.12 2.122" />
                     </svg>
                   </div>
-                  <span className={`text-sm font-medium text-center ${splitMode === 'visual' ? 'text-[hsl(var(--color-primary))]' : 'text-[hsl(var(--color-foreground))]'}`}>
+                  <span className="text-sm font-medium text-center text-[hsl(var(--color-foreground))]">
                     {tTools('splitPdf.modeVisualShort') || 'Visual Select'}
                   </span>
                   {splitMode === 'visual' && (
                     <div className="absolute -top-1 -right-1 w-5 h-5 rounded-full bg-[hsl(var(--color-primary))] flex items-center justify-center">
-                      <svg className="w-3 h-3 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                      <svg className="w-3 h-3 text-[hsl(var(--color-primary-foreground))]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={3} d="M5 13l4 4L19 7" />
                       </svg>
                     </div>
@@ -614,28 +613,28 @@ export function SplitPDFTool({ className = '' }: SplitPDFToolProps) {
                   type="button"
                   onClick={() => setSplitMode('bookmarks')}
                   disabled={isProcessing}
-                  className={`group relative flex flex-col items-center p-4 rounded-xl border-2 transition-all duration-200 ${splitMode === 'bookmarks'
-                    ? 'border-[hsl(var(--color-primary))] bg-[hsl(var(--color-primary)/0.05)] shadow-md'
+                  className={`group relative flex flex-col items-center p-4 rounded-xl border-2 transition-colors duration-200 ${splitMode === 'bookmarks'
+                    ? 'border-[hsl(var(--color-primary))] bg-[hsl(var(--color-primary)/0.05)]'
                     : 'border-[hsl(var(--color-border))] hover:border-[hsl(var(--color-primary)/0.5)] hover:bg-[hsl(var(--color-muted)/0.3)]'
                     }`}
                 >
-                  <div className={`w-10 h-10 rounded-full flex items-center justify-center mb-2 transition-colors ${splitMode === 'bookmarks' ? 'bg-[hsl(var(--color-primary))] text-white' : 'bg-[hsl(var(--color-muted))] text-[hsl(var(--color-muted-foreground))] group-hover:bg-[hsl(var(--color-primary)/0.2)]'
+                  <div className={`w-10 h-10 rounded-lg flex items-center justify-center mb-2 bg-[hsl(var(--color-muted))] transition-colors ${splitMode === 'bookmarks' ? 'text-[hsl(var(--color-foreground))]' : 'text-[hsl(var(--color-muted-foreground))]'
                     }`}>
                     <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 5a2 2 0 012-2h10a2 2 0 012 2v16l-7-3.5L5 21V5z" />
                     </svg>
                   </div>
-                  <span className={`text-sm font-medium text-center ${splitMode === 'bookmarks' ? 'text-[hsl(var(--color-primary))]' : 'text-[hsl(var(--color-foreground))]'}`}>
+                  <span className="text-sm font-medium text-center text-[hsl(var(--color-foreground))]">
                     {tTools('splitPdf.modeBookmarksShort') || 'Bookmarks'}
                   </span>
                   {pdfBookmarks.length > 0 && (
-                    <span className="absolute -top-1 -left-1 px-1.5 py-0.5 rounded-full bg-emerald-500 text-white text-[10px] font-bold">
+                    <span className="absolute top-2 left-2 text-[10px] font-mono tabular-nums text-[hsl(var(--color-muted-foreground))]">
                       {pdfBookmarks.length}
                     </span>
                   )}
                   {splitMode === 'bookmarks' && (
                     <div className="absolute -top-1 -right-1 w-5 h-5 rounded-full bg-[hsl(var(--color-primary))] flex items-center justify-center">
-                      <svg className="w-3 h-3 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                      <svg className="w-3 h-3 text-[hsl(var(--color-primary-foreground))]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={3} d="M5 13l4 4L19 7" />
                       </svg>
                     </div>
@@ -647,23 +646,23 @@ export function SplitPDFTool({ className = '' }: SplitPDFToolProps) {
                   type="button"
                   onClick={() => setSplitMode('n-times')}
                   disabled={isProcessing}
-                  className={`group relative flex flex-col items-center p-4 rounded-xl border-2 transition-all duration-200 ${splitMode === 'n-times'
-                    ? 'border-[hsl(var(--color-primary))] bg-[hsl(var(--color-primary)/0.05)] shadow-md'
+                  className={`group relative flex flex-col items-center p-4 rounded-xl border-2 transition-colors duration-200 ${splitMode === 'n-times'
+                    ? 'border-[hsl(var(--color-primary))] bg-[hsl(var(--color-primary)/0.05)]'
                     : 'border-[hsl(var(--color-border))] hover:border-[hsl(var(--color-primary)/0.5)] hover:bg-[hsl(var(--color-muted)/0.3)]'
                     }`}
                 >
-                  <div className={`w-10 h-10 rounded-full flex items-center justify-center mb-2 transition-colors ${splitMode === 'n-times' ? 'bg-[hsl(var(--color-primary))] text-white' : 'bg-[hsl(var(--color-muted))] text-[hsl(var(--color-muted-foreground))] group-hover:bg-[hsl(var(--color-primary)/0.2)]'
+                  <div className={`w-10 h-10 rounded-lg flex items-center justify-center mb-2 bg-[hsl(var(--color-muted))] transition-colors ${splitMode === 'n-times' ? 'text-[hsl(var(--color-foreground))]' : 'text-[hsl(var(--color-muted-foreground))]'
                     }`}>
                     <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 14v6m-3-3h6M6 10h2a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v2a2 2 0 002 2zm10 0h2a2 2 0 002-2V6a2 2 0 00-2-2h-2a2 2 0 00-2 2v2a2 2 0 002 2zM6 20h2a2 2 0 002-2v-2a2 2 0 00-2-2H6a2 2 0 00-2 2v2a2 2 0 002 2z" />
                     </svg>
                   </div>
-                  <span className={`text-sm font-medium text-center ${splitMode === 'n-times' ? 'text-[hsl(var(--color-primary))]' : 'text-[hsl(var(--color-foreground))]'}`}>
+                  <span className="text-sm font-medium text-center text-[hsl(var(--color-foreground))]">
                     {tTools('splitPdf.modeNTimesShort') || 'Split N Parts'}
                   </span>
                   {splitMode === 'n-times' && (
                     <div className="absolute -top-1 -right-1 w-5 h-5 rounded-full bg-[hsl(var(--color-primary))] flex items-center justify-center">
-                      <svg className="w-3 h-3 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                      <svg className="w-3 h-3 text-[hsl(var(--color-primary-foreground))]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={3} d="M5 13l4 4L19 7" />
                       </svg>
                     </div>
@@ -747,19 +746,18 @@ export function SplitPDFTool({ className = '' }: SplitPDFToolProps) {
             )}
 
             {splitMode === 'every-page' && (
-              <div className="relative overflow-hidden p-4 rounded-xl bg-gradient-to-r from-blue-50 to-indigo-50 border border-blue-200/60 shadow-sm">
-                <div className="absolute top-0 right-0 w-32 h-32 bg-gradient-to-br from-blue-200/20 to-transparent rounded-full -translate-y-1/2 translate-x-1/2" />
-                <div className="relative flex items-start gap-3">
-                  <div className="flex-shrink-0 w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center">
-                    <svg className="w-5 h-5 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <div className="p-4 rounded-xl bg-[hsl(var(--color-muted)/0.5)] border border-[hsl(var(--color-border))]">
+                <div className="flex items-start gap-3">
+                  <div className="flex-shrink-0 w-8 h-8 rounded-lg bg-[hsl(var(--color-muted))] flex items-center justify-center">
+                    <svg className="w-4 h-4 text-[hsl(var(--color-muted-foreground))]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
                     </svg>
                   </div>
                   <div>
-                    <p className="text-sm font-semibold text-blue-800">
-                      {totalPages} Separate Files
+                    <p className="text-sm font-medium text-[hsl(var(--color-foreground))]">
+                      {totalPages} separate files
                     </p>
-                    <p className="text-xs text-blue-600 mt-0.5">
+                    <p className="text-xs text-[hsl(var(--color-muted-foreground))] mt-0.5">
                       {tTools('splitPdf.everyPageInfo', { count: totalPages }) || 'Each page will be extracted as a separate PDF file'}
                     </p>
                   </div>
@@ -768,19 +766,18 @@ export function SplitPDFTool({ className = '' }: SplitPDFToolProps) {
             )}
 
             {splitMode === 'visual' && (
-              <div className="relative overflow-hidden p-4 rounded-xl bg-gradient-to-r from-purple-50 to-fuchsia-50 border border-purple-200/60 shadow-sm">
-                <div className="absolute top-0 right-0 w-32 h-32 bg-gradient-to-br from-purple-200/20 to-transparent rounded-full -translate-y-1/2 translate-x-1/2" />
-                <div className="relative flex items-start gap-3">
-                  <div className="flex-shrink-0 w-10 h-10 rounded-full bg-purple-100 flex items-center justify-center">
-                    <svg className="w-5 h-5 text-purple-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <div className="p-4 rounded-xl bg-[hsl(var(--color-muted)/0.5)] border border-[hsl(var(--color-border))]">
+                <div className="flex items-start gap-3">
+                  <div className="flex-shrink-0 w-8 h-8 rounded-lg bg-[hsl(var(--color-muted))] flex items-center justify-center">
+                    <svg className="w-4 h-4 text-[hsl(var(--color-muted-foreground))]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 15l-2 5L9 9l11 4-5 2zm0 0l5 5M7.188 2.239l.777 2.897M5.136 7.965l-2.898-.777M13.95 4.05l-2.122 2.122m-5.657 5.656l-2.12 2.122" />
                     </svg>
                   </div>
                   <div>
-                    <p className="text-sm font-semibold text-purple-800">
-                      Visual Page Selection
+                    <p className="text-sm font-medium text-[hsl(var(--color-foreground))]">
+                      Visual page selection
                     </p>
-                    <p className="text-xs text-purple-600 mt-0.5">
+                    <p className="text-xs text-[hsl(var(--color-muted-foreground))] mt-0.5">
                       {tTools('splitPdf.visualInfo') || 'Click on page thumbnails below to select pages for extraction'}
                     </p>
                   </div>
@@ -792,35 +789,34 @@ export function SplitPDFTool({ className = '' }: SplitPDFToolProps) {
               <div className="space-y-4">
                 {pdfBookmarks.length > 0 ? (
                   <>
-                    {/* Success banner with gradient */}
-                    <div className="relative overflow-hidden p-4 rounded-xl bg-gradient-to-r from-emerald-50 to-teal-50 border border-emerald-200/60 shadow-sm">
-                      <div className="absolute top-0 right-0 w-32 h-32 bg-gradient-to-br from-emerald-200/20 to-transparent rounded-full -translate-y-1/2 translate-x-1/2" />
-                      <div className="relative flex items-start gap-3">
-                        <div className="flex-shrink-0 w-10 h-10 rounded-full bg-emerald-100 flex items-center justify-center">
-                          <svg className="w-5 h-5 text-emerald-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    {/* Bookmarks found */}
+                    <div className="p-4 rounded-xl bg-[hsl(var(--color-muted)/0.5)] border border-[hsl(var(--color-border))]">
+                      <div className="flex items-start gap-3">
+                        <div className="flex-shrink-0 w-8 h-8 rounded-lg bg-[hsl(var(--color-muted))] flex items-center justify-center">
+                          <svg className="w-4 h-4 text-green-600 dark:text-green-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                             <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" />
                           </svg>
                         </div>
                         <div>
-                          <p className="text-sm font-semibold text-emerald-800">
-                            {pdfBookmarks.length} {pdfBookmarks.length === 1 ? 'Bookmark' : 'Bookmarks'} Found
+                          <p className="text-sm font-medium text-[hsl(var(--color-foreground))]">
+                            {pdfBookmarks.length} {pdfBookmarks.length === 1 ? 'bookmark' : 'bookmarks'} found
                           </p>
-                          <p className="text-xs text-emerald-600 mt-0.5">
+                          <p className="text-xs text-[hsl(var(--color-muted-foreground))] mt-0.5">
                             Your PDF will be split into {pdfBookmarks.length} separate files based on the bookmark structure
                           </p>
                         </div>
                       </div>
                     </div>
 
-                    {/* Bookmark list with modern styling */}
-                    <div className="rounded-xl border border-[hsl(var(--color-border))] overflow-hidden shadow-sm bg-[hsl(var(--color-background))]">
-                      <div className="px-4 py-3 bg-gradient-to-r from-[hsl(var(--color-muted)/0.5)] to-[hsl(var(--color-muted)/0.3)] border-b border-[hsl(var(--color-border))]">
+                    {/* Bookmark list */}
+                    <div className="rounded-xl border border-[hsl(var(--color-border))] overflow-hidden bg-[hsl(var(--color-background))]">
+                      <div className="px-4 py-3 bg-[hsl(var(--color-muted)/0.4)] border-b border-[hsl(var(--color-border))]">
                         <div className="flex items-center gap-2">
-                          <svg className="w-4 h-4 text-[hsl(var(--color-primary))]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                          <svg className="w-4 h-4 text-[hsl(var(--color-muted-foreground))]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                             <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 5a2 2 0 012-2h10a2 2 0 012 2v16l-7-3.5L5 21V5z" />
                           </svg>
                           <p className="text-sm font-medium text-[hsl(var(--color-foreground))]">
-                            Split Points
+                            Split points
                           </p>
                         </div>
                       </div>
@@ -829,14 +825,14 @@ export function SplitPDFTool({ className = '' }: SplitPDFToolProps) {
                           {pdfBookmarks.map((bookmark, index) => (
                             <li key={index} className="group px-4 py-3 flex items-center justify-between transition-colors hover:bg-[hsl(var(--color-muted)/0.15)]">
                               <div className="flex items-center gap-3 min-w-0">
-                                <span className="flex-shrink-0 w-6 h-6 rounded-md bg-[hsl(var(--color-primary)/0.1)] text-[hsl(var(--color-primary))] text-xs font-semibold flex items-center justify-center">
+                                <span className="flex-shrink-0 w-6 text-xs font-mono tabular-nums text-[hsl(var(--color-muted-foreground))]">
                                   {index + 1}
                                 </span>
-                                <span className="truncate text-sm text-[hsl(var(--color-foreground))] group-hover:text-[hsl(var(--color-primary))]">
+                                <span className="truncate text-sm text-[hsl(var(--color-foreground))]">
                                   {bookmark.title}
                                 </span>
                               </div>
-                              <span className="ml-3 flex-shrink-0 px-2 py-1 rounded-md bg-[hsl(var(--color-muted)/0.4)] text-xs font-medium text-[hsl(var(--color-muted-foreground))]">
+                              <span className="ml-3 flex-shrink-0 text-xs font-mono tabular-nums text-[hsl(var(--color-muted-foreground))]">
                                 Page {bookmark.pageNumber}
                               </span>
                             </li>
@@ -853,20 +849,19 @@ export function SplitPDFTool({ className = '' }: SplitPDFToolProps) {
                     </div>
                   </>
                 ) : (
-                  /* No bookmarks warning with modern styling */
-                  <div className="relative overflow-hidden p-4 rounded-xl bg-gradient-to-r from-amber-50 to-orange-50 border border-amber-200/60 shadow-sm">
-                    <div className="absolute top-0 right-0 w-32 h-32 bg-gradient-to-br from-amber-200/20 to-transparent rounded-full -translate-y-1/2 translate-x-1/2" />
-                    <div className="relative flex items-start gap-3">
-                      <div className="flex-shrink-0 w-10 h-10 rounded-full bg-amber-100 flex items-center justify-center">
-                        <svg className="w-5 h-5 text-amber-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  /* No bookmarks warning */
+                  <div className="p-4 rounded-xl bg-amber-500/10 border border-amber-500/30">
+                    <div className="flex items-start gap-3">
+                      <div className="flex-shrink-0 w-8 h-8 rounded-lg bg-[hsl(var(--color-muted))] flex items-center justify-center">
+                        <svg className="w-4 h-4 text-amber-600 dark:text-amber-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                           <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z" />
                         </svg>
                       </div>
                       <div>
-                        <p className="text-sm font-semibold text-amber-800">
-                          No Bookmarks Found
+                        <p className="text-sm font-medium text-[hsl(var(--color-foreground))]">
+                          No bookmarks found
                         </p>
-                        <p className="text-xs text-amber-600 mt-0.5">
+                        <p className="text-xs text-[hsl(var(--color-muted-foreground))] mt-0.5">
                           {tTools('splitPdf.bookmarksNotice') || 'This PDF does not contain bookmarks. The entire document will be returned as a single file.'}
                         </p>
                       </div>
@@ -941,7 +936,7 @@ export function SplitPDFTool({ className = '' }: SplitPDFToolProps) {
                   type="button"
                   onClick={() => handleTogglePage(preview.pageNumber)}
                   disabled={isProcessing}
-                  className={`relative aspect-[3/4] rounded-[var(--radius-md)] border-2 overflow-hidden transition-all ${selectedPages.has(preview.pageNumber)
+                  className={`relative aspect-[3/4] rounded-[var(--radius-md)] border-2 overflow-hidden transition-colors ${selectedPages.has(preview.pageNumber)
                     ? 'border-[hsl(var(--color-primary))] ring-2 ring-[hsl(var(--color-primary)/0.3)]'
                     : 'border-[hsl(var(--color-border))] hover:border-[hsl(var(--color-primary)/0.5)]'
                     }`}
@@ -965,7 +960,7 @@ export function SplitPDFTool({ className = '' }: SplitPDFToolProps) {
                   </div>
                   {selectedPages.has(preview.pageNumber) && (
                     <div className="absolute top-1 right-1 w-5 h-5 bg-[hsl(var(--color-primary))] rounded-full flex items-center justify-center">
-                      <svg className="w-3 h-3 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                      <svg className="w-3 h-3 text-[hsl(var(--color-primary-foreground))]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={3} d="M5 13l4 4L19 7" />
                       </svg>
                     </div>
@@ -1045,16 +1040,14 @@ export function SplitPDFTool({ className = '' }: SplitPDFToolProps) {
                 className="flex items-center justify-between p-3 rounded-[var(--radius-md)] bg-[hsl(var(--color-muted)/0.3)]"
               >
                 <div className="flex items-center gap-3">
-                  <svg className="w-8 h-8 text-red-500" viewBox="0 0 24 24" fill="currentColor">
-                    <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6z" />
-                    <path d="M14 2v6h6" fill="white" />
-                    <text x="7" y="17" fontSize="6" fill="white" fontWeight="bold">PDF</text>
-                  </svg>
+                  <div className="w-8 h-8 rounded-lg bg-[hsl(var(--color-muted))] flex items-center justify-center text-[hsl(var(--color-muted-foreground))]">
+                    <FileText className="w-4 h-4" />
+                  </div>
                   <div>
                     <p className="text-sm font-medium text-[hsl(var(--color-foreground))]">
                       {result.filename}
                     </p>
-                    <p className="text-xs text-[hsl(var(--color-muted-foreground))]">
+                    <p className="slug">
                       {formatSize(result.blob.size)}
                     </p>
                   </div>
@@ -1078,7 +1071,7 @@ export function SplitPDFTool({ className = '' }: SplitPDFToolProps) {
           role="status"
         >
           <p className="text-sm font-medium">
-            {tTools('splitPdf.successMessage') || `PDF split successfully into ${results.length} file(s)! Click the download buttons to save your files.`}
+            {tTools('splitPdf.successMessage') || `PDF split into ${results.length} file(s). Click the download buttons to save your files.`}
           </p>
         </div>
       )}

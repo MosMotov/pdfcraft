@@ -1,6 +1,7 @@
 'use client';
 
 import React, { useState, useCallback, useRef } from 'react';
+import { FileText } from 'lucide-react';
 import { useTranslations } from 'next-intl';
 import { FileUploader } from '../FileUploader';
 import { ProcessingProgress, ProcessingStatus } from '../ProcessingProgress';
@@ -169,17 +170,15 @@ export function SanitizePDFTool({ className = '' }: SanitizePDFToolProps) {
           <div className="flex items-center justify-between">
             <div className="flex items-center gap-3">
               <div className="flex-shrink-0">
-                <svg className="w-10 h-10 text-red-500" viewBox="0 0 24 24" fill="currentColor">
-                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6z" />
-                  <path d="M14 2v6h6" fill="white" />
-                  <text x="7" y="17" fontSize="6" fill="white" fontWeight="bold">PDF</text>
-                </svg>
+                <div className="w-10 h-10 rounded-lg bg-[hsl(var(--color-muted))] flex items-center justify-center text-[hsl(var(--color-muted-foreground))]">
+                  <FileText className="w-5 h-5" />
+                </div>
               </div>
               <div>
                 <p className="text-sm font-medium text-[hsl(var(--color-foreground))]">
                   {file.name}
                 </p>
-                <p className="text-xs text-[hsl(var(--color-muted-foreground))]">
+                <p className="slug">
                   {formatSize(file.size)}
                 </p>
               </div>
@@ -205,8 +204,8 @@ export function SanitizePDFTool({ className = '' }: SanitizePDFToolProps) {
           
           <div className="space-y-4">
             {/* Info */}
-            <div className="p-3 rounded-[var(--radius-sm)] bg-blue-50 border border-blue-200">
-              <p className="text-sm text-blue-700">
+            <div className="p-3 rounded-[var(--radius-sm)] bg-[hsl(var(--color-muted))] border border-[hsl(var(--color-border))]">
+              <p className="text-sm text-[hsl(var(--color-muted-foreground))]">
                 {tTools('sanitizePdf.info') || 'Sanitization removes potentially harmful content from PDFs, making them safer to open and share.'}
               </p>
             </div>
@@ -339,7 +338,7 @@ export function SanitizePDFTool({ className = '' }: SanitizePDFToolProps) {
           role="status"
         >
           <p className="text-sm font-medium">
-            {tTools('sanitizePdf.successMessage') || 'PDF sanitized successfully!'}
+            {tTools('sanitizePdf.successMessage') || 'PDF sanitized'}
           </p>
           {removedItems.length > 0 && (
             <p className="text-xs mt-1 text-green-600">

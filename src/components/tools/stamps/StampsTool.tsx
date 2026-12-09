@@ -1,6 +1,7 @@
 'use client';
 
 import React, { useState, useCallback, useRef, useEffect } from 'react';
+import { FileText } from 'lucide-react';
 import { useTranslations } from 'next-intl';
 import { FileUploader } from '../FileUploader';
 import { Button } from '@/components/ui/Button';
@@ -314,13 +315,12 @@ export function StampsTool({ className = '' }: StampsToolProps) {
           <Card variant="outlined">
             <div className="flex items-center justify-between">
               <div className="flex items-center gap-3">
-                <svg className="w-8 h-8 text-red-500" viewBox="0 0 24 24" fill="currentColor">
-                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6z" />
-                  <path d="M14 2v6h6" fill="white" />
-                </svg>
+                <div className="w-8 h-8 rounded-lg bg-[hsl(var(--color-muted))] flex items-center justify-center text-[hsl(var(--color-muted-foreground))]">
+                  <FileText className="w-4 h-4" />
+                </div>
                 <div>
                   <p className="text-sm font-medium">{stampState.file.name}</p>
-                  <p className="text-xs text-gray-500">{(stampState.file.size / 1024 / 1024).toFixed(2)} MB</p>
+                  <p className="slug">{(stampState.file.size / 1024 / 1024).toFixed(2)} MB</p>
                 </div>
               </div>
               <Button variant="ghost" size="sm" onClick={handleClear} disabled={isProcessing}>
@@ -329,14 +329,14 @@ export function StampsTool({ className = '' }: StampsToolProps) {
             </div>
           </Card>
 
-          <Card variant="outlined" className="bg-blue-50 border-blue-200">
+          <Card variant="outlined" className="bg-[hsl(var(--color-muted))]">
             <div className="flex gap-3">
-              <svg className="w-5 h-5 text-blue-500 flex-shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <svg className="w-4 h-4 text-[hsl(var(--color-muted-foreground))] flex-shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
               </svg>
-              <div className="text-sm text-blue-700">
+              <div className="text-sm text-[hsl(var(--color-foreground))]">
                 <p className="font-medium mb-1">{tTools('instructionsTitle') || 'How to Add Stamps'}</p>
-                <ol className="list-decimal list-inside space-y-1 text-blue-600">
+                <ol className="list-decimal list-inside space-y-1 text-[hsl(var(--color-muted-foreground))]">
                   <li>{tTools('instruction1') || 'Click the Stamp tool in the toolbar'}</li>
                   <li>{tTools('instruction2') || 'Click Add image to upload your stamp'}</li>
                   <li>{tTools('instruction3') || 'Click on the PDF to place the stamp'}</li>
@@ -347,12 +347,12 @@ export function StampsTool({ className = '' }: StampsToolProps) {
             </div>
           </Card>
 
-          <div className="border rounded-lg overflow-hidden">
+          <div className="border border-[hsl(var(--color-border))] rounded-lg overflow-hidden">
             <iframe
               ref={iframeRef}
               src={viewerUrl}
               onLoad={handleIframeLoad}
-              className="w-full bg-gray-100"
+              className="w-full bg-[hsl(var(--color-muted))]"
               style={{ height: '700px', border: 'none' }}
               title="PDF Stamp Editor"
             />

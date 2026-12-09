@@ -124,7 +124,7 @@ export function ValidateSignatureTool({ className = '' }: { className?: string }
           <div className="flex items-center justify-between">
             <div>
               <p className="text-sm font-medium text-[hsl(var(--color-foreground))]">{pdfFile.name}</p>
-              <p className="text-xs text-[hsl(var(--color-muted-foreground))]">{(pdfFile.size / 1024).toFixed(1)} KB</p>
+              <p className="slug">{(pdfFile.size / 1024).toFixed(1)} KB</p>
             </div>
             <Button variant="ghost" size="sm" onClick={handleClear} disabled={loading}>{t('buttons.remove')}</Button>
           </div>
@@ -141,7 +141,7 @@ export function ValidateSignatureTool({ className = '' }: { className?: string }
             accept=".pem,.crt,.cer,.der"
             onChange={handleTrustedCert}
             disabled={loading}
-            className="block w-full text-sm text-[hsl(var(--color-foreground))] file:mr-4 file:py-2 file:px-4 file:rounded-[var(--radius-md)] file:border-0 file:text-sm file:font-medium file:bg-[hsl(var(--color-primary))] file:text-white hover:file:opacity-90 cursor-pointer"
+            className="block w-full text-sm text-[hsl(var(--color-foreground))] file:mr-4 file:py-2 file:px-4 file:rounded-[var(--radius-md)] file:border-0 file:text-sm file:font-medium file:bg-[hsl(var(--color-primary))] file:text-[hsl(var(--color-primary-foreground))] hover:file:opacity-90 cursor-pointer"
           />
           {trustedCertName && (
             <p className="text-xs text-green-600 dark:text-green-400 mt-2">{tTool('trustedCertLoaded', { name: trustedCertName })}</p>
@@ -166,7 +166,7 @@ export function ValidateSignatureTool({ className = '' }: { className?: string }
                 <svg className="w-12 h-12 mx-auto mb-4 text-[hsl(var(--color-muted-foreground))]" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
                 </svg>
-                <h3 className="text-lg font-semibold text-[hsl(var(--color-foreground))] mb-2">{tTool('noSignaturesTitle')}</h3>
+                <h3 className="text-lg font-medium text-[hsl(var(--color-foreground))] mb-2">{tTool('noSignaturesTitle')}</h3>
                 <p className="text-sm text-[hsl(var(--color-muted-foreground))]">{tTool('noSignaturesDescription')}</p>
               </div>
             </Card>
@@ -219,7 +219,7 @@ export function ValidateSignatureTool({ className = '' }: { className?: string }
                       {/* Header */}
                       <div className="flex items-start justify-between">
                         <div>
-                          <h4 className="font-semibold text-[hsl(var(--color-foreground))]">Signature {index + 1}</h4>
+                          <h4 className="font-medium text-[hsl(var(--color-foreground))]">Signature {index + 1}</h4>
                           <p className={`text-sm ${statusColor}`}>{statusText}</p>
                         </div>
                         <div className="flex gap-2">
@@ -232,7 +232,7 @@ export function ValidateSignatureTool({ className = '' }: { className?: string }
                           {trustedCertName && (
                             result.isTrusted
                               ? <span className="text-xs px-2 py-1 rounded bg-green-100 text-green-700 dark:bg-green-900 dark:text-green-300">{tTool('trusted')}</span>
-                              : <span className="text-xs px-2 py-1 rounded bg-gray-100 text-gray-600 dark:bg-gray-800 dark:text-gray-400">{tTool('notTrusted')}</span>
+                              : <span className="text-xs px-2 py-1 rounded bg-[hsl(var(--color-muted))] text-[hsl(var(--color-muted-foreground))]">{tTool('notTrusted')}</span>
                           )}
                         </div>
                       </div>

@@ -10,7 +10,7 @@ import { Card } from '@/components/ui/Card';
 import { Modal } from '@/components/ui/Modal';
 import { removeRestrictions, type RemoveRestrictionsOptions } from '@/lib/pdf/processors/remove-restrictions';
 import type { ProcessOutput } from '@/types/pdf';
-import { Eye, EyeOff } from 'lucide-react';
+import { Eye, EyeOff, FileText } from 'lucide-react';
 
 export interface RemoveRestrictionsToolProps {
   /** Custom class name */
@@ -213,17 +213,15 @@ export function RemoveRestrictionsTool({ className = '' }: RemoveRestrictionsToo
           <div className="flex items-center justify-between">
             <div className="flex items-center gap-3">
               <div className="flex-shrink-0">
-                <svg className="w-10 h-10 text-red-500" viewBox="0 0 24 24" fill="currentColor">
-                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6z" />
-                  <path d="M14 2v6h6" fill="white" />
-                  <text x="7" y="17" fontSize="6" fill="white" fontWeight="bold">PDF</text>
-                </svg>
+                <div className="w-10 h-10 rounded-lg bg-[hsl(var(--color-muted))] flex items-center justify-center text-[hsl(var(--color-muted-foreground))]">
+                  <FileText className="w-5 h-5" />
+                </div>
               </div>
               <div>
                 <p className="text-sm font-medium text-[hsl(var(--color-foreground))]">
                   {file.name}
                 </p>
-                <p className="text-xs text-[hsl(var(--color-muted-foreground))]">
+                <p className="slug">
                   {formatSize(file.size)}
                 </p>
               </div>
@@ -276,15 +274,15 @@ export function RemoveRestrictionsTool({ className = '' }: RemoveRestrictionsToo
             </div>
 
             {/* Info about restrictions */}
-            <div className="p-3 rounded-[var(--radius-sm)] bg-blue-50 border border-blue-200">
-              <p className="text-sm text-blue-700">
+            <div className="p-3 rounded-[var(--radius-sm)] bg-[hsl(var(--color-muted))] border border-[hsl(var(--color-border))]">
+              <p className="text-sm text-[hsl(var(--color-muted-foreground))]">
                 {tTools('removeRestrictions.info') || 'This tool removes owner password restrictions that prevent printing, copying, and editing. It works on PDFs with permission restrictions but cannot remove user passwords required to open the document.'}
               </p>
             </div>
 
             {/* Warning */}
-            <div className="p-3 rounded-[var(--radius-sm)] bg-yellow-50 border border-yellow-200">
-              <p className="text-sm text-yellow-700">
+            <div className="p-3 rounded-[var(--radius-sm)] bg-amber-500/10 border border-amber-500/30">
+              <p className="text-sm text-amber-700 dark:text-amber-400">
                 {tTools('removeRestrictions.warning') || 'Only use this tool on PDFs you own or have permission to modify. Removing restrictions from copyrighted material without authorization may violate copyright laws.'}
               </p>
             </div>
@@ -336,7 +334,7 @@ export function RemoveRestrictionsTool({ className = '' }: RemoveRestrictionsToo
           role="status"
         >
           <p className="text-sm font-medium mb-2">
-            {tTools('removeRestrictions.successMessage') || 'PDF restrictions removed successfully!'}
+            {tTools('removeRestrictions.successMessage') || 'PDF restrictions removed'}
           </p>
           <div className="grid grid-cols-2 gap-4 text-sm">
             <div>

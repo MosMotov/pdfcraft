@@ -4,6 +4,7 @@ import React, { useState, useEffect } from 'react';
 import {
   X,
   Check,
+  Plus,
   Loader2,
   SlidersHorizontal,
   Download,
@@ -21,7 +22,6 @@ import {
   EyeOff,
   Grid,
   Layers,
-  Sparkles,
   Maximize2,
   Clock,
   Printer,
@@ -788,12 +788,12 @@ export const StudioToolDrawer: React.FC<StudioToolDrawerProps> = ({
   ];
 
   return (
-    <div className="w-88 sm:w-96 border-l border-[hsl(var(--color-border))] bg-[hsl(var(--color-card)/0.96)] backdrop-blur-md flex flex-col flex-shrink-0 z-20 shadow-2xl transition-all animate-in slide-in-from-right-4 duration-200">
+    <div className="w-88 sm:w-96 border-l border-[hsl(var(--color-border))] bg-[hsl(var(--color-card))] flex flex-col flex-shrink-0 z-20 animate-in slide-in-from-right-4 duration-200">
       {/* Drawer Header */}
       <div className="h-12 border-b border-[hsl(var(--color-border))] px-4 flex items-center justify-between flex-shrink-0">
         <div className="flex items-center gap-2 min-w-0">
-          <SlidersHorizontal className="w-4 h-4 text-[hsl(var(--color-primary))] flex-shrink-0" />
-          <span className="text-sm font-bold text-[hsl(var(--color-foreground))] truncate">
+          <SlidersHorizontal className="w-4 h-4 text-[hsl(var(--color-muted-foreground))] flex-shrink-0" />
+          <span className="text-sm font-medium text-[hsl(var(--color-foreground))] truncate">
             {title}
           </span>
         </div>
@@ -822,9 +822,9 @@ export const StudioToolDrawer: React.FC<StudioToolDrawerProps> = ({
                 <button
                   type="button"
                   onClick={() => setRotateMode('preset')}
-                  className={`flex-1 py-1 rounded-md transition-all ${
+                  className={`flex-1 py-1 rounded-md transition ${
                     rotateMode === 'preset'
-                      ? 'bg-[hsl(var(--color-card))] text-[hsl(var(--color-foreground))] shadow-sm font-bold'
+                      ? 'bg-[hsl(var(--color-card))] text-[hsl(var(--color-foreground))] shadow-sm font-medium'
                       : 'text-[hsl(var(--color-muted-foreground))] hover:text-[hsl(var(--color-foreground))]'
                   }`}
                 >
@@ -833,9 +833,9 @@ export const StudioToolDrawer: React.FC<StudioToolDrawerProps> = ({
                 <button
                   type="button"
                   onClick={() => setRotateMode('stepless')}
-                  className={`flex-1 py-1 rounded-md transition-all ${
+                  className={`flex-1 py-1 rounded-md transition ${
                     rotateMode === 'stepless'
-                      ? 'bg-[hsl(var(--color-card))] text-[hsl(var(--color-foreground))] shadow-sm font-bold'
+                      ? 'bg-[hsl(var(--color-card))] text-[hsl(var(--color-foreground))] shadow-sm font-medium'
                       : 'text-[hsl(var(--color-muted-foreground))] hover:text-[hsl(var(--color-foreground))]'
                   }`}
                 >
@@ -845,7 +845,7 @@ export const StudioToolDrawer: React.FC<StudioToolDrawerProps> = ({
 
               {rotateMode === 'preset' ? (
                 <div>
-                  <label className="text-xs font-semibold text-[hsl(var(--color-foreground))] block mb-1.5">
+                  <label className="text-xs font-medium text-[hsl(var(--color-foreground))] block mb-1.5">
                     {isZh ? '旋转角度' : 'Rotation Angle'}
                   </label>
                   <div className="grid grid-cols-4 gap-1.5">
@@ -859,9 +859,9 @@ export const StudioToolDrawer: React.FC<StudioToolDrawerProps> = ({
                         key={item.deg}
                         type="button"
                         onClick={() => setRotateAngle(item.deg)}
-                        className={`py-2 px-1 text-xs rounded-xl border font-medium text-center transition-all ${
+                        className={`py-2 px-1 text-xs rounded-lg border font-medium text-center transition ${
                           rotateAngle === item.deg
-                            ? 'border-[hsl(var(--color-primary))] bg-[hsl(var(--color-primary)/0.1)] text-[hsl(var(--color-primary))] font-bold'
+                            ? 'border-[hsl(var(--color-primary))] bg-[hsl(var(--color-primary)/0.1)] text-[hsl(var(--color-primary))] font-medium'
                             : 'border-[hsl(var(--color-border))] text-[hsl(var(--color-muted-foreground))] hover:bg-[hsl(var(--color-muted))]'
                         }`}
                       >
@@ -873,8 +873,8 @@ export const StudioToolDrawer: React.FC<StudioToolDrawerProps> = ({
               ) : (
                 <div className="space-y-1.5">
                   <div className="flex justify-between text-xs">
-                    <span className="font-semibold text-[hsl(var(--color-foreground))]">{isZh ? '微调角度' : 'Angle'}</span>
-                    <span className="text-[hsl(var(--color-primary))] font-bold">{steplessAngle > 0 ? `+${steplessAngle}°` : `${steplessAngle}°`}</span>
+                    <span className="font-medium text-[hsl(var(--color-foreground))]">{isZh ? '微调角度' : 'Angle'}</span>
+                    <span className="text-[hsl(var(--color-primary))] font-medium">{steplessAngle > 0 ? `+${steplessAngle}°` : `${steplessAngle}°`}</span>
                   </div>
                   <input
                     type="range"
@@ -894,7 +894,7 @@ export const StudioToolDrawer: React.FC<StudioToolDrawerProps> = ({
               )}
 
               <div>
-                <label className="text-xs font-semibold text-[hsl(var(--color-foreground))] block mb-1.5">
+                <label className="text-xs font-medium text-[hsl(var(--color-foreground))] block mb-1.5">
                   {isZh ? '应用页面范围' : 'Page Range Scope'}
                 </label>
                 <div className="grid grid-cols-4 gap-1.5">
@@ -908,9 +908,9 @@ export const StudioToolDrawer: React.FC<StudioToolDrawerProps> = ({
                       key={item.key}
                       type="button"
                       onClick={() => setRotateScope(item.key as any)}
-                      className={`py-1.5 text-xs rounded-lg border font-medium transition-all ${
+                      className={`py-1.5 text-xs rounded-lg border font-medium transition ${
                         rotateScope === item.key
-                          ? 'border-[hsl(var(--color-primary))] bg-[hsl(var(--color-primary)/0.1)] text-[hsl(var(--color-primary))] font-bold'
+                          ? 'border-[hsl(var(--color-primary))] bg-[hsl(var(--color-primary)/0.1)] text-[hsl(var(--color-primary))] font-medium'
                           : 'border-[hsl(var(--color-border))] text-[hsl(var(--color-muted-foreground))] hover:bg-[hsl(var(--color-muted))]'
                       }`}
                     >
@@ -940,25 +940,25 @@ export const StudioToolDrawer: React.FC<StudioToolDrawerProps> = ({
                 <button
                   type="button"
                   onClick={() => setWatermarkType('text')}
-                  className={`flex-1 py-1 rounded-md transition-all flex items-center justify-center gap-1.5 ${
+                  className={`flex-1 py-1 rounded-md transition flex items-center justify-center gap-1.5 ${
                     watermarkType === 'text'
-                      ? 'bg-[hsl(var(--color-card))] text-[hsl(var(--color-foreground))] shadow-sm font-bold'
+                      ? 'bg-[hsl(var(--color-card))] text-[hsl(var(--color-foreground))] shadow-sm font-medium'
                       : 'text-[hsl(var(--color-muted-foreground))] hover:text-[hsl(var(--color-foreground))]'
                   }`}
                 >
-                  <Type className="w-3.5 h-3.5" />
+                  <Type className="w-4 h-4" />
                   <span>{isZh ? '文字水印' : 'Text Watermark'}</span>
                 </button>
                 <button
                   type="button"
                   onClick={() => setWatermarkType('image')}
-                  className={`flex-1 py-1 rounded-md transition-all flex items-center justify-center gap-1.5 ${
+                  className={`flex-1 py-1 rounded-md transition flex items-center justify-center gap-1.5 ${
                     watermarkType === 'image'
-                      ? 'bg-[hsl(var(--color-card))] text-[hsl(var(--color-foreground))] shadow-sm font-bold'
+                      ? 'bg-[hsl(var(--color-card))] text-[hsl(var(--color-foreground))] shadow-sm font-medium'
                       : 'text-[hsl(var(--color-muted-foreground))] hover:text-[hsl(var(--color-foreground))]'
                   }`}
                 >
-                  <ImageIcon className="w-3.5 h-3.5" />
+                  <ImageIcon className="w-4 h-4" />
                   <span>{isZh ? '图片水印' : 'Image Watermark'}</span>
                 </button>
               </div>
@@ -966,7 +966,7 @@ export const StudioToolDrawer: React.FC<StudioToolDrawerProps> = ({
               {watermarkType === 'text' ? (
                 <>
                   <div>
-                    <label className="text-xs font-semibold text-[hsl(var(--color-foreground))] block mb-1">
+                    <label className="text-xs font-medium text-[hsl(var(--color-foreground))] block mb-1">
                       {isZh ? '水印文字' : 'Watermark Text'}
                     </label>
                     <input
@@ -974,15 +974,15 @@ export const StudioToolDrawer: React.FC<StudioToolDrawerProps> = ({
                       value={watermarkText}
                       onChange={(e) => setWatermarkText(e.target.value)}
                       placeholder="CONFIDENTIAL"
-                      className="w-full px-3 py-2 text-xs rounded-xl border border-[hsl(var(--color-border))] bg-[hsl(var(--color-background))] text-[hsl(var(--color-foreground))] focus:outline-none focus:ring-2 focus:ring-[hsl(var(--color-primary))]"
+                      className="w-full px-3 py-2 text-xs rounded-lg border border-[hsl(var(--color-border))] bg-[hsl(var(--color-background))] text-[hsl(var(--color-foreground))] focus:outline-none focus:ring-2 focus:ring-[hsl(var(--color-primary))]"
                     />
                   </div>
 
                   <div className="grid grid-cols-2 gap-2">
                     <div>
                       <div className="flex justify-between text-xs mb-1">
-                        <span className="font-semibold text-[hsl(var(--color-foreground))]">{isZh ? '字体大小' : 'Font Size'}</span>
-                        <span className="text-[hsl(var(--color-primary))] font-bold">{watermarkFontSize} pt</span>
+                        <span className="font-medium text-[hsl(var(--color-foreground))]">{isZh ? '字体大小' : 'Font Size'}</span>
+                        <span className="text-[hsl(var(--color-primary))] font-medium">{watermarkFontSize} pt</span>
                       </div>
                       <input
                         type="range"
@@ -994,7 +994,7 @@ export const StudioToolDrawer: React.FC<StudioToolDrawerProps> = ({
                       />
                     </div>
                     <div>
-                      <label className="text-xs font-semibold text-[hsl(var(--color-foreground))] block mb-1">
+                      <label className="text-xs font-medium text-[hsl(var(--color-foreground))] block mb-1">
                         {isZh ? '水印颜色' : 'Color'}
                       </label>
                       <div className="flex items-center gap-2">
@@ -1011,7 +1011,7 @@ export const StudioToolDrawer: React.FC<StudioToolDrawerProps> = ({
                 </>
               ) : (
                 <div>
-                  <label className="text-xs font-semibold text-[hsl(var(--color-foreground))] block mb-1">
+                  <label className="text-xs font-medium text-[hsl(var(--color-foreground))] block mb-1">
                     {isZh ? '选择水印图片' : 'Select Watermark Image'}
                   </label>
                   <label className="border-2 border-dashed border-[hsl(var(--color-border))] hover:border-[hsl(var(--color-primary))] rounded-xl p-3 flex flex-col items-center justify-center cursor-pointer transition-colors bg-[hsl(var(--color-muted)/0.2)]">
@@ -1035,8 +1035,8 @@ export const StudioToolDrawer: React.FC<StudioToolDrawerProps> = ({
               <div className="grid grid-cols-2 gap-3">
                 <div>
                   <div className="flex justify-between text-xs mb-1">
-                    <span className="font-semibold text-[hsl(var(--color-foreground))]">{isZh ? '倾斜旋转' : 'Angle'}</span>
-                    <span className="text-[hsl(var(--color-primary))] font-bold">{watermarkAngle}°</span>
+                    <span className="font-medium text-[hsl(var(--color-foreground))]">{isZh ? '倾斜旋转' : 'Angle'}</span>
+                    <span className="text-[hsl(var(--color-primary))] font-medium">{watermarkAngle}°</span>
                   </div>
                   <input
                     type="range"
@@ -1050,8 +1050,8 @@ export const StudioToolDrawer: React.FC<StudioToolDrawerProps> = ({
                 </div>
                 <div>
                   <div className="flex justify-between text-xs mb-1">
-                    <span className="font-semibold text-[hsl(var(--color-foreground))]">{isZh ? '透明度' : 'Opacity'}</span>
-                    <span className="text-[hsl(var(--color-primary))] font-bold">{Math.round(watermarkOpacity * 100)}%</span>
+                    <span className="font-medium text-[hsl(var(--color-foreground))]">{isZh ? '透明度' : 'Opacity'}</span>
+                    <span className="text-[hsl(var(--color-primary))] font-medium">{Math.round(watermarkOpacity * 100)}%</span>
                   </div>
                   <input
                     type="range"
@@ -1067,7 +1067,7 @@ export const StudioToolDrawer: React.FC<StudioToolDrawerProps> = ({
 
               {/* Position and Tile Repeat */}
               <div>
-                <label className="text-xs font-semibold text-[hsl(var(--color-foreground))] block mb-1.5">
+                <label className="text-xs font-medium text-[hsl(var(--color-foreground))] block mb-1.5">
                   {isZh ? '位置排布' : 'Position Layout'}
                 </label>
                 <div className="grid grid-cols-3 gap-1.5">
@@ -1083,9 +1083,9 @@ export const StudioToolDrawer: React.FC<StudioToolDrawerProps> = ({
                       key={pos.key}
                       type="button"
                       onClick={() => setWatermarkPosition(pos.key)}
-                      className={`py-1.5 text-[11px] rounded-lg border font-medium transition-all ${
+                      className={`py-1.5 text-[11px] rounded-lg border font-medium transition ${
                         watermarkPosition === pos.key
-                          ? 'border-[hsl(var(--color-primary))] bg-[hsl(var(--color-primary)/0.1)] text-[hsl(var(--color-primary))] font-bold'
+                          ? 'border-[hsl(var(--color-primary))] bg-[hsl(var(--color-primary)/0.1)] text-[hsl(var(--color-primary))] font-medium'
                           : 'border-[hsl(var(--color-border))] text-[hsl(var(--color-muted-foreground))] hover:bg-[hsl(var(--color-muted))]'
                       }`}
                     >
@@ -1111,7 +1111,7 @@ export const StudioToolDrawer: React.FC<StudioToolDrawerProps> = ({
           {normId === 'compress-pdf' && (
             <div className="space-y-3">
               <div>
-                <label className="text-xs font-semibold text-[hsl(var(--color-foreground))] block mb-1">
+                <label className="text-xs font-medium text-[hsl(var(--color-foreground))] block mb-1">
                   {isZh ? '压缩预设等级' : 'Compression Preset'}
                 </label>
                 <div className="space-y-1.5">
@@ -1124,9 +1124,9 @@ export const StudioToolDrawer: React.FC<StudioToolDrawerProps> = ({
                       key={item.key}
                       type="button"
                       onClick={() => setCompressQuality(item.key as any)}
-                      className={`w-full py-2.5 px-3 text-xs rounded-xl border text-left font-medium transition-all ${
+                      className={`w-full py-2.5 px-3 text-xs rounded-lg border text-left font-medium transition ${
                         compressQuality === item.key
-                          ? 'border-[hsl(var(--color-primary))] bg-[hsl(var(--color-primary)/0.1)] text-[hsl(var(--color-primary))] font-bold'
+                          ? 'border-[hsl(var(--color-primary))] bg-[hsl(var(--color-primary)/0.1)] text-[hsl(var(--color-primary))] font-medium'
                           : 'border-[hsl(var(--color-border))] text-[hsl(var(--color-muted-foreground))] hover:bg-[hsl(var(--color-muted))]'
                       }`}
                     >
@@ -1164,7 +1164,7 @@ export const StudioToolDrawer: React.FC<StudioToolDrawerProps> = ({
           {normId === 'page-numbers' && (
             <div className="space-y-3.5">
               <div>
-                <label className="text-xs font-semibold text-[hsl(var(--color-foreground))] block mb-1.5">
+                <label className="text-xs font-medium text-[hsl(var(--color-foreground))] block mb-1.5">
                   {isZh ? '页码位置 (6 个方位)' : 'Page Number Position'}
                 </label>
                 <div className="grid grid-cols-3 gap-1.5">
@@ -1180,9 +1180,9 @@ export const StudioToolDrawer: React.FC<StudioToolDrawerProps> = ({
                       key={pos.key}
                       type="button"
                       onClick={() => setPageNumberPos(pos.key as any)}
-                      className={`py-1.5 px-2 text-[11px] rounded-lg border font-medium text-center transition-all ${
+                      className={`py-1.5 px-2 text-[11px] rounded-lg border font-medium text-center transition ${
                         pageNumberPos === pos.key
-                          ? 'border-[hsl(var(--color-primary))] bg-[hsl(var(--color-primary)/0.1)] text-[hsl(var(--color-primary))] font-bold'
+                          ? 'border-[hsl(var(--color-primary))] bg-[hsl(var(--color-primary)/0.1)] text-[hsl(var(--color-primary))] font-medium'
                           : 'border-[hsl(var(--color-border))] text-[hsl(var(--color-muted-foreground))] hover:bg-[hsl(var(--color-muted))]'
                       }`}
                     >
@@ -1193,7 +1193,7 @@ export const StudioToolDrawer: React.FC<StudioToolDrawerProps> = ({
               </div>
 
               <div>
-                <label className="text-xs font-semibold text-[hsl(var(--color-foreground))] block mb-1.5">
+                <label className="text-xs font-medium text-[hsl(var(--color-foreground))] block mb-1.5">
                   {isZh ? '展示格式' : 'Format Template'}
                 </label>
                 <div className="grid grid-cols-3 gap-1.5">
@@ -1206,9 +1206,9 @@ export const StudioToolDrawer: React.FC<StudioToolDrawerProps> = ({
                       key={fmt.key}
                       type="button"
                       onClick={() => setPageNumberFormat(fmt.key as any)}
-                      className={`py-1.5 px-2 text-xs rounded-lg border font-medium text-center transition-all ${
+                      className={`py-1.5 px-2 text-xs rounded-lg border font-medium text-center transition ${
                         pageNumberFormat === fmt.key
-                          ? 'border-[hsl(var(--color-primary))] bg-[hsl(var(--color-primary)/0.1)] text-[hsl(var(--color-primary))] font-bold'
+                          ? 'border-[hsl(var(--color-primary))] bg-[hsl(var(--color-primary)/0.1)] text-[hsl(var(--color-primary))] font-medium'
                           : 'border-[hsl(var(--color-border))] text-[hsl(var(--color-muted-foreground))] hover:bg-[hsl(var(--color-muted))]'
                       }`}
                     >
@@ -1220,7 +1220,7 @@ export const StudioToolDrawer: React.FC<StudioToolDrawerProps> = ({
 
               <div className="grid grid-cols-2 gap-2">
                 <div>
-                  <label className="text-xs font-semibold text-[hsl(var(--color-foreground))] block mb-1">
+                  <label className="text-xs font-medium text-[hsl(var(--color-foreground))] block mb-1">
                     {isZh ? '起始页码' : 'Start Number'}
                   </label>
                   <input
@@ -1232,7 +1232,7 @@ export const StudioToolDrawer: React.FC<StudioToolDrawerProps> = ({
                   />
                 </div>
                 <div>
-                  <label className="text-xs font-semibold text-[hsl(var(--color-foreground))] block mb-1">
+                  <label className="text-xs font-medium text-[hsl(var(--color-foreground))] block mb-1">
                     {isZh ? '字体字号' : 'Font Size'}
                   </label>
                   <input
@@ -1263,7 +1263,7 @@ export const StudioToolDrawer: React.FC<StudioToolDrawerProps> = ({
           {/* 5. Delete Pages Form */}
           {normId === 'delete-pages' && (
             <div className="space-y-2.5">
-              <label className="text-xs font-semibold text-[hsl(var(--color-foreground))] block mb-1">
+              <label className="text-xs font-medium text-[hsl(var(--color-foreground))] block mb-1">
                 {isZh ? '需要删除的页码 (逗号或短横线分隔)' : 'Pages to Delete (e.g. 1, 3-5)'}
               </label>
               <input
@@ -1271,7 +1271,7 @@ export const StudioToolDrawer: React.FC<StudioToolDrawerProps> = ({
                 value={deletePagesInput}
                 onChange={(e) => setDeletePagesInput(e.target.value)}
                 placeholder="1, 3, 5-7"
-                className="w-full px-3 py-2 text-xs rounded-xl border border-[hsl(var(--color-border))] bg-[hsl(var(--color-background))] text-[hsl(var(--color-foreground))] focus:outline-none focus:ring-2 focus:ring-[hsl(var(--color-primary))]"
+                className="w-full px-3 py-2 text-xs rounded-lg border border-[hsl(var(--color-border))] bg-[hsl(var(--color-background))] text-[hsl(var(--color-foreground))] focus:outline-none focus:ring-2 focus:ring-[hsl(var(--color-primary))]"
               />
               <div className="flex flex-wrap gap-1.5 pt-1">
                 {[
@@ -1298,7 +1298,7 @@ export const StudioToolDrawer: React.FC<StudioToolDrawerProps> = ({
           {normId === 'extract-pages' && (
             <div className="space-y-2.5">
               <div>
-                <label className="text-xs font-semibold text-[hsl(var(--color-foreground))] block mb-1">
+                <label className="text-xs font-medium text-[hsl(var(--color-foreground))] block mb-1">
                   {isZh ? '提取页码范围 (如: 1-3, 5, 8)' : 'Pages to Extract (e.g. 1-3, 5)'}
                 </label>
                 <input
@@ -1306,7 +1306,7 @@ export const StudioToolDrawer: React.FC<StudioToolDrawerProps> = ({
                   value={extractPagesInput}
                   onChange={(e) => setExtractPagesInput(e.target.value)}
                   placeholder="1-3, 5"
-                  className="w-full px-3 py-2 text-xs rounded-xl border border-[hsl(var(--color-border))] bg-[hsl(var(--color-background))] text-[hsl(var(--color-foreground))] focus:outline-none focus:ring-2 focus:ring-[hsl(var(--color-primary))]"
+                  className="w-full px-3 py-2 text-xs rounded-lg border border-[hsl(var(--color-border))] bg-[hsl(var(--color-background))] text-[hsl(var(--color-foreground))] focus:outline-none focus:ring-2 focus:ring-[hsl(var(--color-primary))]"
                 />
               </div>
               <div className="flex flex-wrap gap-1.5">
@@ -1336,7 +1336,7 @@ export const StudioToolDrawer: React.FC<StudioToolDrawerProps> = ({
           {normId === 'add-blank-page' && (
             <div className="space-y-3">
               <div>
-                <label className="text-xs font-semibold text-[hsl(var(--color-foreground))] block mb-1">
+                <label className="text-xs font-medium text-[hsl(var(--color-foreground))] block mb-1">
                   {isZh ? '插入空白页位置' : 'Insert Position'}
                 </label>
                 <div className="grid grid-cols-2 gap-2">
@@ -1348,9 +1348,9 @@ export const StudioToolDrawer: React.FC<StudioToolDrawerProps> = ({
                       key={pos.key}
                       type="button"
                       onClick={() => setBlankPagePos(pos.key as any)}
-                      className={`py-2 px-3 text-xs rounded-xl border font-medium text-center transition-all ${
+                      className={`py-2 px-3 text-xs rounded-lg border font-medium text-center transition ${
                         blankPagePos === pos.key
-                          ? 'border-[hsl(var(--color-primary))] bg-[hsl(var(--color-primary)/0.1)] text-[hsl(var(--color-primary))] font-bold'
+                          ? 'border-[hsl(var(--color-primary))] bg-[hsl(var(--color-primary)/0.1)] text-[hsl(var(--color-primary))] font-medium'
                           : 'border-[hsl(var(--color-border))] text-[hsl(var(--color-muted-foreground))] hover:bg-[hsl(var(--color-muted))]'
                       }`}
                     >
@@ -1360,7 +1360,7 @@ export const StudioToolDrawer: React.FC<StudioToolDrawerProps> = ({
                 </div>
               </div>
               <div>
-                <label className="text-xs font-semibold text-[hsl(var(--color-foreground))] block mb-1">
+                <label className="text-xs font-medium text-[hsl(var(--color-foreground))] block mb-1">
                   {isZh ? '插入页数' : 'Number of Pages'}
                 </label>
                 <input
@@ -1379,8 +1379,8 @@ export const StudioToolDrawer: React.FC<StudioToolDrawerProps> = ({
           {normId === 'crop-pdf' && (
             <div className="space-y-3">
               <div className="flex justify-between text-xs mb-1">
-                <span className="font-semibold text-[hsl(var(--color-foreground))]">{isZh ? '四周边距裁剪量' : 'Margin Crop'}</span>
-                <span className="text-[hsl(var(--color-primary))] font-bold">{cropMarginTop} pt</span>
+                <span className="font-medium text-[hsl(var(--color-foreground))]">{isZh ? '四周边距裁剪量' : 'Margin Crop'}</span>
+                <span className="text-[hsl(var(--color-primary))] font-medium">{cropMarginTop} pt</span>
               </div>
               <div className="grid grid-cols-3 gap-2">
                 {[
@@ -1397,9 +1397,9 @@ export const StudioToolDrawer: React.FC<StudioToolDrawerProps> = ({
                       setCropMarginLeft(preset.val);
                       setCropMarginRight(preset.val);
                     }}
-                    className={`py-1.5 px-2 text-xs rounded-lg border font-medium transition-all ${
+                    className={`py-1.5 px-2 text-xs rounded-lg border font-medium transition ${
                       cropMarginTop === preset.val
-                        ? 'border-[hsl(var(--color-primary))] bg-[hsl(var(--color-primary)/0.1)] text-[hsl(var(--color-primary))] font-bold'
+                        ? 'border-[hsl(var(--color-primary))] bg-[hsl(var(--color-primary)/0.1)] text-[hsl(var(--color-primary))] font-medium'
                         : 'border-[hsl(var(--color-border))] text-[hsl(var(--color-muted-foreground))] hover:bg-[hsl(var(--color-muted))]'
                     }`}
                   >
@@ -1441,7 +1441,7 @@ export const StudioToolDrawer: React.FC<StudioToolDrawerProps> = ({
           {normId === 'encrypt-pdf' && (
             <div className="space-y-3">
               <div>
-                <label className="text-xs font-semibold text-[hsl(var(--color-foreground))] block mb-1">
+                <label className="text-xs font-medium text-[hsl(var(--color-foreground))] block mb-1">
                   {isZh ? '打开口令 (用户密码)' : 'User Password'}
                 </label>
                 <input
@@ -1449,12 +1449,12 @@ export const StudioToolDrawer: React.FC<StudioToolDrawerProps> = ({
                   value={userPassword}
                   onChange={(e) => setUserPassword(e.target.value)}
                   placeholder="••••••••"
-                  className="w-full px-3 py-2 text-xs rounded-xl border border-[hsl(var(--color-border))] bg-[hsl(var(--color-background))] text-[hsl(var(--color-foreground))] focus:outline-none focus:ring-2 focus:ring-[hsl(var(--color-primary))]"
+                  className="w-full px-3 py-2 text-xs rounded-lg border border-[hsl(var(--color-border))] bg-[hsl(var(--color-background))] text-[hsl(var(--color-foreground))] focus:outline-none focus:ring-2 focus:ring-[hsl(var(--color-primary))]"
                 />
               </div>
 
               <div>
-                <label className="text-xs font-semibold text-[hsl(var(--color-foreground))] block mb-1">
+                <label className="text-xs font-medium text-[hsl(var(--color-foreground))] block mb-1">
                   {isZh ? '权限口令 (所有者密码，可选)' : 'Owner Password (Optional)'}
                 </label>
                 <input
@@ -1462,7 +1462,7 @@ export const StudioToolDrawer: React.FC<StudioToolDrawerProps> = ({
                   value={ownerPassword}
                   onChange={(e) => setOwnerPassword(e.target.value)}
                   placeholder="••••••••"
-                  className="w-full px-3 py-2 text-xs rounded-xl border border-[hsl(var(--color-border))] bg-[hsl(var(--color-background))] text-[hsl(var(--color-foreground))] focus:outline-none focus:ring-2 focus:ring-[hsl(var(--color-primary))]"
+                  className="w-full px-3 py-2 text-xs rounded-lg border border-[hsl(var(--color-border))] bg-[hsl(var(--color-background))] text-[hsl(var(--color-foreground))] focus:outline-none focus:ring-2 focus:ring-[hsl(var(--color-primary))]"
                 />
               </div>
 
@@ -1511,7 +1511,7 @@ export const StudioToolDrawer: React.FC<StudioToolDrawerProps> = ({
           {(normId === 'remove-restrictions' || normId === 'decrypt-pdf') && (
             <div className="space-y-3">
               <div>
-                <label className="text-xs font-semibold text-[hsl(var(--color-foreground))] block mb-1">
+                <label className="text-xs font-medium text-[hsl(var(--color-foreground))] block mb-1">
                   {isZh ? '文档密码 / 口令' : 'Document Password'}
                 </label>
                 <div className="relative">
@@ -1520,20 +1520,20 @@ export const StudioToolDrawer: React.FC<StudioToolDrawerProps> = ({
                     value={decryptPassword}
                     onChange={(e) => setDecryptPassword(e.target.value)}
                     placeholder={isZh ? '若有打开密码请输入（无密码请留空）' : 'Enter password if protected'}
-                    className="w-full px-3 py-2 pr-9 text-xs rounded-xl border border-[hsl(var(--color-border))] bg-[hsl(var(--color-background))] text-[hsl(var(--color-foreground))] focus:outline-none focus:ring-2 focus:ring-[hsl(var(--color-primary))]"
+                    className="w-full px-3 py-2 pr-9 text-xs rounded-lg border border-[hsl(var(--color-border))] bg-[hsl(var(--color-background))] text-[hsl(var(--color-foreground))] focus:outline-none focus:ring-2 focus:ring-[hsl(var(--color-primary))]"
                   />
                   <button
                     type="button"
                     onClick={() => setShowDecryptPassword(!showDecryptPassword)}
                     className="absolute right-2.5 top-1/2 -translate-y-1/2 text-[hsl(var(--color-muted-foreground))] hover:text-[hsl(var(--color-foreground))]"
                   >
-                    {showDecryptPassword ? <EyeOff className="w-3.5 h-3.5" /> : <Eye className="w-3.5 h-3.5" />}
+                    {showDecryptPassword ? <EyeOff className="w-4 h-4" /> : <Eye className="w-4 h-4" />}
                   </button>
                 </div>
               </div>
               <div className="p-3 rounded-xl bg-[hsl(var(--color-muted)/0.3)] border border-[hsl(var(--color-border))] space-y-1">
-                <div className="flex items-center gap-1.5 text-xs font-semibold text-[hsl(var(--color-foreground))]">
-                  <Unlock className="w-3.5 h-3.5 text-emerald-500" />
+                <div className="flex items-center gap-1.5 text-xs font-medium text-[hsl(var(--color-foreground))]">
+                  <Unlock className="w-4 h-4 text-[hsl(var(--color-muted-foreground))]" />
                   <span>{isZh ? '解锁说明' : 'Unlock Note'}</span>
                 </div>
                 <p className="text-[11px] text-[hsl(var(--color-muted-foreground))] leading-relaxed">
@@ -1549,7 +1549,7 @@ export const StudioToolDrawer: React.FC<StudioToolDrawerProps> = ({
           {normId === 'header-footer' && (
             <div className="space-y-3">
               <div>
-                <label className="text-xs font-semibold text-[hsl(var(--color-foreground))] block mb-1">
+                <label className="text-xs font-medium text-[hsl(var(--color-foreground))] block mb-1">
                   {isZh ? '页眉内容 (左 / 中 / 右)' : 'Header Text (L / C / R)'}
                 </label>
                 <div className="grid grid-cols-3 gap-1.5">
@@ -1577,7 +1577,7 @@ export const StudioToolDrawer: React.FC<StudioToolDrawerProps> = ({
                 </div>
               </div>
               <div>
-                <label className="text-xs font-semibold text-[hsl(var(--color-foreground))] block mb-1">
+                <label className="text-xs font-medium text-[hsl(var(--color-foreground))] block mb-1">
                   {isZh ? '页脚内容 (左 / 中 / 右)' : 'Footer Text (L / C / R)'}
                 </label>
                 <div className="grid grid-cols-3 gap-1.5">
@@ -1633,7 +1633,7 @@ export const StudioToolDrawer: React.FC<StudioToolDrawerProps> = ({
           {normId === 'add-stamps' && (
             <div className="space-y-3">
               <div>
-                <label className="text-xs font-semibold text-[hsl(var(--color-foreground))] block mb-2">
+                <label className="text-xs font-medium text-[hsl(var(--color-foreground))] block mb-2">
                   {isZh ? '选择预设印章' : 'Select Preset Stamp'}
                 </label>
                 <div className="grid grid-cols-2 gap-2">
@@ -1642,9 +1642,9 @@ export const StudioToolDrawer: React.FC<StudioToolDrawerProps> = ({
                       key={stamp}
                       type="button"
                       onClick={() => setSelectedStamp(stamp)}
-                      className={`py-2 px-3 text-xs rounded-xl border font-bold tracking-wider text-center transition-all ${
+                      className={`py-2 px-3 text-xs rounded-lg border font-medium text-center transition ${
                         selectedStamp === stamp
-                          ? 'border-red-500 bg-red-500/10 text-red-500'
+                          ? 'border-[hsl(var(--color-primary))] bg-[hsl(var(--color-primary)/0.1)] text-[hsl(var(--color-primary))] font-medium'
                           : 'border-[hsl(var(--color-border))] text-[hsl(var(--color-muted-foreground))] hover:bg-[hsl(var(--color-muted))]'
                       }`}
                     >
@@ -1654,7 +1654,7 @@ export const StudioToolDrawer: React.FC<StudioToolDrawerProps> = ({
                 </div>
               </div>
               <div>
-                <label className="text-xs font-semibold text-[hsl(var(--color-foreground))] block mb-1">
+                <label className="text-xs font-medium text-[hsl(var(--color-foreground))] block mb-1">
                   {isZh ? '盖印位置' : 'Position'}
                 </label>
                 <div className="grid grid-cols-3 gap-1.5">
@@ -1667,9 +1667,9 @@ export const StudioToolDrawer: React.FC<StudioToolDrawerProps> = ({
                       key={item.key}
                       type="button"
                       onClick={() => setStampPosition(item.key as any)}
-                      className={`py-1.5 text-xs rounded-lg border font-medium text-center transition-all ${
+                      className={`py-1.5 text-xs rounded-lg border font-medium text-center transition ${
                         stampPosition === item.key
-                          ? 'border-[hsl(var(--color-primary))] bg-[hsl(var(--color-primary)/0.1)] text-[hsl(var(--color-primary))] font-bold'
+                          ? 'border-[hsl(var(--color-primary))] bg-[hsl(var(--color-primary)/0.1)] text-[hsl(var(--color-primary))] font-medium'
                           : 'border-[hsl(var(--color-border))] text-[hsl(var(--color-muted-foreground))] hover:bg-[hsl(var(--color-muted))]'
                       }`}
                     >
@@ -1685,7 +1685,7 @@ export const StudioToolDrawer: React.FC<StudioToolDrawerProps> = ({
           {normId === 'n-up-pdf' && (
             <div className="space-y-3">
               <div>
-                <label className="text-xs font-semibold text-[hsl(var(--color-foreground))] block mb-1.5">
+                <label className="text-xs font-medium text-[hsl(var(--color-foreground))] block mb-1.5">
                   {isZh ? '每张纸拼排页数' : 'Pages per Sheet'}
                 </label>
                 <div className="grid grid-cols-4 gap-2">
@@ -1699,9 +1699,9 @@ export const StudioToolDrawer: React.FC<StudioToolDrawerProps> = ({
                       key={item.count}
                       type="button"
                       onClick={() => setNUpPages(item.count as any)}
-                      className={`py-2 text-xs rounded-xl border font-bold text-center transition-all ${
+                      className={`py-2 text-xs rounded-lg border font-medium text-center transition ${
                         nUpPages === item.count
-                          ? 'border-[hsl(var(--color-primary))] bg-[hsl(var(--color-primary)/0.1)] text-[hsl(var(--color-primary))] font-bold'
+                          ? 'border-[hsl(var(--color-primary))] bg-[hsl(var(--color-primary)/0.1)] text-[hsl(var(--color-primary))] font-medium'
                           : 'border-[hsl(var(--color-border))] text-[hsl(var(--color-muted-foreground))] hover:bg-[hsl(var(--color-muted))]'
                       }`}
                     >
@@ -1712,7 +1712,7 @@ export const StudioToolDrawer: React.FC<StudioToolDrawerProps> = ({
               </div>
               <div className="grid grid-cols-2 gap-2">
                 <div>
-                  <label className="text-xs font-semibold text-[hsl(var(--color-foreground))] block mb-1">
+                  <label className="text-xs font-medium text-[hsl(var(--color-foreground))] block mb-1">
                     {isZh ? '拼版方向' : 'Orientation'}
                   </label>
                   <select
@@ -1726,7 +1726,7 @@ export const StudioToolDrawer: React.FC<StudioToolDrawerProps> = ({
                   </select>
                 </div>
                 <div>
-                  <label className="text-xs font-semibold text-[hsl(var(--color-foreground))] block mb-1">
+                  <label className="text-xs font-medium text-[hsl(var(--color-foreground))] block mb-1">
                     {isZh ? '输出纸张' : 'Sheet Size'}
                   </label>
                   <select
@@ -1756,7 +1756,7 @@ export const StudioToolDrawer: React.FC<StudioToolDrawerProps> = ({
           {normId === 'posterize-pdf' && (
             <div className="space-y-3">
               <div>
-                <label className="text-xs font-semibold text-[hsl(var(--color-foreground))] block mb-1.5">
+                <label className="text-xs font-medium text-[hsl(var(--color-foreground))] block mb-1.5">
                   {isZh ? '海报分割网格' : 'Poster Tiling Grid'}
                 </label>
                 <div className="grid grid-cols-2 gap-2">
@@ -1770,9 +1770,9 @@ export const StudioToolDrawer: React.FC<StudioToolDrawerProps> = ({
                       key={grid.key}
                       type="button"
                       onClick={() => setPosterizeGrid(grid.key as any)}
-                      className={`py-2 px-2 text-xs rounded-xl border font-medium text-center transition-all ${
+                      className={`py-2 px-2 text-xs rounded-lg border font-medium text-center transition ${
                         posterizeGrid === grid.key
-                          ? 'border-[hsl(var(--color-primary))] bg-[hsl(var(--color-primary)/0.1)] text-[hsl(var(--color-primary))] font-bold'
+                          ? 'border-[hsl(var(--color-primary))] bg-[hsl(var(--color-primary)/0.1)] text-[hsl(var(--color-primary))] font-medium'
                           : 'border-[hsl(var(--color-border))] text-[hsl(var(--color-muted-foreground))] hover:bg-[hsl(var(--color-muted))]'
                       }`}
                     >
@@ -1782,7 +1782,7 @@ export const StudioToolDrawer: React.FC<StudioToolDrawerProps> = ({
                 </div>
               </div>
               <div>
-                <label className="text-xs font-semibold text-[hsl(var(--color-foreground))] block mb-1">
+                <label className="text-xs font-medium text-[hsl(var(--color-foreground))] block mb-1">
                   {isZh ? '粘合重叠边距' : 'Tile Overlap Margin'}
                 </label>
                 <div className="grid grid-cols-3 gap-2">
@@ -1795,9 +1795,9 @@ export const StudioToolDrawer: React.FC<StudioToolDrawerProps> = ({
                       key={item.val}
                       type="button"
                       onClick={() => setPosterizeOverlap(item.val)}
-                      className={`py-1.5 text-xs rounded-lg border font-medium text-center transition-all ${
+                      className={`py-1.5 text-xs rounded-lg border font-medium text-center transition ${
                         posterizeOverlap === item.val
-                          ? 'border-[hsl(var(--color-primary))] bg-[hsl(var(--color-primary)/0.1)] text-[hsl(var(--color-primary))] font-bold'
+                          ? 'border-[hsl(var(--color-primary))] bg-[hsl(var(--color-primary)/0.1)] text-[hsl(var(--color-primary))] font-medium'
                           : 'border-[hsl(var(--color-border))] text-[hsl(var(--color-muted-foreground))] hover:bg-[hsl(var(--color-muted))]'
                       }`}
                     >
@@ -1813,7 +1813,7 @@ export const StudioToolDrawer: React.FC<StudioToolDrawerProps> = ({
           {(normId === 'fix-page-size' || normId === 'page-dimensions') && (
             <div className="space-y-3">
               <div>
-                <label className="text-xs font-semibold text-[hsl(var(--color-foreground))] block mb-1.5">
+                <label className="text-xs font-medium text-[hsl(var(--color-foreground))] block mb-1.5">
                   {isZh ? '目标标准纸张规格' : 'Target Page Size'}
                 </label>
                 <div className="grid grid-cols-2 gap-2">
@@ -1828,9 +1828,9 @@ export const StudioToolDrawer: React.FC<StudioToolDrawerProps> = ({
                       key={p.key}
                       type="button"
                       onClick={() => setPageSizePreset(p.key as any)}
-                      className={`py-2 px-2 text-xs rounded-xl border font-medium text-center transition-all ${
+                      className={`py-2 px-2 text-xs rounded-lg border font-medium text-center transition ${
                         pageSizePreset === p.key
-                          ? 'border-[hsl(var(--color-primary))] bg-[hsl(var(--color-primary)/0.1)] text-[hsl(var(--color-primary))] font-bold'
+                          ? 'border-[hsl(var(--color-primary))] bg-[hsl(var(--color-primary)/0.1)] text-[hsl(var(--color-primary))] font-medium'
                           : 'border-[hsl(var(--color-border))] text-[hsl(var(--color-muted-foreground))] hover:bg-[hsl(var(--color-muted))]'
                       }`}
                     >
@@ -1840,7 +1840,7 @@ export const StudioToolDrawer: React.FC<StudioToolDrawerProps> = ({
                 </div>
               </div>
               <div>
-                <label className="text-xs font-semibold text-[hsl(var(--color-foreground))] block mb-1">
+                <label className="text-xs font-medium text-[hsl(var(--color-foreground))] block mb-1">
                   {isZh ? '内容排版适应模式' : 'Content Scaling Mode'}
                 </label>
                 <div className="grid grid-cols-3 gap-1.5">
@@ -1853,9 +1853,9 @@ export const StudioToolDrawer: React.FC<StudioToolDrawerProps> = ({
                       key={m.key}
                       type="button"
                       onClick={() => setPageSizeScaleMode(m.key as any)}
-                      className={`py-1.5 text-xs rounded-lg border font-medium text-center transition-all ${
+                      className={`py-1.5 text-xs rounded-lg border font-medium text-center transition ${
                         pageSizeScaleMode === m.key
-                          ? 'border-[hsl(var(--color-primary))] bg-[hsl(var(--color-primary)/0.1)] text-[hsl(var(--color-primary))] font-bold'
+                          ? 'border-[hsl(var(--color-primary))] bg-[hsl(var(--color-primary)/0.1)] text-[hsl(var(--color-primary))] font-medium'
                           : 'border-[hsl(var(--color-border))] text-[hsl(var(--color-muted-foreground))] hover:bg-[hsl(var(--color-muted))]'
                       }`}
                     >
@@ -1865,7 +1865,7 @@ export const StudioToolDrawer: React.FC<StudioToolDrawerProps> = ({
                 </div>
               </div>
               <div>
-                <label className="text-xs font-semibold text-[hsl(var(--color-foreground))] block mb-1">
+                <label className="text-xs font-medium text-[hsl(var(--color-foreground))] block mb-1">
                   {isZh ? '页面方向' : 'Page Orientation'}
                 </label>
                 <div className="grid grid-cols-3 gap-1.5">
@@ -1878,9 +1878,9 @@ export const StudioToolDrawer: React.FC<StudioToolDrawerProps> = ({
                       key={o.key}
                       type="button"
                       onClick={() => setPageSizeOrientation(o.key as any)}
-                      className={`py-1.5 text-xs rounded-lg border font-medium text-center transition-all ${
+                      className={`py-1.5 text-xs rounded-lg border font-medium text-center transition ${
                         pageSizeOrientation === o.key
-                          ? 'border-[hsl(var(--color-primary))] bg-[hsl(var(--color-primary)/0.1)] text-[hsl(var(--color-primary))] font-bold'
+                          ? 'border-[hsl(var(--color-primary))] bg-[hsl(var(--color-primary)/0.1)] text-[hsl(var(--color-primary))] font-medium'
                           : 'border-[hsl(var(--color-border))] text-[hsl(var(--color-muted-foreground))] hover:bg-[hsl(var(--color-muted))]'
                       }`}
                     >
@@ -1896,7 +1896,7 @@ export const StudioToolDrawer: React.FC<StudioToolDrawerProps> = ({
           {normId === 'add-page-labels' && (
             <div className="space-y-3">
               <div>
-                <label className="text-xs font-semibold text-[hsl(var(--color-foreground))] block mb-1.5">
+                <label className="text-xs font-medium text-[hsl(var(--color-foreground))] block mb-1.5">
                   {isZh ? '编号样式' : 'Numbering Style'}
                 </label>
                 <div className="grid grid-cols-3 gap-1.5">
@@ -1911,9 +1911,9 @@ export const StudioToolDrawer: React.FC<StudioToolDrawerProps> = ({
                       key={s.key}
                       type="button"
                       onClick={() => setLabelStyle(s.key as any)}
-                      className={`py-1.5 text-xs rounded-lg border font-medium text-center transition-all ${
+                      className={`py-1.5 text-xs rounded-lg border font-medium text-center transition ${
                         labelStyle === s.key
-                          ? 'border-[hsl(var(--color-primary))] bg-[hsl(var(--color-primary)/0.1)] text-[hsl(var(--color-primary))] font-bold'
+                          ? 'border-[hsl(var(--color-primary))] bg-[hsl(var(--color-primary)/0.1)] text-[hsl(var(--color-primary))] font-medium'
                           : 'border-[hsl(var(--color-border))] text-[hsl(var(--color-muted-foreground))] hover:bg-[hsl(var(--color-muted))]'
                       }`}
                     >
@@ -1924,7 +1924,7 @@ export const StudioToolDrawer: React.FC<StudioToolDrawerProps> = ({
               </div>
               <div className="grid grid-cols-2 gap-2">
                 <div>
-                  <label className="text-xs font-semibold text-[hsl(var(--color-foreground))] block mb-1">
+                  <label className="text-xs font-medium text-[hsl(var(--color-foreground))] block mb-1">
                     {isZh ? '前缀 (如: Page-)' : 'Prefix'}
                   </label>
                   <input
@@ -1936,7 +1936,7 @@ export const StudioToolDrawer: React.FC<StudioToolDrawerProps> = ({
                   />
                 </div>
                 <div>
-                  <label className="text-xs font-semibold text-[hsl(var(--color-foreground))] block mb-1">
+                  <label className="text-xs font-medium text-[hsl(var(--color-foreground))] block mb-1">
                     {isZh ? '起始编号' : 'Start Value'}
                   </label>
                   <input
@@ -1954,7 +1954,7 @@ export const StudioToolDrawer: React.FC<StudioToolDrawerProps> = ({
           {/* 17. Timestamp Tool Form */}
           {normId === 'timestamp-pdf' && (
             <div className="space-y-3">
-              <label className="text-xs font-semibold text-[hsl(var(--color-foreground))] block mb-1">
+              <label className="text-xs font-medium text-[hsl(var(--color-foreground))] block mb-1">
                 {isZh ? '选择权威 TSA 时间戳服务器' : 'TSA Authority Server'}
               </label>
               <div className="space-y-1.5">
@@ -1968,9 +1968,9 @@ export const StudioToolDrawer: React.FC<StudioToolDrawerProps> = ({
                     key={item.id}
                     type="button"
                     onClick={() => setTsaServer(item.id)}
-                    className={`w-full py-2.5 px-3 text-xs rounded-xl border text-left font-medium transition-all ${
+                    className={`w-full py-2.5 px-3 text-xs rounded-lg border text-left font-medium transition ${
                       tsaServer === item.id
-                        ? 'border-[hsl(var(--color-primary))] bg-[hsl(var(--color-primary)/0.1)] text-[hsl(var(--color-primary))] font-bold'
+                        ? 'border-[hsl(var(--color-primary))] bg-[hsl(var(--color-primary)/0.1)] text-[hsl(var(--color-primary))] font-medium'
                         : 'border-[hsl(var(--color-border))] text-[hsl(var(--color-muted-foreground))] hover:bg-[hsl(var(--color-muted))]'
                     }`}
                   >
@@ -1984,7 +1984,7 @@ export const StudioToolDrawer: React.FC<StudioToolDrawerProps> = ({
           {/* 18. Rasterize PDF Form */}
           {normId === 'rasterize-pdf' && (
             <div className="space-y-3">
-              <label className="text-xs font-semibold text-[hsl(var(--color-foreground))] block mb-1">
+              <label className="text-xs font-medium text-[hsl(var(--color-foreground))] block mb-1">
                 {isZh ? '输出分辨率 (DPI 清晰度)' : 'Output DPI'}
               </label>
               <div className="grid grid-cols-3 gap-2">
@@ -1997,9 +1997,9 @@ export const StudioToolDrawer: React.FC<StudioToolDrawerProps> = ({
                     key={item.dpi}
                     type="button"
                     onClick={() => setRasterizeDpi(item.dpi)}
-                    className={`py-2 px-1 text-xs rounded-xl border font-medium text-center transition-all ${
+                    className={`py-2 px-1 text-xs rounded-lg border font-medium text-center transition ${
                       rasterizeDpi === item.dpi
-                        ? 'border-[hsl(var(--color-primary))] bg-[hsl(var(--color-primary)/0.1)] text-[hsl(var(--color-primary))] font-bold'
+                        ? 'border-[hsl(var(--color-primary))] bg-[hsl(var(--color-primary)/0.1)] text-[hsl(var(--color-primary))] font-medium'
                         : 'border-[hsl(var(--color-border))] text-[hsl(var(--color-muted-foreground))] hover:bg-[hsl(var(--color-muted))]'
                     }`}
                   >
@@ -2065,7 +2065,7 @@ export const StudioToolDrawer: React.FC<StudioToolDrawerProps> = ({
           {/* 19. Append / Merge External Files */}
           {executionType === 'append' && (
             <div className="space-y-3">
-              <label className="text-xs font-semibold text-[hsl(var(--color-foreground))] block">
+              <label className="text-xs font-medium text-[hsl(var(--color-foreground))] block">
                 {isZh ? '选择要并入的文件' : 'Select Files to Append'}
               </label>
               <label
@@ -2149,7 +2149,7 @@ export const StudioToolDrawer: React.FC<StudioToolDrawerProps> = ({
               {/* Quick Add from Open Studio Documents */}
               {availableDocuments && availableDocuments.length > 0 && (
                 <div className="space-y-1.5 pt-1 border-t border-[hsl(var(--color-border)/0.6)]">
-                  <span className="text-[11px] font-semibold text-[hsl(var(--color-foreground))] block">
+                  <span className="text-[11px] font-medium text-[hsl(var(--color-foreground))] block">
                     {isZh ? '快捷并入工作台中已打开的文档：' : 'Or quick-add other open documents:'}
                   </span>
                   <div className="flex flex-wrap gap-1.5">
@@ -2170,15 +2170,15 @@ export const StudioToolDrawer: React.FC<StudioToolDrawerProps> = ({
                               setAppendFiles((prev) => [...prev, appendFile]);
                             }
                           }}
-                          className={`text-[11px] px-2.5 py-1 rounded-lg border transition-all flex items-center gap-1.5 ${
+                          className={`text-[11px] px-2.5 py-1 rounded-lg border transition flex items-center gap-1.5 ${
                             isAdded
-                              ? 'border-[hsl(var(--color-primary))] bg-[hsl(var(--color-primary)/0.15)] text-[hsl(var(--color-primary))] font-semibold'
+                              ? 'border-[hsl(var(--color-primary))] bg-[hsl(var(--color-primary)/0.15)] text-[hsl(var(--color-primary))] font-medium'
                               : 'border-[hsl(var(--color-border))] bg-[hsl(var(--color-background))] text-[hsl(var(--color-muted-foreground))] hover:text-[hsl(var(--color-foreground))] hover:border-[hsl(var(--color-primary)/0.4)]'
                           }`}
                         >
-                          <FileText className="w-3 h-3 shrink-0" />
+                          <FileText className="w-4 h-4 shrink-0" />
                           <span className="truncate max-w-[120px]">{doc.name}</span>
-                          <span className="font-bold">{isAdded ? '✓' : '+'}</span>
+                          {isAdded ? <Check className="w-4 h-4 shrink-0" /> : <Plus className="w-4 h-4 shrink-0" />}
                         </button>
                       );
                     })}
@@ -2195,7 +2195,7 @@ export const StudioToolDrawer: React.FC<StudioToolDrawerProps> = ({
               {['pdf-to-image', 'pdf-to-jpg', 'pdf-to-png', 'pdf-to-webp'].includes(normId) && (
                 <div className="space-y-3 p-3 rounded-xl bg-[hsl(var(--color-muted)/0.3)] border border-[hsl(var(--color-border))]">
                   <div>
-                    <label className="text-xs font-semibold text-[hsl(var(--color-foreground))] block mb-1">
+                    <label className="text-xs font-medium text-[hsl(var(--color-foreground))] block mb-1">
                       {isZh ? '导出图片格式' : 'Image Format'}
                     </label>
                     <div className="grid grid-cols-3 gap-1.5">
@@ -2208,9 +2208,9 @@ export const StudioToolDrawer: React.FC<StudioToolDrawerProps> = ({
                           key={fmt.key}
                           type="button"
                           onClick={() => setExportImageFormat(fmt.key as any)}
-                          className={`py-1.5 text-xs rounded-lg border font-medium text-center transition-all ${
+                          className={`py-1.5 text-xs rounded-lg border font-medium text-center transition ${
                             exportImageFormat === fmt.key
-                              ? 'border-[hsl(var(--color-primary))] bg-[hsl(var(--color-primary)/0.1)] text-[hsl(var(--color-primary))] font-bold'
+                              ? 'border-[hsl(var(--color-primary))] bg-[hsl(var(--color-primary)/0.1)] text-[hsl(var(--color-primary))] font-medium'
                               : 'border-[hsl(var(--color-border))] text-[hsl(var(--color-muted-foreground))] hover:bg-[hsl(var(--color-muted))]'
                           }`}
                         >
@@ -2220,7 +2220,7 @@ export const StudioToolDrawer: React.FC<StudioToolDrawerProps> = ({
                     </div>
                   </div>
                   <div>
-                    <label className="text-xs font-semibold text-[hsl(var(--color-foreground))] block mb-1">
+                    <label className="text-xs font-medium text-[hsl(var(--color-foreground))] block mb-1">
                       {isZh ? '渲染分辨率 (DPI)' : 'Rendering DPI'}
                     </label>
                     <div className="grid grid-cols-3 gap-1.5">
@@ -2233,9 +2233,9 @@ export const StudioToolDrawer: React.FC<StudioToolDrawerProps> = ({
                           key={item.dpi}
                           type="button"
                           onClick={() => setExportDpi(item.dpi)}
-                          className={`py-1.5 text-xs rounded-lg border font-medium text-center transition-all ${
+                          className={`py-1.5 text-xs rounded-lg border font-medium text-center transition ${
                             exportDpi === item.dpi
-                              ? 'border-[hsl(var(--color-primary))] bg-[hsl(var(--color-primary)/0.1)] text-[hsl(var(--color-primary))] font-bold'
+                              ? 'border-[hsl(var(--color-primary))] bg-[hsl(var(--color-primary)/0.1)] text-[hsl(var(--color-primary))] font-medium'
                               : 'border-[hsl(var(--color-border))] text-[hsl(var(--color-muted-foreground))] hover:bg-[hsl(var(--color-muted))]'
                           }`}
                         >
@@ -2246,8 +2246,8 @@ export const StudioToolDrawer: React.FC<StudioToolDrawerProps> = ({
                   </div>
                   <div>
                     <div className="flex justify-between text-xs mb-1">
-                      <span className="font-semibold text-[hsl(var(--color-foreground))]">{isZh ? '压缩质量' : 'Quality'}</span>
-                      <span className="text-[hsl(var(--color-primary))] font-bold">{exportImageQuality}%</span>
+                      <span className="font-medium text-[hsl(var(--color-foreground))]">{isZh ? '压缩质量' : 'Quality'}</span>
+                      <span className="text-[hsl(var(--color-primary))] font-medium">{exportImageQuality}%</span>
                     </div>
                     <input
                       type="range"
@@ -2264,7 +2264,7 @@ export const StudioToolDrawer: React.FC<StudioToolDrawerProps> = ({
 
               {/* General Export Notice */}
               <div className="p-3 rounded-xl bg-[hsl(var(--color-muted)/0.3)] border border-[hsl(var(--color-border))] space-y-1">
-                <span className="text-xs font-semibold text-[hsl(var(--color-foreground))] block">
+                <span className="text-xs font-medium text-[hsl(var(--color-foreground))] block">
                   {isZh ? '导出提示' : 'Export Notice'}
                 </span>
                 <p className="text-[11px] text-[hsl(var(--color-muted-foreground))] leading-relaxed">
@@ -2279,9 +2279,9 @@ export const StudioToolDrawer: React.FC<StudioToolDrawerProps> = ({
           {/* 21. Truly Zero-Config Instant Tools Card */}
           {executionType === 'in-place' &&
             !configuredToolIds.includes(normId) && (
-              <div className="p-3.5 rounded-2xl bg-[hsl(var(--color-muted)/0.4)] border border-[hsl(var(--color-border))] space-y-2">
-                <div className="flex items-center gap-2 text-xs font-bold text-[hsl(var(--color-foreground))]">
-                  <Check className="w-4 h-4 text-emerald-500" />
+              <div className="p-3 rounded-xl bg-[hsl(var(--color-muted)/0.3)] border border-[hsl(var(--color-border))] space-y-1">
+                <div className="flex items-center gap-2 text-xs font-medium text-[hsl(var(--color-foreground))]">
+                  <Check className="w-4 h-4 text-[hsl(var(--color-muted-foreground))]" />
                   <span>{isZh ? '一键即刻处理' : 'Instant In-Place Action'}</span>
                 </div>
                 <p className="text-[11px] text-[hsl(var(--color-muted-foreground))] leading-relaxed">
@@ -2294,9 +2294,9 @@ export const StudioToolDrawer: React.FC<StudioToolDrawerProps> = ({
 
           {/* 22. Navigate to Standalone Editor */}
           {executionType === 'navigate' && (
-            <div className="p-3.5 rounded-2xl bg-[hsl(var(--color-muted)/0.4)] border border-[hsl(var(--color-border))] space-y-2">
-              <div className="flex items-center gap-2 text-xs font-bold text-[hsl(var(--color-foreground))]">
-                <ExternalLink className="w-4 h-4 text-[hsl(var(--color-primary))]" />
+            <div className="p-3 rounded-xl bg-[hsl(var(--color-muted)/0.3)] border border-[hsl(var(--color-border))] space-y-1">
+              <div className="flex items-center gap-2 text-xs font-medium text-[hsl(var(--color-foreground))]">
+                <ExternalLink className="w-4 h-4 text-[hsl(var(--color-muted-foreground))]" />
                 <span>{isZh ? '大画布专属交互工具' : 'Full Canvas Tool'}</span>
               </div>
               <p className="text-[11px] text-[hsl(var(--color-muted-foreground))] leading-relaxed">
@@ -2325,31 +2325,31 @@ export const StudioToolDrawer: React.FC<StudioToolDrawerProps> = ({
             variant="primary"
             size="sm"
             disabled={isApplying}
-            className="flex-1 text-xs shadow-sm"
+            className="flex-1 text-xs"
           >
             {isApplying ? (
               <>
-                <Loader2 className="w-3.5 h-3.5 animate-spin mr-1.5" />
+                <Loader2 className="w-4 h-4 animate-spin mr-1.5" />
                 <span>{isZh ? '处理中...' : 'Processing...'}</span>
               </>
             ) : executionType === 'export' ? (
               <>
-                <Download className="w-3.5 h-3.5 mr-1.5" />
+                <Download className="w-4 h-4 mr-1.5" />
                 <span>{isZh ? '开始导出' : 'Export & Save'}</span>
               </>
             ) : executionType === 'append' ? (
               <>
-                <Files className="w-3.5 h-3.5 mr-1.5" />
+                <Files className="w-4 h-4 mr-1.5" />
                 <span>{isZh ? '合并追加' : 'Append'}</span>
               </>
             ) : executionType === 'navigate' ? (
               <>
-                <ExternalLink className="w-3.5 h-3.5 mr-1.5" />
+                <ExternalLink className="w-4 h-4 mr-1.5" />
                 <span>{isZh ? '打开全屏' : 'Open View'}</span>
               </>
             ) : (
               <>
-                <Check className="w-3.5 h-3.5 mr-1.5" />
+                <Check className="w-4 h-4 mr-1.5" />
                 <span>{isZh ? '应用更改' : 'Apply Changes'}</span>
               </>
             )}

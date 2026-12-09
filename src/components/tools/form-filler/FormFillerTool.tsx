@@ -255,7 +255,7 @@ export function FormFillerTool({ className = '' }: FormFillerToolProps) {
       )}
       {status === 'complete' && result && (
         <div className="p-4 rounded bg-green-50 border border-green-200 text-green-700" role="status">
-          <p className="text-sm font-medium">Form filled successfully!</p>
+          <p className="text-sm font-medium">Form filled</p>
         </div>
       )}
     </div>

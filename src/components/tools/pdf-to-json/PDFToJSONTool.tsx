@@ -405,7 +405,7 @@ export function PDFToJSONTool({ className = '' }: PDFToJSONToolProps) {
           role="status"
         >
           <p className="text-sm font-medium">
-            {tTools('pdfToJson.successMessage') || 'PDF extracted to JSON successfully! Click the download button to save your file.'}
+            {tTools('pdfToJson.successMessage') || 'PDF extracted to JSON. Click the download button to save your file.'}
           </p>
         </div>
       )}

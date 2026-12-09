@@ -53,7 +53,7 @@ export const SkipLink: React.FC<SkipLinkProps> = ({
         bg-[hsl(var(--color-primary))] text-[hsl(var(--color-primary-foreground))]
         font-medium rounded-[var(--radius-md)]
         focus:outline-none focus-visible:ring-2 focus-visible:ring-[hsl(var(--color-ring))] focus-visible:ring-offset-2
-        transition-all duration-[var(--transition-fast)]
+        transition duration-[var(--transition-fast)]
       "
     >
       {children}
