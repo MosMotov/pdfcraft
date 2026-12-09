@@ -124,9 +124,9 @@ export function DeskewPDFTool({ className = '' }: DeskewPDFToolProps) {
     const getStatusIcon = (status: BatchFile['status']) => {
         switch (status) {
             case 'pending':
-                return <div className="w-4 h-4 rounded-full bg-gray-300" />;
+                return <div className="w-4 h-4 rounded-full bg-[hsl(var(--color-border))]" />;
             case 'processing':
-                return <Loader2 className="w-4 h-4 animate-spin text-blue-500" />;
+                return <Loader2 className="w-4 h-4 animate-spin text-[hsl(var(--color-muted-foreground))]" />;
             case 'completed':
                 return <Check className="w-4 h-4 text-green-500" />;
             case 'error':
@@ -156,7 +156,7 @@ export function DeskewPDFTool({ className = '' }: DeskewPDFToolProps) {
             {/* Error Message */}
             {error && (
                 <div
-                    className="p-4 rounded-[var(--radius-md)] bg-red-50 border border-red-200 text-red-700"
+                    className="p-4 rounded-[var(--radius-md)] bg-red-500/10 border border-red-500/20 text-red-700 dark:text-red-400"
                     role="alert"
                 >
                     <p className="text-sm">{error}</p>
@@ -194,17 +194,17 @@ export function DeskewPDFTool({ className = '' }: DeskewPDFToolProps) {
                                             {batchFile.file.name}
                                         </p>
                                         <div className="flex items-center gap-2">
-                                            <span className="text-xs text-[hsl(var(--color-muted-foreground))]">
+                                            <span className="slug">
                                                 {formatSize(batchFile.file.size)}
                                             </span>
                                             {batchFile.status === 'processing' && (
-                                                <span className="text-xs text-blue-500">
+                                                <span className="text-xs font-mono tabular-nums text-[hsl(var(--color-muted-foreground))]">
                                                     {batchFile.progress}%
                                                 </span>
                                             )}
                                             {batchFile.status === 'completed' && batchFile.result && (
-                                                <span className="text-xs text-green-500">
-                                                    ✓ Deskewed
+                                                <span className="text-xs text-green-600 dark:text-green-500">
+                                                    Deskewed
                                                 </span>
                                             )}
                                             {batchFile.status === 'error' && (
@@ -346,7 +346,7 @@ export function DeskewPDFTool({ className = '' }: DeskewPDFToolProps) {
             {/* Batch Completion Status */}
             {allCompleted && (
                 <div
-                    className="p-4 rounded-[var(--radius-md)] bg-green-50 border border-green-200 text-green-700"
+                    className="p-4 rounded-[var(--radius-md)] bg-green-500/10 border border-green-500/20 text-green-700 dark:text-green-400"
                     role="status"
                 >
                     <p className="text-sm font-medium">

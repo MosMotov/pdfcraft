@@ -106,10 +106,10 @@ export function PdfScratchpadCanvasTool({ className = '' }: PdfScratchpadCanvasT
       {file && (
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8">
           <div className="lg:col-span-8 space-y-4">
-            <Card variant="outlined" className="p-6 bg-zinc-50 dark:bg-zinc-950/40 relative overflow-hidden rounded-[2rem] min-h-[380px] flex flex-col justify-between border-2 border-dashed border-zinc-200 dark:border-zinc-800">
-              <div className="flex items-center justify-between pb-3 border-b border-zinc-200 dark:border-zinc-800">
-                <span className="text-xs font-bold text-zinc-500 flex items-center gap-1.5">
-                  <Columns className="w-4 h-4 text-primary animate-pulse" />
+            <Card variant="outlined" className="p-6 bg-[hsl(var(--color-muted))] relative overflow-hidden rounded-2xl min-h-[380px] flex flex-col justify-between">
+              <div className="flex items-center justify-between pb-3 border-b border-[hsl(var(--color-border))]">
+                <span className="text-xs font-medium text-[hsl(var(--color-muted-foreground))] flex items-center gap-1.5">
+                  <Columns className="w-4 h-4" />
                   {t('pdfScratchpadCanvas.previewTitle')}
                 </span>
                 <Button variant="ghost" size="sm" onClick={() => setShowScratchpad(!showScratchpad)}>
@@ -117,20 +117,20 @@ export function PdfScratchpadCanvasTool({ className = '' }: PdfScratchpadCanvasT
                 </Button>
               </div>
 
-              {/* 3D notebook unfolding grid margin mockup */}
+              {/* Page with fold-out scratchpad margin */}
               <div className="flex-1 flex items-center justify-center p-6 perspective-[1000px]">
-                <div className="flex items-center justify-center relative shadow-xl rounded-lg border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-zinc-900 overflow-hidden min-h-[220px]">
+                <div className="flex items-center justify-center relative shadow-sm rounded-lg border border-[hsl(var(--color-border))] bg-[hsl(var(--color-card))] overflow-hidden min-h-[220px]">
                   {/* Left normal page content */}
-                  <div className="w-40 h-52 p-4 space-y-3 border-r border-zinc-200 dark:border-zinc-800">
-                    <div className="h-4 w-3/4 bg-zinc-200 dark:bg-zinc-800 rounded" />
-                    <div className="h-2 w-full bg-zinc-100 dark:bg-zinc-800/40 rounded" />
-                    <div className="h-2 w-full bg-zinc-100 dark:bg-zinc-800/40 rounded" />
-                    <div className="h-2 w-5/6 bg-zinc-100 dark:bg-zinc-800/40 rounded" />
+                  <div className="w-40 h-52 p-4 space-y-3 border-r border-[hsl(var(--color-border))]">
+                    <div className="h-4 w-3/4 bg-[hsl(var(--color-border))] rounded" />
+                    <div className="h-2 w-full bg-[hsl(var(--color-muted))] rounded" />
+                    <div className="h-2 w-full bg-[hsl(var(--color-muted))] rounded" />
+                    <div className="h-2 w-5/6 bg-[hsl(var(--color-muted))] rounded" />
                   </div>
 
                   {/* Right scratchpad fold margin */}
                   <div 
-                    className="h-52 bg-yellow-50/40 dark:bg-yellow-950/10 transition-all duration-500 ease-out origin-left flex items-center justify-center"
+                    className="h-52 bg-yellow-50/40 dark:bg-yellow-950/10 transition duration-500 ease-out origin-left flex items-center justify-center"
                     style={{
                       width: showScratchpad ? `${padSize / 1.5}px` : '0px',
                       transform: showScratchpad ? 'rotateY(0deg)' : 'rotateY(-90deg)',
@@ -144,13 +144,13 @@ export function PdfScratchpadCanvasTool({ className = '' }: PdfScratchpadCanvasT
                       )}
                       {gridType === 'ruled' && (
                         <div className="absolute inset-0 flex flex-col justify-between py-4">
-                          <div className="border-b border-zinc-200 dark:border-zinc-800 h-0 w-full" />
-                          <div className="border-b border-zinc-200 dark:border-zinc-800 h-0 w-full" />
-                          <div className="border-b border-zinc-200 dark:border-zinc-800 h-0 w-full" />
+                          <div className="border-b border-[hsl(var(--color-border))] h-0 w-full" />
+                          <div className="border-b border-[hsl(var(--color-border))] h-0 w-full" />
+                          <div className="border-b border-[hsl(var(--color-border))] h-0 w-full" />
                         </div>
                       )}
                       <div className="absolute inset-0 flex items-center justify-center">
-                        <span className="text-[8px] text-zinc-400 font-mono tracking-widest font-black uppercase">
+                        <span className="text-[8px] text-[hsl(var(--color-muted-foreground))] font-mono font-medium ">
                           {gridType} pad
                         </span>
                       </div>
@@ -162,20 +162,20 @@ export function PdfScratchpadCanvasTool({ className = '' }: PdfScratchpadCanvasT
           </div>
 
           <div className="lg:col-span-4 space-y-6">
-            <Card variant="default" className="p-6 bg-white/40 dark:bg-black/30 backdrop-blur-md border border-zinc-200/50 dark:border-zinc-850 rounded-[2rem] shadow-xl flex flex-col justify-between min-h-[380px]">
+            <Card variant="default" className="p-6 rounded-2xl flex flex-col justify-between min-h-[380px]">
               <div className="space-y-6">
-                <div className="border-b border-zinc-150 dark:border-zinc-800 pb-3 flex items-center gap-2">
-                  <Sliders className="w-5 h-5 text-primary" />
-                  <h3 className="text-sm font-black text-zinc-800 dark:text-zinc-200">{t('pdfScratchpadCanvas.optionsTitle')}</h3>
+                <div className="border-b border-[hsl(var(--color-border))] pb-3 flex items-center gap-2">
+                  <Sliders className="w-4 h-4 text-[hsl(var(--color-muted-foreground))]" />
+                  <h3 className="text-sm font-medium text-[hsl(var(--color-foreground))]">{t('pdfScratchpadCanvas.optionsTitle')}</h3>
                 </div>
 
                 <div className="space-y-4 text-xs">
                   <div className="space-y-1.5">
-                    <label className="text-zinc-500 font-bold">{t('pdfScratchpadCanvas.padPositionLabel')}</label>
+                    <label className="text-[hsl(var(--color-muted-foreground))] font-medium">{t('pdfScratchpadCanvas.padPositionLabel')}</label>
                     <select
                       value={padPosition}
                       onChange={(e) => setPadPosition(e.target.value as any)}
-                      className="w-full text-xs bg-white dark:bg-zinc-950 border border-zinc-200 dark:border-zinc-800 rounded-xl p-3"
+                      className="w-full text-xs bg-[hsl(var(--color-background))] border border-[hsl(var(--color-border))] rounded-lg p-3"
                     >
                       <option value="right">{t('pdfScratchpadCanvas.padPositionRight')}</option>
                       <option value="bottom">{t('pdfScratchpadCanvas.padPositionBottom')}</option>
@@ -183,9 +183,9 @@ export function PdfScratchpadCanvasTool({ className = '' }: PdfScratchpadCanvasT
                   </div>
 
                   <div className="space-y-1">
-                    <label className="text-zinc-500 font-bold flex justify-between">
+                    <label className="text-[hsl(var(--color-muted-foreground))] font-medium flex justify-between">
                       <span>{t('pdfScratchpadCanvas.padSizeLabel')}</span>
-                      <span className="font-mono text-primary font-bold">{padSize} pt</span>
+                      <span className="font-mono tabular-nums text-[hsl(var(--color-foreground))] font-medium">{padSize} pt</span>
                     </label>
                     <input
                       type="range"
@@ -194,16 +194,16 @@ export function PdfScratchpadCanvasTool({ className = '' }: PdfScratchpadCanvasT
                       step="10"
                       value={padSize}
                       onChange={(e) => setPadSize(parseInt(e.target.value))}
-                      className="w-full h-1.5 bg-zinc-200 dark:bg-zinc-800 rounded-lg appearance-none cursor-pointer accent-primary"
+                      className="w-full h-1.5 bg-[hsl(var(--color-muted))] rounded-lg appearance-none cursor-pointer accent-primary"
                     />
                   </div>
 
                   <div className="space-y-1.5">
-                    <label className="text-zinc-500 font-bold">{t('pdfScratchpadCanvas.gridTypeLabel')}</label>
+                    <label className="text-[hsl(var(--color-muted-foreground))] font-medium">{t('pdfScratchpadCanvas.gridTypeLabel')}</label>
                     <select
                       value={gridType}
                       onChange={(e) => setGridType(e.target.value as any)}
-                      className="w-full text-xs bg-white dark:bg-zinc-950 border border-zinc-200 dark:border-zinc-800 rounded-xl p-3"
+                      className="w-full text-xs bg-[hsl(var(--color-background))] border border-[hsl(var(--color-border))] rounded-lg p-3"
                     >
                       <option value="grid">{t('pdfScratchpadCanvas.gridTypeGrid')}</option>
                       <option value="ruled">{t('pdfScratchpadCanvas.gridTypeRuled')}</option>
@@ -213,21 +213,21 @@ export function PdfScratchpadCanvasTool({ className = '' }: PdfScratchpadCanvasT
                 </div>
               </div>
 
-              <div className="pt-6 border-t border-zinc-150 dark:border-zinc-800 mt-6">
+              <div className="pt-6 border-t border-[hsl(var(--color-border))] mt-6">
                 {status === 'complete' && resultBlob ? (
                   <DownloadButton
                     file={resultBlob}
                     filename={`${file.name.replace(/\.[^/.]+$/, '')}_scratchpad.pdf`}
                     variant="primary"
                     size="lg"
-                    className="w-full py-4 font-bold shadow-lg shadow-primary/25 rounded-2xl"
+                    className="w-full py-4 font-medium"
                     showFileSize
                   />
                 ) : (
                   <Button
                     variant="primary"
                     size="lg"
-                    className="w-full py-4 font-bold rounded-2xl flex items-center justify-center gap-2"
+                    className="w-full py-4 font-medium flex items-center justify-center gap-2"
                     onClick={handleStitch}
                     disabled={status === 'processing'}
                   >

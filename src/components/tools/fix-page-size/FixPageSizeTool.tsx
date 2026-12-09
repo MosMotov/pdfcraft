@@ -416,7 +416,7 @@ export function FixPageSizeTool({ className = '' }: FixPageSizeToolProps) {
           role="status"
         >
           <p className="text-sm font-medium">
-            {tTools('fixPageSize.successMessage') || 'Page sizes fixed successfully!'}
+            {tTools('fixPageSize.successMessage') || 'Page sizes fixed'}
           </p>
         </div>
       )}

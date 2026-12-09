@@ -107,7 +107,7 @@ describe('BookmarkTool', () => {
     expect(screen.queryByText('Cover')).not.toBeInTheDocument();
     expect(screen.getByText('All bookmarks removed. Save to download a PDF with no bookmarks.')).toBeInTheDocument();
 
-    fireEvent.click(screen.getByRole('button', { name: 'Save Bookmarks' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Save bookmarks' }));
     await waitFor(() => expect(processBookmarks).toHaveBeenCalledTimes(1));
     expect(savedTitles()).toEqual([]);
   });
@@ -141,7 +141,7 @@ describe('BookmarkTool', () => {
     expect(screen.queryByText('Page 3')).not.toBeInTheDocument();
     expect(screen.queryByRole('button', { name: /Remove selected/ })).not.toBeInTheDocument();
 
-    fireEvent.click(screen.getByRole('button', { name: 'Save Bookmarks' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Save bookmarks' }));
     await waitFor(() => expect(processBookmarks).toHaveBeenCalledTimes(1));
     expect(savedTitles()).toEqual(['Contents', 'Chapter 1']);
   });
@@ -169,7 +169,7 @@ describe('BookmarkTool', () => {
       fireEvent.click(within(row).getByTitle('Delete'));
     }
 
-    fireEvent.click(screen.getByRole('button', { name: 'Save Bookmarks' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Save bookmarks' }));
     await waitFor(() => expect(processBookmarks).toHaveBeenCalledTimes(1));
     expect(savedTitles()).toEqual([]);
   });
@@ -194,7 +194,7 @@ describe('BookmarkTool', () => {
       dragBookmark('Contents', 'Chapter 1', y);
       expect(screen.getByText('Contents')).toBeInTheDocument();
       expect(screen.getByText('Chapter 1')).toBeInTheDocument();
-      await act(async () => { fireEvent.click(screen.getByRole('button', { name: 'Save Bookmarks' })); });
+      await act(async () => { fireEvent.click(screen.getByRole('button', { name: 'Save bookmarks' })); });
       await waitFor(() => expect(processBookmarks).toHaveBeenCalledTimes(1));
       expect(savedTitles()).toEqual(['Cover', 'Page 2', 'Page 3', 'Contents', 'Chapter 1']);
       const items = vi.mocked(processBookmarks).mock.calls[0][1].bookmarks!;
@@ -205,7 +205,7 @@ describe('BookmarkTool', () => {
   it('keeps a subtree intact when moving its parent before a sibling', async () => {
     await renderAndLoad();
     dragBookmark('Contents', 'Cover', 5);
-    await act(async () => { fireEvent.click(screen.getByRole('button', { name: 'Save Bookmarks' })); });
+    await act(async () => { fireEvent.click(screen.getByRole('button', { name: 'Save bookmarks' })); });
     await waitFor(() => expect(processBookmarks).toHaveBeenCalledTimes(1));
     expect(savedTitles()).toEqual(['Contents', 'Chapter 1', 'Cover', 'Page 2', 'Page 3']);
   });
@@ -220,7 +220,7 @@ describe('BookmarkTool', () => {
     persistence.realProcessor = true;
     await renderAndLoad();
     dragBookmark('Contents', 'Chapter 1', 50);
-    await act(async () => { fireEvent.click(screen.getByRole('button', { name: 'Save Bookmarks' })); });
+    await act(async () => { fireEvent.click(screen.getByRole('button', { name: 'Save bookmarks' })); });
     await waitFor(() => expect(processBookmarks).toHaveBeenCalledTimes(1));
     const output = await vi.mocked(processBookmarks).mock.results[0].value;
     expect(output.success).toBe(true);
@@ -272,7 +272,7 @@ describe('BookmarkTool', () => {
     fireEvent.change(screen.getByDisplayValue('Cover'), { target: { value: 'Renamed cover' } });
     if (changed) fireEvent.change(screen.getByDisplayValue('2'), { target: { value: '4' } });
     fireEvent.click(screen.getByTitle('Save'));
-    await act(async () => { fireEvent.click(screen.getByRole('button', { name: 'Save Bookmarks' })); });
+    await act(async () => { fireEvent.click(screen.getByRole('button', { name: 'Save bookmarks' })); });
     const result = await vi.mocked(processBookmarks).mock.results[0].value;
     const buffer = await new Promise<ArrayBuffer>((resolve, reject) => {
       const reader = new FileReader();
@@ -313,7 +313,7 @@ describe('BookmarkTool', () => {
     fireEvent.click(screen.getByRole('checkbox', { name: 'Select "Page 3"' }));
     fireEvent.click(screen.getByRole('checkbox', { name: 'Select "Cover"' }));
     dragBookmark('Page 3', 'Contents', 95);
-    fireEvent.click(screen.getByRole('button', { name: 'Save Bookmarks' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Save bookmarks' }));
     await waitFor(() => expect(processBookmarks).toHaveBeenCalledTimes(1));
     expect(savedTitles()).toEqual(['Page 2', 'Contents', 'Chapter 1', 'Cover', 'Page 3']);
   });
@@ -324,7 +324,7 @@ describe('BookmarkTool', () => {
     fireEvent.click(screen.getByRole('checkbox', { name: 'Select "Page 2"' }));
     dragBookmark('Cover', 'Contents', 50);
     fireEvent.click(screen.getByRole('button', { name: 'Move selected to top level' }));
-    fireEvent.click(screen.getByRole('button', { name: 'Save Bookmarks' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Save bookmarks' }));
     await waitFor(() => expect(processBookmarks).toHaveBeenCalledTimes(1));
     expect(savedTitles()).toEqual(['Page 3', 'Contents', 'Chapter 1', 'Cover', 'Page 2']);
     const roots = vi.mocked(processBookmarks).mock.calls[0][1].bookmarks!;
@@ -336,7 +336,7 @@ describe('BookmarkTool', () => {
     fireEvent.click(screen.getByRole('checkbox', { name: 'Select "Cover"' }));
     fireEvent.click(screen.getByRole('checkbox', { name: 'Select "Contents"' }));
     dragBookmark('Cover', 'Chapter 1', 50);
-    fireEvent.click(screen.getByRole('button', { name: 'Save Bookmarks' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Save bookmarks' }));
     await waitFor(() => expect(processBookmarks).toHaveBeenCalledTimes(1));
     expect(savedTitles()).toEqual(['Cover', 'Page 2', 'Page 3', 'Contents', 'Chapter 1']);
   });
@@ -361,7 +361,7 @@ describe('BookmarkTool', () => {
       fireEvent.click(screen.getByRole('checkbox', {name:`Select "${title}"`}));
     }
     dragBookmark('Contents', 'Page 2', 50);
-    await act(async () => { fireEvent.click(screen.getByRole('button', {name:'Save Bookmarks'})); });
+    await act(async () => { fireEvent.click(screen.getByRole('button', {name:'Save bookmarks'})); });
     const output = await vi.mocked(processBookmarks).mock.results[0].value;
     expect(output.success).toBe(true);
     const buffer = await new Promise<ArrayBuffer>((resolve,reject) => {
@@ -413,7 +413,7 @@ describe('BookmarkTool', () => {
       target.dispatchEvent(over);
       target.dispatchEvent(createEvent.drop(target));
     });
-    fireEvent.click(screen.getByRole('button',{name:'Save Bookmarks'}));
+    fireEvent.click(screen.getByRole('button',{name:'Save bookmarks'}));
     await waitFor(()=>expect(processBookmarks).toHaveBeenCalledTimes(1));
     expect(savedTitles()).toEqual(['Page 2','Contents','Chapter 1','Cover','Page 3']);
   });

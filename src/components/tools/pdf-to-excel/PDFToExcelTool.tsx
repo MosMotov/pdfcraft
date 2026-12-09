@@ -174,14 +174,14 @@ export function PDFToExcelTool({ className = '' }: PDFToExcelToolProps) {
 
             {/* File Info */}
             {file && (
-                <Card variant="outlined" size="lg" className="glass-card">
+                <Card variant="outlined" size="lg" className="surface-card">
                     <div className="flex items-center justify-between">
                         <div className="flex items-center gap-4">
                             <div className="w-12 h-12 rounded-xl bg-[hsl(var(--color-primary)/0.1)] flex items-center justify-center text-[hsl(var(--color-primary))]">
                                 <Table className="w-6 h-6" />
                             </div>
                             <div>
-                                <p className="font-semibold text-[hsl(var(--color-foreground))]">{file.file.name}</p>
+                                <p className="font-medium text-[hsl(var(--color-foreground))]">{file.file.name}</p>
                                 <p className="text-sm text-[hsl(var(--color-muted-foreground))]">{formatSize(file.file.size)}</p>
                             </div>
                         </div>
@@ -228,7 +228,7 @@ export function PDFToExcelTool({ className = '' }: PDFToExcelToolProps) {
                     onClick={handleConvert}
                     disabled={!canConvert}
                     loading={isProcessing}
-                    className="min-w-[200px] shadow-lg hover:shadow-primary/25 transition-all hover:-translate-y-0.5"
+                    className="min-w-[200px] transition-colors"
                 >
                     {!isProcessing && <RefreshCw className="w-5 h-5 mr-2" />}
                     {isProcessing
@@ -244,7 +244,7 @@ export function PDFToExcelTool({ className = '' }: PDFToExcelToolProps) {
                         variant="secondary"
                         size="lg"
                         showFileSize
-                        className="min-w-[200px] shadow-lg transition-all hover:-translate-y-0.5"
+                        className="min-w-[200px] transition-colors"
                     />
                 )}
             </div>
@@ -258,7 +258,7 @@ export function PDFToExcelTool({ className = '' }: PDFToExcelToolProps) {
                     <div className="inline-flex items-center justify-center w-12 h-12 rounded-full bg-green-100 mb-4">
                         <CheckCircle2 className="w-6 h-6 text-green-600" />
                     </div>
-                    <h3 className="text-lg font-semibold mb-2">{tTools('successTitle') || 'Conversion Successful!'}</h3>
+                    <h3 className="text-lg font-medium mb-2">{tTools('successTitle') || 'Conversion complete'}</h3>
                     <p className="text-green-800/80 max-w-md mx-auto">
                         {tTools('pdfToExcel.successMessage') || 'Your PDF tables have been extracted to Excel.'}
                     </p>

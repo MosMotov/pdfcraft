@@ -10,7 +10,8 @@ import { type Locale } from '@/lib/i18n/config';
 import { ToolProvider } from '@/lib/contexts/ToolContext';
 import { getToolIcon } from '@/config/icons';
 import Link from 'next/link';
-import { Home, ChevronRight } from 'lucide-react';
+import { Home, ChevronRight, Check } from 'lucide-react';
+import { ToolCard, formatLine } from './ToolCard';
 import { FavoriteButton } from '@/components/ui/FavoriteButton';
 import { useMemo } from 'react';
 import { sanitizeHtml } from '@/lib/utils/html-sanitizer';
@@ -63,30 +64,30 @@ export function ToolPage({ tool, content, locale, children, localizedRelatedTool
         <main id="main-content" className="flex-1" tabIndex={-1}>
           <div className="max-w-7xl mx-auto px-4 pt-24 pb-8">
             {/* Breadcrumb Navigation */}
-            <nav aria-label="Breadcrumb" className="mb-4 flex items-center text-sm text-[hsl(var(--color-muted-foreground))] animate-in fade-in slide-in-from-top-4 duration-500 delay-100">
+            <nav aria-label="Breadcrumb" className="mb-8 flex items-center text-sm text-[hsl(var(--color-muted-foreground))]">
               <Link
                 href={`/${locale}`}
-                className="flex items-center hover:text-[hsl(var(--color-primary))] transition-colors"
+                className="flex items-center hover:text-[hsl(var(--color-foreground))] transition-colors"
                 title={t('common.navigation.home')}
               >
                 <Home className="w-4 h-4" />
               </Link>
-              <ChevronRight className="w-4 h-4 mx-2 text-[hsl(var(--color-border))]" />
+              <ChevronRight className="w-4 h-4 mx-1.5 text-[hsl(var(--color-muted-foreground)/0.5)]" aria-hidden="true" />
               <Link
                 href={`/${locale}/tools`}
-                className="hover:text-[hsl(var(--color-primary))] transition-colors"
+                className="hover:text-[hsl(var(--color-foreground))] transition-colors"
               >
                 {t('common.navigation.tools')}
               </Link>
-              <ChevronRight className="w-4 h-4 mx-2 text-[hsl(var(--color-border))]" />
+              <ChevronRight className="w-4 h-4 mx-1.5 text-[hsl(var(--color-muted-foreground)/0.5)]" aria-hidden="true" />
               <Link
                 href={`/${locale}/tools/category/${tool.category}`}
-                className="hover:text-[hsl(var(--color-primary))] transition-colors"
+                className="hover:text-[hsl(var(--color-foreground))] transition-colors"
               >
                 {t(`home.categories.${categoryTranslationKeys[tool.category]}`)}
               </Link>
-              <ChevronRight className="w-4 h-4 mx-2 text-[hsl(var(--color-border))]" />
-              <span className="font-medium text-[hsl(var(--color-foreground))] truncate max-w-[200px] sm:max-w-md" aria-current="page">
+              <ChevronRight className="w-4 h-4 mx-1.5 text-[hsl(var(--color-muted-foreground)/0.5)]" aria-hidden="true" />
+              <span className="text-[hsl(var(--color-foreground))] truncate max-w-[200px] sm:max-w-md" aria-current="page">
                 {content.title || toolDisplayName}
               </span>
             </nav>
@@ -96,7 +97,7 @@ export function ToolPage({ tool, content, locale, children, localizedRelatedTool
 
             {/* Tool Interface Area */}
             <section
-              className="mt-6"
+              className="mt-8"
               data-testid="tool-page-interface"
               aria-label="Tool interface"
             >
@@ -147,34 +148,39 @@ function ToolHeader({ tool, content }: ToolHeaderProps) {
   const IconComponent = getToolIcon(tool.icon);
 
   return (
-    <header className="text-center" data-testid="tool-page-header" itemScope itemType="https://schema.org/SoftwareApplication">
+    <header data-testid="tool-page-header" itemScope itemType="https://schema.org/SoftwareApplication">
       <meta itemProp="applicationCategory" content="UtilitiesApplication" />
       <meta itemProp="operatingSystem" content="Web Browser" />
       <meta itemProp="offers" itemScope itemType="https://schema.org/Offer" content="" />
       <meta itemProp="price" content="0" />
       <meta itemProp="priceCurrency" content="USD" />
-      <div
-        className="inline-flex items-center justify-center w-16 h-16 rounded-2xl bg-gradient-to-br from-[hsl(var(--color-primary)/0.1)] to-[hsl(var(--color-accent)/0.1)] mb-4 shadow-inner"
-        aria-hidden="true"
-      >
-        <IconComponent className="w-8 h-8 text-[hsl(var(--color-primary))]" />
-      </div>
-      <h1
-        className="text-3xl font-bold text-[hsl(var(--color-foreground))] mb-2"
-        data-testid="tool-page-title"
-        itemProp="name"
-      >
-        {content.title || toolName}
-      </h1>
-      <p
-        className="text-lg text-[hsl(var(--color-muted-foreground))] max-w-2xl mx-auto leading-relaxed mb-4"
-        data-testid="tool-page-subtitle"
-        itemProp="description"
-      >
-        {content.metaDescription}
-      </p>
-      <div className="flex items-center justify-center">
-        <FavoriteButton toolId={tool.id} size="lg" showLabel />
+      <div className="flex items-start gap-4">
+        <div
+          className="hidden sm:flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-[hsl(var(--color-muted))] text-[hsl(var(--color-foreground))]"
+          aria-hidden="true"
+        >
+          <IconComponent className="w-6 h-6" strokeWidth={1.5} />
+        </div>
+        <div className="flex-1 min-w-0">
+          <h1
+            className="text-[28px] md:text-[32px] leading-tight font-medium text-[hsl(var(--color-foreground))]"
+            data-testid="tool-page-title"
+            itemProp="name"
+          >
+            {content.title || toolName}
+          </h1>
+          <p
+            className="mt-2 text-base text-[hsl(var(--color-muted-foreground))] max-w-2xl leading-relaxed"
+            data-testid="tool-page-subtitle"
+            itemProp="description"
+          >
+            {content.metaDescription}
+          </p>
+          <p className="slug mt-3">{formatLine(tool)}</p>
+        </div>
+        <div className="shrink-0">
+          <FavoriteButton toolId={tool.id} size="lg" showLabel />
+        </div>
       </div>
     </header>
   );
@@ -194,22 +200,20 @@ function DescriptionSection({ description }: DescriptionSectionProps) {
 
   return (
     <section
-      className="mt-10"
+      className="mt-16"
       data-testid="tool-page-description"
       aria-labelledby="description-heading"
     >
       <h2
         id="description-heading"
-        className="text-2xl font-bold text-[hsl(var(--color-foreground))] mb-6"
+        className="text-xl font-medium text-[hsl(var(--color-foreground))] mb-4"
       >
         {t('tools.about')}
       </h2>
-      <Card variant="outlined" size="lg" className="glass-card">
-        <div
-          className="prose prose-sm max-w-none text-[hsl(var(--color-foreground))/0.8]"
-          dangerouslySetInnerHTML={{ __html: sanitizedDescription }}
-        />
-      </Card>
+      <div
+        className="max-w-[68ch] text-[15px] leading-7 text-[hsl(var(--color-foreground)/0.8)] [&_p+p]:mt-4 [&_a]:text-[hsl(var(--color-primary))] [&_a]:underline [&_a]:underline-offset-2 [&_ul]:mt-4 [&_ul]:list-disc [&_ul]:pl-5 [&_strong]:font-medium [&_strong]:text-[hsl(var(--color-foreground))]"
+        dangerouslySetInnerHTML={{ __html: sanitizedDescription }}
+      />
     </section>
   );
 }
@@ -227,7 +231,7 @@ function HowToUseSection({ steps }: HowToUseSectionProps) {
 
   return (
     <section
-      className="mt-10"
+      className="mt-16"
       data-testid="tool-page-how-to-use"
       aria-labelledby="how-to-use-heading"
       itemScope
@@ -235,12 +239,12 @@ function HowToUseSection({ steps }: HowToUseSectionProps) {
     >
       <h2
         id="how-to-use-heading"
-        className="text-2xl font-bold text-[hsl(var(--color-foreground))] mb-6"
+        className="text-xl font-medium text-[hsl(var(--color-foreground))] mb-4"
         itemProp="name"
       >
         {t('tools.howToUse')}
       </h2>
-      <ol className="grid gap-6 md:grid-cols-3" data-testid="how-to-use-steps">
+      <ol className="grid gap-4 md:grid-cols-3" data-testid="how-to-use-steps">
         {steps.map((step) => (
           <li
             key={step.step}
@@ -252,14 +256,11 @@ function HowToUseSection({ steps }: HowToUseSectionProps) {
             itemType="https://schema.org/HowToStep"
           >
             <meta itemProp="position" content={String(step.step)} />
-            <Card className="flex-1 h-full glass-card border-[hsl(var(--color-border))/0.6] hover:border-[hsl(var(--color-primary)/0.3)] transition-colors">
-              <div
-                className="w-10 h-10 rounded-xl bg-[hsl(var(--color-primary)/0.1)] text-[hsl(var(--color-primary))] flex items-center justify-center font-bold text-lg mb-4"
-                aria-hidden="true"
-              >
-                {step.step}
+            <Card size="lg" className="flex-1 h-full">
+              <div className="slug mb-3" aria-hidden="true">
+                {String(step.step).padStart(2, '0')}
               </div>
-              <h3 className="text-lg font-semibold text-[hsl(var(--color-foreground))] mb-2" itemProp="name">
+              <h3 className="text-base font-medium text-[hsl(var(--color-foreground))] mb-1" itemProp="name">
                 {step.title}
               </h3>
               <p className="text-sm text-[hsl(var(--color-muted-foreground))]" itemProp="text">
@@ -286,39 +287,31 @@ function UseCasesSection({ useCases }: UseCasesSectionProps) {
 
   return (
     <section
-      className="mt-10"
+      className="mt-16"
       data-testid="tool-page-use-cases"
       aria-labelledby="use-cases-heading"
     >
       <h2
         id="use-cases-heading"
-        className="text-2xl font-bold text-[hsl(var(--color-foreground))] mb-6"
+        className="text-xl font-medium text-[hsl(var(--color-foreground))] mb-4"
       >
         {t('tools.useCases')}
       </h2>
       <div
-        className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"
+        className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4"
         data-testid="use-cases-grid"
       >
         {useCases.map((useCase, index) => (
           <Card
             key={index}
             variant="default"
-            className="glass-card hover:shadow-lg transition-all duration-300"
+            size="lg"
             data-testid={`use-case-${index}`}
           >
-            <div className="flex items-start gap-4">
-              <div
-                className="flex-shrink-0 w-12 h-12 rounded-xl bg-[hsl(var(--color-secondary)/0.5)] flex items-center justify-center"
-                aria-hidden="true"
-              >
-                {/* We can map icons here too if needed, for now using a generic check */}
-                <div className="w-6 h-6 text-[hsl(var(--color-secondary-foreground))] flex items-center justify-center">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="w-full h-full"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
-                </div>
-              </div>
+            <div className="flex items-start gap-3">
+              <Check className="w-4 h-4 mt-1 shrink-0 text-[hsl(var(--color-muted-foreground))]" aria-hidden="true" />
               <div>
-                <h3 className="font-semibold text-[hsl(var(--color-foreground))] mb-1">
+                <h3 className="font-medium text-[hsl(var(--color-foreground))] mb-1">
                   {useCase.title}
                 </h3>
                 <p className="text-sm text-[hsl(var(--color-muted-foreground))]">
@@ -346,7 +339,7 @@ function FAQSection({ faq }: FAQSectionProps) {
 
   return (
     <section
-      className="mt-10"
+      className="mt-16"
       data-testid="tool-page-faq"
       aria-labelledby="faq-heading"
       itemScope
@@ -354,22 +347,21 @@ function FAQSection({ faq }: FAQSectionProps) {
     >
       <h2
         id="faq-heading"
-        className="text-2xl font-bold text-[hsl(var(--color-foreground))] mb-6"
+        className="text-xl font-medium text-[hsl(var(--color-foreground))] mb-4"
       >
         {t('tools.faq')}
       </h2>
-      <div className="space-y-4" data-testid="faq-list">
+      <div className="surface-card rounded-xl divide-y divide-[hsl(var(--color-border))]" data-testid="faq-list">
         {faq.map((item, index) => (
-          <Card
+          <div
             key={index}
-            variant="outlined"
-            className="glass-card"
+            className="p-5"
             data-testid={`faq-item-${index}`}
             itemScope
             itemProp="mainEntity"
             itemType="https://schema.org/Question"
           >
-            <h3 className="font-semibold text-[hsl(var(--color-foreground))]" itemProp="name">
+            <h3 className="font-medium text-[hsl(var(--color-foreground))]" itemProp="name">
               {item.question}
             </h3>
             <div itemScope itemProp="acceptedAnswer" itemType="https://schema.org/Answer">
@@ -377,7 +369,7 @@ function FAQSection({ faq }: FAQSectionProps) {
                 {item.answer}
               </p>
             </div>
-          </Card>
+          </div>
         ))}
       </div>
     </section>
@@ -399,57 +391,28 @@ function RelatedToolsSection({ tools, locale, localizedRelatedTools }: RelatedTo
 
   return (
     <section
-      className="mt-10"
+      className="mt-16"
       data-testid="tool-page-related-tools"
       aria-labelledby="related-tools-heading"
     >
       <h2
         id="related-tools-heading"
-        className="text-2xl font-bold text-[hsl(var(--color-foreground))] mb-6"
+        className="text-xl font-medium text-[hsl(var(--color-foreground))] mb-4"
       >
         {t('tools.relatedTools')}
       </h2>
       <div
-        className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6"
+        className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4"
         data-testid="related-tools-grid"
       >
-        {tools.map(tool => {
-          const localized = localizedRelatedTools[tool.id];
-          const toolName = localized?.title || tool.id
-            .split('-')
-            .map(word => word.charAt(0).toUpperCase() + word.slice(1))
-            .join(' ');
-
-          const IconComponent = getToolIcon(tool.icon);
-          const categoryName = t(`home.categories.${categoryTranslationKeys[tool.category]}`);
-
-          return (
-            <a
-              key={tool.id}
-              href={`/${locale}/tools/${tool.slug}`}
-              className="block group"
-            >
-              <Card hover clickable className="h-full glass-card transition-all duration-300 group-hover:-translate-y-1">
-                <div className="flex items-center gap-4">
-                  <div
-                    className="flex-shrink-0 w-12 h-12 rounded-xl bg-[hsl(var(--color-primary)/0.1)] flex items-center justify-center group-hover:bg-[hsl(var(--color-primary))] transition-colors duration-300"
-                    aria-hidden="true"
-                  >
-                    <IconComponent className="w-6 h-6 text-[hsl(var(--color-primary))] group-hover:text-white transition-colors duration-300" />
-                  </div>
-                  <div>
-                    <span className="font-semibold text-[hsl(var(--color-foreground))] block mb-1">
-                      {toolName}
-                    </span>
-                    <span className="text-xs text-[hsl(var(--color-muted-foreground))]">
-                      {categoryName}
-                    </span>
-                  </div>
-                </div>
-              </Card>
-            </a>
-          );
-        })}
+        {tools.map(tool => (
+          <ToolCard
+            key={tool.id}
+            tool={tool}
+            locale={locale}
+            localizedContent={localizedRelatedTools[tool.id]}
+          />
+        ))}
       </div>
     </section>
   );

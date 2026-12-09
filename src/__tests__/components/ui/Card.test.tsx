@@ -31,7 +31,7 @@ describe('Card', () => {
     it('renders outlined variant', () => {
       render(<Card variant="outlined">Outlined</Card>);
       const card = screen.getByText('Outlined');
-      expect(card).toHaveClass('border-2');
+      expect(card).toHaveClass('border');
       expect(card).toHaveClass('bg-transparent');
     });
   });
@@ -60,14 +60,14 @@ describe('Card', () => {
     it('applies hover styles when hover prop is true', () => {
       render(<Card hover>Hoverable</Card>);
       const card = screen.getByText('Hoverable');
-      expect(card).toHaveClass('hover:shadow-[var(--shadow-lg)]');
-      expect(card).toHaveClass('hover:-translate-y-0.5');
+      expect(card).toHaveClass('hover:border-[hsl(var(--color-muted-foreground)/0.4)]');
+      expect(card).not.toHaveClass('hover:-translate-y-0.5');
     });
 
     it('does not apply hover styles by default', () => {
       render(<Card>No hover</Card>);
       const card = screen.getByText('No hover');
-      expect(card).not.toHaveClass('hover:shadow-[var(--shadow-lg)]');
+      expect(card).not.toHaveClass('hover:border-[hsl(var(--color-muted-foreground)/0.4)]');
     });
   });
 
@@ -134,7 +134,7 @@ describe('Card Subcomponents', () => {
       render(<CardTitle>Styled Title</CardTitle>);
       const title = screen.getByText('Styled Title');
       expect(title).toHaveClass('text-lg');
-      expect(title).toHaveClass('font-semibold');
+      expect(title).toHaveClass('font-medium');
     });
   });
 

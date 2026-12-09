@@ -17,6 +17,11 @@ vi.mock('next/font/google', () => ({
     className: 'jetbrains-mono',
     style: { fontFamily: 'JetBrains Mono' },
   }),
+  Newsreader: () => ({
+    variable: '--font-newsreader',
+    className: 'newsreader',
+    style: { fontFamily: 'Newsreader' },
+  }),
   Noto_Sans_Arabic: (options: Record<string, unknown>) => {
     state.arabicOptions = options;
     return {

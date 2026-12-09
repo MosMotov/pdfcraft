@@ -68,7 +68,7 @@ const defaultEdgeOptions = {
     animated: false,
     selectable: true,
     focusable: true,
-    style: { strokeWidth: 2, stroke: '#6366f1' },
+    style: { strokeWidth: 2, stroke: 'hsl(var(--color-muted-foreground) / 0.6)' },
 };
 
 /**
@@ -332,7 +332,11 @@ function WorkflowEditorContent() {
 
             const isTrueBranch = params.sourceHandle === 'true';
             const isFalseBranch = params.sourceHandle === 'false';
-            const edgeColor = isTrueBranch ? '#10b981' : isFalseBranch ? '#f59e0b' : '#6366f1';
+            const edgeColor = isTrueBranch
+                ? 'hsl(var(--color-success) / 0.7)'
+                : isFalseBranch
+                    ? 'hsl(var(--color-warning) / 0.7)'
+                    : 'hsl(var(--color-muted-foreground) / 0.6)';
 
             setEdges((eds) => addEdge({
                 ...params,
@@ -1222,7 +1226,7 @@ function WorkflowEditorContent() {
                     ref={reactFlowWrapper}
                 >
                     {/* Undo/Redo Floating Island */}
-                    <div className="absolute top-3 left-3 z-10 flex items-center gap-1 p-1 rounded-lg bg-[hsl(var(--color-background)/0.9)] backdrop-blur-md border border-[hsl(var(--color-border))] shadow-md">
+                    <div className="absolute top-3 left-3 z-10 flex items-center gap-1 p-1 rounded-lg bg-[hsl(var(--color-card))] border border-[hsl(var(--color-border))] shadow-sm">
                         <button
                             onClick={handleUndo}
                             disabled={!canUndo}
@@ -1310,16 +1314,16 @@ function WorkflowEditorContent() {
                             nodeStrokeWidth={3}
                             zoomable
                             pannable
-                            className="!bg-[hsl(var(--color-background)/0.8)] !border-[hsl(var(--color-border))] !rounded-lg !shadow-md backdrop-blur-sm"
+                            className="!bg-[hsl(var(--color-card))] !border !border-[hsl(var(--color-border))] !rounded-xl !shadow-sm"
                         />
                         <Background variant={BackgroundVariant.Dots} gap={12} size={1} />
 
                         {/* Empty state */}
                         {nodes.length === 0 && (
                             <Panel position="top-center" className="mt-20">
-                                <div className="text-center p-8 bg-[hsl(var(--color-background))] rounded-lg border border-dashed border-[hsl(var(--color-border))] shadow-sm">
-                                    <div className="w-16 h-16 mx-auto mb-4 rounded-full bg-[hsl(var(--color-muted))] flex items-center justify-center">
-                                        <svg className="w-8 h-8 text-[hsl(var(--color-muted-foreground))]" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+                                <div className="text-center p-8 bg-[hsl(var(--color-card))] rounded-xl border border-dashed border-[hsl(var(--color-border))]">
+                                    <div className="w-12 h-12 mx-auto mb-4 rounded-xl bg-[hsl(var(--color-muted))] flex items-center justify-center">
+                                        <svg className="w-6 h-6 text-[hsl(var(--color-muted-foreground))]" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5">
                                             <path d="M4 14h6v6H4zM14 4h6v6h-6z" />
                                             <path d="M7 4v10M17 14v6M4 17h6M14 7h6" />
                                         </svg>

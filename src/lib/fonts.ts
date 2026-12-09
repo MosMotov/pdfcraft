@@ -22,7 +22,7 @@
  * See ARABIC_FIX.md for details.
  */
 
-import { Inter, JetBrains_Mono, Noto_Sans_Arabic } from 'next/font/google';
+import { Inter, JetBrains_Mono, Newsreader, Noto_Sans_Arabic } from 'next/font/google';
 
 /**
  * Inter font - Primary sans-serif font
@@ -65,6 +65,19 @@ export const jetbrainsMono = JetBrains_Mono({
 });
 
 /**
+ * Newsreader - display serif for large headlines only (.font-display)
+ */
+export const newsreader = Newsreader({
+  subsets: ['latin', 'latin-ext', 'vietnamese'],
+  display: 'swap',
+  variable: '--font-newsreader',
+  weight: ['400', '500'],
+  preload: false,
+  fallback: ['Georgia', 'serif'],
+  adjustFontFallback: true,
+});
+
+/**
  * Noto Sans Arabic - Arabic UI font
  * Self-hosted by next/font (no runtime request to Google Fonts).
  *
@@ -93,7 +106,7 @@ export const notoSansArabic = Noto_Sans_Arabic({
 /**
  * Combined font variables for use in className
  */
-export const fontVariables = `${inter.variable} ${jetbrainsMono.variable}`;
+export const fontVariables = `${inter.variable} ${jetbrainsMono.variable} ${newsreader.variable}`;
 
 /**
  * Font variables for a given text direction.

@@ -326,7 +326,7 @@ export function RasterizePDFTool({ className = '' }: RasterizePDFToolProps) {
                     <div className="flex items-center gap-2">
                         <Image className="w-5 h-5" />
                         <p className="text-sm font-medium">
-                            {tTools('rasterizePdf.successMessage') || 'Images created successfully! Click download to save.'}
+                            {tTools('rasterizePdf.successMessage') || 'Images created. Click download to save.'}
                         </p>
                     </div>
                 </div>

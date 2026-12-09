@@ -86,7 +86,7 @@ export default function ToolsPageClient({ locale, localizedToolContent }: ToolsP
     {
       value: 'favorites',
       label: t('tools.favorite.title'),
-      icon: <Star className="w-3.5 h-3.5 fill-amber-500 text-amber-500" />
+      icon: <Star className="w-3.5 h-3.5" aria-hidden="true" />
     },
     { value: 'edit-annotate', label: t('home.categories.editAnnotate') },
     { value: 'convert-to-pdf', label: t('home.categories.convertToPdf') },
@@ -111,54 +111,48 @@ export default function ToolsPageClient({ locale, localizedToolContent }: ToolsP
 
       <main className="flex-1">
         {/* Page Header */}
-        <section className="relative pt-36 pb-20 overflow-hidden">
-          {/* Animated Background Blobs (Subtle) */}
-          <div className="absolute top-0 left-0 w-full h-full overflow-hidden pointer-events-none -z-10">
-            <div className="absolute top-0 right-0 w-[500px] h-[500px] bg-[hsl(var(--color-primary)/0.05)] rounded-full mix-blend-multiply filter blur-3xl opacity-50" />
-            <div className="absolute bottom-0 left-0 w-[400px] h-[400px] bg-[hsl(var(--color-accent)/0.05)] rounded-full mix-blend-multiply filter blur-3xl opacity-50" />
-          </div>
-
-          <div className="container mx-auto px-4 relative z-10">
-            <div className="max-w-3xl mx-auto text-center">
-              <h1 className="text-4xl md:text-5xl font-bold text-[hsl(var(--color-foreground))] mb-6">
-                <span className="text-gradient">{t('toolsPage.title')}</span>
-              </h1>
-              <p className="text-lg text-[hsl(var(--color-muted-foreground))] mb-10 leading-relaxed">
-                {t('toolsPage.subtitle', { count: allTools.length })}
-              </p>
+        <section className="pt-28 pb-8 lg:pt-32">
+          <div className="container mx-auto px-4">
+            <div className="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
+              <div className="max-w-2xl">
+                <h1 className="text-[32px] md:text-[40px] leading-tight font-medium text-[hsl(var(--color-foreground))]">
+                  {t('toolsPage.title')}
+                </h1>
+                <p className="mt-2 text-base text-[hsl(var(--color-muted-foreground))] leading-relaxed">
+                  {t('toolsPage.subtitle', { count: allTools.length })}
+                </p>
+              </div>
 
               {/* Search Bar */}
-              <div className="relative max-w-2xl mx-auto">
-                <div className="relative group">
-                  <Search className="absolute left-5 top-1/2 -translate-y-1/2 h-5 w-5 text-[hsl(var(--color-primary))] group-focus-within:text-[hsl(var(--color-primary))] transition-colors z-10" aria-hidden="true" />
-                  <input
-                    type="search"
-                    value={searchQuery}
-                    onChange={(e) => setSearchQuery(e.target.value)}
-                    placeholder={t('tools.search.placeholder')}
-                    className="w-full pl-14 pr-12 py-4 text-lg rounded-2xl border border-[hsl(var(--color-border))] bg-[hsl(var(--color-card))] dark:bg-[hsl(var(--color-card))] text-[hsl(var(--color-foreground))] placeholder:text-[hsl(var(--color-muted-foreground))] shadow-md focus:outline-none focus:ring-4 focus:ring-[hsl(var(--color-primary)/0.15)] focus:border-[hsl(var(--color-primary))] transition-all"
-                    aria-label="Search tools"
-                  />
-                  {searchQuery && (
-                    <button
-                      onClick={handleClearSearch}
-                      className="absolute right-4 top-1/2 -translate-y-1/2 p-2 hover:bg-[hsl(var(--color-muted))] rounded-full transition-colors"
-                      aria-label="Clear search"
-                    >
-                      <X className="h-5 w-5 text-[hsl(var(--color-muted-foreground))]" aria-hidden="true" />
-                    </button>
-                  )}
-                </div>
+              <div className="relative w-full lg:max-w-sm">
+                <Search className="absolute left-3 top-1/2 -translate-y-1/2 h-4 w-4 text-[hsl(var(--color-muted-foreground))]" aria-hidden="true" />
+                <input
+                  type="search"
+                  value={searchQuery}
+                  onChange={(e) => setSearchQuery(e.target.value)}
+                  placeholder={t('tools.search.placeholder')}
+                  className="w-full h-10 pl-9 pr-10 text-sm rounded-lg border border-[hsl(var(--color-border))] bg-[hsl(var(--color-card))] text-[hsl(var(--color-foreground))] placeholder:text-[hsl(var(--color-muted-foreground))] focus:outline-none focus:border-[hsl(var(--color-primary))] transition-colors"
+                  aria-label="Search tools"
+                />
+                {searchQuery && (
+                  <button
+                    onClick={handleClearSearch}
+                    className="absolute right-1 top-1/2 -translate-y-1/2 h-8 w-8 flex items-center justify-center rounded-md text-[hsl(var(--color-muted-foreground))] hover:text-[hsl(var(--color-foreground))] transition-colors"
+                    aria-label="Clear search"
+                  >
+                    <X className="h-4 w-4" aria-hidden="true" />
+                  </button>
+                )}
               </div>
             </div>
           </div>
         </section>
 
         {/* Filters and Tools */}
-        <section className="py-8 bg-[hsl(var(--color-muted)/0.3)] min-h-[500px]">
+        <section className="pb-24 min-h-[500px]">
           <div className="container mx-auto px-4">
             {/* Filter Bar */}
-            <div className="flex flex-col md:flex-row items-center gap-6 mb-10 sticky top-20 z-40 py-4 px-6 rounded-2xl glass-card transition-all">
+            <div className="sticky top-16 z-40 -mx-4 mb-6 flex flex-col md:flex-row md:items-center gap-3 border-b border-[hsl(var(--color-border))] bg-[hsl(var(--color-background))] px-4 py-3">
               {/* Mobile Filter Toggle */}
               <Button
                 variant="outline"
@@ -167,45 +161,42 @@ export default function ToolsPageClient({ locale, localizedToolContent }: ToolsP
                 aria-expanded={showFilters}
                 aria-controls="category-filters"
               >
-                <Filter className="h-4 w-4 mr-2" aria-hidden="true" />
+                <Filter className="h-4 w-4" aria-hidden="true" />
                 {t('toolsPage.filters')}
               </Button>
 
               {/* Category Filters */}
               <div
-                className={`flex flex-wrap gap-2 ${showFilters ? 'block w-full' : 'hidden md:flex flex-1'}`}
+                id="category-filters"
+                className={`flex flex-wrap gap-1 ${showFilters ? 'flex w-full' : 'hidden md:flex flex-1'}`}
                 role="group"
                 aria-label="Filter by category"
               >
-                {categories.map((cat) => (
-                  <button
-                    key={cat.value}
-                    onClick={() => setSelectedCategory(cat.value)}
-                    aria-pressed={selectedCategory === cat.value}
-                    className={`
-                      px-4 py-2 rounded-full text-sm font-medium transition-all duration-200 flex items-center gap-1.5
-                      ${selectedCategory === cat.value
-                        ? cat.value === 'favorites'
-                          ? 'bg-amber-100 dark:bg-amber-900/40 text-amber-700 dark:text-amber-300 shadow-md'
-                          : 'bg-[hsl(var(--color-primary))] text-white shadow-md shadow-primary/25'
-                        : 'bg-transparent text-[hsl(var(--color-muted-foreground))] hover:bg-[hsl(var(--color-muted))] hover:text-[hsl(var(--color-foreground))]'
-                      }
-                    `}
-                  >
-                    {cat.icon}
-                    {cat.label}
-                    {cat.value === 'favorites' && favoritesLoaded && (
-                      <span className={`ml-0.5 text-xs ${selectedCategory === cat.value ? 'opacity-100' : 'opacity-60'}`}>
-                        ({favoritesCount})
-                      </span>
-                    )}
-                    {cat.value !== 'all' && cat.value !== 'favorites' && (
-                      <span className={`ml-0.5 text-xs ${selectedCategory === cat.value ? 'opacity-100' : 'opacity-60'}`}>
-                        ({getToolsByCategory(cat.value as ToolCategory).length})
-                      </span>
-                    )}
-                  </button>
-                ))}
+                {categories.map((cat) => {
+                  const active = selectedCategory === cat.value;
+                  const count = cat.value === 'favorites'
+                    ? (favoritesLoaded ? favoritesCount : null)
+                    : cat.value !== 'all'
+                      ? getToolsByCategory(cat.value as ToolCategory).length
+                      : null;
+                  return (
+                    <button
+                      key={cat.value}
+                      onClick={() => setSelectedCategory(cat.value)}
+                      aria-pressed={active}
+                      className={`h-8 px-3 rounded-lg text-sm transition-colors flex items-center gap-1.5 ${active
+                        ? 'bg-[hsl(var(--color-foreground))] text-[hsl(var(--color-background))]'
+                        : 'text-[hsl(var(--color-muted-foreground))] hover:bg-[hsl(var(--color-muted))] hover:text-[hsl(var(--color-foreground))]'
+                        }`}
+                    >
+                      {cat.icon}
+                      {cat.label}
+                      {count !== null && (
+                        <span className="font-mono text-xs tabular-nums opacity-60">{count}</span>
+                      )}
+                    </button>
+                  );
+                })}
               </div>
 
               {/* Clear Filters */}
@@ -214,7 +205,7 @@ export default function ToolsPageClient({ locale, localizedToolContent }: ToolsP
                   variant="ghost"
                   size="sm"
                   onClick={handleClearFilters}
-                  className="ml-auto text-sm text-[hsl(var(--color-muted-foreground))]"
+                  className="md:ml-auto text-[hsl(var(--color-muted-foreground))]"
                 >
                   {t('toolsPage.clearAll')}
                 </Button>
@@ -222,7 +213,7 @@ export default function ToolsPageClient({ locale, localizedToolContent }: ToolsP
             </div>
 
             {/* Results Count */}
-            <div className="mb-6 px-2">
+            <div className="mb-6">
               <p className="text-sm text-[hsl(var(--color-muted-foreground))]">
                 {selectedCategory === 'favorites'
                   ? `${filteredTools.length} ${t('tools.favorite.title').toLowerCase()}`
@@ -254,36 +245,32 @@ export default function ToolsPageClient({ locale, localizedToolContent }: ToolsP
               )
             ) : selectedCategory === 'favorites' ? (
               // Empty favorites state
-              <Card className="p-16 text-center glass-card border-dashed border-2">
+              <Card className="p-16 text-center border-dashed">
                 <div className="max-w-md mx-auto flex flex-col items-center">
-                  <div className="w-20 h-20 bg-amber-100 dark:bg-amber-900/30 rounded-full flex items-center justify-center mb-6">
-                    <Star className="h-10 w-10 text-amber-500" aria-hidden="true" />
-                  </div>
-                  <h3 className="text-xl font-bold text-[hsl(var(--color-foreground))] mb-2">
+                  <Star className="h-6 w-6 mb-4 text-[hsl(var(--color-muted-foreground))]" strokeWidth={1.5} aria-hidden="true" />
+                  <h3 className="text-lg font-medium text-[hsl(var(--color-foreground))] mb-1">
                     {t('tools.favorite.empty')}
                   </h3>
-                  <p className="text-[hsl(var(--color-muted-foreground))] mb-8">
+                  <p className="text-sm text-[hsl(var(--color-muted-foreground))] mb-6">
                     {t('tools.favorite.hint')}
                   </p>
-                  <Button variant="outline" onClick={() => setSelectedCategory('all')} className="px-8">
+                  <Button variant="outline" onClick={() => setSelectedCategory('all')} >
                     {t('toolsPage.allTools')}
                   </Button>
                 </div>
               </Card>
             ) : (
               // No results
-              <Card className="p-16 text-center glass-card border-dashed border-2">
+              <Card className="p-16 text-center border-dashed">
                 <div className="max-w-md mx-auto flex flex-col items-center">
-                  <div className="w-20 h-20 bg-[hsl(var(--color-muted))] rounded-full flex items-center justify-center mb-6">
-                    <Search className="h-10 w-10 text-[hsl(var(--color-muted-foreground))]" aria-hidden="true" />
-                  </div>
-                  <h3 className="text-xl font-bold text-[hsl(var(--color-foreground))] mb-2">
+                  <Search className="h-6 w-6 mb-4 text-[hsl(var(--color-muted-foreground))]" strokeWidth={1.5} aria-hidden="true" />
+                  <h3 className="text-lg font-medium text-[hsl(var(--color-foreground))] mb-1">
                     {t('toolsPage.noToolsFound')}
                   </h3>
-                  <p className="text-[hsl(var(--color-muted-foreground))] mb-8">
+                  <p className="text-sm text-[hsl(var(--color-muted-foreground))] mb-6">
                     {t('tools.search.noResults', { query: searchQuery })}
                   </p>
-                  <Button variant="outline" onClick={handleClearFilters} className="px-8">
+                  <Button variant="outline" onClick={handleClearFilters} >
                     {t('toolsPage.clearFilters')}
                   </Button>
                 </div>

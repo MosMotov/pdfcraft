@@ -1,6 +1,7 @@
 'use client';
 
 import React, { useState, useCallback, useRef, useEffect } from 'react';
+import { FileText, FolderOpen, ImagePlus, X } from 'lucide-react';
 import { useTranslations } from 'next-intl';
 import { FileUploader } from '../FileUploader';
 import { Button } from '@/components/ui/Button';
@@ -78,7 +79,7 @@ export function SignPDFTool({ className = '' }: SignPDFToolProps) {
 
   const handleSignatureExtracted = useCallback((res: { blob: Blob; dataUrl: string; name: string }) => {
     setSavedSignatureCount(getSavedSignatures().length);
-    setToastMessage(`签名“${res.name}”已成功存入签名库！您可以在工具栏的签名笔或签名库中直接使用。`);
+    setToastMessage(`签名“${res.name}”已存入签名库。您可以在工具栏的签名笔或签名库中直接使用。`);
     setTimeout(() => setToastMessage(null), 6000);
   }, []);
 
@@ -115,9 +116,9 @@ export function SignPDFTool({ className = '' }: SignPDFToolProps) {
     if (iframeRef.current?.contentWindow && (iframeRef.current.contentWindow as any).pdfcraftImportSignature) {
       const blob = dataUrlToBlob(loaded.dataUrl);
       await (iframeRef.current.contentWindow as any).pdfcraftImportSignature(blob, saved.name);
-      setToastMessage(`签名“${saved.name}”已成功导入并在当前文档激活！可在页面点击放置并拖动边角自由缩放。`);
+      setToastMessage(`签名“${saved.name}”已导入并在当前文档激活。可在页面点击放置并拖动边角自由缩放。`);
     } else {
-      setToastMessage(`签名“${saved.name}”已存入签名库！打开 PDF 后即可随时选用盖章。`);
+      setToastMessage(`签名“${saved.name}”已存入签名库。打开 PDF 后即可随时选用盖章。`);
     }
     setTimeout(() => setToastMessage(null), 6000);
   }, []);
@@ -311,22 +312,22 @@ export function SignPDFTool({ className = '' }: SignPDFToolProps) {
   return (
     <div className={`space-y-6 ${className}`.trim()}>
       {/* Quick Action Header: Signature Extractor & Library */}
-      <div className="flex flex-wrap items-center justify-between gap-4 p-4 bg-gradient-to-r from-blue-50/90 via-indigo-50/80 to-sky-50/80 border border-blue-200 rounded-[var(--radius-lg)] shadow-xs">
+      <div className="flex flex-wrap items-center justify-between gap-4 p-4 bg-[hsl(var(--color-card))] border border-[hsl(var(--color-border))] rounded-[var(--radius-lg)]">
         <div className="flex items-center gap-3">
-          <div className="w-10 h-10 rounded-full bg-blue-600 text-white flex items-center justify-center shadow-sm flex-shrink-0">
+          <div className="w-10 h-10 rounded-lg bg-[hsl(var(--color-muted))] text-[hsl(var(--color-muted-foreground))] flex items-center justify-center flex-shrink-0">
             <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15.232 5.232l3.536 3.536m-2.036-5.036a2.5 2.5 0 113.536 3.536L6.5 21.036H3v-3.572L16.732 3.732z" />
             </svg>
           </div>
           <div>
-            <h3 className="text-sm font-semibold text-gray-900 flex items-center gap-2">
+            <h3 className="text-sm font-medium text-[hsl(var(--color-foreground))] flex items-center gap-2">
               <span>从已签署 PDF 提取签名 / 印章</span>
-              <span className="text-[10px] font-normal px-2 py-0.5 rounded-full bg-blue-100 text-blue-700">
+              <span className="text-xs font-normal text-[hsl(var(--color-muted-foreground))]">
                 支持 Adobe Acrobat
               </span>
             </h3>
-            <p className="text-xs text-gray-600 mt-0.5">
-              上传已签名的 PDF，智能识别笔迹或印章并剥离纸张白底，一键存入签名库随时使用。
+            <p className="text-xs text-[hsl(var(--color-muted-foreground))] mt-0.5">
+              上传已签名的 PDF，识别笔迹或印章并剥离纸张白底，存入签名库随时使用。
             </p>
           </div>
         </div>
@@ -344,11 +345,12 @@ export function SignPDFTool({ className = '' }: SignPDFToolProps) {
             variant="outline"
             size="sm"
             onClick={() => setIsLibraryOpen(true)}
-            className="text-xs bg-white hover:bg-gray-50 flex items-center gap-1.5"
+            className="text-xs flex items-center gap-1.5"
           >
-            <span>📂 签名库</span>
+            <FolderOpen className="w-4 h-4" />
+            <span>签名库</span>
             {savedSignatureCount > 0 && (
-              <span className="px-1.5 py-0.2 rounded-full text-[10px] bg-blue-100 text-blue-700 font-medium">
+              <span className="text-xs font-mono tabular-nums text-[hsl(var(--color-muted-foreground))]">
                 {savedSignatureCount}
               </span>
             )}
@@ -358,18 +360,19 @@ export function SignPDFTool({ className = '' }: SignPDFToolProps) {
             variant="outline"
             size="sm"
             onClick={() => imageInputRef.current?.click()}
-            className="text-xs bg-white hover:bg-gray-50 flex items-center gap-1.5 border-blue-300 text-blue-700"
+            className="text-xs flex items-center gap-1.5"
           >
-            <span>🖼️ 导入图片签名</span>
+            <ImagePlus className="w-4 h-4" />
+            <span>导入图片签名</span>
           </Button>
 
           <Button
             variant="primary"
             size="sm"
             onClick={() => setIsExtractorOpen(true)}
-            className="text-xs flex items-center gap-1.5 shadow-sm bg-blue-600 hover:bg-blue-700"
+            className="text-xs flex items-center gap-1.5"
           >
-            <svg className="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-8l-4-4m0 0L8 8m4-4v12" />
             </svg>
             <span>从 PDF 提取</span>
@@ -379,9 +382,9 @@ export function SignPDFTool({ className = '' }: SignPDFToolProps) {
 
       {/* Toast Notification */}
       {toastMessage && (
-        <div className="p-3 bg-emerald-50 border border-emerald-200 text-emerald-800 text-sm rounded-[var(--radius-md)] flex items-center justify-between shadow-xs animate-in fade-in duration-200">
+        <div className="p-3 bg-green-500/10 border border-green-500/30 text-[hsl(var(--color-foreground))] text-sm rounded-[var(--radius-md)] flex items-center justify-between animate-in fade-in duration-200">
           <div className="flex items-center gap-2">
-            <svg className="w-5 h-5 text-emerald-600 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <svg className="w-4 h-4 text-green-600 dark:text-green-400 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" />
             </svg>
             <span>{toastMessage}</span>
@@ -389,9 +392,10 @@ export function SignPDFTool({ className = '' }: SignPDFToolProps) {
           <button
             type="button"
             onClick={() => setToastMessage(null)}
-            className="text-emerald-600 hover:text-emerald-900 text-xs px-2"
+            aria-label="关闭"
+            className="text-[hsl(var(--color-muted-foreground))] hover:text-[hsl(var(--color-foreground))] px-2"
           >
-            ✕
+            <X className="w-4 h-4" />
           </button>
         </div>
       )}
@@ -427,15 +431,14 @@ export function SignPDFTool({ className = '' }: SignPDFToolProps) {
           <Card variant="outlined">
             <div className="flex items-center justify-between">
               <div className="flex items-center gap-3">
-                <svg className="w-8 h-8 text-red-500" viewBox="0 0 24 24" fill="currentColor">
-                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6z" />
-                  <path d="M14 2v6h6" fill="white" />
-                </svg>
+                <div className="w-8 h-8 rounded-lg bg-[hsl(var(--color-muted))] flex items-center justify-center text-[hsl(var(--color-muted-foreground))]">
+                  <FileText className="w-4 h-4" />
+                </div>
                 <div>
                   <p className="text-sm font-medium text-[hsl(var(--color-foreground))]">
                     {signState.file.name}
                   </p>
-                  <p className="text-xs text-[hsl(var(--color-muted-foreground))]">
+                  <p className="slug">
                     {(signState.file.size / 1024 / 1024).toFixed(2)} MB
                   </p>
                 </div>
@@ -452,14 +455,14 @@ export function SignPDFTool({ className = '' }: SignPDFToolProps) {
           </Card>
 
           {/* Instructions */}
-          <Card variant="outlined" className="bg-blue-50 border-blue-200">
+          <Card variant="outlined" className="bg-[hsl(var(--color-muted))]">
             <div className="flex gap-3">
-              <svg className="w-5 h-5 text-blue-500 flex-shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <svg className="w-4 h-4 text-[hsl(var(--color-muted-foreground))] flex-shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
               </svg>
-              <div className="text-sm text-blue-700">
+              <div className="text-sm text-[hsl(var(--color-foreground))]">
                 <p className="font-medium mb-1">{tTools('signPdf.instructionsTitle') || 'How to Sign'}</p>
-                <ol className="list-decimal list-inside space-y-1 text-blue-600">
+                <ol className="list-decimal list-inside space-y-1 text-[hsl(var(--color-muted-foreground))]">
                   <li>{tTools('signPdf.instruction1') || '点击工具栏中的签名笔工具（或使用上方快捷导入图片/从 PDF 提取）'}</li>
                   <li>{tTools('signPdf.instruction2') || '选择手写绘制、输入文本，或直接上传现成的透明 PNG 图片签名'}</li>
                   <li>{tTools('signPdf.instruction3') || '在页面点击放置签名，可随意拖拽四角自由调整大小（Resize）与旋转'}</li>
@@ -476,7 +479,7 @@ export function SignPDFTool({ className = '' }: SignPDFToolProps) {
               ref={iframeRef}
               src={VIEWER_HTML}
               onLoad={handleIframeLoad}
-              className="w-full bg-gray-100"
+              className="w-full bg-[hsl(var(--color-muted))]"
               style={{ height: '600px', border: 'none' }}
               title="PDF Signature Editor"
             />

@@ -10,7 +10,7 @@ import { Card } from '@/components/ui/Card';
 import { compressPDF, type CompressionQuality, type CompressionAlgorithm } from '@/lib/pdf/processors/compress';
 import { useBatchProcessing, type BatchFile } from '@/lib/hooks/useBatchProcessing';
 import { loadPdfjs } from '@/lib/pdf/loader';
-import { Trash2, FileArchive, Check, AlertCircle, Loader2, X, Scaling, Eye, Sliders } from 'lucide-react';
+import { Trash2, FileArchive, Check, AlertCircle, Loader2, X, Scaling, Eye, Sliders, ChevronsLeftRight } from 'lucide-react';
 
 export interface CompressPDFToolProps {
   className?: string;
@@ -254,8 +254,8 @@ export function CompressPDFTool({ className = '' }: CompressPDFToolProps) {
 
       {/* Error Message */}
       {error && (
-        <div className="p-4 rounded-xl bg-red-50 dark:bg-red-950/20 border border-red-200 dark:border-red-900/50 text-red-700 dark:text-red-400">
-          <p className="text-sm font-semibold">{error}</p>
+        <div className="p-4 rounded-xl bg-red-500/10 border border-red-500/20 text-red-700 dark:text-red-400">
+          <p className="text-sm font-medium">{error}</p>
         </div>
       )}
 
@@ -263,7 +263,7 @@ export function CompressPDFTool({ className = '' }: CompressPDFToolProps) {
       {hasFiles && !singleFile && (
         <Card variant="outlined">
           <div className="flex items-center justify-between mb-4">
-            <h3 className="text-sm font-bold text-[hsl(var(--color-foreground))]">
+            <h3 className="text-sm font-medium text-[hsl(var(--color-foreground))]">
               {t('compress.waitingFiles', { count: files.length })}
             </h3>
             <Button variant="ghost" size="sm" onClick={handleClearFile} disabled={isProcessing}>
@@ -272,8 +272,8 @@ export function CompressPDFTool({ className = '' }: CompressPDFToolProps) {
           </div>
           <div className="space-y-2 max-h-40 overflow-y-auto">
             {files.map((bf) => (
-              <div key={bf.id} className="flex items-center justify-between p-3 bg-[hsl(var(--color-muted)/0.3)] border border-[hsl(var(--color-border))] rounded-xl">
-                <span className="text-xs font-semibold truncate max-w-sm">{bf.file.name}</span>
+              <div key={bf.id} className="flex items-center justify-between p-3 bg-[hsl(var(--color-muted))] border border-[hsl(var(--color-border))] rounded-lg">
+                <span className="text-xs font-medium truncate max-w-sm">{bf.file.name}</span>
                 {bf.status === 'completed' && bf.result && (
                   <DownloadButton
                     file={bf.result}
@@ -290,7 +290,7 @@ export function CompressPDFTool({ className = '' }: CompressPDFToolProps) {
           <div className="mt-4 space-y-4">
             {/* Quality Options */}
             <div className="space-y-2">
-              <label className="text-xs font-bold text-[hsl(var(--color-muted-foreground))] uppercase tracking-wider">
+              <label className="text-xs font-medium text-[hsl(var(--color-muted-foreground))]">
                 {t('compress.qualityTitle')}
               </label>
               <div className="grid grid-cols-4 gap-2">
@@ -299,10 +299,10 @@ export function CompressPDFTool({ className = '' }: CompressPDFToolProps) {
                     key={q}
                     onClick={() => setQuality(q)}
                     disabled={isProcessing}
-                    className={`py-2 px-3 rounded-xl text-xs font-bold transition-all border ${
+                    className={`py-2 px-3 rounded-lg text-xs font-medium transition-colors border ${
                       quality === q
                         ? 'border-[hsl(var(--color-primary))] bg-[hsl(var(--color-primary)/0.08)] text-[hsl(var(--color-foreground))]'
-                        : 'border-zinc-200 dark:border-zinc-800 bg-white/50 dark:bg-black/20 text-zinc-500'
+                        : 'border-[hsl(var(--color-border))] bg-[hsl(var(--color-card))] text-[hsl(var(--color-muted-foreground))] hover:text-[hsl(var(--color-foreground))]'
                     }`}
                   >
                     {q === 'low' && t('compress.qualityLow')}
@@ -316,7 +316,7 @@ export function CompressPDFTool({ className = '' }: CompressPDFToolProps) {
 
             {/* Algorithm Options */}
             <div className="space-y-2">
-              <label className="text-xs font-bold text-[hsl(var(--color-muted-foreground))] uppercase tracking-wider">
+              <label className="text-xs font-medium text-[hsl(var(--color-muted-foreground))]">
                 Compression Algorithm
               </label>
               <div className="grid grid-cols-3 gap-2">
@@ -325,10 +325,10 @@ export function CompressPDFTool({ className = '' }: CompressPDFToolProps) {
                     key={alg}
                     onClick={() => setAlgorithm(alg)}
                     disabled={isProcessing}
-                    className={`py-2 px-3 rounded-xl text-xs font-bold transition-all border ${
+                    className={`py-2 px-3 rounded-lg text-xs font-medium transition-colors border ${
                       algorithm === alg
                         ? 'border-[hsl(var(--color-primary))] bg-[hsl(var(--color-primary)/0.08)] text-[hsl(var(--color-foreground))]'
-                        : 'border-zinc-200 dark:border-zinc-800 bg-white/50 dark:bg-black/20 text-zinc-500'
+                        : 'border-[hsl(var(--color-border))] bg-[hsl(var(--color-card))] text-[hsl(var(--color-muted-foreground))] hover:text-[hsl(var(--color-foreground))]'
                     }`}
                   >
                     {alg.charAt(0).toUpperCase() + alg.slice(1)}
@@ -345,7 +345,7 @@ export function CompressPDFTool({ className = '' }: CompressPDFToolProps) {
                   checked={optimizeImages}
                   onChange={(e) => setOptimizeImages(e.target.checked)}
                   disabled={isProcessing}
-                  className="w-4 h-4 rounded border-zinc-300 text-[hsl(var(--color-primary))] focus:ring-[hsl(var(--color-primary))]"
+                  className="w-4 h-4 rounded border-[hsl(var(--color-border))] accent-[hsl(var(--color-primary))] focus:ring-[hsl(var(--color-primary))]"
                 />
                 <span className="text-sm">{t('compress.optimizeGraphics')}</span>
               </label>
@@ -355,7 +355,7 @@ export function CompressPDFTool({ className = '' }: CompressPDFToolProps) {
                   checked={removeMetadata}
                   onChange={(e) => setRemoveMetadata(e.target.checked)}
                   disabled={isProcessing}
-                  className="w-4 h-4 rounded border-zinc-300 text-[hsl(var(--color-primary))] focus:ring-[hsl(var(--color-primary))]"
+                  className="w-4 h-4 rounded border-[hsl(var(--color-border))] accent-[hsl(var(--color-primary))] focus:ring-[hsl(var(--color-primary))]"
                 />
                 <span className="text-sm">{t('compress.clearMetadata')}</span>
               </label>
@@ -365,7 +365,7 @@ export function CompressPDFTool({ className = '' }: CompressPDFToolProps) {
             <Button
               variant="primary"
               size="lg"
-              className="w-full font-bold shadow-lg"
+              className="w-full font-medium"
               onClick={handleCompress}
               disabled={!canCompress}
               loading={isProcessing}
@@ -382,15 +382,15 @@ export function CompressPDFTool({ className = '' }: CompressPDFToolProps) {
           
           {/* LEFT: Split screen live comparison */}
           <div className="lg:col-span-7 flex flex-col space-y-4">
-            <Card variant="outlined" className="p-4 bg-zinc-100 dark:bg-zinc-950 rounded-[2rem] flex flex-col justify-between shadow-inner h-full min-h-[480px]">
+            <Card variant="outlined" className="p-4 bg-[hsl(var(--color-muted))] rounded-2xl flex flex-col justify-between h-full min-h-[480px]">
               
-              <div className="flex items-center justify-between pb-3 border-b border-zinc-200 dark:border-zinc-800">
-                <span className="text-xs font-bold text-[hsl(var(--color-foreground))] flex items-center gap-1.5">
-                  <Eye className="w-4 h-4 text-zinc-400" />
+              <div className="flex items-center justify-between pb-3 border-b border-[hsl(var(--color-border))]">
+                <span className="text-xs font-medium text-[hsl(var(--color-foreground))] flex items-center gap-1.5">
+                  <Eye className="w-4 h-4 text-[hsl(var(--color-muted-foreground))]" />
                   {t('compress.sliderTooltip')}
                 </span>
-                <span className="text-[10px] text-zinc-400">
-                  {t('compress.qualityCompare', { quality: quality.toUpperCase() })}
+                <span className="text-xs text-[hsl(var(--color-muted-foreground))]">
+                  {t('compress.qualityCompare', { quality: quality.charAt(0).toUpperCase() + quality.slice(1) })}
                 </span>
               </div>
 
@@ -429,11 +429,11 @@ export function CompressPDFTool({ className = '' }: CompressPDFToolProps) {
 
                 {/* 3. Sliding split line */}
                 <div 
-                  className="absolute top-0 bottom-0 w-1 bg-amber-500 cursor-ew-resize z-20"
+                  className="absolute top-0 bottom-0 w-1 bg-white shadow-sm cursor-ew-resize z-20"
                   style={{ left: `${sliderPosition}%` }}
                 >
-                  <div className="absolute top-1/2 -translate-y-1/2 -translate-x-3 w-7.5 h-7.5 rounded-full bg-amber-500 border-2 border-white shadow flex items-center justify-center">
-                    <span className="text-[9px] font-black text-white">◀▶</span>
+                  <div className="absolute top-1/2 -translate-y-1/2 -translate-x-3.5 w-8 h-8 rounded-full bg-[hsl(var(--color-primary))] border-2 border-white shadow-sm flex items-center justify-center text-[hsl(var(--color-primary-foreground))]">
+                    <ChevronsLeftRight className="w-4 h-4" />
                   </div>
                 </div>
 
@@ -447,14 +447,13 @@ export function CompressPDFTool({ className = '' }: CompressPDFToolProps) {
                   className="absolute inset-0 opacity-0 cursor-ew-resize z-30"
                 />
 
-                {/* 4. WOW 3D refractive floating Magnifier loupe */}
+                {/* 4. Magnifier loupe */}
                 {magCoords.show && (
                   <div 
-                    className="absolute w-32 h-32 rounded-full border-4 border-white/80 bg-white shadow-[0_15px_35px_rgba(0,0,0,0.3)] z-40 pointer-events-none overflow-hidden"
+                    className="absolute w-32 h-32 rounded-full border-2 border-white bg-white shadow-lg z-40 pointer-events-none overflow-hidden"
                     style={{
                       left: magCoords.x - 64,
                       top: magCoords.y - 64,
-                      transform: 'perspective(400px) rotateX(4deg) translateZ(10px)',
                     }}
                   >
                     {/* Zoomed in Canvas snapshot reflection */}
@@ -467,8 +466,6 @@ export function CompressPDFTool({ className = '' }: CompressPDFToolProps) {
                         backgroundRepeat: 'no-repeat',
                       }}
                     />
-                    {/* Glass glare effect */}
-                    <div className="absolute inset-0 bg-gradient-to-tr from-white/10 via-transparent to-white/20" />
                   </div>
                 )}
 
@@ -477,24 +474,17 @@ export function CompressPDFTool({ className = '' }: CompressPDFToolProps) {
             </Card>
           </div>
 
-          {/* RIGHT: Controls & Physics Balance Beam */}
+          {/* RIGHT: controls and size/sharpness balance */}
           <div className="lg:col-span-5 flex flex-col space-y-6 justify-between">
-            <Card variant="default" className="p-6 rounded-[2rem] border border-white/20 dark:border-zinc-800/40 bg-white/40 dark:bg-black/30 backdrop-blur-md flex flex-col justify-between h-full shadow-xl">
+            <Card variant="default" className="p-6 rounded-2xl flex flex-col justify-between h-full">
               
               <div className="space-y-6">
                 
-                {/* 3D Physics Balance beam representation */}
-                <div className="flex flex-col items-center justify-center p-4 bg-zinc-900/35 border border-zinc-800 rounded-2xl relative overflow-hidden">
+                {/* Balance beam: file size vs sharpness */}
+                <div className="flex flex-col items-center justify-center p-4 bg-[hsl(var(--color-muted))] border border-[hsl(var(--color-border))] rounded-xl relative overflow-hidden">
                   
                   {/* Balancing Scale SVG */}
                   <svg className="w-full h-24" viewBox="0 0 200 80">
-                    <defs>
-                      <radialGradient id="weight-glow" cx="50%" cy="50%" r="50%">
-                        <stop offset="0%" stopColor="hsl(var(--color-primary))" stopOpacity="0.4" />
-                        <stop offset="100%" stopColor="hsl(var(--color-primary))" stopOpacity="0" />
-                      </radialGradient>
-                    </defs>
-                    
                     {/* Center stand column */}
                     <line x1="100" y1="20" x2="100" y2="70" stroke="#71717a" strokeWidth="4" />
                     <line x1="80" y1="70" x2="120" y2="70" stroke="#71717a" strokeWidth="6" strokeLinecap="round" />
@@ -504,7 +494,7 @@ export function CompressPDFTool({ className = '' }: CompressPDFToolProps) {
                       style={{ 
                         transform: `rotate(${getBalanceBeamRotation()}deg)`,
                         transformOrigin: '100px 30px',
-                        transition: 'transform 0.8s cubic-bezier(0.175, 0.885, 0.32, 1.275)'
+                        transition: 'transform 0.6s cubic-bezier(0.22, 1, 0.36, 1)'
                       }}
                     >
                       <line x1="30" y1="30" x2="170" y2="30" stroke="#a1a1aa" strokeWidth="3" />
@@ -518,8 +508,8 @@ export function CompressPDFTool({ className = '' }: CompressPDFToolProps) {
                         cx="30" 
                         cy="48" 
                         r={quality === 'low' ? 4 : quality === 'medium' ? 7 : quality === 'high' ? 10 : 13} 
-                        fill={quality === 'low' ? '#10b981' : '#f59e0b'} 
-                        className="transition-all duration-500"
+                        fill="#a1a1aa" 
+                        className="transition duration-500"
                       />
 
                       {/* Right pan assembly (visual quality details weight) */}
@@ -531,13 +521,13 @@ export function CompressPDFTool({ className = '' }: CompressPDFToolProps) {
                         cy="48" 
                         r={quality === 'low' ? 13 : quality === 'medium' ? 10 : quality === 'high' ? 7 : 4} 
                         fill="#3b82f6" 
-                        className="transition-all duration-500"
+                        className="transition duration-500"
                         opacity={quality === 'low' ? 0.3 : quality === 'medium' ? 0.6 : quality === 'high' ? 0.8 : 1.0}
                       />
                     </g>
                   </svg>
                   
-                  <div className="flex w-full justify-between px-6 text-[10px] font-bold text-zinc-400">
+                  <div className="flex w-full justify-between px-6 text-xs text-[hsl(var(--color-muted-foreground))]">
                     {t('compress.sizeShrink')}
                     {t('compress.pixelSharpness')}
                   </div>
@@ -545,19 +535,19 @@ export function CompressPDFTool({ className = '' }: CompressPDFToolProps) {
                 </div>
 
                 {/* Quality options */}
-                <div className="space-y-3.5">
-                  <label className="text-xs font-bold text-[hsl(var(--color-muted-foreground))] uppercase tracking-wider flex items-center gap-1.5">
+                <div className="space-y-4">
+                  <label className="text-xs font-medium text-[hsl(var(--color-muted-foreground))] flex items-center gap-1.5">
                     {t('compress.qualityTitle')}
                   </label>
-                  <div className="grid grid-cols-4 gap-1.5">
+                  <div className="grid grid-cols-4 gap-2">
                     {(['low', 'medium', 'high', 'maximum'] as CompressionQuality[]).map((q) => (
                       <button
                         key={q}
                         onClick={() => setQuality(q)}
-                        className={`py-2 rounded-xl text-xs font-extrabold transition-all border ${
+                        className={`py-2 rounded-lg text-xs font-medium transition-colors border ${
                           quality === q
                             ? 'border-[hsl(var(--color-primary))] bg-[hsl(var(--color-primary)/0.08)] text-[hsl(var(--color-foreground))]'
-                            : 'border-zinc-200 dark:border-zinc-800 bg-white/50 dark:bg-black/20 text-zinc-500'
+                            : 'border-[hsl(var(--color-border))] bg-[hsl(var(--color-card))] text-[hsl(var(--color-muted-foreground))] hover:text-[hsl(var(--color-foreground))]'
                         }`}
                       >
                         {q === 'low' && t('compress.qualityLow')}
@@ -567,7 +557,7 @@ export function CompressPDFTool({ className = '' }: CompressPDFToolProps) {
                       </button>
                     ))}
                   </div>
-                  <p className="text-[10px] text-zinc-400 leading-normal">
+                  <p className="text-xs text-[hsl(var(--color-muted-foreground))] leading-normal">
                     {quality === 'low' && t('compress.descLow')}
                     {quality === 'medium' && t('compress.descMedium')}
                     {quality === 'high' && t('compress.descHigh')}
@@ -582,7 +572,7 @@ export function CompressPDFTool({ className = '' }: CompressPDFToolProps) {
                       type="checkbox"
                       checked={optimizeImages}
                       onChange={(e) => setOptimizeImages(e.target.checked)}
-                      className="w-4 h-4 rounded border-zinc-300 text-[hsl(var(--color-primary))] focus:ring-[hsl(var(--color-primary))]"
+                      className="w-4 h-4 rounded border-[hsl(var(--color-border))] accent-[hsl(var(--color-primary))] focus:ring-[hsl(var(--color-primary))]"
                     />
                     {t('compress.optimizeGraphics')}
                   </label>
@@ -591,7 +581,7 @@ export function CompressPDFTool({ className = '' }: CompressPDFToolProps) {
                       type="checkbox"
                       checked={removeMetadata}
                       onChange={(e) => setRemoveMetadata(e.target.checked)}
-                      className="w-4 h-4 rounded border-zinc-300 text-[hsl(var(--color-primary))] focus:ring-[hsl(var(--color-primary))]"
+                      className="w-4 h-4 rounded border-[hsl(var(--color-border))] accent-[hsl(var(--color-primary))] focus:ring-[hsl(var(--color-primary))]"
                     />
                     {t('compress.clearMetadata')}
                   </label>
@@ -608,7 +598,7 @@ export function CompressPDFTool({ className = '' }: CompressPDFToolProps) {
                   <Button
                     variant="primary"
                     size="lg"
-                    className="flex-1 font-bold shadow-lg shadow-[hsl(var(--color-primary)/0.15)]"
+                    className="flex-1 font-medium"
                     onClick={handleCompress}
                     disabled={!canCompress}
                     loading={isProcessing}
@@ -637,11 +627,11 @@ export function CompressPDFTool({ className = '' }: CompressPDFToolProps) {
 
       {/* Download Zip Panel for Batch */}
       {allCompleted && !singleFile && (
-        <Card variant="default" className="p-6 rounded-[2rem] text-center space-y-4">
+        <Card variant="default" className="p-6 rounded-2xl text-center space-y-4">
           {t('compress.successTitle')}
           <div className="flex gap-2 justify-center">
             <Button variant="secondary" onClick={handleDownloadZip}>
-              <FileArchive className="w-4 h-4 mr-2" />
+              <FileArchive className="w-4 h-4" />
               {t('compress.zipDownload', { count: completedCount })}
             </Button>
           </div>
@@ -650,9 +640,9 @@ export function CompressPDFTool({ className = '' }: CompressPDFToolProps) {
 
       {/* Single download outcome */}
       {allCompleted && singleFile && completedCount > 0 && (
-        <Card variant="default" className="p-8 rounded-[2rem] text-center space-y-6 shadow-xl animate-in zoom-in-95 duration-300">
-          <div className="w-16 h-16 rounded-full bg-emerald-500/10 text-emerald-500 flex items-center justify-center mx-auto">
-            <svg className="w-8 h-8" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
+        <Card variant="default" className="p-8 rounded-2xl text-center space-y-6 animate-in fade-in duration-300">
+          <div className="w-12 h-12 rounded-full bg-green-500/10 text-green-600 dark:text-green-500 flex items-center justify-center mx-auto">
+            <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
               <path strokeLinecap="round" strokeLinejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
             </svg>
           </div>
@@ -668,7 +658,7 @@ export function CompressPDFTool({ className = '' }: CompressPDFToolProps) {
             <Button
               variant="secondary"
               size="lg"
-              className="font-bold"
+              className="font-medium"
               onClick={handleClearSingleFile}
             >
               {t('buttons.clear') || 'Clear'}
@@ -678,7 +668,7 @@ export function CompressPDFTool({ className = '' }: CompressPDFToolProps) {
               filename={`${singleFile.name.replace(/\.pdf$/i, '')}_compressed.pdf`}
               variant="primary"
               size="lg"
-              className="flex-1 font-bold shadow-lg"
+              className="flex-1 font-medium"
               showFileSize
             />
           </div>

@@ -48,7 +48,7 @@ export function OrganizeToolOptions({
       return (
         <div className="space-y-4">
           <div className="rounded-xl border border-border/70 bg-card p-4 space-y-3">
-            <label className="text-xs font-semibold text-muted-foreground uppercase tracking-wider block">
+            <label className="text-xs font-medium text-muted-foreground block">
               {isZh ? '拆分模式' : 'Split Mode'}
             </label>
             <div className="grid grid-cols-2 gap-2">
@@ -68,7 +68,7 @@ export function OrganizeToolOptions({
                       : 'border-border/60 hover:bg-muted/50 text-foreground'
                   }`}
                 >
-                  <span className="font-semibold">{m.label}</span>
+                  <span className="font-medium">{m.label}</span>
                   <span className="text-[10px] text-muted-foreground">{m.desc}</span>
                 </button>
               ))}
@@ -96,7 +96,7 @@ export function OrganizeToolOptions({
               <div className="space-y-1.5 pt-2">
                 <div className="flex justify-between text-xs">
                   <span className="font-medium text-foreground">{isZh ? '每隔几页拆为一个文档' : 'Pages Per Chunk'}</span>
-                  <span className="font-semibold text-primary">{splitCount} {isZh ? '页' : 'pages'}</span>
+                  <span className="font-medium text-primary">{splitCount} {isZh ? '页' : 'pages'}</span>
                 </div>
                 <input
                   type="range"
@@ -146,7 +146,7 @@ export function OrganizeToolOptions({
       return (
         <div className="space-y-4">
           <div className="rounded-xl border border-border/70 bg-card p-4 space-y-3">
-            <label className="text-xs font-semibold text-muted-foreground uppercase tracking-wider block">
+            <label className="text-xs font-medium text-muted-foreground block">
               {isZh ? '分割方向与比例' : 'Divide Direction & Ratio'}
             </label>
             <div className="grid grid-cols-2 gap-2">
@@ -176,7 +176,7 @@ export function OrganizeToolOptions({
             <div className="space-y-1.5 pt-2">
               <div className="flex justify-between text-xs">
                 <span>{isZh ? '分割线位置' : 'Split Ratio'}</span>
-                <span className="font-semibold text-primary">{Math.round(splitRatio * 100)}%</span>
+                <span className="font-medium text-primary">{Math.round(splitRatio * 100)}%</span>
               </div>
               <input
                 type="range"
@@ -201,7 +201,7 @@ export function OrganizeToolOptions({
       return (
         <div className="space-y-4">
           <div className="rounded-xl border border-border/70 bg-card p-4 space-y-3">
-            <label className="text-xs font-semibold text-muted-foreground uppercase tracking-wider block">
+            <label className="text-xs font-medium text-muted-foreground block">
               {isZh ? '单页拼接排列' : 'Combine Direction'}
             </label>
             <div className="grid grid-cols-2 gap-2">
@@ -231,7 +231,7 @@ export function OrganizeToolOptions({
             <div className="space-y-1.5 pt-2">
               <div className="flex justify-between text-xs">
                 <span>{isZh ? '页面间距' : 'Page Spacing'}</span>
-                <span className="font-semibold text-primary">{spacing} pt</span>
+                <span className="font-medium text-primary">{spacing} pt</span>
               </div>
               <input
                 type="range"
@@ -268,7 +268,7 @@ export function OrganizeToolOptions({
       return (
         <div className="space-y-4">
           <div className="rounded-xl border border-border/70 bg-card p-4 space-y-3">
-            <label className="text-xs font-semibold text-muted-foreground uppercase tracking-wider block">
+            <label className="text-xs font-medium text-muted-foreground block">
               {isZh ? '网格行列设置' : 'Grid Dimensions'}
             </label>
             <div className="grid grid-cols-2 gap-3">
@@ -298,7 +298,7 @@ export function OrganizeToolOptions({
             <div className="space-y-1.5 pt-2">
               <div className="flex justify-between text-xs">
                 <span>{isZh ? '页边距' : 'Page Margin'}</span>
-                <span className="font-semibold text-primary">{margin} pt</span>
+                <span className="font-medium text-primary">{margin} pt</span>
               </div>
               <input
                 type="range"
@@ -312,7 +312,7 @@ export function OrganizeToolOptions({
             <div className="space-y-1.5 pt-2">
               <div className="flex justify-between text-xs">
                 <span>{isZh ? '单元格间距' : 'Grid Spacing'}</span>
-                <span className="font-semibold text-primary">{spacing} pt</span>
+                <span className="font-medium text-primary">{spacing} pt</span>
               </div>
               <input
                 type="range"
@@ -338,7 +338,7 @@ export function OrganizeToolOptions({
       return (
         <div className="space-y-4">
           <div className="rounded-xl border border-border/70 bg-card p-4 space-y-3">
-            <label className="text-xs font-semibold text-muted-foreground uppercase tracking-wider block">
+            <label className="text-xs font-medium text-muted-foreground block">
               {isZh ? '小册子装订拼版' : 'Booklet Layout'}
             </label>
             <div className="space-y-2">
@@ -391,7 +391,7 @@ export function OrganizeToolOptions({
             <div className="space-y-1.5 pt-2">
               <div className="flex justify-between text-xs">
                 <span>{isZh ? '装订缝留白 (Padding)' : 'Gutter Padding'}</span>
-                <span className="font-semibold text-primary">{padding} pt</span>
+                <span className="font-medium text-primary">{padding} pt</span>
               </div>
               <input
                 type="range"
@@ -415,7 +415,7 @@ export function OrganizeToolOptions({
       return (
         <div className="space-y-4">
           <div className="rounded-xl border border-border/70 bg-card p-4 space-y-3">
-            <label className="text-xs font-semibold text-muted-foreground uppercase tracking-wider block">
+            <label className="text-xs font-medium text-muted-foreground block">
               {isZh ? '证件照平铺冲印拼版' : 'Photo Prepress Tiling'}
             </label>
             <div className="space-y-2">
@@ -444,7 +444,7 @@ export function OrganizeToolOptions({
             <div className="space-y-1.5 pt-2">
               <div className="flex justify-between text-xs">
                 <span>{isZh ? '裁切线间距' : 'Cutting Gap'}</span>
-                <span className="font-semibold text-primary">{gapPt} pt</span>
+                <span className="font-medium text-primary">{gapPt} pt</span>
               </div>
               <input
                 type="range"
@@ -470,7 +470,7 @@ export function OrganizeToolOptions({
       return (
         <div className="space-y-4">
           <div className="rounded-xl border border-border/70 bg-card p-4 space-y-3">
-            <label className="text-xs font-semibold text-muted-foreground uppercase tracking-wider block">
+            <label className="text-xs font-medium text-muted-foreground block">
               {isZh ? '无损切片裁剪范围' : 'Lossless Slicer Area'}
             </label>
             <div className="grid grid-cols-2 gap-3 text-xs">
@@ -535,7 +535,7 @@ export function OrganizeToolOptions({
       return (
         <div className="space-y-4">
           <div className="rounded-xl border border-border/70 bg-card p-4 space-y-3">
-            <label className="text-xs font-semibold text-muted-foreground uppercase tracking-wider block">
+            <label className="text-xs font-medium text-muted-foreground block">
               {isZh ? '证件拼排参数' : 'ID Composer Options'}
             </label>
             <div className="space-y-1.5">
@@ -587,13 +587,13 @@ export function OrganizeToolOptions({
       return (
         <div className="space-y-4">
           <div className="rounded-xl border border-border/70 bg-card p-4 space-y-3">
-            <label className="text-xs font-semibold text-muted-foreground uppercase tracking-wider block">
+            <label className="text-xs font-medium text-muted-foreground block">
               {isZh ? '双栏文献重排参数' : 'Two-Column Reflow'}
             </label>
             <div className="space-y-1.5">
               <div className="flex justify-between text-xs">
                 <span>{isZh ? '中缝分栏位置' : 'Middle Gap Ratio'}</span>
-                <span className="font-semibold text-primary">{Math.round(middleGapRatio * 100)}%</span>
+                <span className="font-medium text-primary">{Math.round(middleGapRatio * 100)}%</span>
               </div>
               <input
                 type="range"
@@ -630,12 +630,12 @@ export function OrganizeToolOptions({
       return (
         <div className="space-y-4">
           <div className="rounded-xl border border-border/70 bg-card p-4 space-y-3">
-            <label className="text-xs font-semibold text-muted-foreground uppercase tracking-wider block">
+            <label className="text-xs font-medium text-muted-foreground block">
               {isZh ? '书脊厚度装订计算器' : 'Spine Bookbinder'}
             </label>
             <div className="p-3 rounded-lg bg-primary/10 border border-primary/20 flex justify-between items-center text-xs">
               <span className="font-medium text-primary">{isZh ? '预计书脊厚度' : 'Estimated Spine Width'}:</span>
-              <span className="font-mono text-base font-bold text-primary">{spineThicknessMm} mm</span>
+              <span className="font-mono text-base font-medium text-primary">{spineThicknessMm} mm</span>
             </div>
             <div className="space-y-1.5">
               <label className="text-xs text-foreground font-medium">{isZh ? '书名 (印于书脊)' : 'Book Title'}</label>
@@ -683,7 +683,7 @@ export function OrganizeToolOptions({
       return (
         <div className="space-y-4">
           <div className="rounded-xl border border-border/70 bg-card p-4 space-y-3">
-            <label className="text-xs font-semibold text-muted-foreground uppercase tracking-wider block">
+            <label className="text-xs font-medium text-muted-foreground block">
               {isZh ? '统一页面尺寸参数' : 'Uniform Page Resizer'}
             </label>
             <div className="space-y-1.5">
@@ -735,7 +735,7 @@ export function OrganizeToolOptions({
       return (
         <div className="space-y-4">
           <div className="rounded-xl border border-border/70 bg-card p-4 space-y-3">
-            <label className="text-xs font-semibold text-muted-foreground uppercase tracking-wider block">
+            <label className="text-xs font-medium text-muted-foreground block">
               {isZh ? '随笔画板扩展区' : 'Scratchpad Extension'}
             </label>
             <div className="space-y-1.5">
@@ -788,7 +788,7 @@ export function OrganizeToolOptions({
             <div className="space-y-1.5 pt-2">
               <div className="flex justify-between text-xs">
                 <span>{isZh ? '扩展区宽度 (pt)' : 'Pad Width (pt)'}</span>
-                <span className="font-semibold text-primary">{padSize} pt</span>
+                <span className="font-medium text-primary">{padSize} pt</span>
               </div>
               <input
                 type="range"
@@ -813,7 +813,7 @@ export function OrganizeToolOptions({
       return (
         <div className="space-y-4">
           <div className="rounded-xl border border-border/70 bg-card p-4 space-y-3">
-            <label className="text-xs font-semibold text-muted-foreground uppercase tracking-wider block">
+            <label className="text-xs font-medium text-muted-foreground block">
               {isZh ? '目录生成选项' : 'Table of Contents'}
             </label>
             <div className="space-y-1.5">
@@ -872,7 +872,7 @@ export function OrganizeToolOptions({
       return (
         <div className="space-y-4">
           <div className="rounded-xl border border-border/70 bg-card p-4 space-y-3">
-            <label className="text-xs font-semibold text-muted-foreground uppercase tracking-wider block">
+            <label className="text-xs font-medium text-muted-foreground block">
               {isZh ? '添加书签/大纲项' : 'Add Bookmark'}
             </label>
             <div className="space-y-1.5">
@@ -925,7 +925,7 @@ export function OrganizeToolOptions({
       return (
         <div className="space-y-4">
           <div className="rounded-xl border border-border/70 bg-card p-4 space-y-3">
-            <label className="text-xs font-semibold text-muted-foreground uppercase tracking-wider block">
+            <label className="text-xs font-medium text-muted-foreground block">
               {isZh ? '编辑 PDF 元数据' : 'Edit PDF Metadata'}
             </label>
             <div className="space-y-2 text-xs">
@@ -989,7 +989,7 @@ export function OrganizeToolOptions({
       return (
         <div className="space-y-4">
           <div className="rounded-xl border border-border/70 bg-card p-4 space-y-3">
-            <label className="text-xs font-semibold text-muted-foreground uppercase tracking-wider block">
+            <label className="text-xs font-medium text-muted-foreground block">
               {isZh ? '页面组织与排序参数' : 'Page Organization Settings'}
             </label>
             <div className="space-y-2">
@@ -1006,9 +1006,9 @@ export function OrganizeToolOptions({
                     key={m.id}
                     type="button"
                     onClick={() => onChange('sortMode', m.id)}
-                    className={`py-1.5 px-2.5 rounded-lg border text-left font-medium transition-all ${
+                    className={`py-1.5 px-2.5 rounded-lg border text-left font-medium transition ${
                       sortMode === m.id
-                        ? 'border-primary bg-primary/10 text-primary font-bold'
+                        ? 'border-primary bg-primary/10 text-primary font-medium'
                         : 'border-border text-muted-foreground hover:bg-muted'
                     }`}
                   >
@@ -1068,7 +1068,7 @@ export function OrganizeToolOptions({
       return (
         <div className="space-y-4">
           <div className="rounded-xl border border-border/70 bg-card p-4 space-y-3">
-            <label className="text-xs font-semibold text-muted-foreground uppercase tracking-wider block">
+            <label className="text-xs font-medium text-muted-foreground block">
               {isZh ? '多功能综合任务流水线' : 'Multi-Task Batch Pipeline'}
             </label>
             <div className="space-y-2 text-xs">
@@ -1133,7 +1133,7 @@ export function OrganizeToolOptions({
       return (
         <div className="space-y-4">
           <div className="rounded-xl border border-border/70 bg-card p-4 space-y-3">
-            <label className="text-xs font-semibold text-muted-foreground uppercase tracking-wider block">
+            <label className="text-xs font-medium text-muted-foreground block">
               {isZh ? '自定义旋转参数' : 'Custom Rotation Settings'}
             </label>
 
@@ -1146,9 +1146,9 @@ export function OrganizeToolOptions({
                     key={deg}
                     type="button"
                     onClick={() => onChange('angle', deg)}
-                    className={`py-1.5 rounded-lg border text-center font-medium transition-all ${
+                    className={`py-1.5 rounded-lg border text-center font-medium transition ${
                       angle === deg
-                        ? 'border-primary bg-primary/10 text-primary font-bold'
+                        ? 'border-primary bg-primary/10 text-primary font-medium'
                         : 'border-border text-muted-foreground hover:bg-muted'
                     }`}
                   >
@@ -1162,7 +1162,7 @@ export function OrganizeToolOptions({
             <div className="space-y-1 pt-1">
               <div className="flex justify-between text-xs">
                 <span className="text-muted-foreground">{isZh ? '精确连续角度微调' : 'Fine-Tune Angle'}</span>
-                <span className="text-primary font-bold">{angle}°</span>
+                <span className="text-primary font-medium">{angle}°</span>
               </div>
               <input
                 type="range"
@@ -1185,9 +1185,9 @@ export function OrganizeToolOptions({
                   key={d.id}
                   type="button"
                   onClick={() => onChange('direction', d.id)}
-                  className={`py-1.5 px-2 rounded-lg border text-center font-medium transition-all ${
+                  className={`py-1.5 px-2 rounded-lg border text-center font-medium transition ${
                     direction === d.id
-                      ? 'border-primary bg-primary/10 text-primary font-bold'
+                      ? 'border-primary bg-primary/10 text-primary font-medium'
                       : 'border-border text-muted-foreground hover:bg-muted'
                   }`}
                 >
@@ -1210,9 +1210,9 @@ export function OrganizeToolOptions({
                     key={s.id}
                     type="button"
                     onClick={() => onChange('scope', s.id)}
-                    className={`py-1.5 px-2 rounded-lg border text-center font-medium transition-all ${
+                    className={`py-1.5 px-2 rounded-lg border text-center font-medium transition ${
                       scope === s.id
-                        ? 'border-primary bg-primary/10 text-primary font-bold'
+                        ? 'border-primary bg-primary/10 text-primary font-medium'
                         : 'border-border text-muted-foreground hover:bg-muted'
                     }`}
                   >
@@ -1247,7 +1247,7 @@ export function OrganizeToolOptions({
       return (
         <div className="space-y-4">
           <div className="rounded-xl border border-border/70 bg-card p-4 space-y-3">
-            <label className="text-xs font-semibold text-muted-foreground uppercase tracking-wider block">
+            <label className="text-xs font-medium text-muted-foreground block">
               {isZh ? '覆叠与垫底图层参数' : 'Overlay & Underlay Settings'}
             </label>
 
@@ -1263,9 +1263,9 @@ export function OrganizeToolOptions({
                     key={m.id}
                     type="button"
                     onClick={() => onChange('mode', m.id)}
-                    className={`py-2 px-2.5 rounded-lg border text-center font-medium transition-all ${
+                    className={`py-2 px-2.5 rounded-lg border text-center font-medium transition ${
                       mode === m.id
-                        ? 'border-primary bg-primary/10 text-primary font-bold'
+                        ? 'border-primary bg-primary/10 text-primary font-medium'
                         : 'border-border text-muted-foreground hover:bg-muted'
                     }`}
                   >
@@ -1279,7 +1279,7 @@ export function OrganizeToolOptions({
             <div className="space-y-1 pt-1">
               <div className="flex justify-between text-xs">
                 <span className="text-muted-foreground">{isZh ? '图层不透明度' : 'Layer Opacity'}</span>
-                <span className="text-primary font-bold">{opacity}%</span>
+                <span className="text-primary font-medium">{opacity}%</span>
               </div>
               <input
                 type="range"
@@ -1296,7 +1296,7 @@ export function OrganizeToolOptions({
             <div className="space-y-1 pt-1">
               <div className="flex justify-between text-xs">
                 <span className="text-muted-foreground">{isZh ? '图层缩放比例' : 'Layer Scale'}</span>
-                <span className="text-primary font-bold">{scale}%</span>
+                <span className="text-primary font-medium">{scale}%</span>
               </div>
               <input
                 type="range"
@@ -1345,7 +1345,7 @@ export function OrganizeToolOptions({
       return (
         <div className="space-y-4">
           <div className="rounded-xl border border-border/70 bg-card p-4 space-y-3">
-            <label className="text-xs font-semibold text-muted-foreground uppercase tracking-wider block">
+            <label className="text-xs font-medium text-muted-foreground block">
               {isZh ? '文档差异对比规则' : 'Document Comparison Rules'}
             </label>
 
@@ -1362,9 +1362,9 @@ export function OrganizeToolOptions({
                     key={m.id}
                     type="button"
                     onClick={() => onChange('compareMode', m.id)}
-                    className={`py-1.5 px-1.5 rounded-lg border text-center font-medium transition-all ${
+                    className={`py-1.5 px-1.5 rounded-lg border text-center font-medium transition ${
                       compareMode === m.id
-                        ? 'border-primary bg-primary/10 text-primary font-bold'
+                        ? 'border-primary bg-primary/10 text-primary font-medium'
                         : 'border-border text-muted-foreground hover:bg-muted'
                     }`}
                   >

@@ -149,28 +149,26 @@ const InputNode: React.FC<InputNodeProps> = ({
     };
 
     const socketColor = isImageNode
-        ? { bg: '#10b981', border: '#059669', label: 'Images' }
-        : { bg: '#6366f1', border: '#4f46e5', label: 'PDF' };
+        ? { bg: '#5fa384', border: 'hsl(var(--color-card))', label: 'Images' }
+        : { bg: '#6b8fc9', border: 'hsl(var(--color-card))', label: 'PDF' };
 
     return (
         <div
-            className={`relative min-w-[280px] max-w-[340px] rounded-xl border-2 transition-all duration-200 bg-[hsl(var(--color-card))] shadow-md text-[hsl(var(--color-card-foreground))] ${
-                selected
-                    ? 'border-emerald-500 shadow-lg shadow-emerald-500/20'
-                    : 'border-emerald-200 dark:border-emerald-800/60 hover:border-emerald-400'
+            className={`relative min-w-[280px] max-w-[340px] rounded-xl border border-[hsl(var(--color-border))] transition-colors bg-[hsl(var(--color-card))] shadow-sm text-[hsl(var(--color-card-foreground))] ${
+                selected ? 'ring-2 ring-[hsl(var(--color-primary))]' : ''
             }`}
         >
             {/* Header Banner */}
-            <div className="flex items-center justify-between px-3.5 py-2.5 bg-gradient-to-r from-emerald-500/15 via-teal-500/10 to-transparent border-b border-emerald-100 dark:border-emerald-900/40 rounded-t-[10px]">
+            <div className="flex items-center justify-between px-3 py-2 border-b border-[hsl(var(--color-border))]">
                 <div className="flex items-center gap-2">
-                    <div className="p-1.5 rounded-lg bg-emerald-500 text-white shadow-sm">
+                    <div className="p-2 rounded-lg bg-[hsl(var(--color-muted))] text-[hsl(var(--color-muted-foreground))]">
                         {isImageNode ? <ImageIcon size={16} /> : <FileText size={16} />}
                     </div>
                     <div>
-                        <h4 className="text-xs font-semibold text-[hsl(var(--color-foreground))]">
+                        <h4 className="text-xs font-medium text-[hsl(var(--color-foreground))]">
                             {data.label || (isImageNode ? '图片输入 (Image Input)' : 'PDF 输入 (PDF Input)')}
                         </h4>
-                        <span className="text-[10px] font-medium text-emerald-600 dark:text-emerald-400">
+                        <span className="text-[10px] text-[hsl(var(--color-muted-foreground))]">
                             数据输入源 (Input Node)
                         </span>
                     </div>
@@ -182,24 +180,24 @@ const InputNode: React.FC<InputNodeProps> = ({
                             type="button"
                             onClick={handleClearAll}
                             title="清空已选文件"
-                            className="p-1 rounded text-muted-foreground hover:text-rose-500 hover:bg-rose-50 dark:hover:bg-rose-950/40 transition-colors"
+                            className="p-1 rounded-md text-muted-foreground hover:text-[hsl(var(--color-destructive))] hover:bg-[hsl(var(--color-muted))] transition-colors"
                         >
-                            <Trash2 size={13} />
+                            <Trash2 size={16} />
                         </button>
                     )}
                     <button
                         type="button"
                         onClick={handleDeleteNode}
                         title="删除节点"
-                        className="p-1 rounded text-muted-foreground hover:text-foreground hover:bg-black/5 dark:hover:bg-white/10 transition-colors"
+                        className="p-1 rounded-md text-muted-foreground hover:text-foreground hover:bg-[hsl(var(--color-muted))] transition-colors"
                     >
-                        <X size={13} />
+                        <X size={16} />
                     </button>
                 </div>
             </div>
 
             {/* Content Area */}
-            <div className="p-3 space-y-2.5">
+            <div className="p-3 space-y-2">
                 {/* Hidden File Input */}
                 <input
                     ref={fileInputRef}
@@ -219,8 +217,8 @@ const InputNode: React.FC<InputNodeProps> = ({
                 {files.length > 0 ? (
                     <div className="space-y-1.5">
                         <div className="flex items-center justify-between text-[11px] text-muted-foreground px-0.5">
-                            <span className="flex items-center gap-1 text-emerald-600 dark:text-emerald-400 font-medium">
-                                <CheckCircle2 size={12} /> 已加载 {files.length} 个文件
+                            <span className="flex items-center gap-1 text-[hsl(var(--color-foreground))]">
+                                <CheckCircle2 size={16} className="text-[hsl(var(--color-success))]" /> 已加载 {files.length} 个文件
                             </span>
                             <div className="flex items-center gap-2">
                                 <button
@@ -229,39 +227,39 @@ const InputNode: React.FC<InputNodeProps> = ({
                                         e.stopPropagation();
                                         window.dispatchEvent(new CustomEvent('workflow:open-preview'));
                                     }}
-                                    className="flex items-center gap-0.5 text-xs text-[hsl(var(--color-primary))] hover:underline cursor-pointer"
+                                    className="flex items-center gap-1 text-xs text-muted-foreground hover:text-foreground transition-colors cursor-pointer"
                                     title="打开实时预览窗口"
                                 >
-                                    <Eye size={11} /> 预览
+                                    <Eye size={16} /> 预览
                                 </button>
                                 <button
                                     type="button"
                                     onClick={() => fileInputRef.current?.click()}
-                                    className="flex items-center gap-0.5 text-xs text-emerald-600 dark:text-emerald-400 hover:underline cursor-pointer"
+                                    className="flex items-center gap-1 text-xs text-muted-foreground hover:text-foreground transition-colors cursor-pointer"
                                 >
-                                    <Plus size={11} /> 追加
+                                    <Plus size={16} /> 追加
                                 </button>
                             </div>
                         </div>
-                        <div className="space-y-1 max-h-[105px] overflow-y-auto pr-0.5">
+                        <div className="space-y-1 max-h-[104px] overflow-y-auto pr-0.5">
                             {files.map((file, idx) => (
                                 <div
                                     key={`${file.name}-${idx}`}
-                                    className="flex items-center justify-between gap-2 px-2 py-1.5 rounded-md bg-[hsl(var(--color-muted)/0.5)] border border-[hsl(var(--color-border))] text-[11px]"
+                                    className="flex items-center justify-between gap-2 px-2 py-1.5 rounded-md bg-[hsl(var(--color-muted))] text-[11px]"
                                 >
                                     <span className="truncate max-w-[155px] font-mono text-[11px]" title={file.name}>
                                         {file.name}
                                     </span>
                                     <div className="flex items-center gap-1.5 shrink-0">
-                                        <span className="text-[10px] text-muted-foreground">
+                                        <span className="text-[10px] font-mono tabular-nums text-muted-foreground">
                                             {formatFileSize(file.size)}
                                         </span>
                                         <button
                                             type="button"
                                             onClick={(e) => handleRemoveFile(idx, e)}
-                                            className="text-muted-foreground hover:text-rose-500 transition-colors p-0.5 cursor-pointer"
+                                            className="text-muted-foreground hover:text-[hsl(var(--color-destructive))] transition-colors p-0.5 cursor-pointer"
                                         >
-                                            <X size={11} />
+                                            <X size={16} />
                                         </button>
                                     </div>
                                 </div>
@@ -273,10 +271,10 @@ const InputNode: React.FC<InputNodeProps> = ({
                             onDragOver={handleDragOver}
                             onDragLeave={handleDragLeave}
                             onClick={() => fileInputRef.current?.click()}
-                            className={`cursor-pointer rounded border border-dashed py-1 px-2 text-center transition-all ${
+                            className={`cursor-pointer rounded-md border border-dashed py-1 px-2 text-center transition-colors ${
                                 isDragOver
-                                    ? 'border-emerald-500 bg-emerald-50/60 dark:bg-emerald-950/40'
-                                    : 'border-[hsl(var(--color-border))] hover:border-emerald-400 hover:bg-emerald-50/10 dark:hover:bg-emerald-950/10'
+                                    ? 'border-[hsl(var(--color-primary))] bg-[hsl(var(--color-primary)/0.05)]'
+                                    : 'border-[hsl(var(--color-border))] hover:bg-[hsl(var(--color-muted))]'
                             }`}
                         >
                             <span className="text-[10px] text-muted-foreground">
@@ -291,18 +289,18 @@ const InputNode: React.FC<InputNodeProps> = ({
                         onDragOver={handleDragOver}
                         onDragLeave={handleDragLeave}
                         onClick={() => fileInputRef.current?.click()}
-                        className={`cursor-pointer rounded-lg border border-dashed p-3 text-center transition-all ${
+                        className={`cursor-pointer rounded-lg border border-dashed p-3 text-center transition-colors ${
                             isDragOver
-                                ? 'border-emerald-500 bg-emerald-50/60 dark:bg-emerald-950/40 scale-[0.99]'
-                                : 'border-[hsl(var(--color-border))] hover:border-emerald-400 hover:bg-emerald-50/20 dark:hover:bg-emerald-950/20'
+                                ? 'border-[hsl(var(--color-primary))] bg-[hsl(var(--color-primary)/0.05)]'
+                                : 'border-[hsl(var(--color-border))] hover:bg-[hsl(var(--color-muted))]'
                         }`}
                     >
                         <div className="flex flex-col items-center justify-center gap-1.5 text-muted-foreground">
-                            <div className="p-2 rounded-full bg-emerald-100 dark:bg-emerald-900/50 text-emerald-600 dark:text-emerald-400">
+                            <div className="p-2 rounded-lg bg-[hsl(var(--color-muted))] text-[hsl(var(--color-muted-foreground))]">
                                 <Upload size={16} />
                             </div>
                             <div className="text-[11px] font-medium text-foreground">
-                                拖放文件至此，或 <span className="text-emerald-600 dark:text-emerald-400 underline">点击上传</span>
+                                拖放文件至此，或 <span className="text-[hsl(var(--color-foreground))] underline">点击上传</span>
                             </div>
                             <div className="text-[10px] text-muted-foreground">
                                 支持 {acceptedExtensions.join(', ')}
@@ -326,8 +324,8 @@ const InputNode: React.FC<InputNodeProps> = ({
                 }}
             />
             {/* Output Socket Label Badge */}
-            <div className="absolute right-2.5 bottom-1 text-[9px] font-mono text-muted-foreground pointer-events-none">
-                输出 ➔
+            <div className="absolute right-3 bottom-1 text-[10px] font-mono text-muted-foreground pointer-events-none">
+                输出
             </div>
         </div>
     );

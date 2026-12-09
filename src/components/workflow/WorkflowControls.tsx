@@ -149,8 +149,8 @@ export function WorkflowControls({
     const StatusIndicator = () => {
         if (executionState.status === 'running') {
             return (
-                <div className="flex items-center gap-1.5 px-2.5 py-1 bg-blue-500/10 text-blue-600 dark:text-blue-400 border border-blue-500/20 rounded-full text-xs font-medium whitespace-nowrap shrink-0">
-                    <Loader2 className="w-3.5 h-3.5 animate-spin" />
+                <div className="flex items-center gap-1.5 px-1 text-xs tabular-nums text-[hsl(var(--color-muted-foreground))] whitespace-nowrap shrink-0">
+                    <Loader2 className="w-4 h-4 animate-spin text-[hsl(var(--color-primary))]" />
                     <span>
                         {tWorkflow('running') || 'Running'} ({executionState.progress}%)
                     </span>
@@ -159,24 +159,24 @@ export function WorkflowControls({
         }
         if (executionState.status === 'complete') {
             return (
-                <div className="flex items-center gap-1.5 px-2.5 py-1 bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 border border-emerald-500/20 rounded-full text-xs font-medium whitespace-nowrap shrink-0">
-                    <CheckCircle className="w-3.5 h-3.5" />
+                <div className="flex items-center gap-1.5 px-1 text-xs text-[hsl(var(--color-muted-foreground))] whitespace-nowrap shrink-0">
+                    <CheckCircle className="w-4 h-4 text-[hsl(var(--color-success))]" />
                     <span>{tWorkflow('complete') || '已完成'}</span>
                 </div>
             );
         }
         if (executionState.status === 'error') {
             return (
-                <div className="flex items-center gap-1.5 px-2.5 py-1 bg-rose-500/10 text-rose-600 dark:text-rose-400 border border-rose-500/20 rounded-full text-xs font-medium whitespace-nowrap shrink-0">
-                    <XCircle className="w-3.5 h-3.5" />
+                <div className="flex items-center gap-1.5 px-1 text-xs text-[hsl(var(--color-muted-foreground))] whitespace-nowrap shrink-0">
+                    <XCircle className="w-4 h-4 text-[hsl(var(--color-destructive))]" />
                     <span>{tWorkflow('error') || '出错了'}</span>
                 </div>
             );
         }
         if (!validation.isValid) {
             return (
-                <div className="flex items-center gap-1.5 px-2.5 py-1 bg-amber-500/10 text-amber-600 dark:text-amber-400 border border-amber-500/20 rounded-full text-xs font-medium whitespace-nowrap shrink-0">
-                    <AlertCircle className="w-3.5 h-3.5" />
+                <div className="flex items-center gap-1.5 px-1 text-xs tabular-nums text-[hsl(var(--color-muted-foreground))] whitespace-nowrap shrink-0">
+                    <AlertCircle className="w-4 h-4 text-[hsl(var(--color-warning))]" />
                     <span>
                         {validation.errors.length} {tWorkflow('issues') || '个待处理'}
                     </span>
@@ -188,7 +188,7 @@ export function WorkflowControls({
 
     return (
         <div className="relative">
-            <div className="flex items-center justify-between px-3 py-2 bg-[hsl(var(--color-background))] border-b border-[hsl(var(--color-border))] min-h-[46px] gap-2 overflow-x-auto">
+            <div className="flex items-center justify-between px-3 py-2 bg-[hsl(var(--color-card))] border-b border-[hsl(var(--color-border))] min-h-12 gap-2 overflow-x-auto">
                 {/* Left: File input and execute */}
                 <div className="flex items-center gap-2 shrink-0">
                     {/* File selection */}
@@ -208,7 +208,7 @@ export function WorkflowControls({
                             disabled={isRunning}
                             className="h-8 px-2.5 text-xs whitespace-nowrap shrink-0"
                         >
-                            <Upload className="w-3.5 h-3.5 mr-1.5" />
+                            <Upload className="w-4 h-4 mr-1.5" />
                             {tWorkflow('selectFiles') || '选择文件'}
                         </Button>
                         {selectedFiles.length > 0 ? (
@@ -216,26 +216,25 @@ export function WorkflowControls({
                                 onClick={() => setShowFileListPanel(true)}
                                 disabled={isRunning}
                                 className={`
-                                    flex items-center gap-1.5 px-2.5 py-1 rounded-md text-xs
-                                    bg-[hsl(var(--color-primary)/0.1)] 
-                                    text-[hsl(var(--color-primary))]
-                                    hover:bg-[hsl(var(--color-primary)/0.2)]
+                                    flex items-center gap-1.5 h-8 px-2.5 rounded-lg text-xs
+                                    text-[hsl(var(--color-foreground))]
+                                    hover:bg-[hsl(var(--color-muted))]
                                     transition-colors whitespace-nowrap shrink-0
                                     ${isRunning ? 'opacity-50 cursor-not-allowed' : 'cursor-pointer'}
                                 `}
                                 title={tWorkflow('viewEditFiles') || '查看已选文件'}
                             >
-                                <span className="font-medium">
+                                <span className="tabular-nums">
                                     {selectedFiles.length} 个文件
                                 </span>
-                                <Edit2 className="w-3 h-3" />
+                                <Edit2 className="w-4 h-4 text-[hsl(var(--color-muted-foreground))]" />
                             </button>
                         ) : nodeFiles.length > 0 ? (
                             <div
-                                className="flex items-center gap-1.5 px-2.5 py-1 rounded-md bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 border border-emerald-500/20 text-xs font-medium cursor-default whitespace-nowrap shrink-0"
+                                className="flex items-center gap-1.5 px-2 text-xs tabular-nums text-[hsl(var(--color-muted-foreground))] cursor-default whitespace-nowrap shrink-0"
                                 title="源文件已载入画布输入卡片中，可直接执行"
                             >
-                                <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse" />
+                                <span className="w-1.5 h-1.5 rounded-full bg-[hsl(var(--color-success))]" />
                                 <span>输入卡片就绪 ({nodeFiles.length})</span>
                             </div>
                         ) : null}
@@ -250,9 +249,9 @@ export function WorkflowControls({
                         onClick={handleExecute}
                         disabled={!canExecute}
                         loading={isRunning}
-                        className="h-8 px-3 text-xs whitespace-nowrap shrink-0 font-medium shadow-sm"
+                        className="h-8 px-3 text-xs whitespace-nowrap shrink-0 font-medium"
                     >
-                        <Play className="w-3.5 h-3.5 mr-1.5 fill-current" />
+                        <Play className="w-4 h-4 mr-1.5 fill-current" />
                         {tWorkflow('execute') || '执行'}
                     </Button>
 
@@ -266,7 +265,7 @@ export function WorkflowControls({
                             className="h-8 px-2.5 text-xs whitespace-nowrap shrink-0"
                             title={tWorkflow('preview') || '实时预览'}
                         >
-                            <Eye className="w-3.5 h-3.5 mr-1.5 text-[hsl(var(--color-primary))]" />
+                            <Eye className="w-4 h-4 mr-1.5" />
                             <span>{tWorkflow('preview') || '预览'}</span>
                         </Button>
                     )}
@@ -277,9 +276,9 @@ export function WorkflowControls({
                             variant="outline"
                             size="sm"
                             onClick={onStop}
-                            className="h-8 px-2.5 text-xs text-rose-600 border-rose-300 hover:bg-rose-50 whitespace-nowrap shrink-0"
+                            className="h-8 px-2.5 text-xs text-[hsl(var(--color-destructive))] whitespace-nowrap shrink-0"
                         >
-                            <Square className="w-3.5 h-3.5 mr-1.5" />
+                            <Square className="w-4 h-4 mr-1.5" />
                             {tWorkflow('stop') || '停止'}
                         </Button>
                     )}
@@ -291,7 +290,7 @@ export function WorkflowControls({
                 {/* Right: Actions and Sidebar Toggles */}
                 <div className="flex items-center gap-1.5 shrink-0">
                     {/* Node count */}
-                    <span className="text-xs px-2 py-1 rounded bg-[hsl(var(--color-muted))] text-[hsl(var(--color-muted-foreground))] whitespace-nowrap shrink-0">
+                    <span className="text-xs px-2 font-mono tabular-nums text-[hsl(var(--color-muted-foreground))] whitespace-nowrap shrink-0">
                         {nodes.length} 节点
                     </span>
 
@@ -303,7 +302,7 @@ export function WorkflowControls({
                         disabled={nodes.length === 0}
                         className="h-8 px-2.5 text-xs whitespace-nowrap shrink-0"
                     >
-                        <Save className="w-3.5 h-3.5 mr-1.5" />
+                        <Save className="w-4 h-4 mr-1.5" />
                         {tCommon('buttons.save') || '保存'}
                     </Button>
 
@@ -321,7 +320,7 @@ export function WorkflowControls({
                         onClick={handleImportClick}
                         className="h-8 px-2.5 text-xs whitespace-nowrap shrink-0"
                     >
-                        <Download className="w-3.5 h-3.5 mr-1.5" />
+                        <Download className="w-4 h-4 mr-1.5" />
                         {tWorkflow('import') || '导入'}
                     </Button>
 
@@ -331,9 +330,9 @@ export function WorkflowControls({
                         size="sm"
                         onClick={onClear}
                         disabled={nodes.length === 0 || isRunning}
-                        className="h-8 px-2 text-xs text-rose-600 hover:text-rose-700 hover:bg-rose-50 dark:hover:bg-rose-950/30 whitespace-nowrap shrink-0"
+                        className="h-8 px-2 text-xs text-[hsl(var(--color-muted-foreground))] hover:text-[hsl(var(--color-destructive))] whitespace-nowrap shrink-0"
                     >
-                        <Trash2 className="w-3.5 h-3.5 mr-1" />
+                        <Trash2 className="w-4 h-4 mr-1" />
                         {tWorkflow('clear') || '清空'}
                     </Button>
 
@@ -344,8 +343,8 @@ export function WorkflowControls({
                                 onClick={onToggleRightSidebar}
                                 className={`p-1.5 rounded-md border transition-colors cursor-pointer ${
                                     !isRightSidebarCollapsed
-                                        ? 'bg-[hsl(var(--color-primary)/0.1)] text-[hsl(var(--color-primary))] border-[hsl(var(--color-primary)/0.3)]'
-                                        : 'text-[hsl(var(--color-muted-foreground))] hover:bg-[hsl(var(--color-muted))] border-transparent'
+                                        ? 'bg-[hsl(var(--color-muted))] text-[hsl(var(--color-foreground))] border-[hsl(var(--color-border))]'
+                                        : 'text-[hsl(var(--color-muted-foreground))] hover:text-[hsl(var(--color-foreground))] hover:bg-[hsl(var(--color-muted))] border-transparent'
                                 }`}
                                 title={isRightSidebarCollapsed ? '展开模板库 (宽画布模式)' : '收起模板库 (全景大画布)'}
                             >
@@ -358,12 +357,12 @@ export function WorkflowControls({
 
             {/* Floating Success Toast (Mac-style floating island, doesn't push down canvas) */}
             {executionState.status === 'complete' && executionState.outputFiles && executionState.outputFiles.length > 0 && !isDismissedSuccess && (
-                <div className="absolute top-3 left-1/2 -translate-x-1/2 z-30 flex items-center gap-2.5 px-3.5 py-1.5 bg-white/95 dark:bg-zinc-900/95 backdrop-blur-md border border-emerald-500/30 rounded-full shadow-lg shadow-emerald-500/10 text-xs whitespace-nowrap animate-in fade-in slide-in-from-top-2 duration-200">
-                    <div className="flex items-center gap-1.5 text-emerald-600 dark:text-emerald-400 font-medium">
-                        <CheckCircle className="w-3.5 h-3.5 text-emerald-500" />
+                <div className="absolute top-3 left-1/2 -translate-x-1/2 z-30 flex items-center gap-3 pl-3 pr-1.5 py-1.5 bg-[hsl(var(--color-card))] border border-[hsl(var(--color-border))] rounded-xl shadow-lg text-xs whitespace-nowrap animate-in fade-in slide-in-from-top-2 duration-200">
+                    <div className="flex items-center gap-1.5 text-[hsl(var(--color-foreground))] tabular-nums">
+                        <CheckCircle className="w-4 h-4 text-[hsl(var(--color-success))]" />
                         <span>工作流执行成功 ({executionState.outputFiles.length} 个产物)</span>
                     </div>
-                    <div className="h-3 w-px bg-zinc-200 dark:bg-zinc-700" />
+                    <div className="h-4 w-px bg-[hsl(var(--color-border))]" />
                     <div className="flex items-center gap-1.5">
                         {executionState.outputFiles.length > 1 ? (
                             <>
@@ -388,9 +387,9 @@ export function WorkflowControls({
                                             setIsZipping(false);
                                         }
                                     }}
-                                    className="flex items-center gap-1 px-2.5 py-1 rounded-full bg-emerald-600 hover:bg-emerald-700 text-white font-medium text-xs shadow-sm transition-colors cursor-pointer"
+                                    className="flex items-center gap-1.5 h-7 px-2.5 rounded-lg bg-[hsl(var(--color-primary))] hover:bg-[hsl(var(--color-primary-hover))] text-[hsl(var(--color-primary-foreground))] font-medium text-xs transition-colors cursor-pointer"
                                 >
-                                    {isZipping ? <Loader2 className="w-3 h-3 animate-spin" /> : <Archive className="w-3 h-3" />}
+                                    {isZipping ? <Loader2 className="w-4 h-4 animate-spin" /> : <Archive className="w-4 h-4" />}
                                     <span>打包 ZIP</span>
                                 </button>
                                 <button
@@ -401,9 +400,9 @@ export function WorkflowControls({
                                             saveBlobFile(blob, filename);
                                         });
                                     }}
-                                    className="flex items-center gap-1 px-2 py-1 rounded-full bg-zinc-100 hover:bg-zinc-200 dark:bg-zinc-800 dark:hover:bg-zinc-700 text-zinc-700 dark:text-zinc-200 text-xs transition-colors cursor-pointer"
+                                    className="flex items-center gap-1.5 h-7 px-2.5 rounded-lg border border-[hsl(var(--color-border))] hover:bg-[hsl(var(--color-muted))] text-[hsl(var(--color-foreground))] text-xs transition-colors cursor-pointer"
                                 >
-                                    <Download className="w-3 h-3" />
+                                    <Download className="w-4 h-4" />
                                     <span>分别下载</span>
                                 </button>
                             </>
@@ -415,18 +414,18 @@ export function WorkflowControls({
                                     let filename: string = item instanceof Blob ? `output_1.pdf` : (item.filename || `output_1.pdf`);
                                     await saveBlobFile(blob, filename);
                                 }}
-                                className="flex items-center gap-1 px-2.5 py-1 rounded-full bg-emerald-600 hover:bg-emerald-700 text-white font-medium text-xs shadow-sm transition-colors cursor-pointer"
+                                className="flex items-center gap-1.5 h-7 px-2.5 rounded-lg bg-[hsl(var(--color-primary))] hover:bg-[hsl(var(--color-primary-hover))] text-[hsl(var(--color-primary-foreground))] font-medium text-xs transition-colors cursor-pointer"
                             >
-                                <Download className="w-3 h-3" />
+                                <Download className="w-4 h-4" />
                                 <span>立即下载结果</span>
                             </button>
                         )}
                         <button
                             onClick={() => setIsDismissedSuccess(true)}
-                            className="p-1 rounded-full text-zinc-400 hover:text-zinc-600 dark:hover:text-zinc-200 hover:bg-zinc-100 dark:hover:bg-zinc-800 transition-colors ml-0.5 cursor-pointer"
+                            className="p-1 rounded-md text-[hsl(var(--color-muted-foreground))] hover:text-[hsl(var(--color-foreground))] hover:bg-[hsl(var(--color-muted))] transition-colors cursor-pointer"
                             title="关闭提示"
                         >
-                            <X className="w-3 h-3" />
+                            <X className="w-4 h-4" />
                         </button>
                     </div>
                 </div>
@@ -434,15 +433,15 @@ export function WorkflowControls({
 
             {/* Execution error with retry option */}
             {executionState.status === 'error' && executionState.error && (
-                <div className="px-4 py-3 bg-red-50 border-b border-red-200">
+                <div className="px-4 py-3 bg-[hsl(var(--color-destructive)/0.08)] border-b border-[hsl(var(--color-destructive)/0.3)]">
                     <div className="flex items-start justify-between gap-3">
                         <div className="flex items-start gap-2 flex-1">
-                            <XCircle className="w-5 h-5 text-red-500 mt-0.5 flex-shrink-0" />
+                            <XCircle className="w-4 h-4 text-[hsl(var(--color-destructive))] mt-0.5 flex-shrink-0" />
                             <div className="flex-1">
-                                <p className="text-sm font-semibold text-red-700 mb-1">
+                                <p className="text-sm font-medium text-[hsl(var(--color-destructive))] mb-1">
                                     {tWorkflow('executionFailed') || 'Workflow execution failed'}
                                 </p>
-                                <p className="text-sm text-red-600 whitespace-pre-wrap">
+                                <p className="text-sm text-[hsl(var(--color-foreground))] whitespace-pre-wrap">
                                     {executionState.error.message}
                                 </p>
                             </div>
@@ -453,7 +452,6 @@ export function WorkflowControls({
                                     variant="outline"
                                     size="sm"
                                     onClick={onRetry}
-                                    className="text-red-600 border-red-300 hover:bg-red-100"
                                 >
                                     <RefreshCcw className="w-4 h-4 mr-2" />
                                     {tWorkflow('retry') || 'Retry'}
@@ -464,7 +462,6 @@ export function WorkflowControls({
                                     variant="ghost"
                                     size="sm"
                                     onClick={onClearState}
-                                    className="text-red-600 hover:bg-red-100"
                                 >
                                     <RotateCcw className="w-4 h-4 mr-2" />
                                     {tWorkflow('reset') || 'Reset'}
@@ -477,11 +474,11 @@ export function WorkflowControls({
 
             {/* Validation errors */}
             {validation.errors.length > 0 && !isRunning && executionState.status !== 'error' && (
-                <div className="px-4 py-2 bg-yellow-50 border-b border-yellow-200">
+                <div className="px-4 py-2 bg-[hsl(var(--color-warning)/0.08)] border-b border-[hsl(var(--color-warning)/0.3)]">
                     <div className="flex items-start gap-2">
-                        <AlertCircle className="w-4 h-4 text-yellow-600 mt-0.5 flex-shrink-0" />
-                        <div className="text-sm text-yellow-700">
-                            <p className="font-semibold mb-1">{tWorkflow('validationErrors') || 'Validation Errors'}</p>
+                        <AlertCircle className="w-4 h-4 text-[hsl(var(--color-warning))] mt-0.5 flex-shrink-0" />
+                        <div className="text-sm text-[hsl(var(--color-foreground))]">
+                            <p className="font-medium mb-1">{tWorkflow('validationErrors') || 'Validation Errors'}</p>
                             {validation.errors.map((error, index) => (
                                 <p key={index} className="ml-2">- {error.message}</p>
                             ))}
@@ -492,11 +489,11 @@ export function WorkflowControls({
 
             {/* Validation warnings */}
             {validation.warnings.length > 0 && !isRunning && executionState.status !== 'error' && (
-                <div className="px-4 py-2 bg-yellow-50 border-b border-yellow-100">
+                <div className="px-4 py-2 bg-[hsl(var(--color-warning)/0.05)] border-b border-[hsl(var(--color-border))]">
                     <div className="flex items-start gap-2">
-                        <AlertCircle className="w-4 h-4 text-yellow-500 mt-0.5 flex-shrink-0" />
-                        <div className="text-sm text-yellow-600">
-                            <p className="font-semibold mb-1">{tWorkflow('warnings') || 'Warnings'}</p>
+                        <AlertCircle className="w-4 h-4 text-[hsl(var(--color-warning))] mt-0.5 flex-shrink-0" />
+                        <div className="text-sm text-[hsl(var(--color-muted-foreground))]">
+                            <p className="font-medium mb-1">{tWorkflow('warnings') || 'Warnings'}</p>
                             {validation.warnings.map((warning, index) => (
                                 <p key={index} className="ml-2">- {warning.message}</p>
                             ))}
@@ -508,8 +505,8 @@ export function WorkflowControls({
             {/* Save Dialog */}
             {showSaveDialog && (
                 <div className="fixed inset-0 bg-black/50 flex items-center justify-center z-50">
-                    <div className="bg-[hsl(var(--color-background))] rounded-lg shadow-xl p-6 w-[400px]">
-                        <h3 className="text-lg font-semibold text-[hsl(var(--color-foreground))] mb-4">
+                    <div className="bg-[hsl(var(--color-card))] rounded-xl border border-[hsl(var(--color-border))] shadow-lg p-6 w-[400px]">
+                        <h3 className="text-lg font-medium text-[hsl(var(--color-foreground))] mb-4">
                             {tWorkflow('saveWorkflow') || 'Save Workflow'}
                         </h3>
 

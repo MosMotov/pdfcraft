@@ -365,7 +365,7 @@ export function ImageToPDFTool({ className = '', imageType }: ImageToPDFToolProp
                 onDragEnd={handleDragEnd}
                 className={`
                   relative group rounded-[var(--radius-md)] border overflow-hidden
-                  transition-all duration-200
+                  transition duration-200
                   ${draggedIndex === index ? 'opacity-50 border-dashed' : ''}
                   ${dragOverIndex === index ? 'border-[hsl(var(--color-primary))] ring-2 ring-[hsl(var(--color-primary)/0.2)]' : 'border-[hsl(var(--color-border))]'}
                   ${!isProcessing ? 'cursor-grab hover:border-[hsl(var(--color-primary)/0.5)]' : ''}
@@ -623,7 +623,7 @@ export function ImageToPDFTool({ className = '', imageType }: ImageToPDFToolProp
           role="status"
         >
           <p className="text-sm font-medium">
-            {tTools('imageToPdf.successMessage') || 'Images converted to PDF successfully! Click the download button to save your file.'}
+            {tTools('imageToPdf.successMessage') || 'Images converted to PDF. Click the download button to save your file.'}
           </p>
         </div>
       )}
@@ -636,7 +636,7 @@ export function ImageToPDFTool({ className = '', imageType }: ImageToPDFToolProp
         >
           <p className="text-sm font-medium">
             {tTools('imageToPdf.batchSuccessMessage', { pdfCount: batchResult.pdfCount, imageCount: batchResult.imageCount }) ||
-              `Successfully created ${batchResult.pdfCount} PDF files from ${batchResult.imageCount} images! Click the download button to save your ZIP archive.`}
+              `Created ${batchResult.pdfCount} PDF files from ${batchResult.imageCount} images. Click the download button to save the ZIP archive.`}
           </p>
         </div>
       )}

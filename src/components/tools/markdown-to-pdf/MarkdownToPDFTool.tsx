@@ -34,7 +34,7 @@ export function MarkdownToPDFTool({ className = '' }: MarkdownToPDFToolProps) {
     const [file, setFile] = useState<File | null>(null);
     const [manualMarkdown, setManualMarkdown] = useState<string>(`# Welcome to Markdown to PDF
 
-This tool converts your **Markdown** content to a beautiful PDF document.
+This tool converts your **Markdown** content to a PDF document.
 
 ## Features
 
@@ -55,11 +55,9 @@ function hello() {
 
 | Feature | Status |
 |---------|--------|
-| Tables | ✅ |
-| Task Lists | ✅ |
-| Code Blocks | ✅ |
-
-Enjoy converting your Markdown to PDF!
+| Tables | Yes |
+| Task Lists | Yes |
+| Code Blocks | Yes |
 `);
     const [showPreview, setShowPreview] = useState(true);
     const [resultBlob, setResultBlob] = useState<Blob | null>(null);
@@ -183,7 +181,7 @@ Enjoy converting your Markdown to PDF!
                     onClick={() => setInputMode('manual')}
                     className={`
                         flex-1 flex items-center justify-center gap-2 px-4 py-3 rounded-[var(--radius-md)] 
-                        text-sm font-medium transition-all duration-200
+                        text-sm font-medium transition duration-200
                         ${inputMode === 'manual'
                             ? 'bg-[hsl(var(--color-background))] text-[hsl(var(--color-foreground))] shadow-sm'
                             : 'text-[hsl(var(--color-muted-foreground))] hover:text-[hsl(var(--color-foreground))]'
@@ -198,7 +196,7 @@ Enjoy converting your Markdown to PDF!
                     onClick={() => setInputMode('upload')}
                     className={`
                         flex-1 flex items-center justify-center gap-2 px-4 py-3 rounded-[var(--radius-md)] 
-                        text-sm font-medium transition-all duration-200
+                        text-sm font-medium transition duration-200
                         ${inputMode === 'upload'
                             ? 'bg-[hsl(var(--color-background))] text-[hsl(var(--color-foreground))] shadow-sm'
                             : 'text-[hsl(var(--color-muted-foreground))] hover:text-[hsl(var(--color-foreground))]'
@@ -369,7 +367,7 @@ Enjoy converting your Markdown to PDF!
                                     onClick={() => setPageSize(size)}
                                     disabled={isProcessing}
                                     className={`
-                                        px-4 py-2 rounded-[var(--radius-md)] border text-sm font-medium uppercase
+                                        px-4 py-2 rounded-[var(--radius-md)] border text-sm font-medium capitalize
                                         transition-colors duration-200
                                         ${pageSize === size
                                             ? 'border-[hsl(var(--color-primary))] bg-[hsl(var(--color-primary))] text-[hsl(var(--color-primary-foreground))]'
@@ -457,7 +455,7 @@ Enjoy converting your Markdown to PDF!
                     role="status"
                 >
                     <p className="text-sm font-medium">
-                        {tTools('markdownToPdf.successMessage') || 'PDF created successfully! Click download to save.'}
+                        {tTools('markdownToPdf.successMessage') || 'PDF created. Click download to save.'}
                     </p>
                 </div>
             )}

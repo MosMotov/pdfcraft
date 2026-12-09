@@ -166,28 +166,28 @@ export function PDFToCBZTool({ className = '' }: PDFToCBZToolProps) {
     <div className={`space-y-6 ${className}`.trim()}>
       {/* File Upload Zone */}
       <div className="space-y-3">
-        <label className="text-sm font-bold text-[hsl(var(--color-foreground))] block">
+        <label className="text-sm font-medium text-[hsl(var(--color-foreground))] block">
           {t('pdfToCbz.uploadLabel')}
         </label>
         {file ? (
           <Card 
             variant="outlined" 
-            className="relative group p-4 flex items-center justify-between border-2 border-[hsl(var(--color-primary)/0.3)] bg-[hsl(var(--color-muted)/0.15)] rounded-2xl"
+            className="relative group p-4 flex items-center justify-between bg-[hsl(var(--color-card))] rounded-2xl"
           >
             <div className="flex items-center gap-3">
-              <svg className="w-10 h-10 text-[hsl(var(--color-primary))]" viewBox="0 0 24 24" fill="currentColor">
+              <svg className="w-10 h-10 text-[hsl(var(--color-muted-foreground))]" viewBox="0 0 24 24" fill="currentColor">
                 <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6z" />
                 <path d="M14 2v6h6" fill="white" />
                 <text x="8" y="17" fontSize="5.5" fill="white" fontWeight="bold">CBZ</text>
               </svg>
               <div>
                 <p 
-                  className="font-semibold text-sm text-[hsl(var(--color-foreground))] truncate max-w-[280px] md:max-w-md" 
+                  className="font-medium text-sm text-[hsl(var(--color-foreground))] truncate max-w-[280px] md:max-w-md" 
                   title={file.name}
                 >
                   {file.name}
                 </p>
-                <p className="text-xs text-[hsl(var(--color-muted-foreground))]">
+                <p className="slug">
                   {totalPages > 0 ? t('pdfToCbz.uploadSuccess', { count: totalPages, size: (file.size / (1024 * 1024)).toFixed(2) }) : (t('aiPdfReflower.scanningMetadata') || 'Loading...')}
                 </p>
               </div>
@@ -195,7 +195,7 @@ export function PDFToCBZTool({ className = '' }: PDFToCBZToolProps) {
             <button 
               onClick={handleClearFile}
               disabled={isProcessing}
-              className="p-1 rounded-full hover:bg-[hsl(var(--color-muted))] text-zinc-400 hover:text-red-500 transition-colors"
+              className="p-1 rounded-full hover:bg-[hsl(var(--color-muted))] text-[hsl(var(--color-muted-foreground))] hover:text-red-500 transition-colors"
             >
               <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M6 18L18 6M6 6l12 12" />
@@ -221,7 +221,7 @@ export function PDFToCBZTool({ className = '' }: PDFToCBZToolProps) {
         <div className="p-4 rounded-xl bg-red-50 dark:bg-red-950/20 border border-red-200 dark:border-red-900/50 text-red-700 dark:text-red-400">
           <div className="flex gap-2.5 items-start">
             <AlertCircle className="w-5 h-5 mt-0.5 shrink-0" />
-            <p className="text-sm font-semibold">{error}</p>
+            <p className="text-sm font-medium">{error}</p>
           </div>
         </div>
       )}
@@ -230,16 +230,16 @@ export function PDFToCBZTool({ className = '' }: PDFToCBZToolProps) {
       {file && totalPages > 0 && (
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
           
-          {/* LEFT: 3D Comic Book floating Preview */}
+          {/* LEFT: comic book cover preview */}
           <div className="lg:col-span-5 space-y-4">
             <Card variant="outlined" className="p-6 bg-[hsl(var(--color-card))] rounded-2xl flex flex-col items-center justify-center min-h-[360px] overflow-hidden relative">
-              <span className="text-xs font-bold text-[hsl(var(--color-muted-foreground))] mb-8 flex items-center gap-1.5">
-                <BookOpen className="w-4 h-4 text-[hsl(var(--color-primary))]" />
+              <span className="text-xs font-medium text-[hsl(var(--color-muted-foreground))] mb-8 flex items-center gap-1.5">
+                <BookOpen className="w-4 h-4" />
                 {t('pdfToCbz.previewTitle')}
               </span>
               
               <div 
-                className="relative w-48 h-64 transform-gpu transition-all duration-700 ease-in-out cursor-pointer"
+                className="relative w-48 h-64 transform-gpu transition duration-700 ease-in-out cursor-pointer"
                 style={{ 
                   perspective: '1000px',
                   transformStyle: 'preserve-3d',
@@ -247,7 +247,7 @@ export function PDFToCBZTool({ className = '' }: PDFToCBZToolProps) {
               >
                 {/* 3D Book card */}
                 <div
-                  className="w-full h-full relative rounded-r-lg shadow-2xl transition-transform duration-500 hover:rotate-y-12"
+                  className="w-full h-full relative rounded-r-lg shadow-xl transition-transform duration-500"
                   style={{
                     transform: manga === 'YesAndRightToLeft' 
                       ? 'rotateY(-15deg) rotateX(8deg) rotateZ(1deg)' 
@@ -257,35 +257,35 @@ export function PDFToCBZTool({ className = '' }: PDFToCBZToolProps) {
                 >
                   {/* Front Cover page */}
                   <div 
-                    className="absolute inset-0 bg-gradient-to-br from-zinc-800 to-zinc-950 border border-zinc-700 text-white rounded-r-lg flex flex-col justify-between p-4 select-none"
+                    className="absolute inset-0 bg-zinc-900 border border-zinc-700 text-white rounded-r-lg flex flex-col justify-between p-4 select-none"
                     style={{
                       transform: 'translateZ(10px)',
                       boxShadow: 'inset 0 0 30px rgba(0,0,0,0.8), 0 15px 30px rgba(0,0,0,0.5)'
                     }}
                   >
                     <div className="space-y-1">
-                      <span className="text-[9px] font-black tracking-widest text-emerald-400 bg-emerald-950/60 border border-emerald-500/25 px-2 py-0.5 rounded-full uppercase">
-                        {manga === 'YesAndRightToLeft' ? '🇯🇵 MANGA (RTL)' : '📖 COMIC (LTR)'}
+                      <span className="text-[9px] font-mono text-zinc-300 bg-white/10 border border-white/15 px-2 py-0.5 rounded">
+                        {manga === 'YesAndRightToLeft' ? 'Manga (RTL)' : 'Comic (LTR)'}
                       </span>
-                      <h4 className="font-extrabold text-sm line-clamp-2 mt-3 leading-snug">
+                      <h4 className="font-medium text-sm line-clamp-2 mt-3 leading-snug">
                         {series || title || t('pdfToCbz.comicTitleDefault')}
                       </h4>
                       {volume && (
-                        <p className="text-[10px] font-bold text-zinc-400">
-                          VOL. {volume}
+                        <p className="text-[10px] font-medium text-zinc-400">
+                          Vol. {volume}
                         </p>
                       )}
                     </div>
                     
                     <div className="border-t border-zinc-700/60 pt-2 flex justify-between items-end">
                       <div>
-                        <p className="text-[8px] text-zinc-500 uppercase tracking-wider font-bold">Artist / Writer</p>
-                        <p className="text-[10px] font-bold truncate max-w-[100px] text-zinc-300">
+                        <p className="text-[8px] text-zinc-500 font-medium">Artist / Writer</p>
+                        <p className="text-[10px] font-medium truncate max-w-[100px] text-zinc-300">
                           {writer || t('pdfToCbz.comicArtistDefault')}
                         </p>
                       </div>
-                      <div className="w-7 h-7 rounded bg-emerald-500/10 border border-emerald-500/30 flex items-center justify-center">
-                        <span className="text-xs font-black text-emerald-400">
+                      <div className="w-7 h-7 rounded bg-white/10 border border-white/15 flex items-center justify-center">
+                        <span className="text-xs font-mono font-medium text-zinc-200">
                           #{number || '1'}
                         </span>
                       </div>
@@ -294,7 +294,7 @@ export function PDFToCBZTool({ className = '' }: PDFToCBZToolProps) {
 
                   {/* Book Spine (thickness) */}
                   <div 
-                    className="absolute top-0 bottom-0 bg-zinc-950 border-r border-zinc-800 flex items-center justify-center text-[7px] font-extrabold text-zinc-500 select-none"
+                    className="absolute top-0 bottom-0 bg-zinc-950 border-r border-zinc-800 flex items-center justify-center text-[7px] font-medium text-zinc-500 select-none"
                     style={{
                       width: '20px',
                       left: manga === 'YesAndRightToLeft' ? 'auto' : '-10px',
@@ -304,13 +304,13 @@ export function PDFToCBZTool({ className = '' }: PDFToCBZToolProps) {
                       textOrientation: 'mixed',
                     }}
                   >
-                    {series || title || 'BOOK SPIN TEXT'} • VOL.{volume}
+                    {series || title || 'Book spine'} • Vol. {volume}
                   </div>
                 </div>
               </div>
 
               <div className="mt-8 text-center max-w-xs leading-normal">
-                <p className="text-[11px] font-semibold text-[hsl(var(--color-muted-foreground))]">
+                <p className="text-[11px] font-medium text-[hsl(var(--color-muted-foreground))]">
                   {manga === 'YesAndRightToLeft' 
                     ? t('pdfToCbz.directionRtlHelp')
                     : t('pdfToCbz.directionLtrHelp')
@@ -324,10 +324,10 @@ export function PDFToCBZTool({ className = '' }: PDFToCBZToolProps) {
           <div className="lg:col-span-7 space-y-6">
             <Card 
               variant="default" 
-              className="p-6 rounded-2xl space-y-6 backdrop-blur-md bg-white/40 dark:bg-black/30 border border-white/20 dark:border-zinc-800/40"
+              className="p-6 rounded-2xl space-y-6"
             >
-              <h3 className="text-sm font-bold text-[hsl(var(--color-foreground))] border-b border-[hsl(var(--color-border))] pb-3 flex items-center gap-1.5">
-                <Settings2 className="w-4.5 h-4.5 text-[hsl(var(--color-primary))]" />
+              <h3 className="text-sm font-medium text-[hsl(var(--color-foreground))] border-b border-[hsl(var(--color-border))] pb-3 flex items-center gap-1.5">
+                <Settings2 className="w-4 h-4 text-[hsl(var(--color-muted-foreground))]" />
                 {t('pdfToCbz.metadataTitle')}
               </h3>
 
@@ -335,20 +335,20 @@ export function PDFToCBZTool({ className = '' }: PDFToCBZToolProps) {
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                 {/* Book Title */}
                 <div className="space-y-1.5">
-                  <label className="text-xs font-bold text-[hsl(var(--color-muted-foreground))]">
+                  <label className="text-xs font-medium text-[hsl(var(--color-muted-foreground))]">
                     {t('pdfToCbz.fieldTitle')}
                   </label>
                   <input
                     type="text"
                     value={title}
                     onChange={(e) => setTitle(e.target.value)}
-                    className="w-full px-3 py-2 text-xs rounded-xl bg-[hsl(var(--color-muted)/0.3)] border border-[hsl(var(--color-input))] text-[hsl(var(--color-foreground))] focus:outline-none focus:ring-2 focus:ring-[hsl(var(--color-primary))] transition-all"
+                    className="w-full px-3 py-2 text-xs rounded-lg bg-[hsl(var(--color-muted)/0.3)] border border-[hsl(var(--color-input))] text-[hsl(var(--color-foreground))] focus:outline-none focus:ring-2 focus:ring-[hsl(var(--color-primary))] transition"
                   />
                 </div>
 
                 {/* Series name */}
                 <div className="space-y-1.5">
-                  <label className="text-xs font-bold text-[hsl(var(--color-muted-foreground))]">
+                  <label className="text-xs font-medium text-[hsl(var(--color-muted-foreground))]">
                     {t('pdfToCbz.fieldSeries')}
                   </label>
                   <input
@@ -356,40 +356,40 @@ export function PDFToCBZTool({ className = '' }: PDFToCBZToolProps) {
                     placeholder={t('pdfToCbz.seriesPlaceholder')}
                     value={series}
                     onChange={(e) => setSeries(e.target.value)}
-                    className="w-full px-3 py-2 text-xs rounded-xl bg-[hsl(var(--color-muted)/0.3)] border border-[hsl(var(--color-input))] text-[hsl(var(--color-foreground))] focus:outline-none focus:ring-2 focus:ring-[hsl(var(--color-primary))] transition-all"
+                    className="w-full px-3 py-2 text-xs rounded-lg bg-[hsl(var(--color-muted)/0.3)] border border-[hsl(var(--color-input))] text-[hsl(var(--color-foreground))] focus:outline-none focus:ring-2 focus:ring-[hsl(var(--color-primary))] transition"
                   />
                 </div>
 
                 {/* Issue Number */}
                 <div className="space-y-1.5">
-                  <label className="text-xs font-bold text-[hsl(var(--color-muted-foreground))]">
+                  <label className="text-xs font-medium text-[hsl(var(--color-muted-foreground))]">
                     {t('pdfToCbz.fieldIssue')}
                   </label>
                   <input
                     type="text"
                     value={number}
                     onChange={(e) => setNumber(e.target.value)}
-                    className="w-full px-3 py-2 text-xs rounded-xl bg-[hsl(var(--color-muted)/0.3)] border border-[hsl(var(--color-input))] text-[hsl(var(--color-foreground))] focus:outline-none focus:ring-2 focus:ring-[hsl(var(--color-primary))] transition-all"
+                    className="w-full px-3 py-2 text-xs rounded-lg bg-[hsl(var(--color-muted)/0.3)] border border-[hsl(var(--color-input))] text-[hsl(var(--color-foreground))] focus:outline-none focus:ring-2 focus:ring-[hsl(var(--color-primary))] transition"
                   />
                 </div>
 
                 {/* Volume Number */}
                 <div className="space-y-1.5">
-                  <label className="text-xs font-bold text-[hsl(var(--color-muted-foreground))]">
+                  <label className="text-xs font-medium text-[hsl(var(--color-muted-foreground))]">
                     {t('pdfToCbz.fieldVolume')}
                   </label>
                   <input
                     type="text"
                     value={volume}
                     onChange={(e) => setVolume(e.target.value)}
-                    className="w-full px-3 py-2 text-xs rounded-xl bg-[hsl(var(--color-muted)/0.3)] border border-[hsl(var(--color-input))] text-[hsl(var(--color-foreground))] focus:outline-none focus:ring-2 focus:ring-[hsl(var(--color-primary))] transition-all"
+                    className="w-full px-3 py-2 text-xs rounded-lg bg-[hsl(var(--color-muted)/0.3)] border border-[hsl(var(--color-input))] text-[hsl(var(--color-foreground))] focus:outline-none focus:ring-2 focus:ring-[hsl(var(--color-primary))] transition"
                   />
                 </div>
 
                 {/* Writer/Artist */}
                 <div className="space-y-1.5">
-                  <label className="text-xs font-bold text-[hsl(var(--color-muted-foreground))] flex items-center gap-1">
-                    <User className="w-3.5 h-3.5 text-zinc-400" />
+                  <label className="text-xs font-medium text-[hsl(var(--color-muted-foreground))] flex items-center gap-1">
+                    <User className="w-3.5 h-3.5 text-[hsl(var(--color-muted-foreground))]" />
                     {t('pdfToCbz.fieldArtist')}
                   </label>
                   <input
@@ -397,13 +397,13 @@ export function PDFToCBZTool({ className = '' }: PDFToCBZToolProps) {
                     placeholder={t('pdfToCbz.artistPlaceholder')}
                     value={writer}
                     onChange={(e) => setWriter(e.target.value)}
-                    className="w-full px-3 py-2 text-xs rounded-xl bg-[hsl(var(--color-muted)/0.3)] border border-[hsl(var(--color-input))] text-[hsl(var(--color-foreground))] focus:outline-none focus:ring-2 focus:ring-[hsl(var(--color-primary))] transition-all"
+                    className="w-full px-3 py-2 text-xs rounded-lg bg-[hsl(var(--color-muted)/0.3)] border border-[hsl(var(--color-input))] text-[hsl(var(--color-foreground))] focus:outline-none focus:ring-2 focus:ring-[hsl(var(--color-primary))] transition"
                   />
                 </div>
 
                 {/* Publisher */}
                 <div className="space-y-1.5">
-                  <label className="text-xs font-bold text-[hsl(var(--color-muted-foreground))]">
+                  <label className="text-xs font-medium text-[hsl(var(--color-muted-foreground))]">
                     {t('pdfToCbz.fieldPublisher')}
                   </label>
                   <input
@@ -411,14 +411,14 @@ export function PDFToCBZTool({ className = '' }: PDFToCBZToolProps) {
                     placeholder={t('pdfToCbz.publisherPlaceholder')}
                     value={publisher}
                     onChange={(e) => setPublisher(e.target.value)}
-                    className="w-full px-3 py-2 text-xs rounded-xl bg-[hsl(var(--color-muted)/0.3)] border border-[hsl(var(--color-input))] text-[hsl(var(--color-foreground))] focus:outline-none focus:ring-2 focus:ring-[hsl(var(--color-primary))] transition-all"
+                    className="w-full px-3 py-2 text-xs rounded-lg bg-[hsl(var(--color-muted)/0.3)] border border-[hsl(var(--color-input))] text-[hsl(var(--color-foreground))] focus:outline-none focus:ring-2 focus:ring-[hsl(var(--color-primary))] transition"
                   />
                 </div>
 
                 {/* Genre */}
                 <div className="space-y-1.5">
-                  <label className="text-xs font-bold text-[hsl(var(--color-muted-foreground))] flex items-center gap-1">
-                    <Tag className="w-3.5 h-3.5 text-zinc-400" />
+                  <label className="text-xs font-medium text-[hsl(var(--color-muted-foreground))] flex items-center gap-1">
+                    <Tag className="w-3.5 h-3.5 text-[hsl(var(--color-muted-foreground))]" />
                     {t('pdfToCbz.fieldGenre')}
                   </label>
                   <input
@@ -426,20 +426,20 @@ export function PDFToCBZTool({ className = '' }: PDFToCBZToolProps) {
                     placeholder={t('pdfToCbz.genrePlaceholder')}
                     value={genre}
                     onChange={(e) => setGenre(e.target.value)}
-                    className="w-full px-3 py-2 text-xs rounded-xl bg-[hsl(var(--color-muted)/0.3)] border border-[hsl(var(--color-input))] text-[hsl(var(--color-foreground))] focus:outline-none focus:ring-2 focus:ring-[hsl(var(--color-primary))] transition-all"
+                    className="w-full px-3 py-2 text-xs rounded-lg bg-[hsl(var(--color-muted)/0.3)] border border-[hsl(var(--color-input))] text-[hsl(var(--color-foreground))] focus:outline-none focus:ring-2 focus:ring-[hsl(var(--color-primary))] transition"
                   />
                 </div>
 
                 {/* Manga LTR/RTL reading order */}
                 <div className="space-y-1.5">
-                  <label className="text-xs font-bold text-[hsl(var(--color-muted-foreground))] flex items-center gap-1">
-                    <Globe className="w-3.5 h-3.5 text-zinc-400" />
+                  <label className="text-xs font-medium text-[hsl(var(--color-muted-foreground))] flex items-center gap-1">
+                    <Globe className="w-3.5 h-3.5 text-[hsl(var(--color-muted-foreground))]" />
                     {t('pdfToCbz.readingOrderLabel')}
                   </label>
                   <select
                     value={manga}
                     onChange={(e) => setManga(e.target.value as any)}
-                    className="w-full px-3 py-2 text-xs rounded-xl bg-[hsl(var(--color-muted)/0.35)] border border-[hsl(var(--color-input))] text-[hsl(var(--color-foreground))] focus:outline-none focus:ring-2 focus:ring-[hsl(var(--color-primary))] transition-all"
+                    className="w-full px-3 py-2 text-xs rounded-lg bg-[hsl(var(--color-muted)/0.35)] border border-[hsl(var(--color-input))] text-[hsl(var(--color-foreground))] focus:outline-none focus:ring-2 focus:ring-[hsl(var(--color-primary))] transition"
                   >
                     <option value="No">{t('pdfToCbz.readingOrderLtr')}</option>
                     <option value="YesAndRightToLeft">{t('pdfToCbz.readingOrderRtl')}</option>
@@ -449,8 +449,8 @@ export function PDFToCBZTool({ className = '' }: PDFToCBZToolProps) {
 
               {/* Adjustments: compression, scale & grayscale */}
               <div className="border-t border-[hsl(var(--color-border))] pt-4 space-y-4">
-                <h4 className="text-xs font-bold text-[hsl(var(--color-foreground))] flex items-center gap-1.5">
-                  <Layers className="w-4 h-4 text-emerald-500" />
+                <h4 className="text-xs font-medium text-[hsl(var(--color-foreground))] flex items-center gap-1.5">
+                  <Layers className="w-4 h-4 text-[hsl(var(--color-muted-foreground))]" />
                   {t('pdfToCbz.deviceOptimizeTitle')}
                 </h4>
 
@@ -458,10 +458,10 @@ export function PDFToCBZTool({ className = '' }: PDFToCBZToolProps) {
                   {/* Quality slider */}
                   <div className="space-y-1.5">
                     <div className="flex justify-between items-center text-xs">
-                      <label className="font-bold text-[hsl(var(--color-muted-foreground))]">
+                      <label className="font-medium text-[hsl(var(--color-muted-foreground))]">
                         {t('pdfToCbz.qualityLabel')}
                       </label>
-                      <span className="font-black text-[hsl(var(--color-primary))]">
+                      <span className="font-medium text-[hsl(var(--color-primary))]">
                         {Math.round(quality * 100)}%
                       </span>
                     </div>
@@ -479,10 +479,10 @@ export function PDFToCBZTool({ className = '' }: PDFToCBZToolProps) {
                   {/* Scale slider */}
                   <div className="space-y-1.5">
                     <div className="flex justify-between items-center text-xs">
-                      <label className="font-bold text-[hsl(var(--color-muted-foreground))]">
+                      <label className="font-medium text-[hsl(var(--color-muted-foreground))]">
                         {t('pdfToCbz.scaleLabel')}
                       </label>
-                      <span className="font-black text-[hsl(var(--color-primary))]">
+                      <span className="font-medium text-[hsl(var(--color-primary))]">
                         {scale.toFixed(1)}x ({Math.round(scale * 72)} DPI)
                       </span>
                     </div>
@@ -499,7 +499,7 @@ export function PDFToCBZTool({ className = '' }: PDFToCBZToolProps) {
 
                   {/* Format selector */}
                   <div className="space-y-1.5">
-                    <label className="text-xs font-bold text-[hsl(var(--color-muted-foreground))] block">
+                    <label className="text-xs font-medium text-[hsl(var(--color-muted-foreground))] block">
                       {t('pdfToCbz.formatLabel')}
                     </label>
                     <div className="flex bg-[hsl(var(--color-muted)/0.5)] p-0.5 rounded-lg border border-[hsl(var(--color-input)/0.4)]">
@@ -508,7 +508,7 @@ export function PDFToCBZTool({ className = '' }: PDFToCBZToolProps) {
                           key={fmt}
                           type="button"
                           onClick={() => setFormat(fmt)}
-                          className={`flex-1 py-1 text-[10px] font-bold rounded transition-all ${
+                          className={`flex-1 py-1 text-[10px] font-medium rounded transition ${
                             format === fmt
                               ? 'bg-[hsl(var(--color-card))] text-[hsl(var(--color-foreground))] shadow-sm'
                               : 'text-[hsl(var(--color-muted-foreground))] hover:text-[hsl(var(--color-foreground))]'
@@ -523,9 +523,9 @@ export function PDFToCBZTool({ className = '' }: PDFToCBZToolProps) {
                   {/* Grayscale switch */}
                   <div className="flex items-center justify-between p-2 rounded-xl bg-[hsl(var(--color-muted)/0.2)] border border-[hsl(var(--color-input)/0.2)]">
                     <div className="flex items-center gap-2">
-                      <Eye className="w-4 h-4 text-zinc-400" />
+                      <Eye className="w-4 h-4 text-[hsl(var(--color-muted-foreground))]" />
                       <div>
-                        <span className="text-[11px] font-bold text-[hsl(var(--color-foreground))] block">
+                        <span className="text-[11px] font-medium text-[hsl(var(--color-foreground))] block">
                           {t('pdfToCbz.einkGreyscale')}
                         </span>
                         <span className="text-[8px] text-[hsl(var(--color-muted-foreground))] block leading-none mt-0.5">
@@ -537,7 +537,7 @@ export function PDFToCBZTool({ className = '' }: PDFToCBZToolProps) {
                       type="button"
                       onClick={() => setGrayscale(prev => !prev)}
                       className={`relative w-9 h-5 rounded-full transition-colors duration-300 focus:outline-none ${
-                        grayscale ? 'bg-emerald-500' : 'bg-zinc-300 dark:bg-zinc-700'
+                        grayscale ? 'bg-[hsl(var(--color-primary))]' : 'bg-[hsl(var(--color-border))]'
                       }`}
                     >
                       <div 
@@ -559,7 +559,7 @@ export function PDFToCBZTool({ className = '' }: PDFToCBZToolProps) {
                 size="lg"
                 onClick={handleProcess}
                 disabled={isProcessing}
-                className="w-full py-4 font-bold shadow-lg shadow-[hsl(var(--color-primary)/0.15)] flex items-center justify-center gap-2"
+                className="w-full py-4 font-medium shadow-lg flex items-center justify-center gap-2"
               >
                 <BookOpen className="w-5 h-5" />
                 {isProcessing ? (t('pdfToCbz.processing') || 'Processing...') : t('pdfToCbz.processButton')}
@@ -580,7 +580,7 @@ export function PDFToCBZTool({ className = '' }: PDFToCBZToolProps) {
             {/* Complete Alert */}
             {status === 'complete' && result && (
               <div className="p-4 rounded-xl bg-green-50 dark:bg-green-950/20 border border-green-200 dark:border-green-900/50 text-green-700 dark:text-green-400 text-center animate-in fade-in">
-                <p className="text-sm font-semibold flex items-center justify-center gap-1.5">
+                <p className="text-sm font-medium flex items-center justify-center gap-1.5">
                   <Check className="w-5 h-5" />
                   {t('pdfToCbz.successMessage')}
                 </p>

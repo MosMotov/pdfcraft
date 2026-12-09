@@ -313,7 +313,7 @@ export function FlattenPDFTool({ className = '' }: FlattenPDFToolProps) {
           role="status"
         >
           <p className="text-sm font-medium">
-            {tTools('flattenPdf.successMessage') || 'PDF flattened successfully!'}
+            {tTools('flattenPdf.successMessage') || 'PDF flattened'}
           </p>
           {flattenedItems.length > 0 && (
             <p className="text-xs mt-1 text-green-600">

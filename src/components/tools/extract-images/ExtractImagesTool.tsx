@@ -265,7 +265,7 @@ export function ExtractImagesTool({ className = '' }: ExtractImagesToolProps) {
             {/* Error Message */}
             {error && (
                 <div
-                    className="p-4 rounded-[var(--radius-md)] bg-red-50 border border-red-200 text-red-700"
+                    className="p-4 rounded-[var(--radius-md)] bg-red-500/10 border border-red-500/20 text-red-700 dark:text-red-400"
                     role="alert"
                 >
                     <p className="text-sm">{error}</p>
@@ -446,11 +446,11 @@ export function ExtractImagesTool({ className = '' }: ExtractImagesToolProps) {
                                     <img
                                         src={imagePreviewUrls[image.index]}
                                         alt={image.name}
-                                        className="max-w-full max-h-full object-contain transition-transform group-hover:scale-105"
+                                        className="max-w-full max-h-full object-contain transition-transform "
                                         loading="lazy"
                                     />
                                     <div className="absolute inset-0 bg-black/5 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
-                                        <svg className="w-8 h-8 text-white drop-shadow-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+                                        <svg className="w-8 h-8 text-white " viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
                                             <path d="M15 3h6v6M14 10l6.1-6.1M9 21H3v-6M10 14l-6.1 6.1" />
                                         </svg>
                                     </div>
@@ -461,8 +461,8 @@ export function ExtractImagesTool({ className = '' }: ExtractImagesToolProps) {
                                     <p className="text-xs font-medium text-[hsl(var(--color-foreground))] truncate" title={image.name}>
                                         {image.name}
                                     </p>
-                                    <p className="text-xs text-[hsl(var(--color-muted-foreground))]">
-                                        {image.width}×{image.height} • {formatSize(image.size)}
+                                    <p className="slug">
+                                        {image.width}×{image.height} · {formatSize(image.size)}
                                     </p>
                                     <p className="text-xs text-[hsl(var(--color-muted-foreground))]">
                                         {tTools('extractImages.page') || 'Page'} {image.pageNumber}
@@ -476,7 +476,7 @@ export function ExtractImagesTool({ className = '' }: ExtractImagesToolProps) {
                                         e.stopPropagation();
                                         handleDownloadImage(image);
                                     }}
-                                    className="absolute top-2 right-2 p-1.5 rounded-[var(--radius-md)] bg-[hsl(var(--color-background)/0.9)] border border-[hsl(var(--color-border))] opacity-0 group-hover:opacity-100 transition-opacity hover:bg-[hsl(var(--color-primary))] hover:text-white"
+                                    className="absolute top-2 right-2 p-1.5 rounded-[var(--radius-md)] bg-[hsl(var(--color-background)/0.9)] border border-[hsl(var(--color-border))] opacity-0 group-hover:opacity-100 transition-opacity hover:bg-[hsl(var(--color-primary))] hover:text-[hsl(var(--color-primary-foreground))]"
                                     aria-label={`Download ${image.name}`}
                                 >
                                     <svg className="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
@@ -494,7 +494,7 @@ export function ExtractImagesTool({ className = '' }: ExtractImagesToolProps) {
             {/* Success Message */}
             {status === 'complete' && extractedImages.length > 0 && (
                 <div
-                    className="p-4 rounded-[var(--radius-md)] bg-green-50 border border-green-200 text-green-700"
+                    className="p-4 rounded-[var(--radius-md)] bg-green-500/10 border border-green-500/20 text-green-700 dark:text-green-400"
                     role="status"
                 >
                     <p className="text-sm font-medium">
@@ -531,11 +531,11 @@ export function ExtractImagesTool({ className = '' }: ExtractImagesToolProps) {
                         />
 
                         {/* Info Bar */}
-                        <div className="mt-4 flex items-center gap-4 px-6 py-3 bg-[hsl(var(--color-background))] rounded-full shadow-lg">
+                        <div className="mt-4 flex items-center gap-4 px-6 py-3 bg-[hsl(var(--color-background))] rounded-xl shadow-lg">
                             <div className="text-sm text-[hsl(var(--color-foreground))]">
                                 <span className="font-medium mr-2">{selectedImage.name}</span>
-                                <span className="text-[hsl(var(--color-muted-foreground))]">
-                                    {selectedImage.width}×{selectedImage.height} • {formatSize(selectedImage.size)}
+                                <span className="slug">
+                                    {selectedImage.width}×{selectedImage.height} · {formatSize(selectedImage.size)}
                                 </span>
                             </div>
                             <div className="h-4 w-px bg-[hsl(var(--color-border))]" />

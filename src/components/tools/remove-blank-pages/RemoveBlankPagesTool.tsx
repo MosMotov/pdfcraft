@@ -302,23 +302,22 @@ export function RemoveBlankPagesTool({ className = '' }: RemoveBlankPagesToolPro
 
       {/* Analyzing Phase */}
       {isAnalyzing && (
-        <Card variant="outlined" className="p-8 border border-white/20 dark:border-zinc-800/40 bg-white/40 dark:bg-black/30 backdrop-blur-md rounded-3xl text-center space-y-4">
+        <Card variant="outlined" className="p-8 rounded-2xl text-center space-y-4">
           <div className="flex justify-center">
             <div className="relative w-16 h-16 flex items-center justify-center">
               <Loader2 className="w-10 h-10 text-[hsl(var(--color-primary))] animate-spin" />
-              <div className="absolute inset-0 rounded-full border-4 border-[hsl(var(--color-primary)/0.15)] border-t-[hsl(var(--color-primary))] animate-pulse" />
             </div>
           </div>
           <div className="space-y-2 max-w-sm mx-auto">
-            <h3 className="text-sm font-black text-[hsl(var(--color-foreground))] tracking-wider">
+            <h3 className="text-sm font-medium text-[hsl(var(--color-foreground))]">
               {tTools('removeBlankPages.analyzingPages')}
             </h3>
-            <p className="text-xs text-[hsl(var(--color-muted-foreground))]">
-              {analyzingProgress}% Completed
+            <p className="text-xs tabular-nums text-[hsl(var(--color-muted-foreground))]">
+              {analyzingProgress}% complete
             </p>
-            <div className="w-full bg-zinc-200 dark:bg-zinc-800 h-1.5 rounded-full overflow-hidden">
+            <div className="w-full bg-[hsl(var(--color-muted))] h-1.5 rounded-full overflow-hidden">
               <div 
-                className="bg-gradient-to-r from-indigo-500 via-purple-500 to-pink-500 h-full rounded-full transition-all duration-300"
+                className="bg-[hsl(var(--color-primary))] h-full rounded-full transition-[width] duration-300"
                 style={{ width: `${analyzingProgress}%` }}
               />
             </div>
@@ -331,16 +330,16 @@ export function RemoveBlankPagesTool({ className = '' }: RemoveBlankPagesToolPro
         <div className="space-y-6">
           
           {/* File Header Bar */}
-          <Card variant="outlined" className="p-4 flex flex-wrap items-center justify-between border border-zinc-200 dark:border-zinc-800/80 bg-white/50 dark:bg-zinc-950/20 backdrop-blur-sm rounded-2xl gap-4">
+          <Card variant="outlined" className="p-4 flex flex-wrap items-center justify-between rounded-2xl gap-4">
             <div className="flex items-center gap-3">
-              <div className="p-2 rounded-lg bg-red-100 dark:bg-red-950/20 text-red-500">
-                <FileText className="w-6 h-6" />
+              <div className="w-10 h-10 rounded-lg bg-[hsl(var(--color-muted))] flex items-center justify-center text-[hsl(var(--color-muted-foreground))]">
+                <FileText className="w-5 h-5" />
               </div>
               <div>
-                <p className="font-semibold text-sm text-[hsl(var(--color-foreground))] truncate max-w-[280px]" title={file.name}>
+                <p className="font-medium text-sm text-[hsl(var(--color-foreground))] truncate max-w-[280px]" title={file.name}>
                   {file.name}
                 </p>
-                <p className="text-xs text-[hsl(var(--color-muted-foreground))]">
+                <p className="slug">
                   {t('removeBlankPages.pagesCount', { count: pages.length, size: (file.size / (1024 * 1024)).toFixed(2) })}
                 </p>
               </div>
@@ -352,14 +351,14 @@ export function RemoveBlankPagesTool({ className = '' }: RemoveBlankPagesToolPro
           </Card>
 
           {/* Control Workshop Controls */}
-          <Card variant="default" className="p-6 border border-zinc-200/60 dark:border-zinc-800/40 bg-white/50 dark:bg-zinc-900/30 backdrop-blur-md rounded-[2rem] shadow-xl space-y-6">
+          <Card variant="default" className="p-6 rounded-2xl space-y-6">
             
             <div className="grid grid-cols-1 md:grid-cols-12 gap-6">
               
               {/* Left Column: Sensitivity Threshold Slider */}
-              <div className="md:col-span-7 space-y-3.5">
-                <h4 className="text-sm font-bold text-[hsl(var(--color-foreground))] flex items-center gap-2">
-                  <Sliders className="w-4 h-4 text-[hsl(var(--color-primary))]" />
+              <div className="md:col-span-7 space-y-3">
+                <h4 className="text-sm font-medium text-[hsl(var(--color-foreground))] flex items-center gap-2">
+                  <Sliders className="w-4 h-4 text-[hsl(var(--color-muted-foreground))]" />
                   {tTools('removeBlankPages.sensitivity')}
                 </h4>
                 
@@ -370,33 +369,35 @@ export function RemoveBlankPagesTool({ className = '' }: RemoveBlankPagesToolPro
                     onChange={(e) => setThreshold(parseInt(e.target.value))} 
                     min={90} 
                     max={100} 
-                    className="flex-1 accent-[hsl(var(--color-primary))] cursor-pointer h-2 bg-zinc-200 dark:bg-zinc-700 rounded-lg appearance-none" 
+                    className="flex-1 accent-[hsl(var(--color-primary))] cursor-pointer h-2 bg-[hsl(var(--color-muted))] rounded-lg appearance-none" 
                     disabled={isProcessing} 
                   />
-                  <span className="font-mono text-sm px-2.5 py-1 bg-zinc-100 dark:bg-zinc-800 rounded-md font-bold text-[hsl(var(--color-primary))]">
+                  <span className="font-mono text-sm tabular-nums text-[hsl(var(--color-foreground))]">
                     {threshold}%
                   </span>
                 </div>
                 
-                <p className="text-[11px] text-[hsl(var(--color-muted-foreground))] leading-relaxed">
+                <p className="text-xs text-[hsl(var(--color-muted-foreground))] leading-relaxed">
                   {tTools('removeBlankPages.sensitivityHint')}
                 </p>
               </div>
 
               {/* Right Column: Summaries & Quick Action buttons */}
-              <div className="md:col-span-5 flex flex-col justify-between border-t md:border-t-0 md:border-l border-zinc-200 dark:border-zinc-800 pt-6 md:pt-0 md:pl-6 space-y-4">
+              <div className="md:col-span-5 flex flex-col justify-between border-t md:border-t-0 md:border-l border-[hsl(var(--color-border))] pt-6 md:pt-0 md:pl-6 space-y-4">
                 <div className="space-y-1">
-                  <h4 className="text-xs font-bold text-[hsl(var(--color-muted-foreground))] uppercase tracking-wider">
+                  <h4 className="text-xs font-medium text-[hsl(var(--color-muted-foreground))]">
                     {t('removeBlankPages.summaryTitle')}
                   </h4>
-                  <div className="flex flex-wrap items-center gap-2.5 pt-1">
-                    <span className="px-2.5 py-1 text-xs font-bold rounded-lg bg-zinc-100 dark:bg-zinc-800 text-zinc-600 dark:text-zinc-400">
+                  <div className="flex flex-wrap items-center gap-4 pt-1 text-xs tabular-nums text-[hsl(var(--color-muted-foreground))]">
+                    <span>
                       {t('removeBlankPages.totalLabel', { count: pages.length })}
                     </span>
-                    <span className="px-2.5 py-1 text-xs font-bold rounded-lg bg-red-100 dark:bg-red-950/30 text-red-600 dark:text-red-400">
+                    <span className="inline-flex items-center gap-1.5">
+                      <span className="w-1.5 h-1.5 rounded-full bg-red-500" />
                       {t('removeBlankPages.blankLabel', { count: blankPagesCount })}
                     </span>
-                    <span className="px-2.5 py-1 text-xs font-bold rounded-lg bg-emerald-100 dark:bg-emerald-950/30 text-emerald-600 dark:text-emerald-400">
+                    <span className="inline-flex items-center gap-1.5">
+                      <span className="w-1.5 h-1.5 rounded-full bg-green-500" />
                       {t('removeBlankPages.keepLabel', { count: keepPagesCount })}
                     </span>
                   </div>
@@ -405,7 +406,7 @@ export function RemoveBlankPagesTool({ className = '' }: RemoveBlankPagesToolPro
                 {/* Batch Actions */}
                 <div className="flex flex-wrap gap-2">
                   <Button variant="ghost" size="sm" onClick={handleResetOverrides} disabled={Object.keys(userOverrides).length === 0} className="text-xs flex items-center gap-1">
-                    <Undo2 className="w-3 h-3" /> {t('removeBlankPages.resetBtn')}
+                    <Undo2 className="w-4 h-4" /> {t('removeBlankPages.resetBtn')}
                   </Button>
                   <Button variant="ghost" size="sm" onClick={handleKeepAll} className="text-xs">
                     {t('removeBlankPages.keepAllBtn')}
@@ -419,13 +420,13 @@ export function RemoveBlankPagesTool({ className = '' }: RemoveBlankPagesToolPro
             </div>
 
             {/* View filter mode tabs */}
-            <div className="border-t border-zinc-100 dark:border-zinc-800/80 pt-4 flex items-center justify-between flex-wrap gap-4">
-              <div className="flex rounded-xl bg-zinc-100 dark:bg-zinc-900 p-1">
+            <div className="border-t border-[hsl(var(--color-border))] pt-4 flex items-center justify-between flex-wrap gap-4">
+              <div className="flex rounded-lg bg-[hsl(var(--color-muted))] p-1">
                 <button
                   onClick={() => setFilterMode('all')}
-                  className={`px-3 py-1.5 rounded-lg text-xs font-bold transition-all ${
+                  className={`px-3 py-1.5 rounded-md text-xs font-medium transition-colors ${
                     filterMode === 'all' 
-                      ? 'bg-white dark:bg-zinc-800 text-[hsl(var(--color-foreground))] shadow-sm' 
+                      ? 'bg-[hsl(var(--color-card))] text-[hsl(var(--color-foreground))] shadow-sm' 
                       : 'text-[hsl(var(--color-muted-foreground))] hover:text-[hsl(var(--color-foreground))]'
                   }`}
                 >
@@ -433,20 +434,20 @@ export function RemoveBlankPagesTool({ className = '' }: RemoveBlankPagesToolPro
                 </button>
                 <button
                   onClick={() => setFilterMode('blanks')}
-                  className={`px-3 py-1.5 rounded-lg text-xs font-bold transition-all ${
+                  className={`px-3 py-1.5 rounded-md text-xs font-medium transition-colors ${
                     filterMode === 'blanks' 
-                      ? 'bg-red-500 text-white shadow-sm' 
-                      : 'text-red-500/80 hover:text-red-500'
+                      ? 'bg-[hsl(var(--color-card))] text-[hsl(var(--color-foreground))] shadow-sm' 
+                      : 'text-[hsl(var(--color-muted-foreground))] hover:text-[hsl(var(--color-foreground))]'
                   }`}
                 >
                   {t('removeBlankPages.tabBlanks', { count: blankPagesCount })}
                 </button>
                 <button
                   onClick={() => setFilterMode('keeps')}
-                  className={`px-3 py-1.5 rounded-lg text-xs font-bold transition-all ${
+                  className={`px-3 py-1.5 rounded-md text-xs font-medium transition-colors ${
                     filterMode === 'keeps' 
-                      ? 'bg-emerald-500 text-white shadow-sm' 
-                      : 'text-emerald-500/80 hover:text-emerald-500'
+                      ? 'bg-[hsl(var(--color-card))] text-[hsl(var(--color-foreground))] shadow-sm' 
+                      : 'text-[hsl(var(--color-muted-foreground))] hover:text-[hsl(var(--color-foreground))]'
                   }`}
                 >
                   {t('removeBlankPages.tabKeeps', { count: keepPagesCount })}
@@ -461,7 +462,7 @@ export function RemoveBlankPagesTool({ className = '' }: RemoveBlankPagesToolPro
                   onClick={handleProcess} 
                   disabled={isProcessing || keepPagesCount === 0} 
                   loading={isProcessing}
-                  className="font-bold shadow-lg shadow-primary-500/10 flex items-center gap-1.5"
+                  className="flex items-center gap-2"
                 >
                   <Trash2 className="w-4 h-4" />
                   {isProcessing ? t('status.processing') : tTools('removeBlankPages.removeButton')}
@@ -471,16 +472,16 @@ export function RemoveBlankPagesTool({ className = '' }: RemoveBlankPagesToolPro
             
           </Card>
 
-          {/* 3D Pages Queue Grid */}
+          {/* Pages grid */}
           {displayedPages.length === 0 ? (
-            <Card variant="outlined" className="p-12 text-center rounded-[2rem] border-dashed border-zinc-200 dark:border-zinc-800">
-              <Eye className="w-10 h-10 text-zinc-300 dark:text-zinc-700 mx-auto mb-3" />
-              <p className="text-sm text-[hsl(var(--color-muted-foreground))] font-bold">
+            <Card variant="outlined" className="p-12 text-center rounded-2xl border-dashed">
+              <Eye className="w-10 h-10 text-[hsl(var(--color-muted-foreground))] opacity-50 mx-auto mb-3" />
+              <p className="text-sm text-[hsl(var(--color-muted-foreground))] font-medium">
                 {t('removeBlankPages.noPagesToDisplay') || 'No pages to display'}
               </p>
             </Card>
           ) : (
-            <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-6 [perspective:1000px] py-4">
+            <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-6 py-4">
               {displayedPages.map((page) => {
                 const autoIsBlank = isPageBlankAuto(page.entropy, threshold);
                 const removed = isPageRemoved(page);
@@ -509,13 +510,13 @@ export function RemoveBlankPagesTool({ className = '' }: RemoveBlankPagesToolPro
 
       {/* Complete State Screen */}
       {status === 'complete' && result && (
-        <Card variant="default" className="p-8 rounded-[2.5rem] bg-white/40 dark:bg-black/30 backdrop-blur-md border border-white/20 dark:border-zinc-800/40 text-center space-y-6 shadow-2xl">
-          <div className="w-16 h-16 rounded-full bg-emerald-500/10 text-emerald-500 flex items-center justify-center mx-auto">
-            <FileCheck className="w-10 h-10" />
+        <Card variant="default" className="p-8 rounded-2xl text-center space-y-6">
+          <div className="w-16 h-16 rounded-full bg-green-500/10 text-green-600 dark:text-green-400 flex items-center justify-center mx-auto">
+            <FileCheck className="w-8 h-8" />
           </div>
 
           <div className="space-y-2 max-w-sm mx-auto">
-            <h3 className="text-base font-extrabold text-[hsl(var(--color-foreground))]">
+            <h3 className="text-base font-medium text-[hsl(var(--color-foreground))]">
               {tTools('removeBlankPages.successMessage')}
             </h3>
             <p className="text-xs text-[hsl(var(--color-muted-foreground))]">
@@ -532,10 +533,10 @@ export function RemoveBlankPagesTool({ className = '' }: RemoveBlankPagesToolPro
               filename={file?.name.replace(/\.pdf$/i, '_no_blanks.pdf') || 'cleaned_document.pdf'} 
               variant="primary" 
               size="lg" 
-              className="flex-1 font-bold shadow-lg"
+              className="flex-1"
               showFileSize 
             />
-            <Button variant="ghost" size="lg" onClick={handleClear} className="border border-zinc-200 dark:border-zinc-800">
+            <Button variant="ghost" size="lg" onClick={handleClear} className="border border-[hsl(var(--color-border))]">
               {t('removeBlankPages.processNewFile') || 'Process New File'}
             </Button>
           </div>
@@ -557,7 +558,7 @@ export function RemoveBlankPagesTool({ className = '' }: RemoveBlankPagesToolPro
 }
 
 /**
- * 3D Page Card Component with physical tilting micro-animation
+ * Page card: thumbnail, page number and entropy, click to toggle removal
  */
 interface PageCardProps {
   key?: number;
@@ -571,62 +572,34 @@ interface PageCardProps {
 
 function PageCard({ page, isRemoved, isAutoBlank, isManualKeep, isManualRemove, onToggle }: PageCardProps) {
   const t = useTranslations('common');
-  const cardRef = useRef<HTMLDivElement>(null);
-  
-  const handleMouseMove = (e: React.MouseEvent<HTMLDivElement>) => {
-    const card = cardRef.current;
-    if (!card) return;
-    const rect = card.getBoundingClientRect();
-    const x = e.clientX - rect.left - rect.width / 2;
-    const y = e.clientY - rect.top - rect.height / 2;
-    
-    // Physical spring factor: tilt up to 25deg
-    const rX = -(y / rect.height) * 25;
-    const rY = (x / rect.width) * 25;
-    
-    card.style.transform = `perspective(1000px) rotateX(${rX}deg) rotateY(${rY}deg) scale3d(1.05, 1.05, 1.05) translateZ(10px)`;
-  };
-
-  const handleMouseLeave = () => {
-    const card = cardRef.current;
-    if (!card) return;
-    // High-damping rebound
-    card.style.transform = 'perspective(1000px) rotateX(0deg) rotateY(0deg) scale3d(1, 1, 1) translateZ(0)';
-  };
 
   return (
     <div
-      ref={cardRef}
-      onMouseMove={handleMouseMove}
-      onMouseLeave={handleMouseLeave}
       onClick={onToggle}
-      className={`relative group cursor-pointer transition-all duration-300 ease-out rounded-2xl overflow-hidden select-none bg-white dark:bg-zinc-900 border ${
+      className={`relative group cursor-pointer transition-colors duration-200 ease-out rounded-xl overflow-hidden select-none bg-[hsl(var(--color-card))] border ${
         isRemoved 
-          ? 'border-red-500/40 shadow-inner ring-2 ring-red-500/25' 
-          : 'border-zinc-200/80 dark:border-zinc-800 shadow-sm hover:shadow-xl hover:border-zinc-300 dark:hover:border-zinc-700'
+          ? 'border-red-500/50 ring-1 ring-red-500/30' 
+          : 'border-[hsl(var(--color-border))] hover:border-[hsl(var(--color-muted-foreground)/0.4)]'
       }`}
-      style={{
-        transformStyle: 'preserve-3d',
-      }}
     >
       {/* Aspect Ratio Box */}
       <div 
-        className="w-full relative overflow-hidden bg-zinc-50 dark:bg-zinc-950 flex items-center justify-center p-3"
+        className="w-full relative overflow-hidden bg-[hsl(var(--color-muted))] flex items-center justify-center p-3"
         style={{ aspectRatio: page.aspectRatio ? `${page.aspectRatio}` : '0.707' }}
       >
         <img 
           src={page.dataUrl} 
           alt={`Page ${page.pageNumber}`} 
           className={`w-full h-auto object-contain rounded shadow-sm select-none pointer-events-none transition-transform duration-500 ${
-            isRemoved ? 'filter grayscale opacity-30 scale-[0.98]' : 'group-hover:scale-[1.02]'
+            isRemoved ? 'filter grayscale opacity-30 scale-[0.98]' : ''
           }`}
         />
 
         {/* Gray blur overlay for removed pages */}
         {isRemoved && (
-          <div className="absolute inset-0 bg-zinc-950/40 dark:bg-zinc-950/60 backdrop-blur-[1px] flex flex-col items-center justify-center text-center p-2 z-10 transition-all duration-300">
-            {/* Shaking red diagonal bar symbol */}
-            <div className="p-2.5 rounded-full bg-red-500/10 text-red-500 animate-[bounce_1.5s_infinite] border border-red-500/25 shadow-lg">
+          <div className="absolute inset-0 bg-zinc-950/40 dark:bg-zinc-950/60 flex flex-col items-center justify-center text-center p-2 z-10 transition-opacity duration-300">
+            {/* Removed marker */}
+            <div className="p-2 rounded-full bg-red-500/10 text-red-500 border border-red-500/25">
               <svg className="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="3">
                 <circle cx="12" cy="12" r="10" />
                 <line x1="4.93" y1="4.93" x2="19.07" y2="19.07" />
@@ -637,42 +610,42 @@ function PageCard({ page, isRemoved, isAutoBlank, isManualKeep, isManualRemove, 
 
         {/* Hover action overlay indicator */}
         <div className="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 flex items-center justify-center transition-opacity duration-200 z-20 pointer-events-none">
-          <span className="text-[10px] font-bold text-white bg-black/60 px-2.5 py-1 rounded-full backdrop-blur-md shadow-md border border-white/10 uppercase tracking-wider">
+          <span className="text-xs text-white bg-black/60 px-2 py-1 rounded-md">
             {isRemoved ? t('removeBlankPages.clickToKeep') : t('removeBlankPages.clickToDelete')}
           </span>
         </div>
       </div>
 
       {/* Card Header & Page Number Indicator */}
-      <div className={`p-2 flex items-center justify-between text-[11px] font-bold border-t ${
+      <div className={`p-2 flex items-center justify-between text-[11px] font-medium border-t ${
         isRemoved 
-          ? 'bg-red-50/50 dark:bg-red-950/10 border-red-100 dark:border-red-950/40' 
-          : 'bg-zinc-50 dark:bg-zinc-900/60 border-zinc-100 dark:border-zinc-800'
+          ? 'bg-red-500/5 border-red-500/20' 
+          : 'bg-[hsl(var(--color-muted)/0.5)] border-[hsl(var(--color-border))]'
       }`}>
-        <span className={isRemoved ? 'text-red-500' : 'text-zinc-500'}>
+        <span className={isRemoved ? 'text-red-500' : 'text-[hsl(var(--color-muted-foreground))]'}>
           {t('removeBlankPages.pageNumberLabel', { num: page.pageNumber })}
         </span>
         
         {/* Entropy Tag */}
-        <span className="text-[9px] font-medium text-zinc-400 font-mono tracking-tighter" title={`Shannon Entropy: ${page.entropy.toFixed(4)}`}>
+        <span className="text-[10px] font-mono tabular-nums text-[hsl(var(--color-muted-foreground))]" title={`Shannon Entropy: ${page.entropy.toFixed(4)}`}>
           {t('removeBlankPages.entropyLabel', { val: page.entropy.toFixed(3) })}
         </span>
       </div>
 
       {/* Floating Badge Indicator (Top Right) */}
-      <div className="absolute top-2.5 right-2.5 z-20 pointer-events-none">
+      <div className="absolute top-2 right-2 z-20 pointer-events-none">
         {isManualRemove && (
-          <span className="px-2 py-0.5 text-[8px] font-extrabold rounded-md shadow-md bg-red-500 text-white border border-red-600 tracking-wider">
+          <span className="px-1.5 py-0.5 text-[10px] font-medium rounded bg-red-600 text-white">
             {t('removeBlankPages.badgeForceDelete')}
           </span>
         )}
         {isManualKeep && (
-          <span className="px-2 py-0.5 text-[8px] font-extrabold rounded-md shadow-md bg-emerald-500 text-white border border-emerald-600 tracking-wider animate-pulse">
+          <span className="px-1.5 py-0.5 text-[10px] font-medium rounded bg-green-600 text-white">
             {t('removeBlankPages.badgeForceKeep')}
           </span>
         )}
         {!isManualKeep && !isManualRemove && isAutoBlank && (
-          <span className="px-2 py-0.5 text-[8px] font-extrabold rounded-md shadow-md bg-red-600/90 text-white border border-red-700 tracking-wider">
+          <span className="px-1.5 py-0.5 text-[10px] font-medium rounded bg-red-600/90 text-white">
             {t('removeBlankPages.badgeEmptyPage')}
           </span>
         )}

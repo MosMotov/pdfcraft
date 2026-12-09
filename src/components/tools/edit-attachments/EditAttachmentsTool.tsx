@@ -233,7 +233,7 @@ export function EditAttachmentsTool({ className = '' }: EditAttachmentsToolProps
       {/* Error Message */}
       {error && (
         <div 
-          className="p-4 rounded-[var(--radius-md)] bg-red-50 border border-red-200 text-red-700"
+          className="p-4 rounded-[var(--radius-md)] bg-red-500/10 border border-red-500/20 text-red-700 dark:text-red-400"
           role="alert"
         >
           <p className="text-sm">{error}</p>
@@ -405,7 +405,7 @@ export function EditAttachmentsTool({ className = '' }: EditAttachmentsToolProps
       {/* Success Message */}
       {status === 'complete' && result && (
         <div 
-          className="p-4 rounded-[var(--radius-md)] bg-green-50 border border-green-200 text-green-700"
+          className="p-4 rounded-[var(--radius-md)] bg-green-500/10 border border-green-500/20 text-green-700 dark:text-green-400"
           role="status"
         >
           <p className="text-sm font-medium">

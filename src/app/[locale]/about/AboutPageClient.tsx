@@ -58,13 +58,13 @@ export default function AboutPageClient({ locale }: AboutPageClientProps) {
 
       <main className="flex-1">
         {/* Hero Section */}
-        <section className="bg-gradient-to-br from-[hsl(var(--color-primary)/0.1)] via-[hsl(var(--color-background))] to-[hsl(var(--color-secondary)/0.1)] py-16 md:py-24">
+        <section className="pt-28 pb-12 md:pt-36 md:pb-16">
           <div className="container mx-auto px-4">
-            <div className="max-w-3xl mx-auto text-center">
-              <h1 className="text-4xl md:text-5xl font-bold text-[hsl(var(--color-foreground))] mb-6">
+            <div className="max-w-5xl mx-auto [&>*]:max-w-3xl">
+              <h1 className="font-display text-[40px] md:text-[52px] leading-[1.08] text-[hsl(var(--color-foreground))] mb-4">
                 {t('title', { brand: tCommon('brand') })}
               </h1>
-              <p className="text-lg text-[hsl(var(--color-muted-foreground))] mb-8">
+              <p className="text-lg leading-relaxed text-[hsl(var(--color-muted-foreground))]">
                 {t('description', { brand: tCommon('brand'), count: allTools.length })}
               </p>
             </div>
@@ -74,8 +74,8 @@ export default function AboutPageClient({ locale }: AboutPageClientProps) {
         {/* Mission Section */}
         <section className="py-16">
           <div className="container mx-auto px-4">
-            <div className="max-w-3xl mx-auto">
-              <h2 className="text-3xl font-bold text-[hsl(var(--color-foreground))] mb-6 text-center">
+            <div className="max-w-5xl mx-auto [&>*]:max-w-3xl">
+              <h2 className="text-2xl font-medium text-[hsl(var(--color-foreground))] mb-4">
                 {t('mission.title')}
               </h2>
               <div className="prose prose-lg max-w-none text-[hsl(var(--color-muted-foreground))]">
@@ -94,32 +94,34 @@ export default function AboutPageClient({ locale }: AboutPageClientProps) {
         </section>
 
         {/* Values Section */}
-        <section className="py-16 bg-[hsl(var(--color-muted)/0.3)]">
+        <section className="py-16 border-t border-[hsl(var(--color-border))]">
           <div className="container mx-auto px-4">
-            <h2 className="text-3xl font-bold text-[hsl(var(--color-foreground))] mb-12 text-center">
-              {t('values.title')}
-            </h2>
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-              {values.map((value, index) => {
-                const Icon = value.icon;
-                return (
-                  <Card key={index} className="p-6" hover>
-                    <div className="flex items-start gap-4">
-                      <div className="flex-shrink-0 w-12 h-12 rounded-lg bg-[hsl(var(--color-primary)/0.1)] flex items-center justify-center">
-                        <Icon className="h-6 w-6 text-[hsl(var(--color-primary))]" />
+            <div className="max-w-5xl mx-auto">
+              <h2 className="text-2xl font-medium text-[hsl(var(--color-foreground))] mb-6">
+                {t('values.title')}
+              </h2>
+              <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+                {values.map((value, index) => {
+                  const Icon = value.icon;
+                  return (
+                    <Card key={index} className="p-6">
+                      <div className="flex items-start gap-4">
+                        <div className="flex-shrink-0 w-10 h-10 rounded-lg bg-[hsl(var(--color-muted))] flex items-center justify-center">
+                          <Icon className="h-5 w-5 text-[hsl(var(--color-foreground))]" strokeWidth={1.5} aria-hidden="true" />
+                        </div>
+                        <div>
+                          <h3 className="font-medium text-[hsl(var(--color-foreground))] mb-2">
+                            {value.title}
+                          </h3>
+                          <p className="text-sm text-[hsl(var(--color-muted-foreground))]">
+                            {value.description}
+                          </p>
+                        </div>
                       </div>
-                      <div>
-                        <h3 className="font-semibold text-[hsl(var(--color-foreground))] mb-2">
-                          {value.title}
-                        </h3>
-                        <p className="text-sm text-[hsl(var(--color-muted-foreground))]">
-                          {value.description}
-                        </p>
-                      </div>
-                    </div>
-                  </Card>
-                );
-              })}
+                    </Card>
+                  );
+                })}
+              </div>
             </div>
           </div>
         </section>
@@ -127,8 +129,8 @@ export default function AboutPageClient({ locale }: AboutPageClientProps) {
         {/* Technology Section */}
         <section className="py-16">
           <div className="container mx-auto px-4">
-            <div className="max-w-3xl mx-auto">
-              <h2 className="text-3xl font-bold text-[hsl(var(--color-foreground))] mb-6 text-center">
+            <div className="max-w-5xl mx-auto [&>*]:max-w-3xl">
+              <h2 className="text-2xl font-medium text-[hsl(var(--color-foreground))] mb-4">
                 {t('technology.title')}
               </h2>
               <div className="prose prose-lg max-w-none text-[hsl(var(--color-muted-foreground))]">
@@ -151,10 +153,10 @@ export default function AboutPageClient({ locale }: AboutPageClientProps) {
         </section>
 
         {/* CTA Section */}
-        <section className="py-16 bg-[hsl(var(--color-primary)/0.05)]">
+        <section className="py-16 border-t border-[hsl(var(--color-border))]">
           <div className="container mx-auto px-4">
-            <div className="max-w-2xl mx-auto text-center">
-              <h2 className="text-3xl font-bold text-[hsl(var(--color-foreground))] mb-4">
+            <div className="max-w-5xl mx-auto [&>*]:max-w-3xl">
+              <h2 className="text-2xl font-medium text-[hsl(var(--color-foreground))] mb-2">
                 {t('cta.title')}
               </h2>
               <p className="text-[hsl(var(--color-muted-foreground))] mb-8">
@@ -163,7 +165,7 @@ export default function AboutPageClient({ locale }: AboutPageClientProps) {
               <Link href={`/${locale}/tools`}>
                 <Button variant="primary" size="lg">
                   {t('cta.button')}
-                  <ArrowRight className="ml-2 h-5 w-5" />
+                  <ArrowRight className="h-4 w-4 rtl:-scale-x-100" />
                 </Button>
               </Link>
             </div>

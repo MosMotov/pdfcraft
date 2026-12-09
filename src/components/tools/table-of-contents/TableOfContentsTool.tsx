@@ -115,7 +115,7 @@ export function TableOfContentsTool({ className = '' }: TableOfContentsToolProps
         <>
           <Card variant="outlined">
             <div className="flex items-center justify-between">
-              <p className="font-medium text-gray-900 dark:text-gray-100">{file.name}</p>
+              <p className="font-medium text-[hsl(var(--color-foreground))]">{file.name}</p>
               <Button
                 variant="ghost"
                 size="sm"
@@ -132,21 +132,21 @@ export function TableOfContentsTool({ className = '' }: TableOfContentsToolProps
           </Card>
 
           <Card variant="outlined" size="lg">
-            <h3 className="text-lg font-semibold mb-4 text-gray-900 dark:text-gray-100">
+            <h3 className="text-lg font-medium mb-4 text-[hsl(var(--color-foreground))]">
               {tTools('options')}
             </h3>
 
             <div className="space-y-4">
               {/* TOC Title */}
               <div>
-                <label className="block text-sm font-medium mb-1 text-gray-700 dark:text-gray-300">
+                <label className="block text-sm font-medium mb-1 text-[hsl(var(--color-foreground))]">
                   {tTools('tocTitle')}
                 </label>
                 <input
                   type="text"
                   value={title}
                   onChange={(e) => setTitle(e.target.value)}
-                  className="w-full px-3 py-2 border rounded-lg bg-white dark:bg-gray-800 border-gray-300 dark:border-gray-600 text-gray-900 dark:text-gray-100"
+                  className="w-full px-3 py-2 border rounded-lg bg-[hsl(var(--color-background))] border-[hsl(var(--color-border))] text-[hsl(var(--color-foreground))]"
                   disabled={isProcessing}
                   placeholder="Table of Contents"
                 />
@@ -154,13 +154,13 @@ export function TableOfContentsTool({ className = '' }: TableOfContentsToolProps
 
               {/* Font Size */}
               <div>
-                <label className="block text-sm font-medium mb-1 text-gray-700 dark:text-gray-300">
+                <label className="block text-sm font-medium mb-1 text-[hsl(var(--color-foreground))]">
                   {tTools('fontSize')}
                 </label>
                 <select
                   value={fontSize}
                   onChange={(e) => setFontSize(parseInt(e.target.value, 10))}
-                  className="w-full px-3 py-2 border rounded-lg bg-white dark:bg-gray-800 border-gray-300 dark:border-gray-600 text-gray-900 dark:text-gray-100"
+                  className="w-full px-3 py-2 border rounded-lg bg-[hsl(var(--color-background))] border-[hsl(var(--color-border))] text-[hsl(var(--color-foreground))]"
                   disabled={isProcessing}
                 >
                   <option value={8}>8pt</option>
@@ -175,13 +175,13 @@ export function TableOfContentsTool({ className = '' }: TableOfContentsToolProps
 
               {/* Font Family - Dynamic based on OS */}
               <div>
-                <label className="block text-sm font-medium mb-1 text-gray-700 dark:text-gray-300">
+                <label className="block text-sm font-medium mb-1 text-[hsl(var(--color-foreground))]">
                   {tTools('fontFamily')}
                 </label>
                 <select
                   value={fontFamily}
                   onChange={(e) => setFontFamily(e.target.value)}
-                  className="w-full px-3 py-2 border rounded-lg bg-white dark:bg-gray-800 border-gray-300 dark:border-gray-600 text-gray-900 dark:text-gray-100"
+                  className="w-full px-3 py-2 border rounded-lg bg-[hsl(var(--color-background))] border-[hsl(var(--color-border))] text-[hsl(var(--color-foreground))]"
                   disabled={isProcessing}
                 >
                   {fontOptions.map((option) => (
@@ -199,12 +199,12 @@ export function TableOfContentsTool({ className = '' }: TableOfContentsToolProps
                   id="addBookmark"
                   checked={addBookmark}
                   onChange={(e) => setAddBookmark(e.target.checked)}
-                  className="w-4 h-4 rounded border-gray-300 dark:border-gray-600"
+                  className="w-4 h-4 rounded border-[hsl(var(--color-border))]"
                   disabled={isProcessing}
                 />
                 <label
                   htmlFor="addBookmark"
-                  className="text-sm text-gray-700 dark:text-gray-300"
+                  className="text-sm text-[hsl(var(--color-foreground))]"
                 >
                   {tTools('addBookmark')}
                 </label>
@@ -212,8 +212,8 @@ export function TableOfContentsTool({ className = '' }: TableOfContentsToolProps
             </div>
 
             {/* Info message */}
-            <div className="mt-4 p-3 rounded-lg bg-blue-50 dark:bg-blue-900/20 border border-blue-200 dark:border-blue-800">
-              <p className="text-sm text-blue-700 dark:text-blue-400">
+            <div className="mt-4 p-3 rounded-lg bg-[hsl(var(--color-muted))] border border-[hsl(var(--color-border))]">
+              <p className="text-sm text-[hsl(var(--color-muted-foreground))]">
                 {tTools('bookmarkRequired')}
               </p>
             </div>

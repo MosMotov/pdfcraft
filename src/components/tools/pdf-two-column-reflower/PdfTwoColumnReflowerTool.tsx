@@ -9,7 +9,7 @@ import { Button } from '@/components/ui/Button';
 import { Card } from '@/components/ui/Card';
 import { reflowTwoColumnPDF, type PdfTwoColumnReflowerOptions } from '@/lib/pdf/processors/pdf-two-column-reflower';
 import type { ProcessOutput } from '@/types/pdf';
-import { Sliders, BookOpen, Layers, Sparkles, RefreshCw } from 'lucide-react';
+import { Sliders, BookOpen, Layers, RefreshCw, ArrowRight } from 'lucide-react';
 
 export interface PdfTwoColumnReflowerToolProps {
   className?: string;
@@ -103,10 +103,10 @@ export function PdfTwoColumnReflowerTool({ className = '' }: PdfTwoColumnReflowe
       {file && (
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8">
           <div className="lg:col-span-8 space-y-4">
-            <Card variant="outlined" className="p-6 bg-zinc-50 dark:bg-zinc-950/40 relative overflow-hidden rounded-[2rem] min-h-[380px] flex flex-col justify-between border-2 border-dashed border-zinc-200 dark:border-zinc-800">
-              <div className="flex items-center justify-between pb-3 border-b border-zinc-200 dark:border-zinc-800">
-                <span className="text-xs font-bold text-zinc-500 flex items-center gap-1.5">
-                  <BookOpen className="w-4 h-4 text-primary" />
+            <Card variant="outlined" className="p-6 bg-[hsl(var(--color-muted))] relative overflow-hidden rounded-2xl min-h-[380px] flex flex-col justify-between">
+              <div className="flex items-center justify-between pb-3 border-b border-[hsl(var(--color-border))]">
+                <span className="text-xs font-medium text-[hsl(var(--color-muted-foreground))] flex items-center gap-1.5">
+                  <BookOpen className="w-4 h-4" />
                   {t('pdfTwoColumnReflower.previewTitle')}
                 </span>
                 <Button variant="ghost" size="sm" onClick={handleClear} disabled={status === 'processing'}>
@@ -115,29 +115,29 @@ export function PdfTwoColumnReflowerTool({ className = '' }: PdfTwoColumnReflowe
               </div>
 
               <div className="flex-1 flex flex-col md:flex-row items-center justify-center gap-8 p-6 relative">
-                {/* Visual rendering of Before and After with nice perspective */}
-                <div className="w-44 h-56 bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 rounded-xl p-3 shadow-lg transform -rotate-6 hover:rotate-0 transition-transform duration-300 relative flex flex-col gap-2">
-                  <span className="absolute top-2 right-2 text-[8px] bg-red-100 text-red-700 px-1.5 py-0.5 rounded font-mono font-bold">BEFORE</span>
-                  <div className="h-6 w-1/2 bg-zinc-200 dark:bg-zinc-800 rounded" />
+                {/* Before and after pages */}
+                <div className="w-44 h-56 bg-[hsl(var(--color-card))] border border-[hsl(var(--color-border))] rounded-xl p-3 shadow-sm transform -rotate-6 relative flex flex-col gap-2">
+                  <span className="absolute top-2 right-2 text-[8px] bg-[hsl(var(--color-muted))] text-[hsl(var(--color-muted-foreground))] px-1.5 py-0.5 rounded font-mono font-medium">Before</span>
+                  <div className="h-6 w-1/2 bg-[hsl(var(--color-border))] rounded" />
                   <div className="flex-1 grid grid-cols-2 gap-2 mt-2">
-                    <div className="border-r border-dashed border-zinc-300 dark:border-zinc-700 space-y-1.5 pr-1">
-                      <div className="h-2 w-full bg-zinc-100 dark:bg-zinc-800/40 rounded" />
-                      <div className="h-2 w-3/4 bg-zinc-100 dark:bg-zinc-800/40 rounded" />
-                      <div className="h-2 w-full bg-zinc-100 dark:bg-zinc-800/40 rounded" />
+                    <div className="border-r border-dashed border-[hsl(var(--color-border))] space-y-1.5 pr-1">
+                      <div className="h-2 w-full bg-[hsl(var(--color-muted))] rounded" />
+                      <div className="h-2 w-3/4 bg-[hsl(var(--color-muted))] rounded" />
+                      <div className="h-2 w-full bg-[hsl(var(--color-muted))] rounded" />
                     </div>
                     <div className="space-y-1.5 pl-1">
-                      <div className="h-2 w-full bg-zinc-100 dark:bg-zinc-800/40 rounded" />
-                      <div className="h-2 w-full bg-zinc-100 dark:bg-zinc-800/40 rounded" />
-                      <div className="h-2 w-2/3 bg-zinc-100 dark:bg-zinc-800/40 rounded" />
+                      <div className="h-2 w-full bg-[hsl(var(--color-muted))] rounded" />
+                      <div className="h-2 w-full bg-[hsl(var(--color-muted))] rounded" />
+                      <div className="h-2 w-2/3 bg-[hsl(var(--color-muted))] rounded" />
                     </div>
                   </div>
                 </div>
 
-                <div className="text-zinc-300 dark:text-zinc-700 text-2xl font-bold animate-pulse">➔</div>
+                <ArrowRight className="w-4 h-4 text-[hsl(var(--color-muted-foreground))]" />
 
-                <div className="w-44 h-56 bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 rounded-xl p-3 shadow-lg transform rotate-6 hover:rotate-0 transition-transform duration-300 relative flex flex-col gap-2">
-                  <span className="absolute top-2 right-2 text-[8px] bg-green-100 text-green-700 px-1.5 py-0.5 rounded font-mono font-bold">AFTER</span>
-                  <div className="h-6 w-1/2 bg-zinc-200 dark:bg-zinc-800 rounded" />
+                <div className="w-44 h-56 bg-[hsl(var(--color-card))] border border-[hsl(var(--color-border))] rounded-xl p-3 shadow-sm transform rotate-6 relative flex flex-col gap-2">
+                  <span className="absolute top-2 right-2 text-[8px] bg-[hsl(var(--color-primary)/0.1)] text-[hsl(var(--color-primary))] px-1.5 py-0.5 rounded font-mono font-medium">After</span>
+                  <div className="h-6 w-1/2 bg-[hsl(var(--color-border))] rounded" />
                   <div className="flex-1 space-y-2 mt-2">
                     <div className="space-y-1">
                       <div className="h-2 w-full bg-primary/10 rounded" />
@@ -155,18 +155,18 @@ export function PdfTwoColumnReflowerTool({ className = '' }: PdfTwoColumnReflowe
           </div>
 
           <div className="lg:col-span-4 space-y-6">
-            <Card variant="default" className="p-6 bg-white/40 dark:bg-black/30 backdrop-blur-md border border-zinc-200/50 dark:border-zinc-850 rounded-[2rem] shadow-xl flex flex-col justify-between min-h-[380px]">
+            <Card variant="default" className="p-6 rounded-2xl flex flex-col justify-between min-h-[380px]">
               <div className="space-y-6">
-                <div className="border-b border-zinc-150 dark:border-zinc-800 pb-3 flex items-center gap-2">
-                  <Sliders className="w-5 h-5 text-primary" />
-                  <h3 className="text-sm font-black text-zinc-800 dark:text-zinc-200">{t('pdfTwoColumnReflower.optionsTitle')}</h3>
+                <div className="border-b border-[hsl(var(--color-border))] pb-3 flex items-center gap-2">
+                  <Sliders className="w-4 h-4 text-[hsl(var(--color-muted-foreground))]" />
+                  <h3 className="text-sm font-medium text-[hsl(var(--color-foreground))]">{t('pdfTwoColumnReflower.optionsTitle')}</h3>
                 </div>
 
                 <div className="space-y-4 text-xs">
                   <div className="space-y-1">
-                    <label className="text-zinc-500 font-bold flex justify-between">
+                    <label className="text-[hsl(var(--color-muted-foreground))] font-medium flex justify-between">
                       {t('pdfTwoColumnReflower.splitRatio')}
-                      <span className="font-mono text-primary font-bold">{(middleGapRatio * 100).toFixed(0)}%</span>
+                      <span className="font-mono tabular-nums text-[hsl(var(--color-foreground))] font-medium">{(middleGapRatio * 100).toFixed(0)}%</span>
                     </label>
                     <input
                       type="range"
@@ -175,7 +175,7 @@ export function PdfTwoColumnReflowerTool({ className = '' }: PdfTwoColumnReflowe
                       step="0.01"
                       value={middleGapRatio}
                       onChange={(e) => setMiddleGapRatio(parseFloat(e.target.value))}
-                      className="w-full h-1.5 bg-zinc-200 dark:bg-zinc-800 rounded-lg appearance-none cursor-pointer accent-primary"
+                      className="w-full h-1.5 bg-[hsl(var(--color-muted))] rounded-lg appearance-none cursor-pointer accent-primary"
                     />
                   </div>
 
@@ -184,30 +184,30 @@ export function PdfTwoColumnReflowerTool({ className = '' }: PdfTwoColumnReflowe
                     <select
                       value={horizontalReading ? 'horizontal' : 'vertical'}
                       onChange={(e) => setHorizontalReading(e.target.value === 'horizontal')}
-                      className="w-full text-xs bg-white dark:bg-zinc-950 border border-zinc-200 dark:border-zinc-800 rounded-xl p-3"
+                      className="w-full text-xs bg-[hsl(var(--color-background))] border border-[hsl(var(--color-border))] rounded-lg p-3"
                     >
-                      {t('pdfTwoColumnReflower.flowVertical')}
-                      {t('pdfTwoColumnReflower.flowHorizontal')}
+                      <option value="vertical">{t('pdfTwoColumnReflower.flowVertical')}</option>
+                      <option value="horizontal">{t('pdfTwoColumnReflower.flowHorizontal')}</option>
                     </select>
                   </div>
                 </div>
               </div>
 
-              <div className="pt-6 border-t border-zinc-150 dark:border-zinc-800 mt-6">
+              <div className="pt-6 border-t border-[hsl(var(--color-border))] mt-6">
                 {status === 'complete' && resultBlob ? (
                   <DownloadButton
                     file={resultBlob}
                     filename={`${file.name.replace(/\.[^/.]+$/, '')}_single_column.pdf`}
                     variant="primary"
                     size="lg"
-                    className="w-full py-4 font-bold shadow-lg shadow-primary/25 rounded-2xl"
+                    className="w-full py-4 font-medium"
                     showFileSize
                   />
                 ) : (
                   <Button
                     variant="primary"
                     size="lg"
-                    className="w-full py-4 font-bold rounded-2xl flex items-center justify-center gap-2"
+                    className="w-full py-4 font-medium flex items-center justify-center gap-2"
                     onClick={handleReflow}
                     disabled={status === 'processing'}
                   >

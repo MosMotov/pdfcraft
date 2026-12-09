@@ -15,7 +15,7 @@ import {
     Download,
     Copy,
     FolderOpen,
-    Sparkles,
+    LayoutTemplate,
     Shield,
     Zap,
     RefreshCw,
@@ -121,7 +121,7 @@ export function WorkflowLibrary({
     };
 
     const tabs = [
-        { id: 'templates' as const, label: tWorkflow('templates') || 'Templates', icon: Sparkles },
+        { id: 'templates' as const, label: tWorkflow('templates') || 'Templates', icon: LayoutTemplate },
         { id: 'saved' as const, label: tWorkflow('saved') || 'Saved', icon: FolderOpen },
         { id: 'favorites' as const, label: tWorkflow('favorites') || 'Favorites', icon: Star },
         { id: 'history' as const, label: tWorkflow('history') || 'History', icon: Clock },
@@ -158,7 +158,7 @@ export function WorkflowLibrary({
                     className="p-2 rounded-lg hover:bg-[hsl(var(--color-muted))] transition-colors mb-2"
                     title={tWorkflow('templates') || 'Templates'}
                 >
-                    <PanelRightOpen className="w-5 h-5 text-[hsl(var(--color-primary))]" />
+                    <PanelRightOpen className="w-4 h-4 text-[hsl(var(--color-muted-foreground))]" />
                 </button>
                 <div className="w-8 h-px bg-[hsl(var(--color-border))] mb-2" />
                 {/* Show tab icons when collapsed */}
@@ -206,8 +206,8 @@ export function WorkflowLibrary({
                             className={`
                 flex-1 flex items-center justify-center gap-2 py-3 text-sm font-medium transition-colors
                 ${activeTab === tab.id
-                                    ? 'text-[hsl(var(--color-primary))] border-b-2 border-[hsl(var(--color-primary))]'
-                                    : 'text-[hsl(var(--color-muted-foreground))] hover:text-[hsl(var(--color-foreground))]'
+                                    ? 'text-[hsl(var(--color-foreground))] border-b-2 border-[hsl(var(--color-primary))]'
+                                    : 'text-[hsl(var(--color-muted-foreground))] border-b-2 border-transparent hover:text-[hsl(var(--color-foreground))]'
                                 }
               `}
                         >
@@ -232,14 +232,14 @@ export function WorkflowLibrary({
                                         key={cat.id}
                                         onClick={() => setSelectedCategory(cat.id)}
                                         className={`
-                      flex items-center gap-1.5 px-2.5 py-1.5 rounded-full text-xs font-medium transition-colors
+                      flex items-center gap-1.5 h-7 px-2.5 rounded-lg border text-xs font-medium transition-colors
                       ${selectedCategory === cat.id
-                                                ? 'bg-[hsl(var(--color-primary))] text-white'
-                                                : 'bg-[hsl(var(--color-muted))] text-[hsl(var(--color-muted-foreground))] hover:bg-[hsl(var(--color-muted)/0.8)]'
+                                                ? 'bg-[hsl(var(--color-muted))] text-[hsl(var(--color-foreground))] border-[hsl(var(--color-border))]'
+                                                : 'border-transparent text-[hsl(var(--color-muted-foreground))] hover:text-[hsl(var(--color-foreground))] hover:bg-[hsl(var(--color-muted))]'
                                             }
                     `}
                                     >
-                                        <Icon className="w-3 h-3" />
+                                        <Icon className="w-4 h-4" />
                                         {cat.label}
                                     </button>
                                 );
@@ -247,16 +247,16 @@ export function WorkflowLibrary({
                         </div>
 
                         {/* Templates List */}
-                        <div className="space-y-3">
+                        <div className="space-y-2">
                             {filteredTemplates.map(template => (
                                 <div
                                     key={template.id}
-                                    className="p-3 rounded-lg border border-[hsl(var(--color-border))] hover:border-[hsl(var(--color-primary)/0.5)] hover:shadow-md transition-all cursor-pointer group"
+                                    className="p-3 rounded-xl border border-[hsl(var(--color-border))] hover:bg-[hsl(var(--color-muted))] transition-colors cursor-pointer group"
                                     onClick={() => onLoadTemplate(template)}
                                 >
                                     <div className="flex items-start justify-between">
                                         <div className="flex-1">
-                                            <h4 className="text-sm font-medium text-[hsl(var(--color-foreground))] group-hover:text-[hsl(var(--color-primary))]">
+                                            <h4 className="text-sm font-medium text-[hsl(var(--color-foreground))]">
                                                 {getTemplateName(template)}
                                             </h4>
                                             <p className="text-xs text-[hsl(var(--color-muted-foreground))] mt-1 line-clamp-2">
@@ -264,11 +264,11 @@ export function WorkflowLibrary({
                                             </p>
                                         </div>
                                     </div>
-                                    <div className="flex items-center gap-2 mt-2">
-                                        <span className="text-[10px] px-2 py-0.5 bg-[hsl(var(--color-muted))] rounded-full text-[hsl(var(--color-muted-foreground))]">
+                                    <div className="flex items-center gap-3 mt-2 text-[11px] font-mono tabular-nums text-[hsl(var(--color-muted-foreground))]">
+                                        <span>
                                             {template.nodes.length} {tWorkflow('nodes') || 'nodes'}
                                         </span>
-                                        <span className="text-[10px] px-2 py-0.5 bg-[hsl(var(--color-muted))] rounded-full text-[hsl(var(--color-muted-foreground))]">
+                                        <span>
                                             {template.edges.length} {tWorkflow('connections') || 'connections'}
                                         </span>
                                     </div>
@@ -283,7 +283,7 @@ export function WorkflowLibrary({
                     <div className="p-4">
                         {savedWorkflows.length === 0 ? (
                             <div className="text-center py-8">
-                                <FolderOpen className="w-12 h-12 mx-auto text-[hsl(var(--color-muted-foreground))]" />
+                                <FolderOpen className="w-8 h-8 mx-auto text-[hsl(var(--color-muted-foreground))]" />
                                 <p className="mt-3 text-sm text-[hsl(var(--color-muted-foreground))]">
                                     {tWorkflow('noSavedWorkflows') || 'No saved workflows yet'}
                                 </p>
@@ -292,11 +292,11 @@ export function WorkflowLibrary({
                                 </p>
                             </div>
                         ) : (
-                            <div className="space-y-3">
+                            <div className="space-y-2">
                                 {savedWorkflows.map(workflow => (
                                     <div
                                         key={workflow.id}
-                                        className="p-3 rounded-lg border border-[hsl(var(--color-border))] hover:border-[hsl(var(--color-primary)/0.5)] transition-all group"
+                                        className="p-3 rounded-xl border border-[hsl(var(--color-border))] hover:bg-[hsl(var(--color-muted))] transition-colors group"
                                     >
                                         <div className="flex items-start justify-between">
                                             <div
@@ -304,11 +304,11 @@ export function WorkflowLibrary({
                                                 onClick={() => onLoadWorkflow(workflow)}
                                             >
                                                 <div className="flex items-center gap-2">
-                                                    <h4 className="text-sm font-medium text-[hsl(var(--color-foreground))] group-hover:text-[hsl(var(--color-primary))]">
+                                                    <h4 className="text-sm font-medium text-[hsl(var(--color-foreground))]">
                                                         {workflow.name}
                                                     </h4>
                                                     {workflow.isFavorite && (
-                                                        <Star className="w-3 h-3 fill-yellow-400 text-yellow-400" />
+                                                        <Star className="w-4 h-4 fill-current text-[hsl(var(--color-muted-foreground))]" />
                                                     )}
                                                 </div>
                                                 {workflow.description && (
@@ -316,7 +316,7 @@ export function WorkflowLibrary({
                                                         {workflow.description}
                                                     </p>
                                                 )}
-                                                <p className="text-[10px] text-[hsl(var(--color-muted-foreground))] mt-1">
+                                                <p className="text-[11px] tabular-nums text-[hsl(var(--color-muted-foreground))] mt-1">
                                                     {formatDate(workflow.updatedAt)}
                                                 </p>
                                             </div>
@@ -328,30 +328,30 @@ export function WorkflowLibrary({
                                                         e.stopPropagation();
                                                         onDuplicateWorkflow(workflow.id);
                                                     }}
-                                                    className="p-1.5 rounded hover:bg-[hsl(var(--color-muted))] transition-colors"
+                                                    className="p-1.5 rounded-md text-[hsl(var(--color-muted-foreground))] hover:text-[hsl(var(--color-foreground))] hover:bg-[hsl(var(--color-background))] transition-colors"
                                                     title="Duplicate"
                                                 >
-                                                    <Copy className="w-3.5 h-3.5 text-[hsl(var(--color-muted-foreground))]" />
+                                                    <Copy className="w-4 h-4" />
                                                 </button>
                                                 <button
                                                     onClick={(e) => {
                                                         e.stopPropagation();
                                                         onExportWorkflow(workflow);
                                                     }}
-                                                    className="p-1.5 rounded hover:bg-[hsl(var(--color-muted))] transition-colors"
+                                                    className="p-1.5 rounded-md text-[hsl(var(--color-muted-foreground))] hover:text-[hsl(var(--color-foreground))] hover:bg-[hsl(var(--color-background))] transition-colors"
                                                     title="Export"
                                                 >
-                                                    <Download className="w-3.5 h-3.5 text-[hsl(var(--color-muted-foreground))]" />
+                                                    <Download className="w-4 h-4" />
                                                 </button>
                                                 <button
                                                     onClick={(e) => {
                                                         e.stopPropagation();
                                                         onDeleteWorkflow(workflow.id);
                                                     }}
-                                                    className="p-1.5 rounded hover:bg-red-100 transition-colors"
+                                                    className="p-1.5 rounded-md text-[hsl(var(--color-muted-foreground))] hover:text-[hsl(var(--color-destructive))] hover:bg-[hsl(var(--color-background))] transition-colors"
                                                     title="Delete"
                                                 >
-                                                    <Trash2 className="w-3.5 h-3.5 text-red-500" />
+                                                    <Trash2 className="w-4 h-4" />
                                                 </button>
                                             </div>
                                         </div>
@@ -367,7 +367,7 @@ export function WorkflowLibrary({
                     <div className="p-4">
                         {favoriteWorkflows.length === 0 ? (
                             <div className="text-center py-8">
-                                <Star className="w-12 h-12 mx-auto text-[hsl(var(--color-muted-foreground))]" />
+                                <Star className="w-8 h-8 mx-auto text-[hsl(var(--color-muted-foreground))]" />
                                 <p className="mt-3 text-sm text-[hsl(var(--color-muted-foreground))]">
                                     {tWorkflow('noFavorites') || 'No favorite workflows'}
                                 </p>
@@ -376,20 +376,20 @@ export function WorkflowLibrary({
                                 </p>
                             </div>
                         ) : (
-                            <div className="space-y-3">
+                            <div className="space-y-2">
                                 {favoriteWorkflows.map(workflow => (
                                     <div
                                         key={workflow.id}
-                                        className="p-3 rounded-lg border border-[hsl(var(--color-border))] hover:border-[hsl(var(--color-primary)/0.5)] transition-all cursor-pointer group"
+                                        className="p-3 rounded-xl border border-[hsl(var(--color-border))] hover:bg-[hsl(var(--color-muted))] transition-colors cursor-pointer group"
                                         onClick={() => onLoadWorkflow(workflow)}
                                     >
                                         <div className="flex items-center gap-2">
-                                            <Star className="w-4 h-4 fill-yellow-400 text-yellow-400" />
+                                            <Star className="w-4 h-4 fill-current text-[hsl(var(--color-muted-foreground))]" />
                                             <h4 className="text-sm font-medium text-[hsl(var(--color-foreground))]">
                                                 {workflow.name}
                                             </h4>
                                         </div>
-                                        <p className="text-[10px] text-[hsl(var(--color-muted-foreground))] mt-1">
+                                        <p className="text-[11px] tabular-nums text-[hsl(var(--color-muted-foreground))] mt-1">
                                             {formatDate(workflow.updatedAt)}
                                         </p>
                                     </div>

@@ -9,7 +9,7 @@ import { Button } from '@/components/ui/Button';
 import { Card } from '@/components/ui/Card';
 import { redactSmartData, type SmartRedactOptions } from '@/lib/pdf/processors/smart-data-redactor';
 import type { ProcessOutput } from '@/types/pdf';
-import { ShieldCheck, EyeOff, Crosshair, HelpCircle } from 'lucide-react';
+import { ShieldCheck, EyeOff, HelpCircle, FileText } from 'lucide-react';
 
 export interface SmartDataRedactorToolProps {
   className?: string;
@@ -123,10 +123,10 @@ export function SmartDataRedactorTool({ className = '' }: SmartDataRedactorToolP
       {file && (
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8">
           <div className="lg:col-span-8 space-y-4">
-            <Card variant="outlined" className="p-6 bg-zinc-50 dark:bg-zinc-950/40 relative overflow-hidden rounded-[2rem] min-h-[380px] flex flex-col justify-between border-2">
-              <div className="flex items-center justify-between pb-3 border-b border-zinc-200 dark:border-zinc-800">
-                <span className="text-xs font-bold text-zinc-500 flex items-center gap-1.5">
-                  <ShieldCheck className="w-4 h-4 text-primary" />
+            <Card variant="outlined" className="p-6 bg-[hsl(var(--color-muted)/0.5)] relative overflow-hidden rounded-2xl min-h-[380px] flex flex-col justify-between">
+              <div className="flex items-center justify-between pb-3 border-b border-[hsl(var(--color-border))]">
+                <span className="text-xs font-medium text-[hsl(var(--color-muted-foreground))] flex items-center gap-1.5">
+                  <ShieldCheck className="w-4 h-4" />
                   {t('smartDataRedactor.previewTitle')}
                 </span>
                 <Button variant="ghost" size="sm" onClick={handleClear} disabled={status === 'processing'}>
@@ -134,22 +134,21 @@ export function SmartDataRedactorTool({ className = '' }: SmartDataRedactorToolP
                 </Button>
               </div>
 
-              {/* Laser laser sweep cleaning wave effect mock */}
+              {/* Preview area */}
               <div className="flex-1 flex flex-col items-center justify-center p-6 relative">
                 {status === 'processing' && (
-                  <div className="absolute inset-0 bg-red-500/5 flex flex-col items-center justify-center pointer-events-none">
-                    <div className="w-8 h-8 rounded-full border-2 border-red-500 border-t-transparent animate-spin absolute" />
-                    <Crosshair className="w-16 h-16 text-red-500 animate-pulse" />
+                  <div className="absolute inset-0 bg-[hsl(var(--color-background)/0.6)] flex flex-col items-center justify-center pointer-events-none">
+                    <div className="w-8 h-8 rounded-full border-2 border-[hsl(var(--color-primary))] border-t-transparent animate-spin" />
                   </div>
                 )}
                 <div className="max-w-md text-center space-y-3">
-                  <div className="w-16 h-16 bg-red-500/10 rounded-2xl flex items-center justify-center mx-auto text-red-500">
-                    👁️‍🌫️
+                  <div className="w-16 h-16 bg-[hsl(var(--color-muted))] rounded-2xl flex items-center justify-center mx-auto text-[hsl(var(--color-muted-foreground))]">
+                    <FileText className="w-6 h-6" />
                   </div>
-                  <h4 className="text-sm font-bold text-zinc-800 dark:text-zinc-200">
+                  <h4 className="text-sm font-medium text-[hsl(var(--color-foreground))]">
                     {file.name}
                   </h4>
-                  <p className="text-xs text-zinc-400">
+                  <p className="text-xs text-[hsl(var(--color-muted-foreground))]">
                     {t('smartDataRedactor.emptyStateDescription')}
                   </p>
                 </div>
@@ -158,15 +157,15 @@ export function SmartDataRedactorTool({ className = '' }: SmartDataRedactorToolP
           </div>
 
           <div className="lg:col-span-4 space-y-6">
-            <Card variant="default" className="p-6 bg-white/40 dark:bg-black/30 backdrop-blur-md border border-zinc-200/50 dark:border-zinc-850 rounded-[2rem] shadow-xl flex flex-col justify-between min-h-[380px]">
+            <Card variant="default" className="p-6 rounded-2xl flex flex-col justify-between min-h-[380px]">
               <div className="space-y-6">
-                <div className="border-b border-zinc-150 dark:border-zinc-800 pb-3 flex items-center gap-2">
-                  <EyeOff className="w-5 h-5 text-primary" />
-                  <h3 className="text-sm font-black text-zinc-800 dark:text-zinc-200">{t('smartDataRedactor.optionsTitle')}</h3>
+                <div className="border-b border-[hsl(var(--color-border))] pb-3 flex items-center gap-2">
+                  <EyeOff className="w-4 h-4 text-[hsl(var(--color-muted-foreground))]" />
+                  <h3 className="text-sm font-medium text-[hsl(var(--color-foreground))]">{t('smartDataRedactor.optionsTitle')}</h3>
                 </div>
 
                 <div className="space-y-4">
-                  <div className="flex items-center gap-2.5">
+                  <div className="flex items-center gap-2">
                     <input
                       type="checkbox"
                       id="email"
@@ -174,12 +173,12 @@ export function SmartDataRedactorTool({ className = '' }: SmartDataRedactorToolP
                       onChange={(e) => setEmailRedact(e.target.checked)}
                       className="rounded text-primary focus:ring-primary w-4 h-4"
                     />
-                    <label htmlFor="email" className="text-xs font-bold text-zinc-700 dark:text-zinc-300">
+                    <label htmlFor="email" className="text-xs font-medium text-[hsl(var(--color-foreground))]">
                       {t('smartDataRedactor.emailRedactLabel')}
                     </label>
                   </div>
 
-                  <div className="flex items-center gap-2.5">
+                  <div className="flex items-center gap-2">
                     <input
                       type="checkbox"
                       id="phone"
@@ -187,12 +186,12 @@ export function SmartDataRedactorTool({ className = '' }: SmartDataRedactorToolP
                       onChange={(e) => setPhoneRedact(e.target.checked)}
                       className="rounded text-primary focus:ring-primary w-4 h-4"
                     />
-                    <label htmlFor="phone" className="text-xs font-bold text-zinc-700 dark:text-zinc-300">
+                    <label htmlFor="phone" className="text-xs font-medium text-[hsl(var(--color-foreground))]">
                       {t('smartDataRedactor.phoneRedactLabel')}
                     </label>
                   </div>
 
-                  <div className="flex items-center gap-2.5">
+                  <div className="flex items-center gap-2">
                     <input
                       type="checkbox"
                       id="idcard"
@@ -200,42 +199,42 @@ export function SmartDataRedactorTool({ className = '' }: SmartDataRedactorToolP
                       onChange={(e) => setIdRedact(e.target.checked)}
                       className="rounded text-primary focus:ring-primary w-4 h-4"
                     />
-                    <label htmlFor="idcard" className="text-xs font-bold text-zinc-700 dark:text-zinc-300">
+                    <label htmlFor="idcard" className="text-xs font-medium text-[hsl(var(--color-foreground))]">
                       {t('smartDataRedactor.idRedactLabel')}
                     </label>
                   </div>
 
                   <div className="space-y-1.5">
-                    <label className="text-xs font-bold text-zinc-500 flex items-center gap-1">
+                    <label className="text-xs font-medium text-[hsl(var(--color-muted-foreground))] flex items-center gap-1">
                       {t('smartDataRedactor.customKeywordsLabel')}
-                      <HelpCircle className="w-3.5 h-3.5 text-zinc-400" />
+                      <HelpCircle className="w-3.5 h-3.5" />
                     </label>
                     <input
                       type="text"
                       value={customKeywords}
                       onChange={(e) => setCustomKeywords(e.target.value)}
                       placeholder={t('smartDataRedactor.customKeywordsPlaceholder')}
-                      className="w-full text-xs bg-white dark:bg-zinc-950 border border-zinc-200 dark:border-zinc-800 rounded-xl p-3"
+                      className="w-full text-xs bg-[hsl(var(--color-background))] border border-[hsl(var(--color-border))] rounded-lg p-3"
                     />
                   </div>
                 </div>
               </div>
 
-              <div className="pt-6 border-t border-zinc-150 dark:border-zinc-800 mt-6">
+              <div className="pt-6 border-t border-[hsl(var(--color-border))] mt-6">
                 {status === 'complete' && resultBlob ? (
                   <DownloadButton
                     file={resultBlob}
                     filename={`${file.name.replace(/\.pdf$/i, '')}_redacted.pdf`}
                     variant="primary"
                     size="lg"
-                    className="w-full py-4 font-bold shadow-lg shadow-primary/25 rounded-2xl"
+                    className="w-full py-4"
                     showFileSize
                   />
                 ) : (
                   <Button
                     variant="primary"
                     size="lg"
-                    className="w-full py-4 font-bold rounded-2xl"
+                    className="w-full py-4"
                     onClick={handleRedact}
                     disabled={status === 'processing'}
                   >

@@ -140,18 +140,18 @@ export function DJVUToPDFTool({ className = '' }: DJVUToPDFToolProps) {
             )}
 
             {file && (
-                <Card variant="outlined" size="lg" className="glass-card">
+                <Card variant="outlined" size="lg" className="surface-card">
                     <div className="flex items-center justify-between">
                         <div className="flex items-center gap-4">
-                            <div className="w-12 h-12 rounded-xl bg-[hsl(var(--color-primary)/0.1)] flex items-center justify-center text-[hsl(var(--color-primary))]">
+                            <div className="w-12 h-12 rounded-xl bg-[hsl(var(--color-muted))] flex items-center justify-center text-[hsl(var(--color-muted-foreground))]">
                                 <FileText className="w-6 h-6" />
                             </div>
                             <div>
-                                <p className="font-semibold text-[hsl(var(--color-foreground))]">{file.file.name}</p>
-                                <p className="text-sm text-[hsl(var(--color-muted-foreground))]">{formatSize(file.file.size)}</p>
+                                <p className="font-medium text-[hsl(var(--color-foreground))]">{file.file.name}</p>
+                                <p className="slug">{formatSize(file.file.size)}</p>
                             </div>
                         </div>
-                        <Button variant="ghost" size="sm" onClick={handleRemoveFile} disabled={isProcessing} className="text-[hsl(var(--color-muted-foreground))] hover:text-red-500 hover:bg-red-50">
+                        <Button variant="ghost" size="sm" onClick={handleRemoveFile} disabled={isProcessing} className="text-[hsl(var(--color-muted-foreground))] hover:text-red-500 hover:bg-red-500/10">
                             <Trash2 className="w-5 h-5" />
                         </Button>
                     </div>
@@ -159,10 +159,10 @@ export function DJVUToPDFTool({ className = '' }: DJVUToPDFToolProps) {
             )}
 
             {/* Options */}
-            <Card variant="outlined" size="lg" className="glass-card">
+            <Card variant="outlined" size="lg" className="surface-card">
                 <div className="flex items-center gap-2 mb-4">
-                    <Settings2 className="w-5 h-5 text-[hsl(var(--color-primary))]" />
-                    <h3 className="font-semibold text-[hsl(var(--color-foreground))]">
+                    <Settings2 className="w-4 h-4 text-[hsl(var(--color-muted-foreground))]" />
+                    <h3 className="font-medium text-[hsl(var(--color-foreground))]">
                         {tTools('djvuToPdf.optionsTitle') || 'Conversion Options'}
                     </h3>
                 </div>
@@ -212,23 +212,23 @@ export function DJVUToPDFTool({ className = '' }: DJVUToPDFToolProps) {
             )}
 
             <div className="flex flex-wrap items-center justify-center gap-4">
-                <Button variant="primary" size="lg" onClick={handleConvert} disabled={!canConvert} loading={isProcessing} className="min-w-[200px] shadow-lg hover:shadow-primary/25 transition-all hover:-translate-y-0.5">
-                    {!isProcessing && <RefreshCw className="w-5 h-5 mr-2" />}
+                <Button variant="primary" size="lg" onClick={handleConvert} disabled={!canConvert} loading={isProcessing} className="min-w-[200px]">
+                    {!isProcessing && <RefreshCw className="w-4 h-4" />}
                     {isProcessing ? (t('status.processing') || 'Converting...') : (tTools('djvuToPdf.convertButton') || 'Convert to PDF')}
                 </Button>
 
                 {result && !Array.isArray(result) && (
-                    <DownloadButton file={result as Blob} filename={`${file?.file.name.replace(/\.(djvu|djv)$/i, '')}.pdf`} variant="secondary" size="lg" showFileSize className="min-w-[200px] shadow-lg transition-all hover:-translate-y-0.5" />
+                    <DownloadButton file={result as Blob} filename={`${file?.file.name.replace(/\.(djvu|djv)$/i, '')}.pdf`} variant="secondary" size="lg" showFileSize className="min-w-[200px]" />
                 )}
             </div>
 
             {status === 'complete' && result && (
-                <div className="p-6 rounded-2xl bg-green-50/50 border border-green-200 text-green-700 text-center animate-in fade-in zoom-in-95 duration-300" role="status">
-                    <div className="inline-flex items-center justify-center w-12 h-12 rounded-full bg-green-100 mb-4">
-                        <CheckCircle2 className="w-6 h-6 text-green-600" />
+                <div className="p-6 rounded-2xl bg-green-500/10 border border-green-500/20 text-green-700 dark:text-green-400 text-center animate-in fade-in duration-300" role="status">
+                    <div className="inline-flex items-center justify-center w-12 h-12 rounded-full bg-green-500/10 mb-4">
+                        <CheckCircle2 className="w-6 h-6" />
                     </div>
-                    <h3 className="text-lg font-semibold mb-2">{tTools('successTitle') || 'Conversion Successful!'}</h3>
-                    <p className="text-green-800/80 max-w-md mx-auto">
+                    <h3 className="text-lg font-medium mb-2">{tTools('successTitle') || 'Conversion complete'}</h3>
+                    <p className="text-[hsl(var(--color-muted-foreground))] max-w-md mx-auto">
                         {tTools('djvuToPdf.successMessage') || 'Your DJVU file has been converted to PDF.'}
                     </p>
                 </div>

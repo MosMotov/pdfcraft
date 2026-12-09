@@ -11,7 +11,6 @@ import { optimizeEink } from '@/lib/pdf/processors/eink-optimizer';
 import {
   SunMoon,
   Sliders,
-  Sparkles,
   Eye,
   Settings,
   BookOpen
@@ -109,16 +108,16 @@ export function EinkOptimizerTool() {
   }, []);
 
   return (
-    <Card className="p-6 max-w-4xl mx-auto shadow-2xl bg-neutral-950 border-neutral-850 text-white">
+    <Card className="p-6 max-w-4xl mx-auto">
       <div className="flex items-center gap-3 mb-6">
-        <div className="p-3 rounded-lg bg-teal-600/20 text-teal-400">
-          <SunMoon className="w-6 h-6" />
+        <div className="p-2 rounded-lg bg-[hsl(var(--color-muted))] text-[hsl(var(--color-muted-foreground))]">
+          <SunMoon className="w-5 h-5" />
         </div>
         <div>
-          <h2 className="text-xl font-bold bg-gradient-to-r from-teal-400 to-emerald-400 bg-clip-text text-transparent">
+          <h2 className="text-xl font-medium text-[hsl(var(--color-foreground))]">
             {tTools('optionsTitle')}
           </h2>
-          <p className="text-xs text-neutral-400">
+          <p className="text-xs text-[hsl(var(--color-muted-foreground))]">
             {tTools('uploadDescription')}
           </p>
         </div>
@@ -133,16 +132,16 @@ export function EinkOptimizerTool() {
         />
       ) : (
         <div className="space-y-6">
-          <div className="flex items-center justify-between p-3 rounded-lg bg-neutral-900 border border-neutral-850">
+          <div className="flex items-center justify-between p-3 rounded-lg bg-[hsl(var(--color-muted))] border border-[hsl(var(--color-border))]">
             <div className="flex items-center gap-3">
-              <BookOpen className="w-5 h-5 text-neutral-400" />
-              <span className="text-sm font-medium truncate max-w-md">{file.name}</span>
+              <BookOpen className="w-4 h-4 text-[hsl(var(--color-muted-foreground))]" />
+              <span className="text-sm font-medium text-[hsl(var(--color-foreground))] truncate max-w-md">{file.name}</span>
             </div>
             <Button
               variant="outline"
               size="sm"
               onClick={handleReset}
-              className="text-xs border-neutral-800 text-neutral-300 hover:bg-neutral-800"
+              className="text-xs"
             >
               {t('buttons.reset')}
             </Button>
@@ -152,13 +151,13 @@ export function EinkOptimizerTool() {
             {/* Control Panel */}
             <div className="space-y-6">
               {/* Contrast Threshold Offset Slider */}
-              <div className="space-y-3 p-4 rounded-xl bg-neutral-900 border border-neutral-800">
-                <div className="flex items-center justify-between text-xs text-neutral-400">
+              <div className="space-y-3 p-4 rounded-xl bg-[hsl(var(--color-muted))] border border-[hsl(var(--color-border))]">
+                <div className="flex items-center justify-between text-xs text-[hsl(var(--color-muted-foreground))]">
                   <span className="flex items-center gap-1.5">
-                    <Sliders className="w-3.5 h-3.5 text-teal-400" />
+                    <Sliders className="w-4 h-4" />
                     {t('einkOptimizer.otsueThresholdSuffix')}
                   </span>
-                  <span className="font-mono text-teal-400">{contrastOffset > 0 ? `+${contrastOffset}` : contrastOffset}</span>
+                  <span className="font-mono tabular-nums text-[hsl(var(--color-foreground))]">{contrastOffset > 0 ? `+${contrastOffset}` : contrastOffset}</span>
                 </div>
                 <input
                   type="range"
@@ -166,18 +165,18 @@ export function EinkOptimizerTool() {
                   max="50"
                   value={contrastOffset}
                   onChange={(e) => setContrastOffset(parseInt(e.target.value))}
-                  className="w-full h-1 bg-neutral-800 rounded-lg appearance-none cursor-pointer accent-teal-500"
+                  className="w-full h-1 bg-[hsl(var(--color-border))] rounded-lg appearance-none cursor-pointer accent-[hsl(var(--color-primary))]"
                 />
-                <div className="flex justify-between text-[9px] text-neutral-500">
+                <div className="flex justify-between text-xs text-[hsl(var(--color-muted-foreground))]">
                   {t('einkOptimizer.keepStrokes')}
                   {t('einkOptimizer.stripBackground')}
                 </div>
               </div>
 
               {/* Text Dilation Amount */}
-              <div className="space-y-3 p-4 rounded-xl bg-neutral-900 border border-neutral-800">
-                <label className="text-xs font-semibold text-neutral-300 flex items-center gap-1.5">
-                  <Settings className="w-3.5 h-3.5 text-teal-400" />
+              <div className="space-y-3 p-4 rounded-xl bg-[hsl(var(--color-muted))] border border-[hsl(var(--color-border))]">
+                <label className="text-xs font-medium text-[hsl(var(--color-foreground))] flex items-center gap-1.5">
+                  <Settings className="w-4 h-4 text-[hsl(var(--color-muted-foreground))]" />
                   {t('einkOptimizer.dilationSuffix')}
                 </label>
                 <div className="grid grid-cols-3 gap-2">
@@ -189,10 +188,10 @@ export function EinkOptimizerTool() {
                     <button
                       key={option.val}
                       onClick={() => setDilationAmount(option.val)}
-                      className={`p-2 text-xs rounded-lg border text-center transition-all ${
+                      className={`p-2 text-xs rounded-lg border text-center transition-colors ${
                         dilationAmount === option.val
-                          ? 'border-teal-500 bg-teal-500/10 text-teal-300'
-                          : 'border-neutral-800 bg-neutral-900 hover:bg-neutral-800 text-neutral-400'
+                          ? 'border-[hsl(var(--color-primary))] bg-[hsl(var(--color-primary)/0.1)] text-[hsl(var(--color-primary))]'
+                          : 'border-[hsl(var(--color-border))] bg-[hsl(var(--color-card))] hover:text-[hsl(var(--color-foreground))] text-[hsl(var(--color-muted-foreground))]'
                       }`}
                     >
                       {option.label}
@@ -205,9 +204,8 @@ export function EinkOptimizerTool() {
               {status === 'idle' && (
                 <Button
                   onClick={handleProcess}
-                  className="w-full bg-teal-600 hover:bg-teal-700 font-bold flex items-center justify-center gap-2"
+                  className="w-full font-medium flex items-center justify-center gap-2"
                 >
-                  <Sparkles className="w-4 h-4" />
                   {tTools('processButton')}
                 </Button>
               )}
@@ -218,35 +216,35 @@ export function EinkOptimizerTool() {
 
               {status === 'complete' && result && (
                 <div className="space-y-3">
-                  <div className="p-3 rounded-lg bg-green-500/10 border border-green-500/20 text-green-400 text-sm text-center">
+                  <div className="p-3 rounded-lg bg-green-500/10 border border-green-500/20 text-green-700 dark:text-green-400 text-sm text-center">
                     {tTools('successMessage')}
                   </div>
                   <DownloadButton
                     file={result}
                     filename={file.name.replace(/\.pdf$/i, '_eink.pdf')}
-                    className="w-full bg-green-600 hover:bg-green-700 font-bold"
+                    className="w-full font-medium"
                   />
                 </div>
               )}
 
               {status === 'error' && error && (
-                <div className="p-3 rounded-lg bg-red-500/10 border border-red-500/20 text-red-400 text-sm">
+                <div className="p-3 rounded-lg bg-red-500/10 border border-red-500/20 text-red-700 dark:text-red-400 text-sm">
                   {error}
                 </div>
               )}
             </div>
 
-            {/* Split Screen Contrast Lens (WOW FACTOR COMPARISON) */}
+            {/* Split screen before/after comparison */}
             <div 
               ref={containerRef}
-              className="relative h-72 md:h-auto min-h-[300px] border border-neutral-800 rounded-xl overflow-hidden cursor-ew-resize select-none bg-neutral-900"
+              className="relative h-72 md:h-auto min-h-[300px] border border-[hsl(var(--color-border))] rounded-xl overflow-hidden cursor-ew-resize select-none bg-[hsl(var(--color-muted))]"
             >
               {/* Right Side: e-Ink Optimized (Clean White background, bold text) */}
               <div className="absolute inset-0 bg-neutral-100 flex flex-col justify-center p-8 text-neutral-900 font-serif leading-relaxed text-xs">
-                <div className="text-right text-[9px] text-teal-600 font-mono font-bold mb-3 tracking-widest">
-                  E-INK PAPER VIEW
+                <div className="text-right text-[11px] text-neutral-500 font-mono mb-3">
+                  E-ink view
                 </div>
-                <h3 className="text-sm font-bold border-b border-neutral-300 pb-1 mb-2 font-sans">
+                <h3 className="text-sm font-medium border-b border-neutral-300 pb-1 mb-2 font-sans">
                   {t('einkOptimizer.afterLabel')}
                 </h3>
                 <p style={{ fontWeight: dilationAmount > 0 ? (dilationAmount === 1 ? '600' : '800') : 'normal' }}>
@@ -264,10 +262,10 @@ export function EinkOptimizerTool() {
               >
                 {/* Prevent content wrapping changes inside resized left pane */}
                 <div className="w-[300px] sm:w-[400px]">
-                  <div className="text-[9px] text-neutral-500 font-mono mb-3 tracking-widest">
-                    MUDDY SCAN LOG (ORIGINAL)
+                  <div className="text-[11px] text-neutral-600 font-mono mb-3">
+                    Original scan
                   </div>
-                  <h3 className="text-sm font-bold border-b border-neutral-400/40 pb-1 mb-2 text-neutral-750 font-sans">
+                  <h3 className="text-sm font-medium border-b border-neutral-400/40 pb-1 mb-2 text-neutral-750 font-sans">
                     {t('einkOptimizer.beforeLabel')}
                   </h3>
                   <p className="opacity-70">
@@ -279,10 +277,10 @@ export function EinkOptimizerTool() {
               {/* Lens Handle Slider */}
               <div 
                 onMouseDown={handleMouseDown}
-                className="absolute inset-y-0 w-1 bg-white cursor-ew-resize flex items-center justify-center z-10 shadow-lg"
+                className="absolute inset-y-0 w-1 bg-white cursor-ew-resize flex items-center justify-center z-10 shadow-sm"
                 style={{ left: `${sliderPos}%` }}
               >
-                <div className="h-8 w-8 rounded-full bg-teal-500 border-2 border-white flex items-center justify-center shadow-lg hover:scale-110 active:scale-95 transition-transform text-white">
+                <div className="h-8 w-8 rounded-full bg-[hsl(var(--color-primary))] border-2 border-white flex items-center justify-center shadow-sm active:scale-[0.98] transition-transform text-[hsl(var(--color-primary-foreground))]">
                   <Eye className="w-4 h-4" />
                 </div>
               </div>

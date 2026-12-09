@@ -9,6 +9,7 @@ import { Button } from '@/components/ui/Button';
 import { Card } from '@/components/ui/Card';
 import { addHeaderFooter, HeaderFooterOptions } from '@/lib/pdf/processors/header-footer';
 import type { ProcessOutput } from '@/types/pdf';
+import { ChevronLeft, ChevronRight } from 'lucide-react';
 
 // Store pdfjs module reference
 let pdfjsModule: typeof import('pdfjs-dist') | null = null;
@@ -491,8 +492,9 @@ export function HeaderFooterTool({ className = '' }: HeaderFooterToolProps) {
                     size="sm"
                     onClick={() => setCurrentPreviewPage(p => Math.max(1, p - 1))}
                     disabled={currentPreviewPage <= 1}
+                    aria-label={t('buttons.previous')}
                   >
-                    ←
+                    <ChevronLeft className="w-4 h-4" />
                   </Button>
                   <span className="text-sm">
                     Page {currentPreviewPage} of {totalPages}
@@ -502,8 +504,9 @@ export function HeaderFooterTool({ className = '' }: HeaderFooterToolProps) {
                     size="sm"
                     onClick={() => setCurrentPreviewPage(p => Math.min(totalPages, p + 1))}
                     disabled={currentPreviewPage >= totalPages}
+                    aria-label={t('buttons.next')}
                   >
-                    →
+                    <ChevronRight className="w-4 h-4" />
                   </Button>
                 </div>
               </div>
@@ -581,7 +584,7 @@ export function HeaderFooterTool({ className = '' }: HeaderFooterToolProps) {
       {status === 'complete' && result && (
         <div className="p-4 rounded-[var(--radius-md)] bg-green-50 border border-green-200 text-green-700">
           <p className="text-sm font-medium">
-            {tTools('headerFooter.successMessage') || 'Header & footer added successfully!'}
+            {tTools('headerFooter.successMessage') || 'Header and footer added'}
           </p>
         </div>
       )}

@@ -99,7 +99,7 @@ export function EmailToPDFTool({ className = '' }: EmailToPDFToolProps) {
             />
 
             {error && (
-                <div className="p-4 rounded-[var(--radius-md)] bg-red-50 border border-red-200 text-red-700" role="alert">
+                <div className="p-4 rounded-[var(--radius-md)] bg-red-500/10 border border-red-500/20 text-red-700 dark:text-red-400" role="alert">
                     <p className="text-sm">{error}</p>
                 </div>
             )}
@@ -136,11 +136,11 @@ export function EmailToPDFTool({ className = '' }: EmailToPDFToolProps) {
                                         type="button"
                                         onClick={() => setPageSize(size)}
                                         disabled={isProcessing}
-                                        className={`px-4 py-2 rounded-[var(--radius-md)] border text-sm font-medium uppercase transition-colors duration-200
+                                        className={`px-4 py-2 rounded-[var(--radius-md)] border text-sm font-medium transition-colors duration-200
                       ${pageSize === size ? 'border-[hsl(var(--color-primary))] bg-[hsl(var(--color-primary))] text-[hsl(var(--color-primary-foreground))]' : 'border-[hsl(var(--color-border))] hover:bg-[hsl(var(--color-muted)/0.5)]'}
                       disabled:opacity-50 disabled:cursor-not-allowed`}
                                     >
-                                        {size}
+                                        {size === 'a4' ? 'A4' : size.charAt(0).toUpperCase() + size.slice(1)}
                                     </button>
                                 ))}
                             </div>
@@ -209,8 +209,8 @@ export function EmailToPDFTool({ className = '' }: EmailToPDFToolProps) {
             </div>
 
             {resultBlob && (
-                <div className="p-4 rounded-[var(--radius-md)] bg-green-50 border border-green-200 text-green-700" role="status">
-                    <p className="text-sm font-medium">{tTools('emailToPdf.successMessage') || 'Email converted successfully!'}</p>
+                <div className="p-4 rounded-[var(--radius-md)] bg-green-500/10 border border-green-500/20 text-green-700 dark:text-green-400" role="status">
+                    <p className="text-sm font-medium">{tTools('emailToPdf.successMessage') || 'Email converted'}</p>
                 </div>
             )}
         </div>

@@ -9,7 +9,7 @@ import { Button } from '@/components/ui/Button';
 import { Card } from '@/components/ui/Card';
 import { generateInteractiveToc, type InteractiveTocOptions } from '@/lib/pdf/processors/interactive-toc-generator';
 import type { ProcessOutput } from '@/types/pdf';
-import { Layers, Sliders, CheckSquare, Sparkles } from 'lucide-react';
+import { Layers, Sliders, CheckSquare, Loader2, TableOfContents } from 'lucide-react';
 
 export interface InteractiveTocGeneratorToolProps {
   className?: string;
@@ -106,10 +106,10 @@ export function InteractiveTocGeneratorTool({ className = '' }: InteractiveTocGe
       {file && (
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8">
           <div className="lg:col-span-8 space-y-4">
-            <Card variant="outlined" className="p-6 bg-zinc-50 dark:bg-zinc-950/40 relative overflow-hidden rounded-[2rem] min-h-[380px] flex flex-col justify-between border-2">
-              <div className="flex items-center justify-between pb-3 border-b border-zinc-200 dark:border-zinc-800">
-                <span className="text-xs font-bold text-zinc-500 flex items-center gap-1.5">
-                  <Layers className="w-4 h-4 text-primary" />
+            <Card variant="outlined" className="p-6 bg-[hsl(var(--color-muted))] relative overflow-hidden rounded-2xl min-h-[380px] flex flex-col justify-between">
+              <div className="flex items-center justify-between pb-3 border-b border-[hsl(var(--color-border))]">
+                <span className="text-xs font-medium text-[hsl(var(--color-muted-foreground))] flex items-center gap-1.5">
+                  <Layers className="w-4 h-4" />
                   {t('interactiveTocGenerator.previewTitle')}
                 </span>
                 <Button variant="ghost" size="sm" onClick={handleClear} disabled={status === 'processing'}>
@@ -117,21 +117,21 @@ export function InteractiveTocGeneratorTool({ className = '' }: InteractiveTocGe
                 </Button>
               </div>
 
-              {/* Origami fly out overlay motion mockup */}
+              {/* File summary */}
               <div className="flex-1 flex flex-col items-center justify-center p-6 relative">
                 {status === 'processing' && (
-                  <div className="absolute inset-0 bg-primary/5 flex flex-col items-center justify-center pointer-events-none">
-                    <Sparkles className="w-12 h-12 text-primary animate-spin" />
+                  <div className="absolute inset-0 bg-[hsl(var(--color-muted)/0.6)] flex flex-col items-center justify-center pointer-events-none">
+                    <Loader2 className="w-6 h-6 text-[hsl(var(--color-muted-foreground))] animate-spin" />
                   </div>
                 )}
                 <div className="max-w-md text-center space-y-3">
-                  <div className="w-16 h-16 bg-primary/10 rounded-2xl flex items-center justify-center mx-auto text-primary">
-                    📜
+                  <div className="w-10 h-10 bg-[hsl(var(--color-card))] border border-[hsl(var(--color-border))] rounded-lg flex items-center justify-center mx-auto text-[hsl(var(--color-muted-foreground))]">
+                    <TableOfContents className="w-4 h-4" />
                   </div>
-                  <h4 className="text-sm font-bold text-zinc-800 dark:text-zinc-200">
+                  <h4 className="text-sm font-medium text-[hsl(var(--color-foreground))]">
                     {file.name}
                   </h4>
-                  <p className="text-xs text-zinc-400">
+                  <p className="text-xs text-[hsl(var(--color-muted-foreground))]">
                     {t('interactiveTocGenerator.emptyStateDescription')}
                   </p>
                 </div>
@@ -140,52 +140,52 @@ export function InteractiveTocGeneratorTool({ className = '' }: InteractiveTocGe
           </div>
 
           <div className="lg:col-span-4 space-y-6">
-            <Card variant="default" className="p-6 bg-white/40 dark:bg-black/30 backdrop-blur-md border border-zinc-200/50 dark:border-zinc-850 rounded-[2rem] shadow-xl flex flex-col justify-between min-h-[380px]">
+            <Card variant="default" className="p-6 rounded-2xl flex flex-col justify-between min-h-[380px]">
               <div className="space-y-6">
-                <div className="border-b border-zinc-150 dark:border-zinc-800 pb-3 flex items-center gap-2">
-                  <Sliders className="w-5 h-5 text-primary" />
-                  <h3 className="text-sm font-black text-zinc-800 dark:text-zinc-200">{t('interactiveTocGenerator.optionsTitle')}</h3>
+                <div className="border-b border-[hsl(var(--color-border))] pb-3 flex items-center gap-2">
+                  <Sliders className="w-4 h-4 text-[hsl(var(--color-muted-foreground))]" />
+                  <h3 className="text-sm font-medium text-[hsl(var(--color-foreground))]">{t('interactiveTocGenerator.optionsTitle')}</h3>
                 </div>
 
                 <div className="space-y-4 text-xs">
                   <div className="space-y-1.5">
-                    <label className="text-zinc-500 font-bold">{t('interactiveTocGenerator.tocTitleLabel')}</label>
+                    <label className="text-[hsl(var(--color-muted-foreground))] font-medium">{t('interactiveTocGenerator.tocTitleLabel')}</label>
                     <input
                       type="text"
                       value={title}
                       onChange={(e) => setTitle(e.target.value)}
                       placeholder="Table of Contents"
-                      className="w-full bg-white dark:bg-zinc-950 border border-zinc-200 dark:border-zinc-800 rounded-xl p-3"
+                      className="w-full bg-[hsl(var(--color-background))] border border-[hsl(var(--color-border))] rounded-lg p-3"
                     />
                   </div>
 
                   <div className="space-y-1.5">
-                    <label className="text-zinc-500 font-bold">{t('interactiveTocGenerator.insertPageLabel')}</label>
+                    <label className="text-[hsl(var(--color-muted-foreground))] font-medium">{t('interactiveTocGenerator.insertPageLabel')}</label>
                     <input
                       type="number"
                       value={insertIndex}
                       onChange={(e) => setInsertIndex(parseInt(e.target.value) || 0)}
-                      className="w-full bg-white dark:bg-zinc-950 border border-zinc-200 dark:border-zinc-800 rounded-xl p-3"
+                      className="w-full bg-[hsl(var(--color-background))] border border-[hsl(var(--color-border))] rounded-lg p-3"
                     />
                   </div>
                 </div>
               </div>
 
-              <div className="pt-6 border-t border-zinc-150 dark:border-zinc-800 mt-6">
+              <div className="pt-6 border-t border-[hsl(var(--color-border))] mt-6">
                 {status === 'complete' && resultBlob ? (
                   <DownloadButton
                     file={resultBlob}
                     filename={`${file.name.replace(/\.pdf$/i, '')}_toc_interactive.pdf`}
                     variant="primary"
                     size="lg"
-                    className="w-full py-4 font-bold shadow-lg shadow-primary/25 rounded-2xl"
+                    className="w-full py-4 font-medium"
                     showFileSize
                   />
                 ) : (
                   <Button
                     variant="primary"
                     size="lg"
-                    className="w-full py-4 font-bold rounded-2xl"
+                    className="w-full py-4 font-medium"
                     onClick={handleGenerate}
                     disabled={status === 'processing'}
                   >

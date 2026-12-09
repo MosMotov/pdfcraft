@@ -28,12 +28,12 @@ interface FileListPanelProps {
 function getFileIcon(file: File) {
     const type = file.type;
     if (type.startsWith('image/')) {
-        return <Image className="w-5 h-5 text-blue-500" />;
+        return <Image className="w-4 h-4 text-[hsl(var(--color-muted-foreground))]" />;
     }
     if (type === 'application/pdf') {
-        return <FileText className="w-5 h-5 text-red-500" />;
+        return <FileText className="w-4 h-4 text-[hsl(var(--color-muted-foreground))]" />;
     }
-    return <File className="w-5 h-5 text-gray-500" />;
+    return <File className="w-4 h-4 text-[hsl(var(--color-muted-foreground))]" />;
 }
 
 /**
@@ -190,12 +190,12 @@ export function FileListPanel({ files, onFilesChange, onClose }: FileListPanelPr
         <>
             {/* File List Panel */}
             <div className="fixed inset-0 bg-black/50 flex items-center justify-center z-50">
-                <div className="bg-[hsl(var(--color-background))] rounded-lg shadow-xl w-[600px] max-h-[80vh] flex flex-col">
+                <div className="bg-[hsl(var(--color-card))] rounded-xl border border-[hsl(var(--color-border))] shadow-lg w-[600px] max-h-[80vh] flex flex-col">
                     {/* Header */}
                     <div className="flex items-center justify-between px-4 py-3 border-b border-[hsl(var(--color-border))]">
                         <div className="flex items-center gap-2">
-                            <FileText className="w-5 h-5 text-[hsl(var(--color-primary))]" />
-                            <h3 className="text-lg font-semibold text-[hsl(var(--color-foreground))]">
+                            <FileText className="w-4 h-4 text-[hsl(var(--color-muted-foreground))]" />
+                            <h3 className="text-lg font-medium text-[hsl(var(--color-foreground))]">
                                 {tWorkflow('selectedFiles') || 'Selected Files'}
                             </h3>
                             <span className="text-sm text-[hsl(var(--color-muted-foreground))] ml-2">
@@ -204,9 +204,9 @@ export function FileListPanel({ files, onFilesChange, onClose }: FileListPanelPr
                         </div>
                         <button
                             onClick={handleClose}
-                            className="p-1 rounded hover:bg-[hsl(var(--color-muted))] transition-colors"
+                            className="p-1 rounded-md hover:bg-[hsl(var(--color-muted))] transition-colors"
                         >
-                            <X className="w-5 h-5 text-[hsl(var(--color-muted-foreground))]" />
+                            <X className="w-4 h-4 text-[hsl(var(--color-muted-foreground))]" />
                         </button>
                     </div>
 
@@ -225,9 +225,9 @@ export function FileListPanel({ files, onFilesChange, onClose }: FileListPanelPr
                                         flex items-center gap-3 p-3 rounded-lg border
                                         ${dragIndex === index
                                             ? 'border-[hsl(var(--color-primary))] bg-[hsl(var(--color-primary)/0.1)]'
-                                            : 'border-[hsl(var(--color-border))] bg-[hsl(var(--color-muted)/0.3)]'
+                                            : 'border-[hsl(var(--color-border))] bg-[hsl(var(--color-card))] hover:bg-[hsl(var(--color-muted))]'
                                         }
-                                        hover:border-[hsl(var(--color-primary)/0.5)] transition-colors cursor-grab active:cursor-grabbing
+                                        transition-colors cursor-grab active:cursor-grabbing
                                     `}
                                 >
                                     {/* Drag Handle */}
@@ -245,7 +245,7 @@ export function FileListPanel({ files, onFilesChange, onClose }: FileListPanelPr
                                         <p className="text-sm font-medium text-[hsl(var(--color-foreground))] truncate">
                                             {file.name}
                                         </p>
-                                        <p className="text-xs text-[hsl(var(--color-muted-foreground))]">
+                                        <p className="slug">
                                             {formatFileSize(file.size)}
                                         </p>
                                     </div>
@@ -256,7 +256,7 @@ export function FileListPanel({ files, onFilesChange, onClose }: FileListPanelPr
                                         <button
                                             onClick={() => handleMoveUp(index)}
                                             disabled={index === 0}
-                                            className={`p-1.5 rounded hover:bg-[hsl(var(--color-muted))] transition-colors
+                                            className={`p-1.5 rounded-md hover:bg-[hsl(var(--color-muted))] transition-colors
                                                 ${index === 0 ? 'opacity-30 cursor-not-allowed' : ''}`}
                                             title={tWorkflow('moveUp') || 'Move Up'}
                                         >
@@ -267,7 +267,7 @@ export function FileListPanel({ files, onFilesChange, onClose }: FileListPanelPr
                                         <button
                                             onClick={() => handleMoveDown(index)}
                                             disabled={index === files.length - 1}
-                                            className={`p-1.5 rounded hover:bg-[hsl(var(--color-muted))] transition-colors
+                                            className={`p-1.5 rounded-md hover:bg-[hsl(var(--color-muted))] transition-colors
                                                 ${index === files.length - 1 ? 'opacity-30 cursor-not-allowed' : ''}`}
                                             title={tWorkflow('moveDown') || 'Move Down'}
                                         >
@@ -277,19 +277,19 @@ export function FileListPanel({ files, onFilesChange, onClose }: FileListPanelPr
                                         {/* Preview */}
                                         <button
                                             onClick={() => handlePreview(file)}
-                                            className="p-1.5 rounded hover:bg-[hsl(var(--color-muted))] transition-colors"
+                                            className="p-1.5 rounded-md text-[hsl(var(--color-muted-foreground))] hover:text-[hsl(var(--color-foreground))] hover:bg-[hsl(var(--color-muted))] transition-colors"
                                             title={tWorkflow('preview') || 'Preview'}
                                         >
-                                            <Eye className="w-4 h-4 text-[hsl(var(--color-primary))]" />
+                                            <Eye className="w-4 h-4" />
                                         </button>
 
                                         {/* Remove */}
                                         <button
                                             onClick={() => handleRemoveFile(index)}
-                                            className="p-1.5 rounded hover:bg-red-50 transition-colors"
+                                            className="p-1.5 rounded-md text-[hsl(var(--color-muted-foreground))] hover:text-[hsl(var(--color-destructive))] hover:bg-[hsl(var(--color-muted))] transition-colors"
                                             title={tWorkflow('removeFile') || 'Remove'}
                                         >
-                                            <Trash2 className="w-4 h-4 text-red-500" />
+                                            <Trash2 className="w-4 h-4" />
                                         </button>
                                     </div>
                                 </div>
@@ -303,7 +303,7 @@ export function FileListPanel({ files, onFilesChange, onClose }: FileListPanelPr
                             variant="ghost"
                             size="sm"
                             onClick={handleClearAll}
-                            className="text-red-600 hover:text-red-700 hover:bg-red-50"
+                            className="text-[hsl(var(--color-muted-foreground))] hover:text-[hsl(var(--color-destructive))]"
                         >
                             <XCircle className="w-4 h-4 mr-2" />
                             {tWorkflow('clearAll') || 'Clear All'}
@@ -322,7 +322,7 @@ export function FileListPanel({ files, onFilesChange, onClose }: FileListPanelPr
             {/* Preview Modal */}
             {previewFile && previewUrl && (
                 <div className="fixed inset-0 bg-black/80 flex items-center justify-center z-[60]">
-                    <div className="bg-[hsl(var(--color-background))] rounded-lg shadow-xl max-w-[90vw] max-h-[90vh] flex flex-col">
+                    <div className="bg-[hsl(var(--color-card))] rounded-xl border border-[hsl(var(--color-border))] shadow-lg max-w-[90vw] max-h-[90vh] flex flex-col">
                         {/* Preview Header */}
                         <div className="flex items-center justify-between px-4 py-3 border-b border-[hsl(var(--color-border))]">
                             <div className="flex items-center gap-2">
@@ -333,9 +333,9 @@ export function FileListPanel({ files, onFilesChange, onClose }: FileListPanelPr
                             </div>
                             <button
                                 onClick={closePreview}
-                                className="p-1 rounded hover:bg-[hsl(var(--color-muted))] transition-colors"
+                                className="p-1 rounded-md hover:bg-[hsl(var(--color-muted))] transition-colors"
                             >
-                                <X className="w-5 h-5 text-[hsl(var(--color-muted-foreground))]" />
+                                <X className="w-4 h-4 text-[hsl(var(--color-muted-foreground))]" />
                             </button>
                         </div>
 
@@ -345,17 +345,17 @@ export function FileListPanel({ files, onFilesChange, onClose }: FileListPanelPr
                                 <img
                                     src={previewUrl}
                                     alt={previewFile.name}
-                                    className="max-w-full max-h-[70vh] object-contain rounded"
+                                    className="max-w-full max-h-[70vh] object-contain rounded-lg"
                                 />
                             ) : previewFile.type === 'application/pdf' ? (
                                 <iframe
                                     src={previewUrl}
                                     title={previewFile.name}
-                                    className="w-[800px] h-[600px] rounded border border-[hsl(var(--color-border))]"
+                                    className="w-[800px] h-[600px] rounded-lg border border-[hsl(var(--color-border))]"
                                 />
                             ) : (
                                 <div className="text-center p-8">
-                                    <File className="w-16 h-16 text-[hsl(var(--color-muted-foreground))] mx-auto mb-4" />
+                                    <File className="w-8 h-8 text-[hsl(var(--color-muted-foreground))] mx-auto mb-4" />
                                     <p className="text-[hsl(var(--color-muted-foreground))]">
                                         {tWorkflow('previewNotAvailable') || 'Preview not available for this file type'}
                                     </p>

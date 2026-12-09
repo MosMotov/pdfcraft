@@ -36,7 +36,7 @@
   },
   "common": {
     "brand": "PDFCraft",
-    "tagline": "Công cụ PDF Chuyên nghiệp - Miễn phí & Riêng tư",
+    "tagline": "Công cụ PDF chạy trong trình duyệt",
     "navigation": {
       "home": "Trang chủ",
       "tools": "Công cụ",
@@ -129,7 +129,7 @@
       "finish": "Hoàn tất",
       "skip": "Bỏ qua",
       "stepOf": "của",
-      "welcomeTitle": "Chào mừng đến với PDFCraft!",
+      "welcomeTitle": "Chào mừng đến với PDFCraft",
       "welcomeMessage": "Bạn có muốn tham gia một hướng dẫn nhanh để tìm hiểu cách sử dụng các công cụ PDF không? Chỉ mất khoảng một phút thôi.",
       "helpButton": "Hướng dẫn Trợ giúp"
     },
@@ -179,7 +179,7 @@
       "uploadDescription": "Sử dụng căn chỉnh cạnh biến đổi Hough để dò trục lưới và chỉnh thẳng các trang mà không làm suy giảm chất lượng, mang lại căn chỉnh ngang hoàn hảo.",
       "optionsTitle": "Cài đặt căn chỉnh độ nghiêng",
       "processButton": "Thực hiện căn chỉnh độ nghiêng vật lý",
-      "successMessage": "Đã căn chỉnh ngang thành công các trục quét của tài liệu!",
+      "successMessage": "Đã căn chỉnh ngang thành công các trục quét của tài liệu",
       "compassTitle": "Bộ căn chỉnh cạnh con quay hồi chuyển",
       "clearButton": "Xóa sạch",
       "gyroHelp": "Thiết lập tùy chọn phát hiện ở bên phải. Đầu dò con quay hồi chuyển đang căn chỉnh các trang theo chiều ngang.",
@@ -194,7 +194,7 @@
       "uploadDescription": "Chia đôi gáy trang thông minh và chuyển dòng dọc các cột trái và phải thành bố cục một cột dễ đọc và thoải mái.",
       "optionsTitle": "Cài đặt bố cục dàn lại dòng",
       "processButton": "Thực hiện dàn lại dòng không hao tổn",
-      "successMessage": "Đã chuyển đổi thành công tài liệu học thuật từ hai cột sang một cột!",
+      "successMessage": "Đã chuyển đổi thành công tài liệu học thuật từ hai cột sang một cột",
       "previewTitle": "Xem mô phỏng trang gấp 3D",
       "clearButton": "Xóa sạch",
       "splitRatio": "Tỷ lệ dịch gáy giữa",
@@ -207,7 +207,7 @@
       "uploadDescription": "Tỷ lệ và căn giữa các kích thước trang khác nhau (như A3, Letter, hóa đơn tùy chỉnh) thành kích thước chuẩn thống nhất.",
       "optionsTitle": "Thiết lập đổi kích thước thống nhất",
       "processButton": "Thống nhất khổ trang",
-      "successMessage": "Đã quy chuẩn hóa thành công các trang PDF có kích thước khác nhau về cỡ tiêu chuẩn!",
+      "successMessage": "Đã quy chuẩn hóa thành công các trang PDF có kích thước khác nhau về cỡ tiêu chuẩn",
       "magnifierTitle": "Khay trang đa kích thước thống nhất 3D",
       "clearButton": "Xóa sạch",
       "loadedFiles": "Đã tải {count} tài liệu nhiều kích cỡ",
@@ -225,7 +225,7 @@
       "uploadDescription": "Áp dụng cải thiện biểu đồ CLAHE cục bộ để làm sáng bóng mờ loang lổ và tăng cường mạnh chữ ký màu xanh/đen cũng như mực dấu màu đỏ.",
       "optionsTitle": "Cài đặt tăng cường tương phản mực",
       "processButton": "Thực hiện tẩy trắng nền",
-      "successMessage": "Đã làm sạch và tăng cường độ tương phản nét viết tay và con dấu đỏ thành công!",
+      "successMessage": "Đã làm sạch và tăng cường độ tương phản nét viết tay và con dấu đỏ thành công",
       "magnifierTitle": "Kính tương phản phát sáng (Kéo để tẩy sạch vết mốc giấy)",
       "clearButton": "Xóa sạch",
       "inkTitle": "Mực viết tay / Chữ ký",
@@ -242,7 +242,7 @@
       "uploadDescription": "Nhập tổng số trang và định lượng giấy (GSM) để mô phỏng và tính chiều rộng gáy sách (mm) cũng như lập bố cục nếp gấp in.",
       "optionsTitle": "Thiết lập gáy sách",
       "processButton": "Tạo bìa nếp gấp đóng sách",
-      "successMessage": "Đã tính toán độ dày gáy sách và tạo bìa nếp gấp thành công!",
+      "successMessage": "Đã tính toán độ dày gáy sách và tạo bìa nếp gấp thành công",
       "magnifierTitle": "Mô hình nếp gấp gáy sách 3D (Kéo chuột để xoay)",
       "spineWidthText": "Độ dày gáy sách ước tính: {width} mm",
       "spineTextLabel": "Chữ khắc trên gáy sách",
@@ -260,7 +260,7 @@
       "uploadDescription": "Nhấp vào bất kỳ đâu trên bản xem trước để đặt nhãn ký tên tương tác phát sáng và các dấu trang liên kết điều hướng.",
       "optionsTitle": "Cài đặt thẻ neo tương tác",
       "processButton": "Nhúng hướng dẫn ký radar vào PDF",
-      "successMessage": "Đã nhúng các điểm neo ký tên tương tác và liên kết điều hướng thành công!",
+      "successMessage": "Đã nhúng các điểm neo ký tên tương tác và liên kết điều hướng thành công",
       "anchorLabelDefault": "Ký ở đây / Nhấp để đặt",
       "magnifierTitle": "Bảng định vị ký hợp đồng (Nhấp vào bản xem trước để đặt chữ ký)",
       "clearButton": "Xóa sạch",
@@ -272,7 +272,7 @@
       "uploadDescription": "Ghi đè ma trận chế độ xem MediaBox. Cắt vùng cục bộ mà không render thành ảnh mờ, giữ nguyên các nét vẽ vector sắc nét.",
       "optionsTitle": "Thiết lập cắt Laser không hao hao",
       "processButton": "Cắt vùng cục bộ không hao hao",
-      "successMessage": "Đã cắt thành công một phần bản vẽ độ phân giải cao mà không suy giảm chất lượng!",
+      "successMessage": "Đã cắt thành công một phần bản vẽ độ phân giải cao mà không suy giảm chất lượng",
       "magnifierTitle": "Khung cắt Laser (Kéo và chỉnh kích thước biên cắt)",
       "clearButton": "Xóa sạch",
       "targetPageLabel": "Trang cắt đích",
@@ -284,7 +284,7 @@
       "uploadDescription": "Mở rộng biên trang không hao tổn để ghép lưới 200pt, dòng kẻ vở hoặc nháp bố cục Cornell vào bên cạnh lề slide.",
       "optionsTitle": "Cài đặt khung vẽ nháp",
       "processButton": "Ghép khung vẽ nháp",
-      "successMessage": "Đã ghép các lưới nháp vào lề trang thành công!",
+      "successMessage": "Đã ghép các lưới nháp vào lề trang thành công",
       "previewTitle": "Xem trước bản nháp gấp 3D (Nhấp để chuyển đổi hiệu ứng gấp)",
       "foldPad": "Thu gọn nếp gấp",
       "unfoldPad": "Mở nếp gấp",
@@ -302,7 +302,7 @@
       "uploadDescription": "Xếp ảnh thẻ thành lưới trên giấy in ảnh tiêu chuẩn 5\"/6\" một cách chính xác kèm các dấu cắt nét đứt vật lý.",
       "optionsTitle": "Cài đặt sắp xếp bình bản in trước",
       "processButton": "Thực hiện bình bản ma trận vật lý",
-      "successMessage": "Đã bình bản ma trận ảnh hộ chiếu và đóng dấu đường cắt thành công!",
+      "successMessage": "Đã bình bản ma trận ảnh hộ chiếu và đóng dấu đường cắt thành công",
       "previewTitle": "Bàn gỗ xếp thẻ trước khi in (Hút căn chỉnh từ tính)",
       "clearButton": "Xóa sạch",
       "photoSpecLabel": "Quy cách ảnh mục tiêu",
@@ -318,7 +318,7 @@
       "uploadDescription": "Phân tích số tiền hóa đơn và tự động tính toán tỷ giá hối đoái cục bộ, tạo ra thẻ ghi sổ tỷ giá quy đổi nội tệ cao cấp.",
       "optionsTitle": "Cài đặt Quy đổi Hóa đơn Toàn cầu",
       "processButton": "Thực hiện Phân tích & Quy đổi Hóa đơn",
-      "successMessage": "Đã đóng dấu sổ quy đổi tỷ giá vào hóa đơn nước ngoài thành công!",
+      "successMessage": "Đã đóng dấu sổ quy đổi tỷ giá vào hóa đơn nước ngoài thành công",
       "previewTitle": "Bảng mô phỏng tài khoản quy đổi hóa đơn thông minh",
       "clearButton": "Xóa sạch",
       "convertedSuccess": "Quy đổi thành công",
@@ -337,7 +337,7 @@
       "uploadDescription": "Hỗ trợ tệp PDF hoặc ảnh JPG/PNG. Hệ thống sẽ tự động căn chỉnh và ghép chúng vào trang bố cục A4 tiêu chuẩn.",
       "optionsTitle": "Cài đặt ghép thẻ căn cước",
       "processButton": "Tạo bản ghép thẻ căn cước",
-      "successMessage": "Đã ghép thẻ căn cước vào trang A4 tiêu chuẩn thành công!",
+      "successMessage": "Đã ghép thẻ căn cước vào trang A4 tiêu chuẩn thành công",
       "previewTitle": "Khung xem trước bố cục CMND (Lưới bố cục hút từ tính)",
       "clearButton": "Xóa sạch",
       "frontLabel": "MẶT TRƯỚC (Ảnh mặt)",
@@ -355,7 +355,7 @@
       "uploadDescription": "Tự động giải tuần tự hóa các luồng đánh dấu PDF, trích xuất các phần tô sáng nổi bật và ghi chú bình luận thành các bản tóm tắt có cấu trúc.",
       "optionsTitle": "Bộ lọc trích xuất đánh dấu",
       "processButton": "Trích xuất ghi chú tóm tắt PDF",
-      "successMessage": "Đã trích xuất thành công toàn bộ nội dung tô sáng và ghi chú bình luận!",
+      "successMessage": "Đã trích xuất thành công toàn bộ nội dung tô sáng và ghi chú bình luận",
       "previewTitle": "Bảng xem trước tóm tắt trích xuất",
       "clearButton": "Xóa sạch",
       "formatLabel": "Định dạng tài liệu xuất",
@@ -373,7 +373,7 @@
       "uploadDescription": "Định vị các mẫu nền và dấu văn bản lặp lại, loại bỏ luồng nội dung dấu nước trong khi vẫn bảo toàn định dạng vectơ vật lý.",
       "optionsTitle": "Tham số xóa sạch dấu nước",
       "processButton": "Thực hiện xóa sạch luồng dữ liệu",
-      "successMessage": "Đã xóa toàn bộ lớp nền dấu nước trùng khớp thành công!",
+      "successMessage": "Đã xóa toàn bộ lớp nền dấu nước trùng khớp thành công",
       "previewTitle": "Hộp thử nghiệm chính xác xóa dấu nước",
       "clearButton": "Xóa sạch",
       "emptyStateDescription": "Nhận diện từ khóa luồng nội dung Tj/TJ và tự động làm sạch bố cục nền lặp lại, giữ nguyên độ phân giải vectơ gốc.",
@@ -386,7 +386,7 @@
       "uploadDescription": "Sử dụng so khớp biểu thức chính quy. Tự động phát hiện email, số điện thoại và số định danh cá nhân, đè khối đen để ẩn dữ liệu.",
       "optionsTitle": "Cài đặt bộ lọc ẩn thông tin nhạy cảm",
       "processButton": "Thực hiện làm mờ bảo mật riêng tư",
-      "successMessage": "Đã che và ẩn toàn bộ dữ liệu cá nhân nhạy cảm thành công!",
+      "successMessage": "Đã che và ẩn toàn bộ dữ liệu cá nhân nhạy cảm thành công",
       "previewTitle": "Bảng xem trước ẩn dữ liệu nhạy cảm",
       "clearButton": "Xóa sạch",
       "emptyStateDescription": "Phát hiện và ẩn các danh mục nhạy cảm mục tiêu, xóa sạch hoàn toàn các luồng văn bản ký tự tương ứng khỏi PDF.",
@@ -401,7 +401,7 @@
       "uploadDescription": "Dò tìm độ đậm nhạt văn bản và sự khác biệt về chiều cao trang để phân tích chỉ mục chương thông minh, nhúng cấu trúc đại cương vào tệp nhị phân PDF.",
       "optionsTitle": "Chiến lược dấu trang đại cương tự động",
       "processButton": "Tạo dấu trang đại cương",
-      "successMessage": "Đã tính toán và nhúng thành công dấu trang đại cương chương!",
+      "successMessage": "Đã tính toán và nhúng thành công dấu trang đại cương chương",
       "previewTitle": "Cây phân cấp đại cương động 3D",
       "clearButton": "Xóa sạch",
       "emptyStateDescription": "Kiểm tra kích thước phông chữ tiêu đề và các thẻ phân cấp như 'Chương 1' để xây dựng thanh bên điều hướng dấu trang mở rộng.",
@@ -416,7 +416,7 @@
       "uploadDescription": "Nhận danh sách liên kết hoặc tài sản văn bản, biên dịch mã QR / mã vạch để đè lên các tọa độ trang xác định.",
       "optionsTitle": "Tham số chèn đè mã vạch hàng loạt",
       "processButton": "Xác định vị trí & Nhúng mã vạch hàng loạt",
-      "successMessage": "Đã nhúng các nhóm mã QR / mã vạch thành công!",
+      "successMessage": "Đã nhúng các nhóm mã QR / mã vạch thành công",
       "previewTitle": "Không gian lưới căn chỉnh mã vạch trực quan",
       "clearButton": "Xóa sạch",
       "gridLabel": "Gốc tọa độ ở góc dưới bên trái (X: {xPos}pt, Y: {yPos}pt)",
@@ -432,7 +432,7 @@
       "uploadDescription": "Áp dụng trích xuất sắc độ để loại bỏ chi tiết bóng giấy tối và tẩy trắng nền mốc giấy, giữ nguyên nét con dấu độ phân giải cao.",
       "optionsTitle": "Tham số ngưỡng lọc mực",
       "processButton": "Trích xuất chữ ký/con dấu độ nét cao",
-      "successMessage": "Đã làm sạch và xóa nền chữ ký và con dấu thành công!",
+      "successMessage": "Đã làm sạch và xóa nền chữ ký và con dấu thành công",
       "previewTitle": "Khung trích xuất chữ ký con dấu",
       "clearButton": "Xóa sạch",
       "emptyStateDescription": "Trượt các hệ số làm sạch để tẩy các điểm ảnh tối màu của giấy xám và làm nổi bật con dấu đỏ độ nét cao.",
@@ -448,7 +448,7 @@
       "uploadDescription": "Duyệt qua cấu trúc trang nội bộ để dò tìm trình kích hoạt /URI Action, thực hiện kiểm tra liên kết trực tiếp và ghi đè chuyển hướng.",
       "optionsTitle": "Tùy chọn kiểm tra liên kết",
       "processButton": "Bắt đầu chẩn đoán liên kết",
-      "successMessage": "Đã chẩn đoán và ghi đè liên kết hỏng thành công!",
+      "successMessage": "Đã chẩn đoán và ghi đè liên kết hỏng thành công",
       "previewTitle": "Sơ đồ chẩn đoán liên kết tương tác",
       "clearButton": "Xóa sạch",
       "detectingText": "Đang dò tình trạng truy cập URL...",
@@ -462,7 +462,7 @@
       "uploadDescription": "Phân tích các tiêu đề để tạo bố cục trang chỉ mục trang nhã, liên kết các kích hoạt neo trang GoTo tương tác vào tiêu đề.",
       "optionsTitle": "Tùy chọn mục lục hai chiều",
       "processButton": "Nhúng mục lục tương tác hai chiều",
-      "successMessage": "Đã ghép trang mục lục tương tác thành công!",
+      "successMessage": "Đã ghép trang mục lục tương tác thành công",
       "previewTitle": "Xem trước mô phỏng mục lục gấp tương tác",
       "clearButton": "Xóa sạch",
       "emptyStateDescription": "Tạo trang mục lục liên kết trang nhã đồng thời đặt các liên kết chỉ hướng 'Quay lại mục lục' trên lề trang.",
@@ -554,23 +554,23 @@
       "nextPage": "Trang sau",
       "prevPair": "Cặp trang trước",
       "pagePairIndex": "Trang {current} trên {total}",
-      "insertedPage": "📂 Trang đã thêm",
-      "deletedPage": "❌ Trang đã xóa",
-      "detectedDiff": "⚠️ Phát hiện {percent}% khác biệt ngữ nghĩa",
-      "noDiff": "✅ Không có khác biệt (Giống nhau)",
+      "insertedPage": "Trang đã thêm",
+      "deletedPage": "Trang đã xóa",
+      "detectedDiff": "Phát hiện {percent}% khác biệt ngữ nghĩa",
+      "noDiff": "Không có khác biệt (Giống nhau)",
       "fullscreenTooltip": "Bật/Tắt đối chiếu toàn màn hình",
       "nextPair": "Cặp trang tiếp theo",
       "originalVersion": " (Gốc)",
       "pageIndex": "Trang {page}",
-      "removedText": "❌ Chữ đã xóa",
-      "modifiedText": "⚠️ Chữ đã sửa",
-      "paragraphMovedRight": "➡️ Đoạn văn bị đẩy xuống",
-      "insertedPageTitle": "📂 Trang đã thêm",
+      "removedText": "Chữ đã xóa",
+      "modifiedText": "Chữ đã sửa",
+      "paragraphMovedRight": "Đoạn văn bị đẩy xuống",
+      "insertedPageTitle": "Trang đã thêm",
       "insertedPageDesc": "Trang này đã được thêm trong tài liệu đã sửa. Bản gốc không có bố cục tương ứng nên hệ thống tự động căn lề.",
       "modifiedVersion": " (Bản sửa)",
-      "addedText": "💚 Chữ đã thêm",
+      "addedText": "Chữ đã thêm",
       "paragraphMovedLeft": "⬅️ Đoạn văn dịch chuyển từ phần phía trước",
-      "deletedPageTitle": "❌ Trang đã xóa",
+      "deletedPageTitle": "Trang đã xóa",
       "deletedPageDesc": "Trang này đã bị xóa hoàn toàn khỏi tài liệu đã sửa. Hệ thống thêm trang trống để đảm bảo các trang sau khớp nhau."
     },
     "compress": {
@@ -592,9 +592,9 @@
       "optimizeGraphics": "Tối ưu hóa hình ảnh đồ họa nhúng",
       "clearMetadata": "Xóa hoàn toàn siêu dữ liệu người tạo và công cụ sửa",
       "processingButton": "Đang tối ưu dòng dữ liệu bố cục...",
-      "successTitle": "Tối ưu hóa thành công!",
+      "successTitle": "Tối ưu hóa thành công",
       "zipDownload": "Tải xuống ZIP ({count} tệp)",
-      "successDone": "Tài liệu PDF đã được tối ưu cục bộ!",
+      "successDone": "Tài liệu PDF đã được tối ưu cục bộ",
       "sizeInfo": "Dung lượng gốc: {size} MB • Đã làm sạch các phân mảnh lỗi thời và luồng siêu dữ liệu dư thừa trên máy khách."
     },
     "deepSanitize": {
@@ -612,7 +612,7 @@
       "clearAnnotationsDesc": "Sẽ xóa vĩnh viễn siêu liên kết, khung bình luận và vẽ chú thích",
       "processButton": "Thực hiện làm sạch bảo mật chuyên sâu",
       "riskReport": "Báo cáo rủi ro bảo mật phát hiện:",
-      "successTitle": "Hoàn tất làm sạch chuyên sâu!",
+      "successTitle": "Hoàn tất làm sạch chuyên sâu",
       "successDesc": "Đã xóa toàn bộ siêu dữ liệu XMP, lịch sử sửa, PieceInfo và các lớp hiển thị tùy chọn OCG. Bảng tham chiếu chéo xref đã được dựng lại."
     },
     "editPdf": {
@@ -678,7 +678,7 @@
       "enhanceContrast": "Nâng cao chất lượng hình ảnh thông minh",
       "enhanceContrastDesc": "Tự động tăng độ tương phản và làm sắc nét các cạnh cho nét mực nhạt và bản quét tối",
       "copyText": "Sao chép văn bản đã nhận dạng",
-      "copied": "Đã sao chép vào bộ nhớ tạm!",
+      "copied": "Đã sao chép vào bộ nhớ tạm",
       "openInEditor": "Chỉnh sửa trong Trình soạn thảo PDF",
       "openInEditorDesc": "Chỉnh sửa trực tiếp văn bản và bố cục trong Trình soạn thảo PDFCraft mà không cần tải xuống",
       "statsPages": "Số trang",
@@ -696,8 +696,8 @@
       "startOcr": "Bắt đầu nhận dạng ký tự",
       "advantageTitle": "Ưu điểm của PDF hai lớp:",
       "advantageDesc": "Tài liệu PDF có thể tìm kiếm được tái tạo sẽ nhúng một lớp văn bản ẩn, được căn chỉnh hoàn hảo trên các điểm ảnh được quét. Giữ nguyên giao diện gốc trong khi cho phép bôi đen, tìm kiếm và sao chép toàn bộ văn bản.",
-      "successTitle": "Hoàn tất nhận dạng chữ OCR!",
-      "successSearchablePdf": "Đã tạo PDF có thể tìm kiếm! Các trang quét được đè lớp văn bản tương tác. Tô sáng và tìm kiếm tự do.",
+      "successTitle": "Hoàn tất nhận dạng chữ OCR",
+      "successSearchablePdf": "Đã tạo PDF có thể tìm kiếm. Các trang quét được đè lớp văn bản tương tác. Tô sáng và tìm kiếm tự do.",
       "successText": "Đã trích xuất cấu trúc văn bản thuần thành công. Bản xem trước văn bản hiển thị bên dưới.",
       "previewTitle": "Xem trước luồng văn bản được trích xuất"
     },
@@ -725,7 +725,7 @@
       "loopOverlayLabel": "C. Lặp lại tuần hoàn (Lặp lại tài liệu lớp đè ngắn hơn)",
       "loopOverlayDesc": "Lặp lại tài liệu lớp đè nếu nó ngắn hơn tài liệu chính. Nếu không tích chọn, các trang còn lại sẽ không áp dụng.",
       "processButton": "Thực hiện ghép lớp đè",
-      "successMessage": "🎉 Ghép các lớp PDF thành công! Nhấp vào tải xuống phía trên để lưu."
+      "successMessage": "Ghép các lớp PDF thành công. Nhấp vào tải xuống phía trên để lưu."
     },
     "pageLabels": {
       "errorMetadata": "Không thể phân tích siêu dữ liệu PDF. Tệp có thể bị hỏng.",
@@ -755,7 +755,7 @@
       "prefixPlaceholder": "VD: Appendix-, A-",
       "startValueLabel": "Giá trị khởi đầu",
       "processButton": "Nhúng PageLabels",
-      "successMessage": "🎉 Nhúng PageLabels thành công! Hãy mở tài liệu trong trình đọc chuyên nghiệp để kiểm tra thanh bên.",
+      "successMessage": "Nhúng PageLabels thành công. Hãy mở tài liệu trong trình đọc chuyên nghiệp để kiểm tra thanh bên.",
       "previewTitle": "Xem trước luồng nhãn trang thời gian thực",
       "algorithmTitle": "Logic quy tắc đè ưu tiên & thuật toán không giao nhau:",
       "algorithmDesc": "Các huy hiệu bên dưới hiển thị bố cục nhãn được tính toán. Huy hiệu màu bên cạnh mỗi chỉ mục trang đại diện cho bố cục hiển thị trong trường kiếm của trình đọc.",
@@ -799,7 +799,7 @@
       "einkGreyscale": "Tối ưu hóa màn hình e-Ink",
       "einkGreyscaleDesc": "Giảm độ bão hòa màu của trang sang mức xám 16 cấp độ nhanh chóng giúp tối ưu tốc độ làm mới của màn hình giấy điện tử.",
       "processButton": "Biên dịch gói truyện tranh CBZ",
-      "successMessage": "🎉 Biên dịch gói CBZ thành công! Đã nhúng metadata.opf và ComicInfo.xml. Sẵn sàng tải xuống."
+      "successMessage": "Biên dịch gói CBZ thành công. Đã nhúng metadata.opf và ComicInfo.xml. Sẵn sàng tải xuống."
     },
     "pdfToSlide": {
       "themeLabel": "Chủ đề màu nền PPT",
@@ -841,10 +841,10 @@
       "tipDesc": "Tài liệu TIFF nhiều trang cuộn mượt mà trong Photoshop hoặc Acrobat, nhưng vẫn là ảnh bitmap raster. Đối với văn bản và đường nét vectơ, chúng tôi khuyên dùng ít nhất là",
       "tipRecommend": "300 DPI",
       "processButton": "Thực hiện đóng gói TIFF nhiều trang",
-      "successMessage": "🎉 Biên dịch tệp TIFF nhiều trang đơn thành công! Sẵn sàng tải xuống."
+      "successMessage": "Biên dịch tệp TIFF nhiều trang đơn thành công. Sẵn sàng tải xuống."
     },
     "removeBlankPages": {
-      "pagesCount": "{count} trang • {size} MB",
+      "pagesCount": "{count} trang · {size} MB",
       "summaryTitle": "Số liệu làm sạch",
       "totalLabel": "Tổng số: {count} trang",
       "blankLabel": "Đã xóa: {count} trang",
@@ -891,7 +891,7 @@
       "inputTip": "Góc xoay sẽ tự động chuẩn hóa về [-180°, 180°] khi mất tiêu điểm hoặc khi gửi.",
       "processingButton": "Đang xoay các trang...",
       "processButton": "Xoay {count} trang đã căn chỉnh",
-      "successMessage": "🎉 Xoay các trang PDF thành công! Nhấp vào tải xuống phía trên để lưu.",
+      "successMessage": "Xoay các trang PDF thành công. Nhấp vào tải xuống phía trên để lưu.",
       "previewTitle": "Không gian làm việc bảng trang tương tác",
       "previewHelp": "Nhấp vào ảnh thu nhỏ để chọn • Kéo các bộ điều khiển để căn chỉnh chi tiết",
       "loadingPreview": "Đang giải nén và tải các trang PDF...",
@@ -939,7 +939,7 @@
       "checking": "Đang kiểm tra cập nhật...",
       "errorTitle": "Không thể kiểm tra cập nhật",
       "retry": "Thử lại",
-      "latest": "Bạn đang dùng phiên bản mới nhất!",
+      "latest": "Bạn đang dùng phiên bản mới nhất",
       "latestDesc": "PDFCraft hiện đang ở phiên bản mới nhất ({version}).",
       "available": "Đã có phiên bản mới",
       "currentVersion": "Phiên bản hiện tại",
@@ -958,13 +958,13 @@
       "newVersionBadge": "Phiên bản mới",
       "toastPrompt": "Phiên bản mới đã ra mắt, tối ưu hóa độ ổn định và các tính năng chính. Khuyến nghị cập nhật ngay để trải nghiệm.",
       "viewDetails": "Cập nhật ngay / Xem chi tiết",
-      "mirrorDownload": "⚡ Tải xuống qua máy chủ phản chiếu nhanh",
+      "mirrorDownload": "Tải xuống qua máy chủ phản chiếu nhanh",
       "copyLink": "Sao chép liên kết",
       "copyMirrorLink": "Sao chép link mirror",
       "openingBrowser": "Đang mở trình duyệt...",
-      "downloadStartedNotice": "Đã mở tải xuống trong trình duyệt! Nếu không tự động tải, hãy sao chép link và dán vào trình duyệt.",
+      "downloadStartedNotice": "Đã mở tải xuống trong trình duyệt. Nếu không tự động tải, hãy sao chép link và dán vào trình duyệt.",
       "downloadFailedNotice": "Không thể tự động mở trình duyệt. Vui lòng sao chép liên kết và tải thủ công.",
-      "linkCopied": "Đã sao chép liên kết tải xuống!"
+      "linkCopied": "Đã sao chép liên kết tải xuống"
     }
   },
   "toolsPage": {
@@ -1098,7 +1098,7 @@
       },
       "accessible": {
         "title": "Truy cập mọi nơi",
-        "description": "Hỗ trợ 9 ngôn ngữ và hoạt động trên mọi thiết bị có trình duyệt hiện đại. Không cần cài đặt."
+        "description": "Hỗ trợ 18 ngôn ngữ và hoạt động trên mọi thiết bị có trình duyệt hiện đại. Không cần cài đặt."
       },
       "free": {
         "title": "Miễn phí Mãi mãi",
@@ -1157,7 +1157,7 @@
       "title": "Gửi Tin nhắn",
       "description": "Điền biểu mẫu dưới đây và chúng tôi sẽ liên hệ lại sớm nhất có thể.",
       "success": {
-        "title": "Tin nhắn Đã Gửi!",
+        "title": "Tin nhắn Đã Gửi",
         "description": "Cảm ơn bạn đã liên hệ. Chúng tôi sẽ trả lời trong vòng 24-48 giờ.",
         "button": "Gửi Tin nhắn Khác"
       },
@@ -1226,10 +1226,11 @@
   },
   "home": {
     "hero": {
-      "title": "Công cụ PDF Chuyên nghiệp",
+      "title": "Sửa, gộp và chuyển đổi PDF mà không cần tải lên",
       "highlight": "Công cụ Chuyên nghiệp",
-      "subtitle": "Xử lý PDF miễn phí, riêng tư và mạnh mẽ ngay trong trình duyệt",
-      "cta": "Bắt đầu Ngay"
+      "subtitle": "{count} công cụ chạy ngay trong trình duyệt. Tệp của bạn ở lại trên thiết bị.",
+      "cta": "Xem công cụ",
+      "onDevice": "trên thiết bị này"
     },
     "features": {
       "privacy": {
@@ -1247,12 +1248,12 @@
     },
     "popularTools": {
       "badge": "Phổ biến Nhất",
-      "title": "Công cụ PDF Phổ biến",
-      "description": "Những công cụ được sử dụng nhiều nhất để giúp bạn hoàn thành công việc nhanh hơn."
+      "title": "Công cụ phổ biến",
+      "description": "Những công cụ được dùng nhiều nhất"
     },
     "categoriesSection": {
-      "title": "Khám phá Tất cả Danh mục Công cụ",
-      "description": "Hơn {count} công cụ PDF chuyên nghiệp được sắp xếp theo danh mục",
+      "title": "Duyệt theo danh mục",
+      "description": "{count} công cụ trong sáu nhóm",
       "toolsCount": "{count} công cụ"
     },
     "categoriesDescription": {
@@ -1329,7 +1330,7 @@
     "description": "Mô tả",
     "optional": "tùy chọn",
     "enterDescription": "Nhập mô tả...",
-    "workflowComplete": "Quy trình hoàn tất thành công!",
+    "workflowComplete": "Quy trình hoàn tất thành công",
     "downloadResults": "Tải Kết quả",
     "emptyTitle": "Tạo Quy trình của Bạn",
     "emptyDescription": "Kéo các công cụ từ thanh bên để xây dựng quy trình xử lý PDF. Kết nối các nút để xác định thứ tự xử lý.",
@@ -1489,7 +1490,7 @@
     "useCases": "Trường hợp sử dụng",
     "faq": "Câu hỏi thường gặp",
     "comingSoon": "Công cụ này sắp ra mắt.",
-    "successTitle": "Chuyển đổi thành công!",
+    "successTitle": "Chuyển đổi thành công",
     "favorite": {
       "add": "Thêm vào mục yêu thích",
       "remove": "Xóa khỏi Mục yêu thích",
@@ -1513,7 +1514,7 @@
       "optionsTitle": "Tùy chọn hợp nhất",
       "preserveBookmarks": "Giữ lại dấu trang (tạo dấu trang cho mỗi tệp)",
       "mergeButton": "Hợp nhất PDF",
-      "successMessage": "Hợp nhất các tệp PDF thành công! Nhấp vào nút tải xuống để lưu tệp của bạn."
+      "successMessage": "Hợp nhất các tệp PDF thành công. Nhấp vào nút tải xuống để lưu tệp của bạn."
     },
     "gridCombine": {
       "uploadLabel": "Tải lên Tệp PDF",
@@ -1529,7 +1530,7 @@
       "addBorder": "Thêm viền",
       "borderColor": "Màu Viền",
       "combineButton": "Kết hợp PDF",
-      "successMessage": "Kết hợp PDF thành công! Nhấp nút tải để lưu tệp.",
+      "successMessage": "Kết hợp PDF thành công. Nhấp nút tải để lưu tệp.",
       "layoutPreview": "Xem trước Bố cục",
       "columns": "cột",
       "rows": "hàng",
@@ -1581,7 +1582,7 @@
       "pagesLabel": "trang",
       "sheetsLabel": "tờ",
       "perSheetLabel": "trên mỗi tờ",
-      "successMessage": "Tạo PDF N-Up thành công! Nhấp nút tải để lưu tệp."
+      "successMessage": "Tạo PDF N-Up thành công. Nhấp nút tải để lưu tệp."
     },
     "splitPdf": {
       "uploadLabel": "Tải lên Tệp PDF",
@@ -1613,7 +1614,7 @@
       "pagePreviewTitle": "Chọn Trang",
       "splitButton": "Tách PDF",
       "resultsTitle": "Chia kết quả",
-      "successMessage": "Tách PDF thành công! Nhấp vào các nút tải để lưu tệp của bạn.",
+      "successMessage": "Tách PDF thành công. Nhấp vào các nút tải để lưu tệp của bạn.",
       "modeVisualShort": "Chọn Hình ảnh",
       "modeBookmarksShort": "Dấu trang",
       "modeNTimesShort": "Tách N Phần",
@@ -1629,7 +1630,7 @@
       "deleteButton": "Xóa trang",
       "pageRange": "Phạm vi Trang",
       "pageRangePlaceholder": "ví dụ: 1, 3-5, 8",
-      "successMessage": "Xóa trang thành công! Nhấp vào nút tải xuống để lưu tệp của bạn."
+      "successMessage": "Xóa trang thành công. Nhấp vào nút tải xuống để lưu tệp của bạn."
     },
     "extractPages": {
       "uploadLabel": "Tải lên tệp PDF",
@@ -1641,7 +1642,7 @@
       "selectOdd": "Trang lẻ",
       "selectEven": "Trang chẵn",
       "extractButton": "Trích xuất trang",
-      "successMessage": "Trích xuất trang thành công! Nhấp vào nút tải xuống để lưu tệp của bạn."
+      "successMessage": "Trích xuất trang thành công. Nhấp vào nút tải xuống để lưu tệp của bạn."
     },
     "posterizePdf": {
       "uploadLabel": "Tải lên tệp PDF",
@@ -1659,7 +1660,7 @@
       "pageRangePlaceholder": "Ví dụ: 1-5, 8, 10-15 (để trống cho tất cả các trang)",
       "previewInfo": "Mỗi trang sẽ được chia thành {rows}×{cols} = {total} ô.",
       "createButton": "Tạo PDF dạng poster",
-      "successMessage": "Tạo PDF dạng poster thành công! Nhấp vào nút tải xuống để lưu tệp."
+      "successMessage": "Tạo PDF dạng poster thành công. Nhấp vào nút tải xuống để lưu tệp."
     },
     "digitalSign": {
       "uploadLabel": "Tải lên PDF để ký",
@@ -1696,7 +1697,7 @@
       "textColorLabel": "Màu chữ",
       "textSizeLabel": "Kích thước chữ",
       "signButton": "Ký PDF",
-      "successMessage": "Đã ký PDF thành công! Chữ ký có thể được xác minh trong bất kỳ trình đọc PDF nào.",
+      "successMessage": "Đã ký PDF thành công. Chữ ký có thể được xác minh trong bất kỳ trình đọc PDF nào.",
       "errorFetch": "Không lấy được chuỗi chứng thư. Vui lòng kiểm tra kết nối internet và thử lại.",
       "errorParse": "Không thể phân tích chứng thư",
       "errorPEM": "Không đọc được tệp PEM.",
@@ -1785,7 +1786,7 @@
       "numberOfPages": "Số lượng trang",
       "insertPosition": "Chèn tại vị trí",
       "processButton": "Áp dụng Thay đổi",
-      "successMessage": "Đã xử lý PDF thành công! Nhấp vào nút tải xuống để lưu tệp của bạn."
+      "successMessage": "Đã xử lý PDF thành công. Nhấp vào nút tải xuống để lưu tệp của bạn."
     },
     "viewMetadata": {
       "uploadLabel": "Tải lên tệp PDF",
@@ -1807,7 +1808,7 @@
       "isLinearized": "Tuyến tính hóa (Xem web nhanh)",
       "customMetadata": "Siêu dữ liệu bổ sung",
       "exportJson": "Xuất dưới dạng JSON",
-      "successMessage": "Trích xuất siêu dữ liệu thành công! Bạn có thể xuất dưới dạng JSON nếu cần."
+      "successMessage": "Trích xuất siêu dữ liệu thành công. Bạn có thể xuất dưới dạng JSON nếu cần."
     },
     "editMetadata": {
       "uploadLabel": "Tải lên tệp PDF",
@@ -1834,7 +1835,7 @@
       "saveButton": "Lưu siêu dữ liệu",
       "editAnother": "Chỉnh sửa tài liệu PDF khác",
       "modificationNote": "Ngày sửa đổi sẽ tự động được cập nhật khi bạn lưu.",
-      "successMessage": "Cập nhật siêu dữ liệu thành công! Nhấp vào nút tải xuống để lưu tệp của bạn."
+      "successMessage": "Cập nhật siêu dữ liệu thành công. Nhấp vào nút tải xuống để lưu tệp của bạn."
     },
     "editPdf": {
       "uploadLabel": "Tải lên PDF để chỉnh sửa",
@@ -1845,7 +1846,7 @@
       "saveDownload": "Lưu & Tải xuống",
       "saveError": "Lưu PDF thất bại. Vui lòng sử dụng nút xuất trên thanh công cụ.",
       "savingMessage": "Đang lưu PDF cùng các chú thích...",
-      "successMessage": "Lưu PDF thành công! Nhấp vào nút tải xuống để lưu tệp đã chỉnh sửa.",
+      "successMessage": "Lưu PDF thành công. Nhấp vào nút tải xuống để lưu tệp đã chỉnh sửa.",
       "textHistory": "Lịch sử thay đổi văn bản",
       "textUndo": "Hoàn tác văn bản",
       "textRedo": "Làm lại văn bản",
@@ -1911,8 +1912,8 @@
       "batchMode": "Tách thành nhiều tệp PDF",
       "imagesPerPdf": "Số ảnh mỗi tệp PDF",
       "batchModeHint": "Sẽ tạo ra {pdfCount} tệp PDF, được đóng gói dưới dạng tệp nén ZIP.",
-      "batchSuccessMessage": "Đã tạo thành công {pdfCount} tệp PDF từ {imageCount} hình ảnh! Nhấp vào nút tải xuống để lưu tệp ZIP của bạn.",
-      "successMessage": "Chuyển đổi hình ảnh sang PDF thành công! Nhấp vào nút tải xuống để lưu tệp của bạn."
+      "batchSuccessMessage": "Đã tạo thành công {pdfCount} tệp PDF từ {imageCount} hình ảnh. Nhấp vào nút tải xuống để lưu tệp ZIP của bạn.",
+      "successMessage": "Chuyển đổi hình ảnh sang PDF thành công. Nhấp vào nút tải xuống để lưu tệp của bạn."
     },
     "compressPdf": {
       "uploadLabel": "Tải lên các tệp PDF",
@@ -1942,8 +1943,8 @@
       "optimizeImages": "Tối ưu hóa hình ảnh nhúng",
       "removeMetadata": "Xóa siêu dữ liệu (tiêu đề, tác giả, v.v.)",
       "compressButton": "Nén PDF",
-      "successMessage": "Nén PDF thành công!",
-      "batchSuccessMessage": "Nén thành công tất cả các tệp PDF!",
+      "successMessage": "Nén PDF thành công",
+      "batchSuccessMessage": "Nén thành công tất cả các tệp PDF",
       "downloadAllZip": "Tải xuống tất cả dạng ZIP",
       "originalSize": "Gốc:",
       "compressedSize": "Kích thước sau nén:",
@@ -1959,7 +1960,7 @@
       "instruction4": "Nhấp vào \"Lưu PDF đã ký\" bên dưới khi hoàn tất",
       "flattenOption": "Làm phẳng chữ ký (khuyến nghị - giúp chữ ký cố định vĩnh viễn)",
       "saveButton": "Lưu PDF đã ký",
-      "successMessage": "Ký PDF thành công!"
+      "successMessage": "Ký PDF thành công"
     },
     "cropPdf": {
       "uploadLabel": "Tải lên tệp PDF",
@@ -1967,7 +1968,7 @@
       "pages": "trang",
       "applyToAll": "Áp dụng cho tất cả các trang",
       "cropButton": "Cắt PDF",
-      "successMessage": "Cắt PDF thành công!",
+      "successMessage": "Cắt PDF thành công",
       "zoomIn": "Phóng to",
       "zoomOut": "Thu nhỏ",
       "resetZoom": "Đặt lại thu phóng",
@@ -1990,7 +1991,7 @@
       "reorderHint": "Kéo và thả các trang để sắp xếp lại chúng. Sử dụng các mũi tên để di chuyển trang lên hoặc xuống.",
       "orderChanged": "Thứ tự trang đã được thay đổi. Nhấp vào \"Áp dụng thay đổi\" để lưu.",
       "applyButton": "Áp dụng thay đổi",
-      "successMessage": "Các trang PDF được sắp xếp lại thành công! Nhấp vào nút tải xuống để lưu tập tin của bạn.",
+      "successMessage": "Các trang PDF được sắp xếp lại thành công. Nhấp vào nút tải xuống để lưu tập tin của bạn.",
       "duplicatePage": "Nhân bản",
       "deletePage": "Xóa",
       "cannotDeleteLast": "Không thể xóa trang cuối cùng"
@@ -2000,7 +2001,7 @@
       "uploadDescription": "Kéo và thả các tệp PDF vào đây để sửa chữa.",
       "filesTitle": "Các tệp cần sửa",
       "repairButton": "Sửa chữa PDF",
-      "successMessage": "Sửa chữa PDF thành công!"
+      "successMessage": "Sửa chữa PDF thành công"
     },
     "dividePages": {
       "uploadLabel": "Tải lên tệp PDF",
@@ -2013,7 +2014,7 @@
       "grid3x3": "Lưới 3x3",
       "previewInfo": "Mỗi trang sẽ được phân chia dựa trên tùy chọn đã chọn.",
       "divideButton": "Chia trang",
-      "successMessage": "Chia trang thành công!"
+      "successMessage": "Chia trang thành công"
     },
     "extractAttachments": {
       "uploadLabel": "Tải lên các tệp PDF",
@@ -2022,7 +2023,7 @@
       "extractButton": "Trích xuất tệp đính kèm",
       "extractedTitle": "Tệp đính kèm được trích xuất",
       "downloadAll": "Tải xuống tất cả",
-      "successMessage": "Đã trích xuất thành công tệp đính kèm!"
+      "successMessage": "Đã trích xuất thành công tệp đính kèm"
     },
     "extractImages": {
       "uploadLabel": "Tải lên các tệp PDF",
@@ -2038,7 +2039,7 @@
       "downloadAll": "Tải xuống tất cả",
       "downloadZip": "Tải xuống dưới dạng ZIP",
       "page": "Trang",
-      "successMessage": "Hình ảnh được trích xuất thành công! Nhấp để tải xuống từng hình ảnh hoặc sử dụng \"Tải xuống dưới dạng ZIP\".",
+      "successMessage": "Hình ảnh được trích xuất thành công. Nhấp để tải xuống từng hình ảnh hoặc sử dụng \"Tải xuống dưới dạng ZIP\".",
       "optionsTitle": "Cài đặt",
       "format": "Định dạng Đầu ra",
       "minSize": "Kích thước tối thiểu (px)"
@@ -2047,7 +2048,7 @@
       "uploadLabel": "Tải lên tệp PDF",
       "uploadDescription": "Kéo thả tệp PDF vào đây, hoặc nhấp để duyệt.",
       "passwordTitle": "Cài đặt mật khẩu",
-      "privacyNotice": "🔒 Mật khẩu của bạn được xử lý cục bộ và không bao giờ được gửi đến bất kỳ máy chủ nào.",
+      "privacyNotice": "Mật khẩu của bạn được xử lý cục bộ và không bao giờ được gửi đến bất kỳ máy chủ nào.",
       "userPasswordLabel": "Mật khẩu người dùng (để mở tài liệu)",
       "userPasswordPlaceholder": "Nhập mật khẩu để mở PDF",
       "userPasswordHint": "Bắt buộc để mở và xem PDF.",
@@ -2063,19 +2064,19 @@
       "permAccessibility": "Cho phép truy cập hỗ trợ",
       "permAssembly": "Cho phép tổ chức trang",
       "encryptButton": "Mã hóa PDF",
-      "successMessage": "Mã hóa PDF thành công!",
+      "successMessage": "Mã hóa PDF thành công",
       "successHint": "Hãy nhớ lưu trữ mật khẩu của bạn một cách an toàn."
     },
     "decryptPdf": {
       "uploadLabel": "Tải lên tệp PDF",
       "uploadDescription": "Kéo và thả tệp PDF đã mã hóa vào đây.",
       "passwordTitle": "Nhập mật khẩu",
-      "privacyNotice": "🔒 Mật khẩu của bạn được xử lý cục bộ và không bao giờ gửi đến bất kỳ máy chủ nào.",
+      "privacyNotice": "Mật khẩu của bạn được xử lý cục bộ và không bao giờ gửi đến bất kỳ máy chủ nào.",
       "passwordLabel": "Mật khẩu PDF",
       "passwordPlaceholder": "Nhập mật khẩu PDF",
       "passwordHint": "Để trống nếu PDF chỉ bị giới hạn bởi mật khẩu chủ sở hữu.",
       "decryptButton": "Giải mã PDF",
-      "successMessage": "Giải mã PDF thành công!",
+      "successMessage": "Giải mã PDF thành công",
       "successHint": "Tệp PDF hiện đã được mở khóa và có thể mở mà không cần mật khẩu.",
       "invalidPassword": "Mật khẩu bạn nhập không chính xác. Vui lòng kiểm tra và thử lại."
     },
@@ -2087,7 +2088,7 @@
       "hint": "Nhấp vào nút xoay trên mỗi trang để xoay riêng lẻ, hoặc sử dụng các nút phía trên để xoay tất cả các trang.",
       "rotateAll": "Xoay tất cả các trang",
       "rotateButton": "Xoay PDF",
-      "successMessage": "Xoay trang PDF thành công! Hãy nhấn nút tải xuống để lưu tệp tin.",
+      "successMessage": "Xoay trang PDF thành công. Hãy nhấn nút tải xuống để lưu tệp tin.",
       "angle": "Góc",
       "rotateRight": "Xoay phải 90°",
       "rotateLeft": "Xoay trái 90°",
@@ -2105,7 +2106,7 @@
       "applyToAll": "Áp dụng cho tất cả",
       "rotateButton": "Xoay PDF",
       "rotatedCount": "(Đã thiết lập {count} trang)",
-      "successMessage": "Xoay trang thành công! Nhấp vào nút tải xuống để lưu tệp."
+      "successMessage": "Xoay trang thành công. Nhấp vào nút tải xuống để lưu tệp."
     },
     "addBlankPage": {
       "uploadLabel": "Tải lên tệp PDF",
@@ -2121,7 +2122,7 @@
       "pageSize": "Khổ giấy",
       "matchSource": "Tệp nguồn phù hợp",
       "addButton": "Thêm trang trống",
-      "successMessage": "Thêm trang trống thành công! Nhấp vào nút tải xuống để lưu tệp của bạn."
+      "successMessage": "Thêm trang trống thành công. Nhấp vào nút tải xuống để lưu tệp của bạn."
     },
     "reversePages": {
       "uploadLabel": "Tải lên tệp PDF",
@@ -2129,7 +2130,7 @@
       "infoTitle": "Đảo ngược thứ tự trang",
       "infoDescription": "Thao tác này sẽ đảo ngược thứ tự tất cả các trang trong tệp PDF của bạn. Trang cuối cùng sẽ trở thành trang đầu tiên, và ngược lại.",
       "reverseButton": "Đảo ngược trang",
-      "successMessage": "Đảo ngược thứ tự trang thành công! Nhấp vào nút tải xuống để lưu tệp của bạn."
+      "successMessage": "Đảo ngược thứ tự trang thành công. Nhấp vào nút tải xuống để lưu tệp của bạn."
     },
     "alternateMerge": {
       "uploadLabel": "Tải lên các tệp PDF",
@@ -2142,7 +2143,7 @@
       "howItWorks": "Cách thức hoạt động:",
       "howItWorksDescription": "Các trang được xếp xen kẽ luân phiên: Trang 1 từ Tệp 1, Trang 1 từ Tệp 2, Trang 2 từ Tệp 1, Trang 2 từ Tệp 2, v.v. Nếu các tài liệu có số trang khác nhau, các trang thừa sẽ được thêm vào cuối.",
       "mergeButton": "Xếp xen kẽ PDF",
-      "successMessage": "Xếp xen kẽ các trang PDF thành công! Nhấp vào nút tải xuống để lưu tệp của bạn."
+      "successMessage": "Xếp xen kẽ các trang PDF thành công. Nhấp vào nút tải xuống để lưu tệp của bạn."
     },
     "combineSinglePage": {
       "uploadLabel": "Tải lên tệp PDF",
@@ -2158,7 +2159,7 @@
       "separatorColor": "Màu đường phân cách",
       "previewInfo": "{pages} trang sẽ được kết hợp thành 1 trang liền mạch theo {orientation}.",
       "combineButton": "Kết hợp các trang",
-      "successMessage": "Kết hợp các trang thành công! Nhấp vào nút tải xuống để lưu tệp của bạn."
+      "successMessage": "Kết hợp các trang thành công. Nhấp vào nút tải xuống để lưu tệp của bạn."
     },
     "addAttachments": {
       "pdfFileTitle": "1. Chọn tệp PDF",
@@ -2174,7 +2175,7 @@
       "pageRange": "Phạm vi trang",
       "pageRangeHint": "Chỉ định trang muốn đính kèm tệp vào.",
       "addButton": "Thêm tệp đính kèm",
-      "successMessage": "Đính kèm tệp thành công! Nhấp vào nút tải xuống để lưu tệp của bạn."
+      "successMessage": "Đính kèm tệp thành công. Nhấp vào nút tải xuống để lưu tệp của bạn."
     },
     "editAttachments": {
       "uploadLabel": "Tải lên tệp PDF",
@@ -2189,7 +2190,7 @@
       "selectAtLeastOne": "Vui lòng chọn ít nhất một tệp đính kèm để xóa.",
       "attachmentCount": "tệp đính kèm",
       "saveButton": "Lưu thay đổi",
-      "successMessage": "Xóa tệp đính kèm thành công! Nhấp vào nút tải xuống để lưu tệp của bạn."
+      "successMessage": "Xóa tệp đính kèm thành công. Nhấp vào nút tải xuống để lưu tệp của bạn."
     },
     "comparePdfs": {
       "file1Label": "Tệp PDF đầu tiên (Bản gốc)",
@@ -2209,7 +2210,7 @@
       "pageOverview": "Tổng quan trang",
       "fullscreen": "Toàn màn hình",
       "exitFullscreen": "Thoát toàn màn hình",
-      "successMessage": "Đã so sánh xong! Sử dụng các chế độ xem và điều hướng trang để khám phá những điểm khác biệt."
+      "successMessage": "Đã so sánh xong. Sử dụng các chế độ xem và điều hướng trang để khám phá những điểm khác biệt."
     },
     "pdfToZip": {
       "uploadLabel": "Tải lên các tệp PDF",
@@ -2243,7 +2244,7 @@
       "preserveLineBreaks": "Giữ ký tự ngắt dòng",
       "wrapLines": "Tự động xuống dòng",
       "convertButton": "Chuyển đổi sang PDF",
-      "successMessage": "Chuyển đổi văn bản sang PDF thành công! Nhấp vào nút tải xuống để lưu tệp của bạn."
+      "successMessage": "Chuyển đổi văn bản sang PDF thành công. Nhấp vào nút tải xuống để lưu tệp của bạn."
     },
     "txtToPdf": {
       "uploadLabel": "Tải lên các tệp văn bản",
@@ -2258,7 +2259,7 @@
       "preserveLineBreaks": "Giữ ký tự ngắt dòng",
       "wrapLines": "Tự động xuống dòng",
       "convertButton": "Chuyển đổi sang PDF",
-      "successMessage": "Chuyển đổi văn bản sang PDF thành công! Nhấp vào nút tải xuống để lưu tệp của bạn.",
+      "successMessage": "Chuyển đổi văn bản sang PDF thành công. Nhấp vào nút tải xuống để lưu tệp của bạn.",
       "modeUpload": "Tải tệp lên",
       "modeText": "Nhập văn bản",
       "enterText": "Nhập văn bản",
@@ -2284,7 +2285,7 @@
       "uploadLabel": "Tải lên tệp JSON",
       "uploadDescription": "Kéo và thả tệp JSON vào đây.",
       "convertButton": "Chuyển đổi sang PDF",
-      "successMessage": "Chuyển đổi JSON sang PDF thành công!"
+      "successMessage": "Chuyển đổi JSON sang PDF thành công"
     },
     "pdfToImage": {
       "uploadLabel": "Tải lên tệp PDF",
@@ -2309,7 +2310,7 @@
       "convertButton": "Chuyển đổi thành hình ảnh",
       "downloadZip": "Tải xuống tất cả dạng ZIP",
       "previewTitle": "Hình ảnh được chuyển đổi",
-      "successMessage": "Chuyển đổi PDF thành hình ảnh thành công!"
+      "successMessage": "Chuyển đổi PDF thành hình ảnh thành công"
     },
     "pdfToSvg": {
       "uploadLabel": "Tải lên tệp PDF",
@@ -2324,7 +2325,7 @@
       "downloadZip": "Tải xuống tất cả dạng ZIP",
       "previewTitle": "SVG đã chuyển đổi",
       "previewPage": "Trang",
-      "successMessage": "Chuyển đổi PDF sang SVG thành công! Nhấp vào hình thu nhỏ để xem trước hoặc tải xuống từng tệp riêng lẻ."
+      "successMessage": "Chuyển đổi PDF sang SVG thành công. Nhấp vào hình thu nhỏ để xem trước hoặc tải xuống từng tệp riêng lẻ."
     },
     "pdfToGreyscale": {
       "uploadLabel": "Tải lên tệp PDF",
@@ -2342,7 +2343,7 @@
       "pageRangePlaceholder": "Ví dụ: 1-3, 5, 7",
       "pageRangeHint": "Để trống để áp dụng cho tất cả các trang",
       "convertButton": "Chuyển sang mức xám",
-      "successMessage": "Chuyển đổi PDF sang mức xám thành công!"
+      "successMessage": "Chuyển đổi PDF sang mức xám thành công"
     },
     "pdfToJson": {
       "uploadLabel": "Tải lên tệp PDF",
@@ -2358,7 +2359,7 @@
       "pageRangeHint": "Để trống để áp dụng cho tất cả các trang",
       "previewTitle": "Xem trước JSON",
       "convertButton": "Trích xuất sang JSON",
-      "successMessage": "Trích xuất PDF sang JSON thành công! Nhấp vào nút tải xuống để lưu tệp."
+      "successMessage": "Trích xuất PDF sang JSON thành công. Nhấp vào nút tải xuống để lưu tệp."
     },
     "ocrPdf": {
       "uploadLabel": "Tải lên tệp PDF",
@@ -2378,7 +2379,7 @@
       "pageRangeHint": "Để trống để áp dụng cho tất cả các trang",
       "processButton": "Bắt đầu OCR",
       "previewTitle": "Xem trước văn bản đã trích xuất",
-      "successMessage": "Đã hoàn thành OCR thành công! Nhấp vào nút tải xuống để lưu tệp của bạn.",
+      "successMessage": "Đã hoàn thành OCR thành công. Nhấp vào nút tải xuống để lưu tệp của bạn.",
       "infoTitle": "Giới thiệu về OCR",
       "infoText": "OCR (Nhận dạng ký tự quang học) trích xuất văn bản từ tài liệu quét và hình ảnh. Để có kết quả tốt nhất, hãy sử dụng bản quét chất lượng cao và chọn đúng ngôn ngữ."
     },
@@ -2391,7 +2392,7 @@
       "useObjectStreams": "Sử dụng luồng đối tượng để nén tốt hơn",
       "useObjectStreamsDesc": "Được khuyến nghị để có kích thước tệp nhỏ hơn. Vô hiệu hóa để có khả năng tương thích tối đa với các trình đọc PDF cũ hơn.",
       "linearizeButton": "Tuyến tính hóa PDF",
-      "successMessage": "Tuyến tính hóa tệp PDF thành công!",
+      "successMessage": "Tuyến tính hóa tệp PDF thành công",
       "filesProcessed": "Tệp:",
       "pages": "Trang:",
       "originalSize": "Gốc:",
@@ -2420,7 +2421,7 @@
       "orientation": "Hướng",
       "standardSize": "Kích thước Tiêu chuẩn",
       "showingFirst50": "Đang hiển thị 50 trang đầu tiên. Tải xuống JSON để có dữ liệu đầy đủ.",
-      "successMessage": "Phân tích kích thước thành công!"
+      "successMessage": "Phân tích kích thước thành công"
     },
     "removeRestrictions": {
       "uploadLabel": "Tải lên tệp PDF",
@@ -2432,7 +2433,7 @@
       "info": "Công cụ này loại bỏ các hạn chế mật khẩu chủ sở hữu ngăn cản việc in ấn, sao chép và chỉnh sửa. Nó hoạt động trên các tệp PDF có hạn chế quyền nhưng không thể xóa mật khẩu người dùng yêu cầu để mở tài liệu.",
       "warning": "Chỉ sử dụng công cụ này trên các tệp PDF bạn sở hữu hoặc có quyền sửa đổi. Việc xóa bỏ các hạn chế khỏi tài liệu có bản quyền khi chưa được cấp phép có thể vi phạm luật bản quyền.",
       "removeButton": "Xóa bỏ Hạn chế",
-      "successMessage": "Đã xóa bỏ hạn chế thành công!",
+      "successMessage": "Đã xóa bỏ hạn chế thành công",
       "originalSize": "Kích thước gốc:",
       "newSize": "Kích thước mới:",
       "successHint": "Tệp PDF hiện có thể được in, sao chép và chỉnh sửa mà không có hạn chế.",
@@ -2450,7 +2451,7 @@
       "removeMetadata": "Xóa bỏ Siêu dữ liệu",
       "removeAnnotations": "Xóa bỏ Chú thích",
       "sanitizeButton": "Dọn dẹp PDF",
-      "successMessage": "Dọn dẹp tệp PDF thành công!",
+      "successMessage": "Dọn dẹp tệp PDF thành công",
       "removedItems": "Đã xóa bỏ:"
     },
     "flattenPdf": {
@@ -2460,7 +2461,7 @@
       "flattenForms": "Làm phẳng các trường biểu mẫu",
       "flattenAnnotations": "Làm phẳng chú thích",
       "flattenButton": "Làm phẳng PDF",
-      "successMessage": "Làm phẳng tệp PDF thành công!"
+      "successMessage": "Làm phẳng tệp PDF thành công"
     },
     "removeMetadata": {
       "uploadLabel": "Tải lên tệp PDF",
@@ -2478,7 +2479,7 @@
       "creationDate": "Ngày tạo",
       "modificationDate": "Ngày sửa đổi",
       "removeButton": "Xóa bỏ Siêu dữ liệu",
-      "successMessage": "Đã xóa bỏ siêu dữ liệu thành công!",
+      "successMessage": "Đã xóa bỏ siêu dữ liệu thành công",
       "removedFields": "Đã xóa bỏ:"
     },
     "changePermissions": {
@@ -2486,7 +2487,7 @@
       "uploadDescription": "Kéo thả tệp PDF vào đây, hoặc nhấp để duyệt.",
       "optionsTitle": "Quyền Tài liệu",
       "passwordTitle": "Thiết lập Mật khẩu",
-      "privacyNotice": "🔒 Mật khẩu của bạn được xử lý cục bộ và không bao giờ được gửi đến bất kỳ máy chủ nào.",
+      "privacyNotice": "Mật khẩu của bạn được xử lý cục bộ và không bao giờ được gửi đến bất kỳ máy chủ nào.",
       "currentPasswordLabel": "Mật khẩu Hiện tại (nếu PDF đã được mã hóa)",
       "currentPasswordPlaceholder": "Nhập mật khẩu hiện tại",
       "currentPasswordHint": "Yêu cầu nếu tệp PDF đã được bảo vệ bằng mật khẩu.",
@@ -2516,7 +2517,7 @@
       "allowAssembly": "Cho phép Lắp ráp",
       "allowAssemblyDesc": "Người dùng có thể chèn, xóa hoặc xoay trang",
       "applyButton": "Áp dụng Quyền",
-      "successMessage": "Đã cập nhật quyền thành công!",
+      "successMessage": "Đã cập nhật quyền thành công",
       "successHint": "Để thực thi quyền đầy đủ, hãy mã hóa tệp PDF bằng mật khẩu chủ sở hữu.",
       "invalidPassword": "Mật khẩu hiện tại bạn nhập không chính xác. Vui lòng kiểm tra và thử lại.",
       "passwordRequired": "Tệp PDF này được bảo vệ bằng mật khẩu. Vui lòng nhập mật khẩu hiện tại để tiếp tục."
@@ -2544,7 +2545,7 @@
       "orientLandscape": "Ngang",
       "maintainAspectRatio": "Duy trì tỷ lệ khung hình",
       "applyButton": "Sửa Kích thước Trang",
-      "successMessage": "Đã sửa kích thước trang thành công!"
+      "successMessage": "Đã sửa kích thước trang thành công"
     },
     "bookmark": {
       "uploadLabel": "Tải lên tệp PDF",
@@ -2555,7 +2556,7 @@
       "noBookmarks": "Chưa có dấu trang nào. Nhấp vào 'Thêm dấu trang' để tạo một dấu trang.",
       "hint": "Bấm vào một dấu trang để xem trước trang của nó. Sử dụng +/✎/× để thêm con, chỉnh sửa hoặc xóa.",
       "saveButton": "Lưu dấu trang",
-      "successMessage": "Đã lưu dấu trang thành công!",
+      "successMessage": "Đã lưu dấu trang thành công",
       "sort": "Loại",
       "sortByPage": "Sắp xếp theo số trang",
       "extractExisting": "Trích xuất dấu trang hiện có",
@@ -2606,7 +2607,7 @@
       "firstPageSkipped": "Trang đầu tiên sẽ bị bỏ qua",
       "previewText": "Xem trước: \"{text}\"",
       "addButton": "Thêm số trang",
-      "successMessage": "Đã thêm số trang thành công!",
+      "successMessage": "Đã thêm số trang thành công",
       "zoomIn": "Phóng to",
       "zoomOut": "Thu nhỏ",
       "zoomReset": "Đặt lại thu phóng",
@@ -2654,7 +2655,7 @@
       "unsupportedImage": "Định dạng hình ảnh không được hỗ trợ. Vui lòng sử dụng PNG hoặc JPG.",
       "failed": "Không thể thêm hình mờ.",
       "addButton": "Thêm Hình mờ",
-      "successMessage": "Đã thêm hình mờ thành công!",
+      "successMessage": "Đã thêm hình mờ thành công",
       "repeatTitle": "Lặp lại hình mờ",
       "repeatEnable": "Hiển thị hình mờ lặp lại trên toàn bộ trang",
       "repeatSpacingX": "Khoảng cách ngang",
@@ -2697,20 +2698,20 @@
       "preview": "Xem trước",
       "previewHint": "Nhập văn bản đầu trang hoặc chân trang để xem bản xem trước",
       "addButton": "Thêm Đầu trang & Chân trang",
-      "successMessage": "Đã thêm đầu trang & chân trang thành công!"
+      "successMessage": "Đã thêm đầu trang & chân trang thành công"
     },
     "invertColors": {
       "uploadLabel": "Tải lên tệp PDF",
       "uploadDescription": "Kéo thả tệp PDF.",
       "invertButton": "Đảo ngược Màu sắc",
-      "successMessage": "Đảo ngược màu sắc thành công!"
+      "successMessage": "Đảo ngược màu sắc thành công"
     },
     "backgroundColor": {
       "uploadLabel": "Tải lên tệp PDF",
       "uploadDescription": "Kéo thả tệp PDF.",
       "colorLabel": "Màu nền",
       "applyButton": "Áp dụng Màu nền",
-      "successMessage": "Áp dụng màu nền thành công!"
+      "successMessage": "Áp dụng màu nền thành công"
     },
     "textColor": {
       "uploadLabel": "Tải lên tệp PDF",
@@ -2722,7 +2723,7 @@
       "thresholdLabel": "Ngưỡng Độ sáng",
       "thresholdHint": "Điều chỉnh để kiểm soát điểm ảnh nào bị ảnh hưởng",
       "applyButton": "Áp dụng Màu chữ",
-      "successMessage": "Áp dụng màu chữ thành công!"
+      "successMessage": "Áp dụng màu chữ thành công"
     },
     "stamps": {
       "uploadLabel": "Tải lên tệp PDF",
@@ -2736,7 +2737,7 @@
       "saveButton": "Lưu PDF đã Đóng dấu",
       "viewerNotReady": "Trình xem chưa sẵn sàng. Vui lòng đợi tệp PDF tải xong.",
       "saveFailed": "Không thể lưu PDF đã đóng dấu. Vui lòng thử lại.",
-      "successMessage": "Đã thêm con dấu thành công!"
+      "successMessage": "Đã thêm con dấu thành công"
     },
     "removeAnnotations": {
       "uploadLabel": "Tải lên tệp PDF",
@@ -2744,7 +2745,7 @@
       "optionsTitle": "Tùy chọn Xóa bỏ",
       "removeAllLabel": "Gỡ bỏ tất cả chú thích (nhận xét, làm nổi bật, liên kết, v.v.)",
       "processButton": "Gỡ bỏ chú thích",
-      "successMessage": "Đã xóa bỏ chú thích thành công!",
+      "successMessage": "Đã xóa bỏ chú thích thành công",
       "removeComments": "Gỡ bỏ nhận xét",
       "removeHighlights": "Gỡ bỏ làm nổi bật",
       "removeLinks": "Gỡ bỏ liên kết"
@@ -2753,7 +2754,7 @@
       "uploadLabel": "Tải lên tệp PDF",
       "uploadDescription": "Kéo và thả biểu mẫu PDF.",
       "saveButton": "Lưu Biểu mẫu",
-      "successMessage": "Đã lưu biểu mẫu thành công!"
+      "successMessage": "Đã lưu biểu mẫu thành công"
     },
     "formCreator": {
       "uploadLabel": "Tải lên tệp PDF",
@@ -2783,7 +2784,7 @@
       "noFieldsYet": "Chưa có trường nào được thêm vào. Nhấp vào PDF để thêm các trường biểu mẫu.",
       "page": "Trang {number}",
       "createButton": "Tạo biểu mẫu",
-      "successMessage": "Biểu mẫu được tạo thành công!",
+      "successMessage": "Biểu mẫu được tạo thành công",
       "formOptions": "Tùy chọn biểu mẫu",
       "flattenForm": "Làm phẳng mẫu",
       "flattenFormHint": "Làm cho các trường biểu mẫu không thể chỉnh sửa được (chuyển đổi thành nội dung tĩnh)",
@@ -2868,7 +2869,7 @@
       "uploadDescription": "Kéo thả tệp PDF.",
       "optionsTitle": "Tùy chọn Phát hiện",
       "removeButton": "Áp dụng & Xóa các trang trống",
-      "successMessage": "Đã xóa bỏ các trang trống thành công!",
+      "successMessage": "Đã xóa bỏ các trang trống thành công",
       "analyzingPages": "Đang đọc các trang và tính toán entropy thông tin...",
       "sensitivity": "Ngưỡng Nhạy cảm (0-100)",
       "sensitivityHint": "Độ nhạy cao hơn sẽ lỏng lẻo hơn, khiến các trang có nhiễu quét hoặc hình mờ nhỏ dễ bị đánh dấu là trống. Các trang trống được đề xuất sẽ bị mờ đi với thanh chéo màu đỏ. Nhấp trực tiếp vào các thẻ để ghi đè: buộc giữ lại hoặc buộc xóa bỏ.",
@@ -2884,7 +2885,7 @@
       "uploadDescription": "Kéo thả tệp PDF.",
       "optionsTitle": "Tùy chọn Mục lục",
       "generateButton": "Tạo Mục lục",
-      "successMessage": "Tạo mục lục thành công!",
+      "successMessage": "Tạo mục lục thành công",
       "options": "Tùy chọn Mục lục",
       "tocTitle": "Tiêu đề Mục lục",
       "tocTitlePlaceholder": "Nhập tiêu đề mục lục...",
@@ -2893,7 +2894,7 @@
       "addBookmark": "Thêm mục mục lục vào dấu trang",
       "bookmarkRequired": "Công cụ này tạo ra một mục lục có thể nhấp được từ các dấu trang PDF hiện có. Vui lòng đảm bảo tệp PDF của bạn có dấu trang trước khi sử dụng công cụ này. Bạn có thể thêm dấu trang bằng công cụ Chỉnh sửa Dấu trang.",
       "generate": "Tạo Mục lục",
-      "success": "Tạo mục lục thành công!"
+      "success": "Tạo mục lục thành công"
     },
     "markdownToPdf": {
       "uploadLabel": "Tải lên tệp đánh dấu",
@@ -2911,7 +2912,7 @@
       "gfmLabel": "Kích hoạt GitHub Flavored Markdown (bảng, danh sách nhiệm vụ, v.v.)",
       "syntaxHighlightLabel": "Bật tô sáng cú pháp cho khối mã",
       "convertButton": "Chuyển đổi sang PDF",
-      "successMessage": "Đã tạo PDF thành công! Bấm tải về để lưu."
+      "successMessage": "Đã tạo PDF thành công. Bấm tải về để lưu."
     },
     "pdfToDocx": {
       "uploadLabel": "Tải lên tệp PDF",
@@ -2920,7 +2921,7 @@
       "preserveFormatting": "Giữ nguyên định dạng",
       "extractImages": "Trích xuất hình ảnh",
       "convertButton": "Chuyển đổi sang DOCX",
-      "successMessage": "PDF của bạn đã được chuyển đổi thành công sang DOCX! Nhấp vào nút tải xuống để lưu tập tin của bạn."
+      "successMessage": "PDF của bạn đã được chuyển đổi thành công sang DOCX. Nhấp vào nút tải xuống để lưu tập tin của bạn."
     },
     "pdfToMarkdown": {
       "uploadLabel": "Tải lên tệp PDF",
@@ -2934,7 +2935,7 @@
       "convertButton": "Chuyển đổi sang Markdown",
       "previewTab": "Xem trước",
       "sourceTab": "Nguồn đánh dấu",
-      "successMessage": "PDF của bạn đã được chuyển đổi thành công sang Markdown! Nhấp vào nút tải xuống để lưu tập tin của bạn.",
+      "successMessage": "PDF của bạn đã được chuyển đổi thành công sang Markdown. Nhấp vào nút tải xuống để lưu tập tin của bạn.",
       "failed": "Không thể chuyển đổi PDF sang Markdown."
     },
     "pdfToExcel": {
@@ -2944,7 +2945,7 @@
       "detectTables": "Tự động phát hiện bảng",
       "extractNote": "Bảng của mỗi trang sẽ được tách ra từng sheet riêng biệt trong file Excel.",
       "convertButton": "Chuyển đổi sang Excel",
-      "successTitle": "Chuyển đổi thành công!",
+      "successTitle": "Chuyển đổi thành công",
       "successMessage": "Các bảng PDF của bạn đã được trích xuất sang Excel."
     },
     "pdfToPptx": {
@@ -2958,62 +2959,62 @@
       "highSet": "Cao (200 dpi - chất lượng tốt hơn)",
       "veryHighSet": "Rất cao (300 dpi - chất lượng tốt nhất)",
       "convertButton": "Chuyển đổi sang PowerPoint",
-      "successTitle": "Chuyển đổi thành công!",
+      "successTitle": "Chuyển đổi thành công",
       "successMessage": "PDF của bạn đã được chuyển đổi sang PowerPoint. Mỗi trang bây giờ là một slide với hình ảnh chất lượng đầy đủ."
     },
     "wordToPdf": {
       "uploadLabel": "Tải lên tài liệu Word",
       "uploadDescription": "Kéo và thả tài liệu Word (.docx) vào đây hoặc nhấp để duyệt.",
       "convertButton": "Chuyển đổi sang PDF",
-      "successMessage": "Tài liệu Word của bạn đã được chuyển đổi thành PDF thành công!"
+      "successMessage": "Tài liệu Word của bạn đã được chuyển đổi thành PDF thành công"
     },
     "psdToPdf": {
       "uploadLabel": "Tải lên tệp PSD",
       "uploadDescription": "Kéo và thả tệp PSD (Photoshop) vào đây hoặc nhấp để duyệt.",
       "convertButton": "Chuyển đổi sang PDF",
-      "successMessage": "PSD đã chuyển đổi thành PDF thành công! Nhấp vào nút tải xuống để lưu tập tin của bạn."
+      "successMessage": "PSD đã chuyển đổi thành PDF thành công. Nhấp vào nút tải xuống để lưu tập tin của bạn."
     },
     "excelToPdf": {
       "uploadLabel": "Tải lên tệp Excel",
       "uploadDescription": "Kéo và thả tệp Excel (.xlsx) vào đây hoặc nhấp để duyệt.",
       "convertButton": "Chuyển đổi sang PDF",
-      "successMessage": "Tệp Excel của bạn đã được chuyển đổi thành PDF thành công!"
+      "successMessage": "Tệp Excel của bạn đã được chuyển đổi thành PDF thành công"
     },
     "pptxToPdf": {
       "uploadLabel": "Tải lên tệp PowerPoint",
       "uploadDescription": "Kéo và thả tệp PowerPoint (.pptx) vào đây hoặc nhấp để duyệt.",
       "convertButton": "Chuyển đổi sang PDF",
-      "successMessage": "File PowerPoint của bạn đã được chuyển đổi sang PDF thành công!"
+      "successMessage": "File PowerPoint của bạn đã được chuyển đổi sang PDF thành công"
     },
     "xpsToPdf": {
       "uploadLabel": "Tải lên tệp XPS",
       "uploadDescription": "Kéo và thả tệp XPS vào đây hoặc nhấp để duyệt.",
       "convertButton": "Chuyển đổi sang PDF",
-      "successMessage": "Tệp XPS của bạn đã được chuyển đổi thành công sang PDF!"
+      "successMessage": "Tệp XPS của bạn đã được chuyển đổi thành công sang PDF"
     },
     "rtfToPdf": {
       "uploadLabel": "Tải lên tệp RTF",
       "uploadDescription": "Kéo và thả tệp RTF vào đây hoặc nhấp để duyệt.",
       "convertButton": "Chuyển đổi sang PDF",
-      "successMessage": "Tệp RTF của bạn đã được chuyển đổi thành công sang PDF!"
+      "successMessage": "Tệp RTF của bạn đã được chuyển đổi thành công sang PDF"
     },
     "epubToPdf": {
       "uploadLabel": "Tải lên tệp EPUB",
       "uploadDescription": "Kéo và thả tệp sách điện tử EPUB vào đây hoặc nhấp để duyệt.",
       "convertButton": "Chuyển đổi sang PDF",
-      "successMessage": "Tệp EPUB của bạn đã được chuyển đổi thành công sang PDF!"
+      "successMessage": "Tệp EPUB của bạn đã được chuyển đổi thành công sang PDF"
     },
     "mobiToPdf": {
       "uploadLabel": "Tải lên tệp MOBI",
       "uploadDescription": "Kéo và thả tệp sách điện tử MOBI/AZW vào đây hoặc nhấp để duyệt.",
       "convertButton": "Chuyển đổi sang PDF",
-      "successMessage": "Tệp MOBI của bạn đã được chuyển đổi thành công sang PDF!"
+      "successMessage": "Tệp MOBI của bạn đã được chuyển đổi thành công sang PDF"
     },
     "fb2ToPdf": {
       "uploadLabel": "Tải lên tệp FB2",
       "uploadDescription": "Kéo và thả tệp sách điện tử FB2 vào đây hoặc nhấp để duyệt. Hỗ trợ nhiều tập tin.",
       "convertButton": "Chuyển đổi sang PDF",
-      "successMessage": "(Các) tệp FB2 của bạn đã được chuyển đổi thành công sang PDF!"
+      "successMessage": "(Các) tệp FB2 của bạn đã được chuyển đổi thành công sang PDF"
     },
     "djvuToPdf": {
       "uploadLabel": "Tải lên tệp DJVU",
@@ -3024,8 +3025,8 @@
       "qualityLabel": "Chất lượng hình ảnh",
       "qualityHint": "Chất lượng nén JPEG cho trang",
       "convertButton": "Chuyển đổi sang PDF",
-      "successTitle": "Chuyển đổi thành công!",
-      "successMessage": "Tệp DJVU của bạn đã được chuyển đổi thành công sang PDF!"
+      "successTitle": "Chuyển đổi thành công",
+      "successMessage": "Tệp DJVU của bạn đã được chuyển đổi thành công sang PDF"
     },
     "deskewPdf": {
       "uploadLabel": "Tải lên tệp PDF đã quét",
@@ -3038,7 +3039,7 @@
       "dpiDesc": "Độ phân giải cao hơn mang lại khả năng phát hiện chính xác hơn nhưng mất nhiều thời gian hơn.",
       "processButton": "Khử nghiêng PDF",
       "downloadAllZip": "Tải xuống tất cả dạng ZIP",
-      "successMessage": "Đã khử nghiêng thành công (các) tệp PDF!"
+      "successMessage": "Đã khử nghiêng thành công (các) tệp PDF"
     },
     "pdfBooklet": {
       "uploadLabel": "Tải lên tệp PDF",
@@ -3056,7 +3057,7 @@
       "previewLabel": "Xem trước bố cục",
       "previewDesc": "Bản xem trước này cho thấy các trang sẽ được sắp xếp như thế nào trên mỗi trang tính.",
       "createButton": "Tạo tập sách nhỏ",
-      "successMessage": "Tập sách được tạo thành công! Bấm tải về để lưu."
+      "successMessage": "Tập sách được tạo thành công. Bấm tải về để lưu."
     },
     "rasterizePdf": {
       "uploadLabel": "Tải lên tệp PDF",
@@ -3069,7 +3070,7 @@
       "pageRangeDesc": "Để trống để chuyển đổi tất cả các trang.",
       "bgColorLabel": "Màu nền",
       "convertButton": "Chuyển đổi",
-      "successMessage": "Rasterization hoàn tất! Nhấp vào tải xuống để lưu tập tin của bạn."
+      "successMessage": "Rasterization hoàn tất. Nhấp vào tải xuống để lưu tập tin của bạn."
     },
     "emailToPdf": {
       "uploadLabel": "Tải lên tệp email",
@@ -3081,7 +3082,7 @@
       "includeAttachmentsLabel": "Bao gồm danh sách đính kèm",
       "timezoneLabel": "Múi giờ",
       "convertButton": "Chuyển đổi sang PDF",
-      "successMessage": "Email đã chuyển đổi thành công!"
+      "successMessage": "Email đã chuyển đổi thành công"
     },
     "cbzToPdf": {
       "uploadLabel": "Tải lên tệp CBZ",
@@ -3091,7 +3092,7 @@
       "qualityLabel": "Chất lượng hình ảnh",
       "preserveAspectLabel": "Giữ nguyên tỷ lệ khung hình",
       "convertButton": "Chuyển đổi sang PDF",
-      "successMessage": "Truyện tranh được chuyển đổi thành công!"
+      "successMessage": "Truyện tranh được chuyển đổi thành công"
     },
     "pdfToPdfa": {
       "uploadLabel": "Tải lên các tệp PDF",
@@ -3103,7 +3104,7 @@
       "flattenTransparencyLabel": "Làm phẳng độ trong suốt (bắt buộc đối với PDF/A-1b)",
       "convertButton": "Chuyển đổi sang PDF/A",
       "downloadAllZip": "Tải xuống tất cả dạng ZIP",
-      "successMessage": "Đã chuyển đổi thành công (các) tệp sang PDF/A!"
+      "successMessage": "Đã chuyển đổi thành công (các) tệp sang PDF/A"
     },
     "fontToOutline": {
       "uploadLabel": "Tải lên các tệp PDF",
@@ -3115,7 +3116,7 @@
       "pageRange": "Phạm vi trang",
       "convertButton": "Chuyển đổi phông chữ thành đường viền",
       "downloadAllZip": "Tải xuống tất cả dạng ZIP",
-      "successMessage": "Đã chuyển đổi (các) tệp thành công!"
+      "successMessage": "Đã chuyển đổi (các) tệp thành công"
     },
     "extractTables": {
       "uploadLabel": "Tải lên tệp PDF",
@@ -3127,7 +3128,7 @@
       "minRowsLabel": "Hàng tối thiểu",
       "includePageNumbersLabel": "Bao gồm số trang trong đầu ra",
       "extractButton": "Trích xuất bảng",
-      "successMessage": "Bảng được trích xuất thành công! Bấm tải về để lưu."
+      "successMessage": "Bảng được trích xuất thành công. Bấm tải về để lưu."
     },
     "ocgManager": {
       "uploadLabel": "Tải lên tệp PDF",
@@ -3135,7 +3136,7 @@
       "layersTitle": "Lớp PDF",
       "noLayers": "Bản PDF này không có lớp (OCG).",
       "addLayerLabel": "Thêm lớp mới",
-      "successMessage": "Đã lưu thành công các thay đổi lớp!"
+      "successMessage": "Đã lưu thành công các thay đổi lớp"
     },
     "pdfReader": {
       "uploadLabel": "Mở tệp PDF",
@@ -3175,7 +3176,7 @@
       "warningText": "Việc chỉnh sửa là vĩnh viễn. Sau khi áp dụng, nội dung ban đầu không thể phục hồi được.",
       "redactButton": "Che thông tin {count} mục đã chọn",
       "redactFailed": "Không thể áp dụng tính năng che thông tin nhạy cảm.",
-      "successMessage": "Đã che thông tin thành công văn bản đã chọn! Bấm tải về để lưu.",
+      "successMessage": "Đã che thông tin thành công văn bản đã chọn. Bấm tải về để lưu.",
       "previewTitle": "Xem trước",
       "pagesWithMatches": "Các trang có kết quả phù hợp:",
       "selectedMatch": "Đã chọn",
@@ -3186,7 +3187,7 @@
       "uploadDescription": "Kéo và thả tệp PDF vào đây để giả lập gấp 3D.",
       "optionsTitle": "Tùy chọn Bình bản & Gấp",
       "processButton": "Áp dụng Bình bản",
-      "successMessage": "Tạo tệp PDF bình bản gấp thành công!",
+      "successMessage": "Tạo tệp PDF bình bản gấp thành công",
       "foldingMode": "Sơ đồ gấp",
       "simulate3D": "Giả lập gấp 3D",
       "sheetProgress": "Tờ {current} trên {total}"
@@ -3196,7 +3197,7 @@
       "uploadDescription": "Kéo và thả tệp PDF vào đây để trích xuất đề cương và biểu đồ để tái dựng slide.",
       "optionsTitle": "Tùy chọn Tái dựng Slide",
       "processButton": "Tái dựng Slide (PPTX)",
-      "successMessage": "Tái dựng slide thành công! Nhấp để tải xuống tệp PPTX.",
+      "successMessage": "Tái dựng slide thành công. Nhấp để tải xuống tệp PPTX.",
       "outlineExtracting": "Đang phân tích cấu trúc tài liệu và trích xuất đề cương...",
       "chartExtracting": "Đang quét và tách biệt các biểu đồ vector và bảng thành hình ảnh..."
     },
@@ -3205,7 +3206,7 @@
       "uploadDescription": "Kéo thả PDF AcroForm vào đây để thiết lập các quy tắc phụ thuộc giữa các trường.",
       "optionsTitle": "Cấu hình logic biểu mẫu",
       "processButton": "Nhúng logic & Lưu",
-      "successMessage": "Nhúng logic AcroJS thành công! Đã tạo biểu mẫu thông minh.",
+      "successMessage": "Nhúng logic AcroJS thành công. Đã tạo biểu mẫu thông minh.",
       "canvasTitle": "Trình thiết kế logic nút giả kính",
       "compileError": "Biên dịch logic AcroJS thất bại. Hãy kiểm tra các nút kết nối dòng chảy."
     },
@@ -3214,7 +3215,7 @@
       "uploadDescription": "Kéo và thả sách điện tử PDF của bạn vào đây để tối ưu hóa độ tương phản cho màn hình e-Ink.",
       "optionsTitle": "Tối ưu hóa Độ tương phản e-Ink",
       "processButton": "Tối ưu hóa & Làm đậm Chữ",
-      "successMessage": "Đã tối ưu hóa PDF cho e-Ink xong! Dung lượng tệp đã được thu nhỏ thành công.",
+      "successMessage": "Đã tối ưu hóa PDF cho e-Ink xong. Dung lượng tệp đã được thu nhỏ thành công.",
       "binarizationThreshold": "Ngưỡng Nhị phân hóa Otsu",
       "dilationAmount": "Bán kính Làm đậm Ký tự (Giãn nở)"
     },
@@ -3223,7 +3224,7 @@
       "uploadDescription": "Kéo và thả PDF của bạn vào đây để đóng dấu sáp 3D và khóa chứng thư.",
       "optionsTitle": "Bảo mật Dấu sáp & Chứng thư",
       "processButton": "Thực hiện Ký Dấu sáp",
-      "successMessage": "Đã đóng dấu sáp 3D và mã hóa dựa trên chứng thư thành công!",
+      "successMessage": "Đã đóng dấu sáp 3D và mã hóa dựa trên chứng thư thành công",
       "waxColor": "Kiểu Dấu sáp",
       "signCoordinates": "Vị trí đặt Chữ ký"
     },
@@ -3232,70 +3233,70 @@
       "uploadDescription": "Kéo & thả cả mặt trước và mặt sau của hộ chiếu/thẻ căn cước để tạo bản sao A4.",
       "optionsTitle": "Tùy chọn Bình bản Giấy tờ",
       "processButton": "Sắp xếp Bố cục A4",
-      "successMessage": "Đã ghép mặt giấy tờ tùy thân/hộ chiếu thành công!"
+      "successMessage": "Đã ghép mặt giấy tờ tùy thân/hộ chiếu thành công"
     },
     "annotationExporter": {
       "uploadLabel": "Tải lên tệp PDF đã có chú thích",
       "uploadDescription": "Kéo & thả tệp PDF vào đây để trích xuất các phần đánh dấu nổi bật, nhận xét và đề cương.",
       "optionsTitle": "Tùy chọn Trích xuất Chú thích",
       "processButton": "Trích xuất Sổ tay",
-      "successMessage": "Đã trích xuất chú thích PDF thành công!"
+      "successMessage": "Đã trích xuất chú thích PDF thành công"
     },
     "batchWatermarkRemover": {
       "uploadLabel": "Tải lên tệp PDF có hình mờ",
       "uploadDescription": "Kéo & thả tệp PDF vào đây để xóa bỏ hoàn toàn hình mờ nền.",
       "optionsTitle": "Tùy chọn Xóa bỏ Hình mờ",
       "processButton": "Xóa bỏ Hình mờ",
-      "successMessage": "Đã xóa bỏ hoàn toàn hình mờ thành công!"
+      "successMessage": "Đã xóa bỏ hoàn toàn hình mờ thành công"
     },
     "smartDataRedactor": {
       "uploadLabel": "Tải lên tệp PDF cần che thông tin nhạy cảm",
       "uploadDescription": "Kéo & thả tệp PDF vào đây để tự động quét & che thông tin riêng tư.",
       "optionsTitle": "Quy tắc Che thông tin Thông minh",
       "processButton": "Che thông tin Nhạy cảm",
-      "successMessage": "Đã che thông tin riêng tư trong PDF thành công!"
+      "successMessage": "Đã che thông tin riêng tư trong PDF thành công"
     },
     "bookmarksAutoGenerator": {
       "uploadLabel": "Tải lên PDF",
       "uploadDescription": "Kéo & thả tệp PDF vào đây để tự động tạo dấu trang từ cấu trúc tài liệu.",
       "optionsTitle": "Tùy chọn Tạo Dấu trang",
       "processButton": "Suy luận & Thêm Dấu trang",
-      "successMessage": "Đã thêm thành công dấu trang vào cấu trúc Outline của PDF!"
+      "successMessage": "Đã thêm thành công dấu trang vào cấu trúc Outline của PDF"
     },
     "batchBarcodeInjector": {
       "uploadLabel": "Tải lên PDF",
       "uploadDescription": "Kéo & thả tệp PDF vào đây để đóng dấu mã QR / Mã vạch hàng loạt.",
       "optionsTitle": "Tùy chọn Đóng dấu Chính xác Mã vạch",
       "processButton": "Chèn Mã vạch Hàng loạt",
-      "successMessage": "Đã chèn mã vạch/mã QR tài sản thành công!"
+      "successMessage": "Đã chèn mã vạch/mã QR tài sản thành công"
     },
     "signatureInkOptimizer": {
       "uploadLabel": "Tải lên Ảnh Chữ ký/Con dấu",
       "uploadDescription": "Kéo & thả ảnh chữ ký để trích xuất lớp nét mực PNG trong suốt.",
       "optionsTitle": "Thiết lập Bộ lọc Nét mực",
       "processButton": "Lọc Sạch Chữ ký Nét mực",
-      "successMessage": "Đã lọc bỏ nền chữ ký/con dấu viết tay thành công!"
+      "successMessage": "Đã lọc bỏ nền chữ ký/con dấu viết tay thành công"
     },
     "deadLinkDebugger": {
       "uploadLabel": "Tải lên tệp PDF cần Gỡ lỗi",
       "uploadDescription": "Kéo & thả tệp PDF vào đây để dò tìm các liên kết động tương tác.",
       "optionsTitle": "Thiết lập Dò tìm & Chuyển hướng Liên kết",
       "processButton": "Dò tìm Liên kết",
-      "successMessage": "Đã xác minh và sửa các liên kết thành công!"
+      "successMessage": "Đã xác minh và sửa các liên kết thành công"
     },
     "interactiveTocGenerator": {
       "uploadLabel": "Tải lên PDF",
       "uploadDescription": "Kéo & thả tệp PDF vào đây để tự động biên soạn Mục lục tương tác.",
       "optionsTitle": "Tùy chọn Chèn Chỉ mục Mục lục",
       "processButton": "Tạo Mục lục Tương tác",
-      "successMessage": "Đã tạo trang mục lục tương tác & các mốc liên kết hai chiều thành công!"
+      "successMessage": "Đã tạo trang mục lục tương tác & các mốc liên kết hai chiều thành công"
     },
     "globalInvoiceParser": {
       "uploadLabel": "Tải lên tệp PDF Hóa đơn Nước ngoài",
       "uploadDescription": "Kéo & thả hóa đơn PDF vào đây để tự động áp dụng quy đổi tỷ giá.",
       "optionsTitle": "Tùy chọn Tỷ giá Hối đoái",
       "processButton": "Dịch & Quy đổi Hóa đơn",
-      "successMessage": "Đã dịch hóa đơn nước ngoài và đóng dấu sổ quy đổi nội tệ thành công!"
+      "successMessage": "Đã dịch hóa đơn nước ngoài và đóng dấu sổ quy đổi nội tệ thành công"
     }
   }
 }

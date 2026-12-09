@@ -150,7 +150,7 @@ export const Tabs = forwardRef<HTMLDivElement, TabsProps>(
                 className={`
                   px-4 py-2
                   font-medium text-sm
-                  transition-all duration-[var(--transition-fast)]
+                  transition duration-[var(--transition-fast)]
                   focus:outline-none focus-visible:ring-2 focus-visible:ring-[hsl(var(--color-ring))] focus-visible:ring-inset
                   ${isVertical ? 'text-left w-full' : ''}
                   ${

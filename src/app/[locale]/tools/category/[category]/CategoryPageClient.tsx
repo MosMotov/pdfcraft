@@ -39,22 +39,22 @@ export default function CategoryPageClient({ locale, category, localizedToolCont
             <main className="flex-1">
                 <div className="container mx-auto px-4 pt-24 pb-8">
                     {/* Breadcrumb Navigation */}
-                    <nav aria-label="Breadcrumb" className="mb-4 flex items-center text-sm text-[hsl(var(--color-muted-foreground))] animate-in fade-in slide-in-from-top-4 duration-500 delay-100">
+                    <nav aria-label="Breadcrumb" className="mb-8 flex items-center text-sm text-[hsl(var(--color-muted-foreground))]">
                         <Link
                             href={`/${locale}`}
-                            className="flex items-center hover:text-[hsl(var(--color-primary))] transition-colors"
+                            className="flex items-center hover:text-[hsl(var(--color-foreground))] transition-colors"
                             title={t('common.navigation.home')}
                         >
                             <Home className="w-4 h-4" />
                         </Link>
-                        <ChevronRight className="w-4 h-4 mx-2 text-[hsl(var(--color-border))]" />
+                        <ChevronRight className="w-4 h-4 mx-1.5 text-[hsl(var(--color-muted-foreground)/0.5)]" aria-hidden="true" />
                         <Link
                             href={`/${locale}/tools`}
-                            className="hover:text-[hsl(var(--color-primary))] transition-colors"
+                            className="hover:text-[hsl(var(--color-foreground))] transition-colors"
                         >
                             {t('common.navigation.tools')}
                         </Link>
-                        <ChevronRight className="w-4 h-4 mx-2 text-[hsl(var(--color-border))]" />
+                        <ChevronRight className="w-4 h-4 mx-1.5 text-[hsl(var(--color-muted-foreground)/0.5)]" aria-hidden="true" />
                         <span className="font-medium text-[hsl(var(--color-foreground))] truncate max-w-[200px] sm:max-w-md" aria-current="page">
                             {categoryName}
                         </span>
@@ -62,7 +62,7 @@ export default function CategoryPageClient({ locale, category, localizedToolCont
 
                     {/* Page Header */}
                     <section className="relative mb-8">
-                        <h1 className="text-3xl font-bold text-[hsl(var(--color-foreground))] mb-2">
+                        <h1 className="text-[28px] md:text-[32px] leading-tight font-medium text-[hsl(var(--color-foreground))] mb-2">
                             {categoryName}
                         </h1>
                         <p className="text-base text-[hsl(var(--color-muted-foreground))]">

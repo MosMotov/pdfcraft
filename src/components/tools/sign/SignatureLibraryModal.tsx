@@ -3,6 +3,7 @@
 import React, { useState, useEffect } from 'react';
 import { Modal } from '@/components/ui/Modal';
 import { Button } from '@/components/ui/Button';
+import { ImagePlus, Plus, X } from 'lucide-react';
 import {
   getSavedSignatures,
   saveSignature,
@@ -141,7 +142,8 @@ export function SignatureLibraryModal({
               onClick={() => fileInputRef.current?.click()}
               className="text-xs"
             >
-              🖼️ 上传图片签名
+              <ImagePlus className="w-4 h-4" />
+              上传图片签名
             </Button>
             <Button
               variant="outline"
@@ -152,15 +154,16 @@ export function SignatureLibraryModal({
               }}
               className="text-xs"
             >
-              ➕ 从已签署 PDF 提取
+              <Plus className="w-4 h-4" />
+              从已签署 PDF 提取
             </Button>
           </div>
         </div>
 
         {signatures.length === 0 ? (
-          <div className="py-12 text-center border border-dashed border-[hsl(var(--color-border))] rounded-[var(--radius-md)] bg-gray-50/50">
+          <div className="py-12 text-center border border-dashed border-[hsl(var(--color-border))] rounded-[var(--radius-md)] bg-[hsl(var(--color-muted)/0.5)]">
             <svg
-              className="w-12 h-12 mx-auto text-gray-300 mb-3"
+              className="w-12 h-12 mx-auto text-[hsl(var(--color-muted-foreground))] opacity-50 mb-3"
               fill="none"
               viewBox="0 0 24 24"
               stroke="currentColor"
@@ -172,8 +175,8 @@ export function SignatureLibraryModal({
                 d="M15.232 5.232l3.536 3.536m-2.036-5.036a2.5 2.5 0 113.536 3.536L6.5 21.036H3v-3.572L16.732 3.732z"
               />
             </svg>
-            <p className="text-sm font-medium text-gray-700 mb-1">暂无已保存的签名</p>
-            <p className="text-xs text-gray-500 mb-4 max-w-sm mx-auto">
+            <p className="text-sm font-medium text-[hsl(var(--color-foreground))] mb-1">暂无已保存的签名</p>
+            <p className="text-xs text-[hsl(var(--color-muted-foreground))] mb-4 max-w-sm mx-auto">
               您可以直接上传本地透明 PNG / JPG 签名图片，或上传已在 Adobe Acrobat 中签署过的文件提取签名。
             </p>
             <div className="flex items-center justify-center gap-3">
@@ -182,7 +185,8 @@ export function SignatureLibraryModal({
                 size="sm"
                 onClick={() => fileInputRef.current?.click()}
               >
-                🖼️ 上传签名图片 (PNG/JPG)
+                <ImagePlus className="w-4 h-4" />
+                上传签名图片 (PNG/JPG)
               </Button>
               <Button
                 variant="outline"
@@ -201,11 +205,11 @@ export function SignatureLibraryModal({
             {signatures.map((sig) => (
               <div
                 key={sig.id}
-                className="border border-[hsl(var(--color-border))] rounded-[var(--radius-md)] p-3 bg-[hsl(var(--color-card))] flex flex-col justify-between hover:shadow-sm transition"
+                className="border border-[hsl(var(--color-border))] rounded-[var(--radius-md)] p-3 bg-[hsl(var(--color-card))] flex flex-col justify-between hover:border-[hsl(var(--color-muted-foreground)/0.4)] transition-colors"
               >
                 <div>
                   <div
-                    className="w-full h-24 rounded border border-gray-200 flex items-center justify-center p-2 mb-2 bg-white overflow-hidden"
+                    className="w-full h-24 rounded border border-[hsl(var(--color-border))] flex items-center justify-center p-2 mb-2 bg-white overflow-hidden"
                     style={{
                       backgroundImage: `linear-gradient(45deg, #f3f4f6 25%, transparent 25%), 
                                         linear-gradient(-45deg, #f3f4f6 25%, transparent 25%), 
@@ -222,19 +226,19 @@ export function SignatureLibraryModal({
                     />
                   </div>
                   <div className="flex items-start justify-between gap-1 mb-1">
-                    <span className="text-xs font-semibold text-[hsl(var(--color-foreground))] truncate" title={sig.name}>
+                    <span className="text-xs font-medium text-[hsl(var(--color-foreground))] truncate" title={sig.name}>
                       {sig.name}
                     </span>
                     <button
                       type="button"
                       onClick={() => handleDelete(sig.id)}
-                      className="text-gray-400 hover:text-red-500 text-xs px-1"
+                      className="text-[hsl(var(--color-muted-foreground))] hover:text-red-500 px-1"
                       title="删除"
                     >
-                      ✕
+                      <X className="w-4 h-4" />
                     </button>
                   </div>
-                  <div className="text-[10px] text-[hsl(var(--color-muted-foreground))] flex items-center justify-between">
+                  <div className="text-[10px] font-mono tabular-nums text-[hsl(var(--color-muted-foreground))] flex items-center justify-between">
                     <span>{new Date(sig.createdAt).toLocaleDateString()}</span>
                     <span>{sig.width} × {sig.height}</span>
                   </div>

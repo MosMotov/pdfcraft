@@ -163,9 +163,10 @@ export const Modal = forwardRef<HTMLDivElement, ModalProps>(
           className={`
             relative z-10 w-full ${sizeStyles[size]}
             bg-[hsl(var(--color-card))]
+            border border-[hsl(var(--color-border))]
             rounded-[var(--radius-lg)]
             shadow-[var(--shadow-xl)]
-            transform transition-all duration-[var(--transition-normal)]
+            transform transition duration-[var(--transition-normal)]
             ${className}
           `.trim()}
           {...props}
@@ -174,7 +175,7 @@ export const Modal = forwardRef<HTMLDivElement, ModalProps>(
           <div className="flex items-center justify-between p-4 border-b border-[hsl(var(--color-border))]">
             <h2
               id="modal-title"
-              className="text-lg font-semibold text-[hsl(var(--color-card-foreground))]"
+              className="text-lg font-medium text-[hsl(var(--color-card-foreground))]"
             >
               {title}
             </h2>
@@ -182,7 +183,7 @@ export const Modal = forwardRef<HTMLDivElement, ModalProps>(
               type="button"
               onClick={onClose}
               className="
-                p-1 rounded-[var(--radius-sm)]
+                p-1.5 rounded-[var(--radius-md)]
                 text-[hsl(var(--color-muted-foreground))]
                 hover:text-[hsl(var(--color-foreground))]
                 hover:bg-[hsl(var(--color-muted))]
@@ -193,8 +194,8 @@ export const Modal = forwardRef<HTMLDivElement, ModalProps>(
             >
               <svg
                 xmlns="http://www.w3.org/2000/svg"
-                width="20"
-                height="20"
+                width="16"
+                height="16"
                 viewBox="0 0 24 24"
                 fill="none"
                 stroke="currentColor"

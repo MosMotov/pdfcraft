@@ -2,7 +2,8 @@
 
 import React, { useState, useCallback, useRef, useEffect } from 'react';
 import { useTranslations } from 'next-intl';
-import { Save, FolderOpen, Trash2, Copy, Undo2, Redo2, AlignLeft, AlignCenterHorizontal, AlignRight, AlignStartVertical, AlignCenterVertical, AlignEndVertical, FilePlus2 } from 'lucide-react';
+import { Save, FolderOpen, Trash2, Copy, Undo2, Redo2, AlignLeft, AlignCenterHorizontal, AlignRight, AlignStartVertical, AlignCenterVertical, AlignEndVertical, FilePlus2, MousePointer2, TextCursorInput, SquareCheck, ChevronDown, CircleDot, RectangleHorizontal, Signature, Calendar, List, FileText, Mail, UserPlus, MessageSquare, ShoppingCart, FileSignature, Receipt, ChevronLeft, ChevronRight, X } from 'lucide-react';
+import type { LucideIcon } from 'lucide-react';
 import { PDFDocument, PageSizes } from 'pdf-lib';
 import { FileUploader } from '../FileUploader';
 import { ProcessingProgress, ProcessingStatus } from '../ProcessingProgress';
@@ -46,7 +47,7 @@ interface FormTemplate {
   id: string;
   name: string;
   description: string;
-  icon: string;
+  icon: LucideIcon;
   fields: Omit<VisualField, 'id'>[];
 }
 
@@ -55,7 +56,7 @@ const formTemplates: FormTemplate[] = [
     id: 'contact',
     name: 'Contact Form',
     description: 'Basic contact form with name, email, and message fields',
-    icon: '📧',
+    icon: Mail,
     fields: [
       { name: 'full_name', type: 'text', x: 50, y: 700, width: 200, height: 24, pageNumber: 1, label: 'Full Name' },
       { name: 'email', type: 'text', x: 50, y: 650, width: 200, height: 24, pageNumber: 1, label: 'Email Address' },
@@ -69,7 +70,7 @@ const formTemplates: FormTemplate[] = [
     id: 'registration',
     name: 'Registration Form',
     description: 'User registration form with account details',
-    icon: '📝',
+    icon: UserPlus,
     fields: [
       { name: 'first_name', type: 'text', x: 50, y: 700, width: 150, height: 24, pageNumber: 1, label: 'First Name' },
       { name: 'last_name', type: 'text', x: 220, y: 700, width: 150, height: 24, pageNumber: 1, label: 'Last Name' },
@@ -85,7 +86,7 @@ const formTemplates: FormTemplate[] = [
     id: 'feedback',
     name: 'Feedback Form',
     description: 'Customer feedback and survey form',
-    icon: '⭐',
+    icon: MessageSquare,
     fields: [
       { name: 'customer_name', type: 'text', x: 50, y: 700, width: 200, height: 24, pageNumber: 1, label: 'Your Name' },
       { name: 'satisfaction', type: 'dropdown', x: 50, y: 650, width: 200, height: 24, pageNumber: 1, options: ['Very Satisfied', 'Satisfied', 'Neutral', 'Dissatisfied', 'Very Dissatisfied'], label: 'Satisfaction Level' },
@@ -99,7 +100,7 @@ const formTemplates: FormTemplate[] = [
     id: 'order',
     name: 'Order Form',
     description: 'Product order form with quantities',
-    icon: '🛒',
+    icon: ShoppingCart,
     fields: [
       { name: 'customer_name', type: 'text', x: 50, y: 720, width: 200, height: 24, pageNumber: 1, label: 'Customer Name' },
       { name: 'company', type: 'text', x: 280, y: 720, width: 200, height: 24, pageNumber: 1, label: 'Company' },
@@ -117,7 +118,7 @@ const formTemplates: FormTemplate[] = [
     id: 'consent',
     name: 'Consent Form',
     description: 'Legal consent form with signature',
-    icon: '✍️',
+    icon: FileSignature,
     fields: [
       { name: 'full_name', type: 'text', x: 50, y: 700, width: 250, height: 24, pageNumber: 1, label: 'Full Name' },
       { name: 'date', type: 'date', x: 320, y: 700, width: 150, height: 24, pageNumber: 1, label: 'Date' },
@@ -133,7 +134,7 @@ const formTemplates: FormTemplate[] = [
     id: 'invoice',
     name: 'Invoice',
     description: 'Professional invoice with itemized billing',
-    icon: '🧾',
+    icon: Receipt,
     fields: [
       // Header - Company info
       { name: 'company_name', type: 'text', x: 50, y: 750, width: 200, height: 24, pageNumber: 1, label: 'Company Name' },
@@ -900,15 +901,15 @@ export function FormCreatorTool({ className = '' }: FormCreatorToolProps) {
 
   // Tool buttons
   const tools = [
-    { type: 'select' as const, icon: '↖', labelKey: 'selectTool' },
-    { type: 'text' as const, icon: '📝', labelKey: 'textFieldTool' },
-    { type: 'checkbox' as const, icon: '☑', labelKey: 'checkboxTool' },
-    { type: 'dropdown' as const, icon: '▼', labelKey: 'dropdownTool' },
-    { type: 'radio' as const, icon: '◉', labelKey: 'radioTool' },
-    { type: 'button' as const, icon: '🔘', labelKey: 'buttonTool' },
-    { type: 'signature' as const, icon: '✍', labelKey: 'signatureTool' },
-    { type: 'date' as const, icon: '📅', labelKey: 'dateTool' },
-    { type: 'listbox' as const, icon: '📋', labelKey: 'listboxTool' },
+    { type: 'select' as const, icon: MousePointer2, labelKey: 'selectTool' },
+    { type: 'text' as const, icon: TextCursorInput, labelKey: 'textFieldTool' },
+    { type: 'checkbox' as const, icon: SquareCheck, labelKey: 'checkboxTool' },
+    { type: 'dropdown' as const, icon: ChevronDown, labelKey: 'dropdownTool' },
+    { type: 'radio' as const, icon: CircleDot, labelKey: 'radioTool' },
+    { type: 'button' as const, icon: RectangleHorizontal, labelKey: 'buttonTool' },
+    { type: 'signature' as const, icon: Signature, labelKey: 'signatureTool' },
+    { type: 'date' as const, icon: Calendar, labelKey: 'dateTool' },
+    { type: 'listbox' as const, icon: List, labelKey: 'listboxTool' },
   ];
 
   // Get field style for overlay
@@ -935,17 +936,17 @@ export function FormCreatorTool({ className = '' }: FormCreatorToolProps) {
   };
 
   // Get field icon
-  const getFieldIcon = (type: FieldType) => {
+  const getFieldIcon = (type: FieldType): LucideIcon => {
     switch (type) {
-      case 'text': return '📝';
-      case 'checkbox': return '☑';
-      case 'dropdown': return '▼';
-      case 'radio': return '◉';
-      case 'button': return '🔘';
-      case 'signature': return '✍';
-      case 'date': return '📅';
-      case 'listbox': return '📋';
-      default: return '📄';
+      case 'text': return TextCursorInput;
+      case 'checkbox': return SquareCheck;
+      case 'dropdown': return ChevronDown;
+      case 'radio': return CircleDot;
+      case 'button': return RectangleHorizontal;
+      case 'signature': return Signature;
+      case 'date': return Calendar;
+      case 'listbox': return List;
+      default: return FileText;
     }
   };
 
@@ -987,7 +988,7 @@ export function FormCreatorTool({ className = '' }: FormCreatorToolProps) {
                 onClick={() => createFromTemplate(template)}
                 className="flex flex-col items-center justify-center gap-2 p-4 border border-gray-200 rounded-lg hover:border-blue-400 hover:bg-blue-50 transition-colors group"
               >
-                <span className="text-2xl">{template.icon}</span>
+                <template.icon className="w-4 h-4 text-[hsl(var(--color-muted-foreground))]" />
                 <span className="text-xs font-medium text-gray-600 text-center group-hover:text-blue-600">{tTools(`formCreator.template.${template.id}`) || template.name}</span>
               </button>
             ))}
@@ -1019,18 +1020,18 @@ export function FormCreatorTool({ className = '' }: FormCreatorToolProps) {
                   onChange={(e) => setCurrentTool(e.target.value as FieldType | 'select')}
                   className="px-2 py-1.5 text-sm border rounded-md bg-white focus:ring-2 focus:ring-blue-500 focus:border-blue-500"
                 >
-                  <option value="select">↖ {tTools('formCreator.selectTool')}</option>
+                  <option value="select">{tTools('formCreator.selectTool')}</option>
                   <optgroup label={tTools('formCreator.basicTools') || 'Basic'}>
-                    <option value="text">📝 {tTools('formCreator.textFieldTool')}</option>
-                    <option value="checkbox">☑ {tTools('formCreator.checkboxTool')}</option>
-                    <option value="dropdown">▼ {tTools('formCreator.dropdownTool')}</option>
-                    <option value="radio">◉ {tTools('formCreator.radioTool')}</option>
+                    <option value="text">{tTools('formCreator.textFieldTool')}</option>
+                    <option value="checkbox">{tTools('formCreator.checkboxTool')}</option>
+                    <option value="dropdown">{tTools('formCreator.dropdownTool')}</option>
+                    <option value="radio">{tTools('formCreator.radioTool')}</option>
                   </optgroup>
                   <optgroup label={tTools('formCreator.advancedTools') || 'Advanced'}>
-                    <option value="button">🔘 {tTools('formCreator.buttonTool')}</option>
-                    <option value="signature">✍ {tTools('formCreator.signatureTool')}</option>
-                    <option value="date">📅 {tTools('formCreator.dateTool')}</option>
-                    <option value="listbox">📋 {tTools('formCreator.listboxTool')}</option>
+                    <option value="button">{tTools('formCreator.buttonTool')}</option>
+                    <option value="signature">{tTools('formCreator.signatureTool')}</option>
+                    <option value="date">{tTools('formCreator.dateTool')}</option>
+                    <option value="listbox">{tTools('formCreator.listboxTool')}</option>
                   </optgroup>
                 </select>
               </div>
@@ -1061,7 +1062,7 @@ export function FormCreatorTool({ className = '' }: FormCreatorToolProps) {
                   <option value="">{tTools('formCreator.selectTemplate') || 'Select...'}</option>
                   {formTemplates.map(template => (
                     <option key={template.id} value={template.id}>
-                      {template.icon} {tTools(`formCreator.template.${template.id}`) || template.name}
+                      {tTools(`formCreator.template.${template.id}`) || template.name}
                     </option>
                   ))}
                 </select>
@@ -1113,8 +1114,9 @@ export function FormCreatorTool({ className = '' }: FormCreatorToolProps) {
                   onClick={() => setCurrentPage(p => Math.max(1, p - 1))}
                   disabled={currentPage <= 1}
                   className={`px-2 py-1 rounded text-sm ${currentPage > 1 ? 'hover:bg-gray-100 text-gray-600' : 'text-gray-300 cursor-not-allowed'}`}
+                  aria-label={t('buttons.previous')}
                 >
-                  ←
+                  <ChevronLeft className="w-4 h-4" />
                 </button>
                 <span className="text-sm text-gray-600 px-2">
                   {currentPage} / {totalPages}
@@ -1123,8 +1125,9 @@ export function FormCreatorTool({ className = '' }: FormCreatorToolProps) {
                   onClick={() => setCurrentPage(p => Math.min(totalPages, p + 1))}
                   disabled={currentPage >= totalPages}
                   className={`px-2 py-1 rounded text-sm ${currentPage < totalPages ? 'hover:bg-gray-100 text-gray-600' : 'text-gray-300 cursor-not-allowed'}`}
+                  aria-label={t('buttons.next')}
                 >
-                  →
+                  <ChevronRight className="w-4 h-4" />
                 </button>
 
                 {/* Add Blank Page dropdown */}
@@ -1204,7 +1207,15 @@ export function FormCreatorTool({ className = '' }: FormCreatorToolProps) {
                       onClick={(e) => handleFieldClick(e, field.id)}
                       onMouseDown={(e) => handleFieldMouseDown(e, field.id)}
                     >
-                      <span>{getFieldIcon(field.type)} {field.name}</span>
+                      {(() => {
+                        const FieldIcon = getFieldIcon(field.type);
+                        return (
+                          <span className="inline-flex items-center gap-1">
+                            <FieldIcon className="w-3 h-3 shrink-0" />
+                            {field.name}
+                          </span>
+                        );
+                      })()}
 
                       {/* Label indicator */}
                       {field.label && (
@@ -1249,10 +1260,10 @@ export function FormCreatorTool({ className = '' }: FormCreatorToolProps) {
             <div className="flex items-center justify-between px-3 py-2 border-b border-gray-100 bg-gray-50">
               <div className="flex-1 min-w-0">
                 <p className="font-medium text-sm truncate">{file.name}</p>
-                <p className="text-xs text-gray-500">{formatSize(file.size)} • {totalPages} {tTools('formCreator.pages') || 'pages'}</p>
+                <p className="slug">{totalPages} {tTools('formCreator.pages') || 'pages'} · {formatSize(file.size)}</p>
               </div>
-              <Button variant="ghost" size="sm" onClick={handleClearFile} disabled={isProcessing} className="shrink-0 ml-2">
-                ✕
+              <Button variant="ghost" size="sm" onClick={handleClearFile} disabled={isProcessing} className="shrink-0 ml-2" aria-label={t('buttons.remove')}>
+                <X className="w-4 h-4" />
               </Button>
             </div>
 
@@ -1296,7 +1307,10 @@ export function FormCreatorTool({ className = '' }: FormCreatorToolProps) {
                     <div className="space-y-3">
                       {/* Field header */}
                       <div className="flex items-center gap-2 pb-2 border-b border-gray-100">
-                        <span className="text-xl">{getFieldIcon(selectedField.type)}</span>
+                        {(() => {
+                          const FieldIcon = getFieldIcon(selectedField.type);
+                          return <FieldIcon className="w-4 h-4 shrink-0 text-[hsl(var(--color-muted-foreground))]" />;
+                        })()}
                         <input
                           type="text"
                           value={selectedField.name}
@@ -1311,14 +1325,14 @@ export function FormCreatorTool({ className = '' }: FormCreatorToolProps) {
                         onChange={(e) => updateSelectedField({ type: e.target.value as FieldType })}
                         className="w-full px-2 py-1.5 text-sm border rounded bg-white"
                       >
-                        <option value="text">📝 {tTools('formCreator.textFieldTool')}</option>
-                        <option value="checkbox">☑ {tTools('formCreator.checkboxTool')}</option>
-                        <option value="dropdown">▼ {tTools('formCreator.dropdownTool')}</option>
-                        <option value="radio">◉ {tTools('formCreator.radioTool')}</option>
-                        <option value="button">🔘 {tTools('formCreator.buttonTool')}</option>
-                        <option value="signature">✍ {tTools('formCreator.signatureTool')}</option>
-                        <option value="date">📅 {tTools('formCreator.dateTool')}</option>
-                        <option value="listbox">📋 {tTools('formCreator.listboxTool')}</option>
+                        <option value="text">{tTools('formCreator.textFieldTool')}</option>
+                        <option value="checkbox">{tTools('formCreator.checkboxTool')}</option>
+                        <option value="dropdown">{tTools('formCreator.dropdownTool')}</option>
+                        <option value="radio">{tTools('formCreator.radioTool')}</option>
+                        <option value="button">{tTools('formCreator.buttonTool')}</option>
+                        <option value="signature">{tTools('formCreator.signatureTool')}</option>
+                        <option value="date">{tTools('formCreator.dateTool')}</option>
+                        <option value="listbox">{tTools('formCreator.listboxTool')}</option>
                       </select>
 
                       {/* Label */}
@@ -1364,7 +1378,7 @@ export function FormCreatorTool({ className = '' }: FormCreatorToolProps) {
                       <div className="grid grid-cols-4 gap-1">
                         {['x', 'y', 'width', 'height'].map((prop, idx) => (
                           <div key={prop}>
-                            <label className="block text-[10px] text-gray-400 uppercase">{['X', 'Y', 'W', 'H'][idx]}</label>
+                            <label className="block text-[10px] text-gray-400">{['X', 'Y', 'W', 'H'][idx]}</label>
                             <input
                               type="number"
                               value={Math.round(selectedField[prop as keyof typeof selectedField] as number)}
@@ -1565,7 +1579,10 @@ export function FormCreatorTool({ className = '' }: FormCreatorToolProps) {
                         `}
                       >
                         <span className="flex items-center gap-1">
-                          <span>{getFieldIcon(field.type)}</span>
+                          {(() => {
+                            const FieldIcon = getFieldIcon(field.type);
+                            return <FieldIcon className="w-4 h-4 shrink-0 text-[hsl(var(--color-muted-foreground))]" />;
+                          })()}
                           <span className="truncate">{field.name}</span>
                         </span>
                         <span className="text-xs text-gray-400 shrink-0">P{field.pageNumber}</span>
@@ -1670,7 +1687,7 @@ export function FormCreatorTool({ className = '' }: FormCreatorToolProps) {
       {status === 'complete' && result && (
         <div className="flex items-center gap-4 p-4 rounded-lg bg-green-50 border border-green-200">
           <p className="text-sm font-medium text-green-700">
-            {tTools('formCreator.successMessage') || 'Form created successfully!'}
+            {tTools('formCreator.successMessage') || 'Form created'}
           </p>
           <DownloadButton
             file={result}

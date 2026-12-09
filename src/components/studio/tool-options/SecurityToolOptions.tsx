@@ -9,7 +9,6 @@ import {
   FileCheck2,
   Lock,
   Anchor,
-  Sparkles,
 } from 'lucide-react';
 
 interface SecurityToolOptionsProps {
@@ -43,7 +42,7 @@ export function SecurityToolOptions({
       return (
         <div className="space-y-4">
           <div className="rounded-xl border border-border/70 bg-card p-4 space-y-3">
-            <label className="text-xs font-semibold text-muted-foreground uppercase tracking-wider block">
+            <label className="text-xs font-medium text-muted-foreground block">
               {isZh ? '安全深度脱敏项勾选' : 'Sanitization Scope'}
             </label>
             <div className="space-y-2 text-xs">
@@ -83,7 +82,7 @@ export function SecurityToolOptions({
       return (
         <div className="space-y-4">
           <div className="rounded-xl border border-border/70 bg-card p-4 space-y-3">
-            <label className="text-xs font-semibold text-muted-foreground uppercase tracking-wider block">
+            <label className="text-xs font-medium text-muted-foreground block">
               {isZh ? '搜索与永久遮盖 (脱敏)' : 'Search & Redact'}
             </label>
             <div className="space-y-1.5">
@@ -151,7 +150,7 @@ export function SecurityToolOptions({
       return (
         <div className="space-y-4">
           <div className="rounded-xl border border-border/70 bg-card p-4 space-y-3">
-            <label className="text-xs font-semibold text-muted-foreground uppercase tracking-wider block">
+            <label className="text-xs font-medium text-muted-foreground block">
               {isZh ? '智能敏感隐私数据自动脱敏' : 'Smart Privacy Redactor'}
             </label>
             <div className="space-y-2 text-xs">
@@ -196,7 +195,7 @@ export function SecurityToolOptions({
       return (
         <div className="space-y-4">
           <div className="rounded-xl border border-border/70 bg-card p-4 space-y-3">
-            <label className="text-xs font-semibold text-muted-foreground uppercase tracking-wider block">
+            <label className="text-xs font-medium text-muted-foreground block">
               {isZh ? 'PDF 权限细粒度配置' : 'Security Permissions'}
             </label>
             <div className="space-y-2 text-xs">
@@ -242,7 +241,7 @@ export function SecurityToolOptions({
       return (
         <div className="space-y-4">
           <div className="rounded-xl border border-border/70 bg-card p-4 space-y-3">
-            <label className="text-xs font-semibold text-muted-foreground uppercase tracking-wider block">
+            <label className="text-xs font-medium text-muted-foreground block">
               {isZh ? '数字证书签署参数' : 'Digital Signature Parameters'}
             </label>
             <div className="space-y-2 text-xs">
@@ -297,7 +296,7 @@ export function SecurityToolOptions({
       return (
         <div className="space-y-4">
           <div className="rounded-xl border border-border/70 bg-card p-4 space-y-3">
-            <label className="text-xs font-semibold text-muted-foreground uppercase tracking-wider block">
+            <label className="text-xs font-medium text-muted-foreground block">
               {isZh ? '电子火漆与证书加密' : 'Cert Cryptor & Wax Seal'}
             </label>
             <div className="space-y-1.5">
@@ -349,7 +348,7 @@ export function SecurityToolOptions({
       return (
         <div className="space-y-4">
           <div className="rounded-xl border border-border/70 bg-card p-4 space-y-3">
-            <label className="text-xs font-semibold text-muted-foreground uppercase tracking-wider block">
+            <label className="text-xs font-medium text-muted-foreground block">
               {isZh ? '签名位置锚点提示框' : 'Signature Anchor Helper'}
             </label>
             <div className="space-y-1.5">

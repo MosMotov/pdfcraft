@@ -2,7 +2,7 @@
 
 import React from 'react';
 import { useTranslations } from 'next-intl';
-import { Sparkles, X, ArrowRight, Clock, Ban } from 'lucide-react';
+import { ArrowUpCircle, X, ArrowRight, Clock, Ban } from 'lucide-react';
 import { Button } from '@/components/ui/Button';
 import { UpdateCheckResult } from '@/types/updater';
 
@@ -61,25 +61,25 @@ export const UpdateNotificationToast: React.FC<UpdateNotificationToastProps> = (
   return (
     <aside
       aria-label={getMsg('available', 'New Version Available')}
-      className="fixed bottom-5 right-5 z-[9999] w-[calc(100vw-2.5rem)] sm:w-[380px] rounded-2xl border border-[hsl(var(--color-primary)/0.3)] bg-[hsl(var(--color-background))] shadow-2xl p-4 transition-all animate-in slide-in-from-bottom-5 fade-in duration-300 ring-1 ring-[hsl(var(--color-primary)/0.2)]"
+      className="fixed bottom-6 right-6 z-[9999] w-[calc(100vw-3rem)] sm:w-[380px] rounded-xl border border-[hsl(var(--color-border))] bg-[hsl(var(--color-card))] shadow-lg p-4 animate-in slide-in-from-bottom-2 fade-in duration-200"
     >
       {/* Header bar */}
-      <div className="flex items-start justify-between gap-3 mb-2.5">
-        <div className="flex items-center gap-2">
-          <div className="flex h-8 w-8 shrink-0 items-center justify-center rounded-xl bg-[hsl(var(--color-primary))] text-white shadow-sm">
-            <Sparkles className="h-4 w-4 text-amber-300" />
+      <div className="flex items-start justify-between gap-3 mb-2">
+        <div className="flex items-center gap-3">
+          <div className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-[hsl(var(--color-muted))] text-[hsl(var(--color-muted-foreground))]">
+            <ArrowUpCircle className="h-4 w-4" aria-hidden="true" />
           </div>
           <div>
             <div className="flex items-center gap-2">
-              <h4 className="text-sm font-bold text-[hsl(var(--color-foreground))] leading-tight">
+              <h4 className="text-sm font-medium text-[hsl(var(--color-foreground))] leading-tight">
                 {getMsg('available', '发现新版本')}
               </h4>
-              <span className="rounded-full bg-emerald-100 dark:bg-emerald-950/80 px-2 py-0.5 text-[11px] font-bold text-emerald-700 dark:text-emerald-300 border border-emerald-200 dark:border-emerald-800">
+              <span className="font-mono text-xs tabular-nums text-[hsl(var(--color-foreground))]">
                 {result.latestVersion}
               </span>
             </div>
             <p className="text-[11px] text-[hsl(var(--color-muted-foreground))] mt-0.5">
-              {getMsg('currentVersion', '当前版本')}: <span className="font-mono">{result.currentVersion}</span>
+              {getMsg('currentVersion', '当前版本')}: <span className="font-mono tabular-nums">{result.currentVersion}</span>
             </p>
           </div>
         </div>
@@ -95,7 +95,7 @@ export const UpdateNotificationToast: React.FC<UpdateNotificationToastProps> = (
       </div>
 
       {/* Brief content / prompt */}
-      <p className="text-xs text-[hsl(var(--color-muted-foreground))] mb-3.5 leading-relaxed">
+      <p className="text-xs text-[hsl(var(--color-muted-foreground))] mb-4 leading-relaxed">
         {getMsg(
           'toastPrompt',
           '新版本已发布，已优化应用稳定性与多项核心功能，推荐立即更新体验。'
@@ -108,28 +108,28 @@ export const UpdateNotificationToast: React.FC<UpdateNotificationToastProps> = (
           variant="primary"
           size="sm"
           onClick={onOpenModal}
-          className="w-full justify-center gap-1.5 py-2 text-xs font-semibold shadow-sm"
+          className="w-full justify-center gap-1.5 text-xs font-medium"
         >
           <span>{getMsg('viewDetails', '立即更新 / 查看详情')}</span>
-          <ArrowRight className="h-3.5 w-3.5" />
+          <ArrowRight className="h-4 w-4" />
         </Button>
 
         <div className="flex items-center justify-between text-[11px] pt-1 text-[hsl(var(--color-muted-foreground))]">
           <button
             type="button"
             onClick={onSnooze}
-            className="inline-flex items-center gap-1 py-0.5 px-1.5 rounded hover:text-[hsl(var(--color-foreground))] hover:bg-[hsl(var(--color-muted))] transition-colors"
+            className="inline-flex items-center gap-1.5 h-7 px-2 rounded-md hover:text-[hsl(var(--color-foreground))] hover:bg-[hsl(var(--color-muted))] transition-colors"
           >
-            <Clock className="h-3 w-3" />
+            <Clock className="h-4 w-4" />
             <span>{getMsg('remindLater', '稍后提醒')}</span>
           </button>
 
           <button
             type="button"
             onClick={onIgnore}
-            className="inline-flex items-center gap-1 py-0.5 px-1.5 rounded hover:text-[hsl(var(--color-foreground))] hover:bg-[hsl(var(--color-muted))] transition-colors"
+            className="inline-flex items-center gap-1.5 h-7 px-2 rounded-md hover:text-[hsl(var(--color-foreground))] hover:bg-[hsl(var(--color-muted))] transition-colors"
           >
-            <Ban className="h-3 w-3" />
+            <Ban className="h-4 w-4" />
             <span>{getMsg('skipVersion', '跳过此版本')}</span>
           </button>
         </div>

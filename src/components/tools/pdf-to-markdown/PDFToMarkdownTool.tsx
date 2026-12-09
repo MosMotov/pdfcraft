@@ -208,14 +208,14 @@ export function PDFToMarkdownTool({ className = '' }: PDFToMarkdownToolProps) {
 
             {/* File Info */}
             {file && (
-                <Card variant="outlined" size="lg" className="glass-card">
+                <Card variant="outlined" size="lg" className="surface-card">
                     <div className="flex items-center justify-between">
                         <div className="flex items-center gap-4">
                             <div className="w-12 h-12 rounded-xl bg-[hsl(var(--color-primary)/0.1)] flex items-center justify-center text-[hsl(var(--color-primary))]">
                                 <FileText className="w-6 h-6" />
                             </div>
                             <div>
-                                <p className="font-semibold text-[hsl(var(--color-foreground))]">{file.file.name}</p>
+                                <p className="font-medium text-[hsl(var(--color-foreground))]">{file.file.name}</p>
                                 <p className="text-sm text-[hsl(var(--color-muted-foreground))]">{formatSize(file.file.size)}</p>
                             </div>
                         </div>
@@ -235,11 +235,11 @@ export function PDFToMarkdownTool({ className = '' }: PDFToMarkdownToolProps) {
 
             {/* Options */}
             {file && !isProcessing && status !== 'complete' && (
-                <Card variant="outlined" size="lg" className="glass-card">
+                <Card variant="outlined" size="lg" className="surface-card">
                     <div className="space-y-4">
                         <div className="flex items-center gap-2 text-[hsl(var(--color-foreground))]">
                             <Settings2 className="w-5 h-5" />
-                            <h3 className="font-semibold">{tTools('pdfToMarkdown.optionsTitle') || 'Conversion Options'}</h3>
+                            <h3 className="font-medium">{tTools('pdfToMarkdown.optionsTitle') || 'Conversion Options'}</h3>
                         </div>
 
                         {/* Page Range */}
@@ -309,7 +309,7 @@ export function PDFToMarkdownTool({ className = '' }: PDFToMarkdownToolProps) {
                     onClick={handleConvert}
                     disabled={!canConvert}
                     loading={isProcessing}
-                    className="min-w-[200px] shadow-lg hover:shadow-primary/25 transition-all hover:-translate-y-0.5"
+                    className="min-w-[200px] transition-colors"
                 >
                     {!isProcessing && <RefreshCw className="w-5 h-5 mr-2" />}
                     {isProcessing
@@ -325,7 +325,7 @@ export function PDFToMarkdownTool({ className = '' }: PDFToMarkdownToolProps) {
                         variant="secondary"
                         size="lg"
                         showFileSize
-                        className="min-w-[200px] shadow-lg transition-all hover:-translate-y-0.5"
+                        className="min-w-[200px] transition-colors"
                     />
                 )}
             </div>
@@ -339,7 +339,7 @@ export function PDFToMarkdownTool({ className = '' }: PDFToMarkdownToolProps) {
                     <div className="inline-flex items-center justify-center w-12 h-12 rounded-full bg-green-100 mb-4">
                         <CheckCircle2 className="w-6 h-6 text-green-600" />
                     </div>
-                    <h3 className="text-lg font-semibold mb-2">{tTools('successTitle') || 'Conversion Successful!'}</h3>
+                    <h3 className="text-lg font-medium mb-2">{tTools('successTitle') || 'Conversion complete'}</h3>
                     <p className="text-green-800/80 max-w-md mx-auto">
                         {tTools('pdfToMarkdown.successMessage') || 'Your PDF has been converted to Markdown. You can now download the file.'}
                     </p>
@@ -349,7 +349,7 @@ export function PDFToMarkdownTool({ className = '' }: PDFToMarkdownToolProps) {
             {/* Preview Section */}
             {status === 'complete' && markdownContent && (
                 <div className="mt-8 animate-in fade-in slide-in-from-bottom-4 duration-500">
-                    <Card variant="outlined" className="overflow-hidden glass-card p-0">
+                    <Card variant="outlined" className="overflow-hidden surface-card p-0">
                         {/* Preview Tabs */}
                         <div className="flex border-b border-[hsl(var(--color-border))] bg-[hsl(var(--color-muted))]/30">
                             <button
@@ -379,13 +379,13 @@ export function PDFToMarkdownTool({ className = '' }: PDFToMarkdownToolProps) {
                             {activeTab === 'preview' ? (
                                 <div
                                     className="prose prose-sm md:prose-base lg:prose-lg dark:prose-invert max-w-none
-                                    prose-headings:font-bold prose-headings:tracking-tight
+                                    prose-headings:font-medium prose-headings:tracking-tight
                                     prose-h1:text-3xl prose-h1:mb-4 prose-h1:mt-6
                                     prose-h2:text-2xl prose-h2:mb-3 prose-h2:mt-5
                                     prose-h3:text-xl prose-h3:mb-2 prose-h3:mt-4
                                     prose-p:leading-relaxed prose-p:mb-4
                                     prose-a:text-blue-600 prose-a:no-underline hover:prose-a:underline
-                                    prose-strong:font-semibold prose-strong:text-[hsl(var(--color-foreground))]
+                                    prose-strong:font-medium prose-strong:text-[hsl(var(--color-foreground))]
                                     prose-code:bg-gray-100 prose-code:px-1.5 prose-code:py-0.5 prose-code:rounded prose-code:text-sm prose-code:font-mono prose-code:before:content-none prose-code:after:content-none
                                     prose-pre:bg-gray-900 prose-pre:text-gray-100 prose-pre:p-4 prose-pre:rounded-lg prose-pre:overflow-x-auto
                                     prose-ul:list-disc prose-ul:pl-6 prose-ul:mb-4

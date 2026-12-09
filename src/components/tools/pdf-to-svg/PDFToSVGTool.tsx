@@ -10,6 +10,7 @@ import { Card } from '@/components/ui/Card';
 import { pdfToSVG, type PDFToSVGOptions, type SVGResult } from '@/lib/pdf/processors/pdf-to-svg';
 import type { UploadedFile, ProcessOutput } from '@/types/pdf';
 import JSZip from 'jszip';
+import { Eye, X } from 'lucide-react';
 import { saveBlobFile } from '@/lib/tauri-bridge';
 
 /**
@@ -410,8 +411,9 @@ export function PDFToSVGTool({ className = '' }: PDFToSVGToolProps) {
                                             openPreview(index);
                                         }}
                                         className="bg-black/50 text-white hover:bg-black/70"
+                                        aria-label={`${tTools('pdfToSvg.previewPage') || 'Page'} ${svgResult.pageNumber}`}
                                     >
-                                        👁
+                                        <Eye className="w-4 h-4" />
                                     </Button>
                                     <DownloadButton
                                         file={svgResult.blob}
@@ -452,8 +454,9 @@ export function PDFToSVGTool({ className = '' }: PDFToSVGToolProps) {
                                     variant="ghost"
                                     size="sm"
                                     onClick={closePreview}
+                                    aria-label={t('buttons.close')}
                                 >
-                                    ✕
+                                    <X className="w-4 h-4" />
                                 </Button>
                             </div>
                         </div>
@@ -472,7 +475,7 @@ export function PDFToSVGTool({ className = '' }: PDFToSVGToolProps) {
                     role="status"
                 >
                     <p className="text-sm font-medium">
-                        {tTools('pdfToSvg.successMessage') || 'PDF converted to SVG successfully! Click on thumbnails to preview or download individual files.'}
+                        {tTools('pdfToSvg.successMessage') || 'PDF converted to SVG. Click on thumbnails to preview or download individual files.'}
                     </p>
                 </div>
             )}

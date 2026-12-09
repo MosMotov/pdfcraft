@@ -4,6 +4,7 @@ import React, { memo, useState } from 'react';
 import { Handle, Position, useReactFlow } from 'reactflow';
 import { ToolNodeData } from '@/types/workflow';
 import { GitFork, X, Check, AlertCircle } from 'lucide-react';
+import { CATEGORY_DOT_COLORS } from './ToolNode';
 
 interface ConditionalNodeProps {
     id: string;
@@ -65,27 +66,26 @@ export const ConditionalNode = memo(({ id, data, selected = false, isConnectable
 
     const conditionSummary = getConditionSummary(data.settings);
 
-    // Node boundary status colors
+    // Node boundary status colors; the surface stays neutral
     const statusClasses = {
-        idle: 'border-indigo-400 dark:border-indigo-500 bg-[hsl(var(--color-card))]',
-        processing: 'border-blue-500 bg-blue-50/50 dark:bg-blue-950/20 animate-pulse',
+        idle: 'border-[hsl(var(--color-border))]',
+        processing: 'border-[hsl(var(--color-primary)/0.6)]',
         complete: data.activeBranch === 'true'
-            ? 'border-emerald-500 bg-emerald-50/30 dark:bg-emerald-950/20'
+            ? 'border-[hsl(var(--color-success)/0.5)]'
             : data.activeBranch === 'false'
-                ? 'border-amber-500 bg-amber-50/30 dark:bg-amber-950/20'
-                : 'border-green-500 bg-[hsl(var(--color-card))]',
-        error: 'border-red-500 bg-red-50/50 dark:bg-red-950/20',
-        skipped: 'border-dashed border-gray-300 dark:border-gray-600 bg-gray-100/60 dark:bg-gray-800/40 opacity-60',
+                ? 'border-[hsl(var(--color-warning)/0.5)]'
+                : 'border-[hsl(var(--color-success)/0.5)]',
+        error: 'border-[hsl(var(--color-destructive)/0.6)]',
+        skipped: 'border-dashed border-[hsl(var(--color-border))] opacity-60',
     };
 
     return (
         <div
             className={`
-                relative px-4 py-3 rounded-xl shadow-md border-2 transition-all duration-200
+                relative p-3 rounded-xl border bg-[hsl(var(--color-card))] shadow-sm transition-colors
                 ${statusClasses[data.status]}
-                ${selected ? 'ring-2 ring-indigo-500 ring-offset-2' : ''}
-                ${isHovered ? 'shadow-lg scale-[1.02]' : ''}
-                min-w-[210px] max-w-[240px]
+                ${selected ? 'ring-2 ring-[hsl(var(--color-primary))]' : ''}
+                min-w-[208px] max-w-[240px]
             `}
             onMouseEnter={() => setIsHovered(true)}
             onMouseLeave={() => setIsHovered(false)}
@@ -94,10 +94,10 @@ export const ConditionalNode = memo(({ id, data, selected = false, isConnectable
             {isHovered && (
                 <button
                     onClick={handleDelete}
-                    className="absolute -top-2 -right-2 w-5 h-5 bg-red-500 hover:bg-red-600 text-white rounded-full flex items-center justify-center shadow-md transition-all z-20"
+                    className="absolute -top-2 -right-2 w-5 h-5 rounded-md border border-[hsl(var(--color-border))] bg-[hsl(var(--color-card))] text-[hsl(var(--color-muted-foreground))] hover:text-[hsl(var(--color-destructive))] flex items-center justify-center shadow-sm transition-colors z-20"
                     title="删除节点"
                 >
-                    <X className="w-3 h-3" />
+                    <X className="w-3.5 h-3.5" />
                 </button>
             )}
 
@@ -106,27 +106,28 @@ export const ConditionalNode = memo(({ id, data, selected = false, isConnectable
                 type="target"
                 position={Position.Left}
                 isConnectable={isConnectable}
-                className="!w-3.5 !h-3.5 !bg-indigo-500 !border-2 !border-white dark:!border-gray-900 transition-transform hover:scale-125"
+                className="!w-3.5 !h-3.5 !bg-[hsl(var(--color-muted-foreground))] !border-2 !border-[hsl(var(--color-card))]"
                 title="输入连线"
             />
 
             {/* Header: Icon + Title */}
-            <div className="flex items-center gap-2.5 pb-2 border-b border-[hsl(var(--color-border)/0.6)]">
-                <div className="p-1.5 rounded-lg bg-indigo-100 text-indigo-700 dark:bg-indigo-900/50 dark:text-indigo-300">
+            <div className="flex items-center gap-2 pb-2 border-b border-[hsl(var(--color-border))]">
+                <div className="p-2 rounded-lg shrink-0 bg-[hsl(var(--color-muted))] text-[hsl(var(--color-muted-foreground))]">
                     <GitFork className="w-4 h-4" />
                 </div>
                 <div className="flex-1 min-w-0">
-                    <p className="text-xs font-semibold text-[hsl(var(--color-foreground))] truncate">
+                    <p className="text-xs font-medium text-[hsl(var(--color-foreground))] truncate">
                         {data.label || '条件分流'}
                     </p>
-                    <p className="text-[10px] text-[hsl(var(--color-muted-foreground))]">
-                        Condition Gateway
+                    <p className="flex items-center gap-1.5 text-[10px] text-[hsl(var(--color-muted-foreground))]">
+                        <span className="w-1.5 h-1.5 rounded-full shrink-0" style={{ backgroundColor: CATEGORY_DOT_COLORS['flow-control'] }} />
+                        Condition gateway
                     </p>
                 </div>
             </div>
 
             {/* Condition rule summary */}
-            <div className="mt-2.5 px-2 py-1.5 rounded-md bg-[hsl(var(--color-muted)/0.5)] border border-[hsl(var(--color-border)/0.5)]">
+            <div className="mt-2 px-2 py-1.5 rounded-md bg-[hsl(var(--color-muted))]">
                 <p className="text-[11px] font-mono text-[hsl(var(--color-foreground))] truncate" title={conditionSummary}>
                     {conditionSummary}
                 </p>
@@ -136,53 +137,55 @@ export const ConditionalNode = memo(({ id, data, selected = false, isConnectable
             {data.status === 'complete' && data.activeBranch && (
                 <div className="mt-2 flex items-center gap-1 text-[11px] font-medium">
                     {data.activeBranch === 'true' ? (
-                        <span className="text-emerald-600 dark:text-emerald-400 flex items-center gap-1">
-                            <Check className="w-3 h-3" /> 已走 True 分支
+                        <span className="text-[hsl(var(--color-success))] flex items-center gap-1">
+                            <Check className="w-4 h-4" /> 已走 True 分支
                         </span>
                     ) : (
-                        <span className="text-amber-600 dark:text-amber-400 flex items-center gap-1">
-                            <Check className="w-3 h-3" /> 已走 False 分支
+                        <span className="text-[hsl(var(--color-warning))] flex items-center gap-1">
+                            <Check className="w-4 h-4" /> 已走 False 分支
                         </span>
                     )}
                 </div>
             )}
 
             {data.status === 'skipped' && (
-                <div className="mt-1.5 text-[10px] text-gray-500 italic">
+                <div className="mt-2 text-[10px] text-[hsl(var(--color-muted-foreground))]">
                     上游分支未激活 (已跳过)
                 </div>
             )}
 
             {data.status === 'error' && data.error && (
-                <div className="mt-1.5 flex items-center gap-1 text-[10px] text-red-500 truncate" title={data.error}>
-                    <AlertCircle className="w-3 h-3 shrink-0" />
+                <div className="mt-2 flex items-center gap-1 text-[10px] text-[hsl(var(--color-destructive))] truncate" title={data.error}>
+                    <AlertCircle className="w-4 h-4 shrink-0" />
                     <span className="truncate">{data.error}</span>
                 </div>
             )}
 
             {/* Output branch handles (Right) */}
-            <div className="mt-3 pt-2 border-t border-[hsl(var(--color-border)/0.6)] space-y-2">
+            <div className="mt-3 pt-2 border-t border-[hsl(var(--color-border))] space-y-2">
                 {/* True branch handle label */}
                 <div className="flex items-center justify-between text-[11px]">
                     <span className="text-muted-foreground text-[10px]">满足条件:</span>
-                    <span className={`font-semibold flex items-center gap-1 ${
+                    <span className={`font-medium flex items-center gap-1.5 rounded-md px-1.5 ${
                         data.activeBranch === 'true'
-                            ? 'text-emerald-600 dark:text-emerald-400 ring-1 ring-emerald-400 rounded px-1'
-                            : 'text-emerald-600 dark:text-emerald-400'
+                            ? 'bg-[hsl(var(--color-muted))] text-[hsl(var(--color-foreground))]'
+                            : 'text-[hsl(var(--color-muted-foreground))]'
                     }`}>
-                        ✓ True
+                        <span className="w-1.5 h-1.5 rounded-full shrink-0 bg-[hsl(var(--color-success))]" />
+                        True
                     </span>
                 </div>
 
                 {/* False branch handle label */}
                 <div className="flex items-center justify-between text-[11px]">
                     <span className="text-muted-foreground text-[10px]">不满足/默认:</span>
-                    <span className={`font-semibold flex items-center gap-1 ${
+                    <span className={`font-medium flex items-center gap-1.5 rounded-md px-1.5 ${
                         data.activeBranch === 'false'
-                            ? 'text-amber-600 dark:text-amber-400 ring-1 ring-amber-400 rounded px-1'
-                            : 'text-amber-600 dark:text-amber-400'
+                            ? 'bg-[hsl(var(--color-muted))] text-[hsl(var(--color-foreground))]'
+                            : 'text-[hsl(var(--color-muted-foreground))]'
                     }`}>
-                        ✗ False
+                        <span className="w-1.5 h-1.5 rounded-full shrink-0 bg-[hsl(var(--color-warning))]" />
+                        False
                     </span>
                 </div>
             </div>
@@ -194,7 +197,7 @@ export const ConditionalNode = memo(({ id, data, selected = false, isConnectable
                 position={Position.Right}
                 style={{ top: '68%' }}
                 isConnectable={isConnectable}
-                className="!w-3.5 !h-3.5 !bg-emerald-500 !border-2 !border-white dark:!border-gray-900 transition-transform hover:scale-125"
+                className="!w-3.5 !h-3.5 !bg-[hsl(var(--color-success))] !border-2 !border-[hsl(var(--color-card))]"
                 title="True 分支 (满足条件)"
             />
 
@@ -205,7 +208,7 @@ export const ConditionalNode = memo(({ id, data, selected = false, isConnectable
                 position={Position.Right}
                 style={{ top: '88%' }}
                 isConnectable={isConnectable}
-                className="!w-3.5 !h-3.5 !bg-amber-500 !border-2 !border-white dark:!border-gray-900 transition-transform hover:scale-125"
+                className="!w-3.5 !h-3.5 !bg-[hsl(var(--color-warning))] !border-2 !border-[hsl(var(--color-card))]"
                 title="False 分支 (不满足条件)"
             />
         </div>

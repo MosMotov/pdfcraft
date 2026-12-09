@@ -376,7 +376,7 @@ export function PDFReaderTool({ className = '' }: PDFReaderToolProps) {
                             ) : (
                                 <div className="space-y-4">
                                     <div>
-                                        <label className="block text-xs font-semibold text-muted-foreground uppercase tracking-wider mb-2">
+                                        <label className="block text-xs font-medium text-muted-foreground mb-2">
                                             选择打印机
                                         </label>
                                         <select

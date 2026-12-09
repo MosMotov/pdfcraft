@@ -36,7 +36,7 @@
   },
   "common": {
     "brand": "PDFCraft",
-    "tagline": "전문 PDF 도구 - 무료 & 프라이빗",
+    "tagline": "브라우저에서 실행되는 PDF 도구",
     "navigation": {
       "home": "집",
       "tools": "도구",
@@ -129,7 +129,7 @@
       "finish": "완료",
       "skip": "건너뛰기",
       "stepOf": "/",
-      "welcomeTitle": "PDFCraft에 오신 것을 환영합니다!",
+      "welcomeTitle": "PDFCraft에 오신 것을 환영합니다",
       "welcomeMessage": "PDF 도구 사용법을 배우는 빠른 투어를 원하시나요? 1분 정도 소요됩니다.",
       "helpButton": "도움말 투어"
     },
@@ -179,7 +179,7 @@
       "uploadDescription": "허프 변환(Hough transform) 선 피팅을 활용하여 그리드 축을 분석하고, 페이지를 무손실로 보정하여 완벽하게 수평 정렬합니다.",
       "optionsTitle": "기울기 보정 정렬 설정",
       "processButton": "물리적 기울기 보정 정렬 실행",
-      "successMessage": "문서의 스캔 축이 수평으로 성공적으로 정렬되었습니다!",
+      "successMessage": "문서의 스캔 축이 수평으로 성공적으로 정렬되었습니다",
       "compassTitle": "자이로스코프 에지 얼라이너",
       "clearButton": "초기화",
       "gyroHelp": "우측에서 감지 옵션을 설정하십시오. 자이로스코프 탐침이 페이지를 수평으로 정렬하고 있습니다.",
@@ -194,7 +194,7 @@
       "uploadDescription": "가운데 여백을 지능적으로 분할하고 좌우 단을 세로로 정렬하여 읽기 편한 단일 단 레이아웃으로 재배치합니다.",
       "optionsTitle": "레이아웃 재배치 설정",
       "processButton": "무손실 텍스트 재배치 실행",
-      "successMessage": "학술 논문의 2단 구성이 단일 단으로 성공적으로 재배치되었습니다!",
+      "successMessage": "학술 논문의 2단 구성이 단일 단으로 성공적으로 재배치되었습니다",
       "previewTitle": "3D 접힌 페이지 시뮬레이션 뷰",
       "clearButton": "초기화",
       "splitRatio": "가운데 여백 오프셋 비율",
@@ -207,7 +207,7 @@
       "uploadDescription": "다양한 페이지 크기(A3, Letter, 사용자 정의 송장 등)를 균일한 대상 레이아웃 시트 크기로 조정하고 가운데로 정렬합니다.",
       "optionsTitle": "균일 크기 설정",
       "processButton": "레이아웃 크기 통일",
-      "successMessage": "다양한 규격의 PDF 페이지가 표준 크기로 성공적으로 통일되었습니다!",
+      "successMessage": "다양한 규격의 PDF 페이지가 표준 크기로 성공적으로 통일되었습니다",
       "magnifierTitle": "3D 균일 멀티 사이즈 페이지 트레이",
       "clearButton": "초기화",
       "loadedFiles": "{count}개의 다중 규격 문서가 로드되었습니다",
@@ -225,7 +225,7 @@
       "uploadDescription": "국부 CLAHE 히스토그램 대비 향상 알고리즘을 적용하여 누렇게 빛바랜 그림자 배경을 표백하고, 청/흑색 서명 및 적색 인감 잉크의 선명도를 높입니다.",
       "optionsTitle": "잉크 대비 향상 설정",
       "processButton": "배경 표백 실행",
-      "successMessage": "필적 및 적색 인감의 대비가 성공적으로 정화되었습니다!",
+      "successMessage": "필적 및 적색 인감의 대비가 성공적으로 정화되었습니다",
       "magnifierTitle": "조명 대비 렌즈 (드래그하여 곰팡이 및 얼룩 제거)",
       "clearButton": "초기화",
       "inkTitle": "필기 잉크 / 서명",
@@ -242,7 +242,7 @@
       "uploadDescription": "총 페이지 수와 종이 무게(GSM)를 입력하여 제본 책등 두께(mm)를 시뮬레이션 및 계산하고, 인쇄용 접지선 레이아웃을 생성합니다.",
       "optionsTitle": "제본 책등 설정",
       "processButton": "제본 책등 커버 컴파일",
-      "successMessage": "책등 제본 두께 계산 및 접지선 템플릿이 성공적으로 생성되었습니다!",
+      "successMessage": "책등 제본 두께 계산 및 접지선 템플릿이 성공적으로 생성되었습니다",
       "magnifierTitle": "3D 도서 제본 주름 모델 (마우스로 드래그하여 회전)",
       "spineWidthText": "예상 책등 두께: {width} mm",
       "spineTextLabel": "책등 새김 텍스트",
@@ -260,7 +260,7 @@
       "uploadDescription": "합의서 프리뷰 화면의 원하는 위치를 클릭하여 대화형 '서명란' 표시와 스크롤 인덱스 가이드 북마크를 지정할 수 있습니다.",
       "optionsTitle": "대화형 앵커 설정",
       "processButton": "서명 레이더 가이드 주입",
-      "successMessage": "대화형 서명 앵커 및 이동 링크가 성공적으로 삽입되었습니다!",
+      "successMessage": "대화형 서명 앵커 및 이동 링크가 성공적으로 삽입되었습니다",
       "anchorLabelDefault": "서명란 / 클릭하여 배치",
       "magnifierTitle": "계약서 서명 가이드 보드 (미리보기를 클릭하여 서명 배치)",
       "clearButton": "초기화",
@@ -272,7 +272,7 @@
       "uploadDescription": "MediaBox 뷰포트 행렬을 재작성합니다. 흐린 이미지로 렌더링하지 않고 로컬 영역을 물리적으로 슬라이스하여 선명한 벡터를 유지합니다.",
       "optionsTitle": "무손실 레이저 슬라이서 설정",
       "processButton": "로컬 무손실 행렬 슬라이스",
-      "successMessage": "고해상도 도면의 일부 영역이 성공적으로 무손실 분할되었습니다!",
+      "successMessage": "고해상도 도면의 일부 영역이 성공적으로 무손실 분할되었습니다",
       "magnifierTitle": "레이저 크롭 행렬 (시각적 자르기 테두리 드래그 및 크기 조절)",
       "clearButton": "초기화",
       "targetPageLabel": "대상 슬라이스 페이지",
@@ -284,7 +284,7 @@
       "uploadDescription": "문서 경계를 무손실로 확장하여 슬라이드 옆에 200pt 격자, 줄노트 또는 코넬식 노트를 결합합니다.",
       "optionsTitle": "메모 캔버스 설정",
       "processButton": "메모 캔버스 결합 실행",
-      "successMessage": "페이지 여백에 메모 영역이 성공적으로 결합되었습니다!",
+      "successMessage": "페이지 여백에 메모 영역이 성공적으로 결합되었습니다",
       "previewTitle": "3D 접힌 메모장 미리보기 (클릭하여 접기 애니메이션 전환)",
       "foldPad": "메모 접기",
       "unfoldPad": "메모 펼치기",
@@ -302,7 +302,7 @@
       "uploadDescription": "규격 5인치/6인치 인화지에 증명사진을 정밀하게 매트릭스로 배치하고 물리적인 점선 재단선을 인쇄합니다.",
       "optionsTitle": "출력 전 정렬 타일 설정",
       "processButton": "타일 매트릭스 병합 인쇄 실행",
-      "successMessage": "여권 사진 매트릭스 배치 및 재단선 생성이 성공적으로 완료되었습니다!",
+      "successMessage": "여권 사진 매트릭스 배치 및 재단선 생성이 성공적으로 완료되었습니다",
       "previewTitle": "인쇄 카드 전 작업 보드 (자석형 정렬 스냅)",
       "clearButton": "초기화",
       "photoSpecLabel": "대상 사진 규격",
@@ -318,7 +318,7 @@
       "uploadDescription": "송장 금액을 지능적으로 인식하여 로컬에서 환율을 자동으로 환산하고, 세련된 디자인의 원화 환산 기입 카드를 적용합니다.",
       "optionsTitle": "외화 송장 환산 설정",
       "processButton": "송장 분석 및 환산 실행",
-      "successMessage": "외화 송장에 환산 장부 스탬프가 성공적으로 찍혔습니다!",
+      "successMessage": "외화 송장에 환산 장부 스탬프가 성공적으로 찍혔습니다",
       "previewTitle": "송장 환산 기입 미리보기",
       "clearButton": "초기화",
       "convertedSuccess": "환산 완료",
@@ -337,7 +337,7 @@
       "uploadDescription": "PDF 또는 JPG/PNG 이미지를 지원합니다. 시스템이 자동으로 두 사진을 정렬하여 표준 A4 페이지에 배치합니다.",
       "optionsTitle": "신분증 카드 정렬 설정",
       "processButton": "신분증 정렬 출력본 생성",
-      "successMessage": "신분증이 표준 A4 규격에 성공적으로 정렬 배치되었습니다!",
+      "successMessage": "신분증이 표준 A4 규격에 성공적으로 정렬 배치되었습니다",
       "previewTitle": "신분증 배치 미리보기 보드 (자석식 흡착 레이아웃 그리드)",
       "clearButton": "초기화",
       "frontLabel": "앞면 (FRONT)",
@@ -355,7 +355,7 @@
       "uploadDescription": "PDF 마크업 스트림을 자동으로 분석하여 형광펜 하이라이트 및 주석 메모를 구조화된 요약문으로 추출합니다.",
       "optionsTitle": "마크업 추출 필터링",
       "processButton": "PDF 요약 노트 추출",
-      "successMessage": "모든 하이라이트 및 주석 메모가 성공적으로 추출되었습니다!",
+      "successMessage": "모든 하이라이트 및 주석 메모가 성공적으로 추출되었습니다",
       "previewTitle": "추출 요약 미리보기 보드",
       "clearButton": "초기화",
       "formatLabel": "내보내기 문서 형식",
@@ -373,7 +373,7 @@
       "uploadDescription": "반복적인 배경 패턴과 텍스트 표시를 감지하여 원본 벡터 해상도를 완전히 유지하면서 워터마크 콘텐츠 스트림을 제거합니다.",
       "optionsTitle": "워터마크 제거 매개변수",
       "processButton": "콘텐츠 스트림 정리 실행",
-      "successMessage": "일치하는 모든 워터마크 배경 레이어가 성공적으로 제거되었습니다!",
+      "successMessage": "일치하는 모든 워터마크 배경 레이어가 성공적으로 제거되었습니다",
       "previewTitle": "워터마크 제거 정밀 시뮬레이션 보드",
       "clearButton": "초기화",
       "emptyStateDescription": "Tj/TJ 콘텐츠 스트림 키워드를 식별하고 반복되는 배경 레이아웃을 자동으로 정리하며 원본 벡터 해상도를 유지합니다.",
@@ -386,7 +386,7 @@
       "uploadDescription": "정규식 매칭을 적용합니다. 이메일, 전화번호, 주민등록번호/여권번호 등을 자동으로 감지하여 검은색 마스킹 블록으로 가립니다.",
       "optionsTitle": "민감 정보 필터 설정",
       "processButton": "개인정보 블라인드 처리 실행",
-      "successMessage": "모든 민감 정보 개인 데이터가 성공적으로 마스킹 및 제거되었습니다!",
+      "successMessage": "모든 민감 정보 개인 데이터가 성공적으로 마스킹 및 제거되었습니다",
       "previewTitle": "민감 정보 제거 시뮬레이션 보드",
       "clearButton": "초기화",
       "emptyStateDescription": "지정된 민감 정보 카테고리를 탐색하여 마스킹하고, 이에 해당하는 PDF 텍스트 문자열 정보를 완전히 소거합니다.",
@@ -401,7 +401,7 @@
       "uploadDescription": "폰트 크기 및 페이지 높이의 차이를 스캔하여 장(Chapter) 번호와 제목 목차를 지능적으로 분석한 뒤 PDF 바이너리에 목차 구조를 주입합니다.",
       "optionsTitle": "북마크 목차 자동 생성 전략",
       "processButton": "아웃라인 북마크 생성",
-      "successMessage": "장 북마크 목차가 생성되어 성공적으로 주입되었습니다!",
+      "successMessage": "장 북마크 목차가 생성되어 성공적으로 주입되었습니다",
       "previewTitle": "3D 동적 목차 계층 트리",
       "clearButton": "초기화",
       "emptyStateDescription": "제목의 폰트 크기 및 '제1장'과 같은 계층적 텍스트를 감지하여 하위 목차까지 확장할 수 있는 목차 탐색 사이드바를 만듭니다.",
@@ -416,7 +416,7 @@
       "uploadDescription": "연결 주소(링크) 목록 또는 텍스트 데이터를 입력받아 전용 QR 코드/바코드를 생성하고, 각 페이지의 지정된 좌표에 배치합니다.",
       "optionsTitle": "일괄 바코드 오버레이 매개변수",
       "processButton": "일괄 위치 지정 및 바코드 주입",
-      "successMessage": "QR 코드 / 바코드 일괄 주입이 성공적으로 완료되었습니다!",
+      "successMessage": "QR 코드 / 바코드 일괄 주입이 성공적으로 완료되었습니다",
       "previewTitle": "시각적 바코드 정렬 그리드 작업 영역",
       "clearButton": "초기화",
       "gridLabel": "기준점은 좌측 하단 모서리입니다 (X: {xPos}pt, Y: {yPos}pt)",
@@ -432,7 +432,7 @@
       "uploadDescription": "크로미넌스(색차) 추출 알고리즘을 적용하여 어두운 종이의 그림자를 지우고 얼룩진 배경을 표백하여 고정밀 서명/인감을 보존합니다.",
       "optionsTitle": "잉크 추출 임계값 매개변수",
       "processButton": "고정밀 서명/인감 추출",
-      "successMessage": "서명 및 인감의 배경이 성공적으로 제거되었습니다!",
+      "successMessage": "서명 및 인감의 배경이 성공적으로 제거되었습니다",
       "previewTitle": "서명 및 인감 추출 작업 영역",
       "clearButton": "초기화",
       "emptyStateDescription": "정화 슬라이더를 조절하여 회색 종이의 그림자 픽셀을 표백하고 고선명 적색 인감을 선명하게 강조합니다.",
@@ -448,7 +448,7 @@
       "uploadDescription": "문서 내부 페이지 구조를 탐색하여 /URI 동작 트리거를 감지하고, 실시간 링크 검증 및 리다이렉트 덮어쓰기를 수행합니다.",
       "optionsTitle": "하이퍼링크 검증 옵션",
       "processButton": "링크 진단 시작",
-      "successMessage": "깨진 링크 진단 및 수정을 성공적으로 완료했습니다!",
+      "successMessage": "깨진 링크 진단 및 수정을 성공적으로 완료했습니다",
       "previewTitle": "대화형 하이퍼링크 진단 트리 맵",
       "clearButton": "초기화",
       "detectingText": "URL 연결 상태 탐색 중...",
@@ -462,7 +462,7 @@
       "uploadDescription": "제목을 분석하여 정갈한 목차 페이지를 디자인하고, 제목 텍스트에 본문 바로가기 대화형 GoTo 링크를 연결합니다.",
       "optionsTitle": "양방향 대화형 목차 옵션",
       "processButton": "대화형 목차 삽입",
-      "successMessage": "대화형 목차 페이지가 성공적으로 추가되었습니다!",
+      "successMessage": "대화형 목차 페이지가 성공적으로 추가되었습니다",
       "previewTitle": "대화형 목차 접지 시뮬레이션 미리보기",
       "clearButton": "초기화",
       "emptyStateDescription": "하이퍼링크가 연결된 목차 페이지를 생성하는 동시에, 본문 페이지 가장자리에 '목차로 돌아가기' 바로가기 링크를 배치합니다.",
@@ -554,23 +554,23 @@
       "nextPage": "다음",
       "prevPair": "이전 페이지 쌍",
       "pagePairIndex": "{total}페이지 중 {current}페이지",
-      "insertedPage": "📂 삽입된 페이지",
-      "deletedPage": "❌ 삭제된 페이지",
-      "detectedDiff": "⚠️ {percent}%의 내용상 차이가 감지되었습니다",
-      "noDiff": "✅ 차이 없음 (동일함)",
+      "insertedPage": "삽입된 페이지",
+      "deletedPage": "삭제된 페이지",
+      "detectedDiff": "{percent}%의 내용상 차이가 감지되었습니다",
+      "noDiff": "차이 없음 (동일함)",
       "fullscreenTooltip": "전체 화면 비교 토글",
       "nextPair": "다음 페이지 쌍",
       "originalVersion": " (원본)",
       "pageIndex": "제 {page} 페이지",
-      "removedText": "❌ 삭제된 텍스트",
-      "modifiedText": "⚠️ 수정된 텍스트",
-      "paragraphMovedRight": "➡️ 단락이 아래로 이동됨",
-      "insertedPageTitle": "📂 삽입된 페이지",
+      "removedText": "삭제된 텍스트",
+      "modifiedText": "수정된 텍스트",
+      "paragraphMovedRight": "단락이 아래로 이동됨",
+      "insertedPageTitle": "삽입된 페이지",
       "insertedPageDesc": "수정된 문서에서 추가된 페이지입니다. 원본 문서에 대응하는 레이아웃이 없어 자동으로 정렬되었습니다.",
       "modifiedVersion": " (수정본)",
-      "addedText": "💚 추가된 텍스트",
+      "addedText": "추가된 텍스트",
       "paragraphMovedLeft": "⬅️ 이전 섹션에서 단락이 이동됨",
-      "deletedPageTitle": "❌ 삭제된 페이지",
+      "deletedPageTitle": "삭제된 페이지",
       "deletedPageDesc": "수정된 문서에서 이 페이지가 완전히 삭제되었습니다. 이후 페이지 흐름을 유지하기 위해 빈 칸으로 정렬되었습니다."
     },
     "compress": {
@@ -592,9 +592,9 @@
       "optimizeGraphics": "포함된 그래픽 및 이미지 최적화",
       "clearMetadata": "작성자 및 편집기 메타데이터 완전히 지우기",
       "processingButton": "레이아웃 스트림 최적화 중...",
-      "successTitle": "최적화 완료!",
+      "successTitle": "최적화 완료",
       "zipDownload": "ZIP 다운로드 ({count}개 파일)",
-      "successDone": "PDF 문서가 로컬에서 최적화되었습니다!",
+      "successDone": "PDF 문서가 로컬에서 최적화되었습니다",
       "sizeInfo": "원본: {size} MB • 불필요한 레거시 조각 및 메타데이터 스트림이 로컬에서 정상 정리되었습니다."
     },
     "deepSanitize": {
@@ -612,7 +612,7 @@
       "clearAnnotationsDesc": "하이퍼링크, 텍스트 상자 및 손글씨 주석을 영구적으로 삭제합니다",
       "processButton": "정밀 메타데이터 영구 소거 실행",
       "riskReport": "스캔으로 발견된 보안 위험 보고서:",
-      "successTitle": "메타데이터 정밀 정화 완료!",
+      "successTitle": "메타데이터 정밀 정화 완료",
       "successDesc": "모든 XMP 메타데이터, 편집 기록, PieceInfo 및 OCG 옵션 레이어를 지웠습니다. 교차 참조 테이블(xref)이 성공적으로 재구성되었습니다."
     },
     "editPdf": {
@@ -682,8 +682,8 @@
       "startOcr": "텍스트 인식 시작",
       "advantageTitle": "이중 레이어 PDF 핵심 장점:",
       "advantageDesc": "재구성된 검색 가능한 PDF는 스캔된 픽셀 이미지 위에 완벽하게 정렬된 투명 텍스트 레이어를 덮어씌웁니다. 원본 문서의 레이아웃과 외관을 유지하면서 텍스트 선택, 검색, 복사가 가능합니다.",
-      "successTitle": "OCR 문자 인식 완료!",
-      "successSearchablePdf": "검색 가능한 PDF가 생성되었습니다! 스캔본 위에 대화형 투명 텍스트가 배치되어, 자유롭게 텍스트를 선택하고 검색할 수 있습니다.",
+      "successTitle": "OCR 문자 인식 완료",
+      "successSearchablePdf": "검색 가능한 PDF가 생성되었습니다. 스캔본 위에 대화형 투명 텍스트가 배치되어, 자유롭게 텍스트를 선택하고 검색할 수 있습니다.",
       "successText": "일반 텍스트 데이터가 성공적으로 추출되었습니다. 아래에서 텍스트 미리보기를 확인하실 수 있습니다.",
       "previewTitle": "추출된 텍스트 내용 미리보기"
     },
@@ -711,7 +711,7 @@
       "loopOverlayLabel": "C. 반복 루프 (오버레이 문서 페이지 수가 더 짧은 경우 자동 반복)",
       "loopOverlayDesc": "오버레이 문서가 기본 문서보다 짧은 경우 페이지를 순환하며 반복 적용합니다. 선택 해제 시, 남은 페이지에는 오버레이가 적용되지 않습니다.",
       "processButton": "레이어 오버레이 병합 실행",
-      "successMessage": "🎉 PDF 레이어 오버레이 합성이 완료되었습니다! 저장하려면 위의 다운로드 버튼을 클릭하십시오."
+      "successMessage": "PDF 레이어 오버레이 합성이 완료되었습니다. 저장하려면 위의 다운로드 버튼을 클릭하십시오."
     },
     "pageLabels": {
       "errorMetadata": "PDF 메타데이터 분석에 실패했습니다. 파일이 손상되었을 수 있습니다.",
@@ -741,7 +741,7 @@
       "prefixPlaceholder": "예: Appendix-, A-",
       "startValueLabel": "시작 값",
       "processButton": "페이지 라벨 주입 시작",
-      "successMessage": "🎉 페이지 라벨이 성공적으로 주입되었습니다! 다운로드 후 전문 PDF 뷰어로 사이드바를 확인하십시오.",
+      "successMessage": "페이지 라벨이 성공적으로 주입되었습니다. 다운로드 후 전문 PDF 뷰어로 사이드바를 확인하십시오.",
       "previewTitle": "페이지 라벨 시퀀스 실시간 미리보기",
       "algorithmTitle": "우선순위 및 경계 오버레이 규칙:",
       "algorithmDesc": "아래 배지는 각 페이지에 최종 적용된 라벨 레이아웃을 표시합니다. 물리 페이지 번호 옆의 색상 배지는 뷰어 검색창 등에서 사용자에게 노출되는 형태입니다.",
@@ -785,7 +785,7 @@
       "einkGreyscale": "전자잉크(E-ink) 디스플레이 최적화",
       "einkGreyscaleDesc": "전자잉크 단말기의 화면 잔상 및 로딩 속도를 향상하기 위해 페이지를 16단계 그레이스케일로 변환합니다.",
       "processButton": "CBZ 만화 패키지 빌드 시작",
-      "successMessage": "🎉 만화 CBZ 파일이 성공적으로 빌드되었습니다! metadata.opf 및 ComicInfo.xml 메타데이터가 삽입되었습니다. 다운로드할 수 있습니다."
+      "successMessage": "만화 CBZ 파일이 성공적으로 빌드되었습니다. metadata.opf 및 ComicInfo.xml 메타데이터가 삽입되었습니다. 다운로드할 수 있습니다."
     },
     "pdfToSlide": {
       "themeLabel": "PPT 배경 테마",
@@ -827,10 +827,10 @@
       "tipDesc": "다중 페이지 TIFF 파일은 Photoshop이나 Acrobat에서 무리 없이 볼 수 있지만, 래스터화된 비트맵 형태입니다. 텍스트와 벡터 선 정보를 정교하게 유지하려면 최소 다음 설정을 권장합니다.",
       "tipRecommend": "300 DPI",
       "processButton": "다중 페이지 TIFF 생성 시작",
-      "successMessage": "🎉 단일 파일 다중 페이지 TIFF 파일 빌드가 성공적으로 완료되었습니다! 다운로드할 수 있습니다."
+      "successMessage": "단일 파일 다중 페이지 TIFF 파일 빌드가 성공적으로 완료되었습니다. 다운로드할 수 있습니다."
     },
     "removeBlankPages": {
-      "pagesCount": "{count} 페이지 • {size} MB",
+      "pagesCount": "{count} 페이지 · {size} MB",
       "summaryTitle": "필터링 상태 요약",
       "totalLabel": "총: {count} 페이지",
       "blankLabel": "삭제 예정: {count} 페이지",
@@ -877,7 +877,7 @@
       "inputTip": "입력 도움말: 임의의 각도를 입력하면, 포커스를 잃거나 엔터키를 눌렀을 때 자동으로 [-180°, 180°] 범위 내의 각도로 변환해 줍니다.",
       "processingButton": "페이지 회전 처리 중...",
       "processButton": "조정 완료된 {count}개 페이지 회전",
-      "successMessage": "🎉 PDF 페이지 회전 적용이 완료되었습니다! 다운로드하려면 위의 버튼을 클릭하십시오.",
+      "successMessage": "PDF 페이지 회전 적용이 완료되었습니다. 다운로드하려면 위의 버튼을 클릭하십시오.",
       "previewTitle": "대화형 페이지 보드 작업 영역",
       "previewHelp": "페이지 썸네일을 클릭하여 선택 • 정렬 상태를 드래그하거나 다이얼을 돌려 미세 조정",
       "loadingPreview": "PDF 페이지 압축을 풀고 로딩하는 중...",
@@ -925,7 +925,7 @@
       "checking": "업데이트 확인 중...",
       "errorTitle": "업데이트를 확인할 수 없습니다",
       "retry": "다시 시도",
-      "latest": "최신 버전입니다!",
+      "latest": "최신 버전입니다",
       "latestDesc": "PDFCraft가 현재 최신 버전({version})입니다.",
       "available": "새 버전 출시",
       "currentVersion": "현재 버전",
@@ -944,13 +944,13 @@
       "newVersionBadge": "새 버전",
       "toastPrompt": "새 버전이 출시되었습니다. 안정성과 핵심 기능이 최적화되었습니다. 지금 업데이트하여 최상의 환경을 경험해보세요.",
       "viewDetails": "지금 업데이트 / 자세히 보기",
-      "mirrorDownload": "⚡ 고속 미러 다운로드",
+      "mirrorDownload": "고속 미러 다운로드",
       "copyLink": "링크 복사",
       "copyMirrorLink": "미러 링크 복사",
       "openingBrowser": "브라우저를 여는 중...",
-      "downloadStartedNotice": "브라우저에서 다운로드가 시작되었습니다! 자동으로 시작되지 않으면 링크를 복사하여 브라우저에 붙여넣으세요.",
+      "downloadStartedNotice": "브라우저에서 다운로드가 시작되었습니다. 자동으로 시작되지 않으면 링크를 복사하여 브라우저에 붙여넣으세요.",
       "downloadFailedNotice": "브라우저를 자동으로 열 수 없습니다. 링크를 복사하여 브라우저에서 다운로드하세요.",
-      "linkCopied": "다운로드 링크가 클립보드에 복사되었습니다!"
+      "linkCopied": "다운로드 링크가 클립보드에 복사되었습니다"
     }
   },
   "toolsPage": {
@@ -1084,7 +1084,7 @@
       },
       "accessible": {
         "title": "뛰어난 접근성",
-        "description": "총 9개국 언어를 지원하며, 모던 브라우저가 설치된 기기라면 데스크톱, 태블릿, 모바일 등 기기 사양에 상관없이 설치 없이 사용할 수 있습니다."
+        "description": "총 18개국 언어를 지원하며, 모던 브라우저가 설치된 기기라면 데스크톱, 태블릿, 모바일 등 기기 사양에 상관없이 설치 없이 사용할 수 있습니다."
       },
       "free": {
         "title": "평생 무료",
@@ -1112,7 +1112,7 @@
       "summary": "이와 같은 다각적인 모던 웹 기술 스택의 조화를 토대로 원격 서버 가공 단계를 거치지 않고도 오직 브라우저 내부에서만 실행되는 전문가 사양의 PDF 툴킷을 무상으로 구현하였습니다."
     },
     "cta": {
-      "title": "지금 바로 사용해 보세요!",
+      "title": "지금 바로 사용해 보세요",
       "description": "{brand}의 {count}개 이상의 다양한 무료 PDF 도구 목록을 살펴보고 디지털 오피스 생산성을 획기적으로 높여 보세요.",
       "button": "모든 도구 둘러보기"
     }
@@ -1143,7 +1143,7 @@
       "title": "메시지 보내기",
       "description": "아래 양식을 작성해 주시면 최대한 빨리 연락드리겠습니다.",
       "success": {
-        "title": "메시지 전송 완료!",
+        "title": "메시지 전송 완료",
         "description": "문의해 주셔서 감사합니다. 24~48시간 이내에 연락드리겠습니다.",
         "button": "다른 메시지 보내기"
       },
@@ -1212,10 +1212,11 @@
   },
   "home": {
     "hero": {
-      "title": "전문 PDF 도구",
+      "title": "업로드 없이 PDF를 편집, 병합, 변환하세요",
       "highlight": "전문 도구",
-      "subtitle": "브라우저에서 무료로 안전하고 강력하게 PDF 처리",
-      "cta": "시작하기"
+      "subtitle": "브라우저에서 실행되는 {count}개의 도구. 파일은 기기를 떠나지 않습니다.",
+      "cta": "도구 둘러보기",
+      "onDevice": "이 기기에서"
     },
     "features": {
       "privacy": {
@@ -1233,12 +1234,12 @@
     },
     "popularTools": {
       "badge": "가장 인기 있는",
-      "title": "인기 PDF 도구",
-      "description": "작업을 더 빨리 완료하는 데 도움이 되는 가장 많이 사용되는 도구입니다."
+      "title": "인기 도구",
+      "description": "가장 많이 쓰는 도구"
     },
     "categoriesSection": {
-      "title": "모든 도구 카테고리 탐색",
-      "description": "카테고리별로 정리된 {count}개 이상의 전문 PDF 도구",
+      "title": "카테고리별 보기",
+      "description": "6개 그룹, {count}개 도구",
       "toolsCount": "{count}개 도구"
     },
     "categoriesDescription": {
@@ -1307,7 +1308,7 @@
     "description": "도구 설명",
     "optional": "선택 사항",
     "enterDescription": "설명 입력...",
-    "workflowComplete": "워크플로우가 성공적으로 완료되었습니다!",
+    "workflowComplete": "워크플로우가 성공적으로 완료되었습니다",
     "downloadResults": "결과 다운로드",
     "emptyTitle": "워크플로우 만들기",
     "emptyDescription": "사이드바에서 도구를 드래그하여 PDF 처리 파이프라인을 구축하세요. 노드를 연결하여 처리 순서를 정의하세요.",
@@ -1470,7 +1471,7 @@
     "useCases": "사용 사례",
     "faq": "자주 묻는 질문",
     "comingSoon": "이 도구는 곧 제공될 예정입니다.",
-    "successTitle": "변환 성공!",
+    "successTitle": "변환 성공",
     "favorite": {
       "add": "즐겨찾기에 추가",
       "remove": "즐겨찾기에서 삭제",
@@ -1494,7 +1495,7 @@
       "optionsTitle": "병합 옵션",
       "preserveBookmarks": "북마크 유지(각 파일에 대한 북마크 생성)",
       "mergeButton": "PDF 병합",
-      "successMessage": "PDF가 성공적으로 병합되었습니다! 다운로드 버튼을 클릭하여 파일을 저장하세요."
+      "successMessage": "PDF가 성공적으로 병합되었습니다. 다운로드 버튼을 클릭하여 파일을 저장하세요."
     },
     "gridCombine": {
       "uploadLabel": "PDF 파일 업로드",
@@ -1510,7 +1511,7 @@
       "addBorder": "테두리 추가",
       "borderColor": "테두리 색상",
       "combineButton": "PDF 병합",
-      "successMessage": "PDF가 성공적으로 병합되었습니다! 다운로드 버튼을 클릭하여 파일을 저장하세요.",
+      "successMessage": "PDF가 성공적으로 병합되었습니다. 다운로드 버튼을 클릭하여 파일을 저장하세요.",
       "layoutPreview": "레이아웃 미리보기",
       "columns": "열",
       "rows": "행",
@@ -1562,7 +1563,7 @@
       "pagesLabel": "페이지",
       "sheetsLabel": "장",
       "perSheetLabel": "페이지/장",
-      "successMessage": "N-Up PDF가 성공적으로 생성되었습니다! 다운로드 버튼을 클릭하여 파일을 저장하세요."
+      "successMessage": "N-Up PDF가 성공적으로 생성되었습니다. 다운로드 버튼을 클릭하여 파일을 저장하세요."
     },
     "splitPdf": {
       "uploadLabel": "PDF 파일 업로드",
@@ -1594,7 +1595,7 @@
       "pagePreviewTitle": "페이지 선택",
       "splitButton": "PDF 분할",
       "resultsTitle": "결과 분할",
-      "successMessage": "PDF가 성공적으로 분할되었습니다! 다운로드 버튼을 클릭하여 파일을 저장하세요.",
+      "successMessage": "PDF가 성공적으로 분할되었습니다. 다운로드 버튼을 클릭하여 파일을 저장하세요.",
       "modeVisualShort": "시각적 선택",
       "modeBookmarksShort": "북마크",
       "modeNTimesShort": "N분할",
@@ -1620,7 +1621,7 @@
       "pageRange": "페이지 범위",
       "pageRangePlaceholder": "예: 1-5, 8, 10-12",
       "extractButton": "페이지 추출",
-      "successMessage": "페이지가 성공적으로 추출되었습니다! 다운로드 버튼을 클릭하여 파일을 저장하세요."
+      "successMessage": "페이지가 성공적으로 추출되었습니다. 다운로드 버튼을 클릭하여 파일을 저장하세요."
     },
     "posterizePdf": {
       "uploadLabel": "PDF 파일 업로드",
@@ -1638,7 +1639,7 @@
       "pageRangePlaceholder": "예: 1-5, 8, 10-15(모든 페이지는 비워 두세요)",
       "previewInfo": "각 페이지는 {rows}×{cols} = {total} 타일로 분할됩니다.",
       "createButton": "PDF 포스터화",
-      "successMessage": "PDF 포스터화에 성공했습니다! 다운로드 버튼을 클릭하여 파일을 저장하세요."
+      "successMessage": "PDF 포스터화에 성공했습니다. 다운로드 버튼을 클릭하여 파일을 저장하세요."
     },
     "digitalSign": {
       "uploadLabel": "서명할 PDF 업로드",
@@ -1675,7 +1676,7 @@
       "textColorLabel": "글자 색상",
       "textSizeLabel": "텍스트 크기",
       "signButton": "PDF에 서명",
-      "successMessage": "PDF가 성공적으로 서명되었습니다! 서명은 모든 PDF 리더에서 확인할 수 있습니다.",
+      "successMessage": "PDF가 성공적으로 서명되었습니다. 서명은 모든 PDF 리더에서 확인할 수 있습니다.",
       "errorFetch": "인증서 체인을 가져오지 못했습니다. 인터넷 연결을 확인하고 다시 시도하세요.",
       "errorParse": "인증서를 구문 분석하지 못했습니다.",
       "errorPEM": "PEM 파일을 읽지 못했습니다.",
@@ -1742,7 +1743,7 @@
       "numberOfPages": "추가할 페이지 수",
       "insertPosition": "삽입할 위치",
       "processButton": "변경 사항 적용",
-      "successMessage": "PDF 처리가 성공적으로 끝났습니다! 다운로드 버튼을 눌러 파일을 컴퓨터에 저장하십시오."
+      "successMessage": "PDF 처리가 성공적으로 끝났습니다. 다운로드 버튼을 눌러 파일을 컴퓨터에 저장하십시오."
     },
     "viewMetadata": {
       "uploadLabel": "PDF 파일 업로드",
@@ -1764,7 +1765,7 @@
       "isLinearized": "선형화(빠른 웹 보기)",
       "customMetadata": "추가 메타데이터",
       "exportJson": "JSON으로 내보내기",
-      "successMessage": "메타데이터가 성공적으로 추출되었습니다! 필요한 경우 JSON으로 내보낼 수 있습니다."
+      "successMessage": "메타데이터가 성공적으로 추출되었습니다. 필요한 경우 JSON으로 내보낼 수 있습니다."
     },
     "editMetadata": {
       "uploadLabel": "PDF 파일 업로드",
@@ -1786,7 +1787,7 @@
       "saveButton": "메타데이터 저장",
       "editAnother": "다른 PDF 편집",
       "modificationNote": "수정 날짜는 저장 시 자동으로 업데이트됩니다.",
-      "successMessage": "메타데이터가 성공적으로 업데이트되었습니다! 다운로드 버튼을 클릭하여 파일을 저장하세요."
+      "successMessage": "메타데이터가 성공적으로 업데이트되었습니다. 다운로드 버튼을 클릭하여 파일을 저장하세요."
     },
     "editPdf": {
       "uploadLabel": "편집할 PDF 업로드",
@@ -1797,7 +1798,7 @@
       "saveDownload": "저장 및 다운로드",
       "saveError": "PDF를 저장하지 못했습니다. 툴바의 내보내기 버튼을 이용해 주세요.",
       "savingMessage": "주석이 포함된 PDF 저장 중...",
-      "successMessage": "PDF가 성공적으로 저장되었습니다! 편집한 파일을 저장하려면 다운로드 버튼을 클릭하세요.",
+      "successMessage": "PDF가 성공적으로 저장되었습니다. 편집한 파일을 저장하려면 다운로드 버튼을 클릭하세요.",
       "redactWarningTitle": "교정 모드 활성",
       "redactWarningDescription": "콘텐츠를 영구적으로 제거할 영역을 선택하세요. 수정된 콘텐츠는 저장 후에는 복구할 수 없습니다.",
       "toolbar": {
@@ -1855,8 +1856,8 @@
       "batchMode": "여러 PDF로 분할 생성",
       "imagesPerPdf": "PDF당 이미지 개수",
       "batchModeHint": "{pdfCount}개의 PDF 파일이 생성되며, 하나의 ZIP 압축 파일로 묶어서 저장됩니다.",
-      "batchSuccessMessage": "{imageCount}개의 이미지로부터 {pdfCount}개의 PDF 파일을 성공적으로 생성하였습니다! 다운로드 버튼을 클릭해 ZIP 압축 파일을 보관하십시오.",
-      "successMessage": "이미지가 PDF로 변환되었습니다! 다운로드 버튼을 클릭하여 파일을 저장하세요."
+      "batchSuccessMessage": "{imageCount}개의 이미지로부터 {pdfCount}개의 PDF 파일을 성공적으로 생성하였습니다. 다운로드 버튼을 클릭해 ZIP 압축 파일을 보관하십시오.",
+      "successMessage": "이미지가 PDF로 변환되었습니다. 다운로드 버튼을 클릭하여 파일을 저장하세요."
     },
     "compressPdf": {
       "uploadLabel": "PDF 파일 업로드",
@@ -1886,8 +1887,8 @@
       "optimizeImages": "내장된 이미지 최적화",
       "removeMetadata": "메타데이터(제목, 작성자 등) 제거",
       "compressButton": "PDF 압축",
-      "successMessage": "PDF가 성공적으로 압축되었습니다!",
-      "batchSuccessMessage": "모든 PDF 파일을 성공적으로 압축했습니다!",
+      "successMessage": "PDF가 성공적으로 압축되었습니다",
+      "batchSuccessMessage": "모든 PDF 파일을 성공적으로 압축했습니다",
       "downloadAllZip": "모두 ZIP으로 다운로드",
       "originalSize": "원본 크기:",
       "compressedSize": "압축:",
@@ -1903,7 +1904,7 @@
       "instruction4": "완료되면 아래의 \"서명된 PDF 저장\"을 클릭하세요.",
       "flattenOption": "서명 병합(권장 - 서명을 영구화)",
       "saveButton": "서명된 PDF 저장",
-      "successMessage": "PDF가 성공적으로 서명되었습니다!"
+      "successMessage": "PDF가 성공적으로 서명되었습니다"
     },
     "cropPdf": {
       "uploadLabel": "PDF 파일 업로드",
@@ -1911,7 +1912,7 @@
       "pages": "페이지",
       "applyToAll": "모든 페이지에 적용",
       "cropButton": "PDF 자르기",
-      "successMessage": "PDF가 잘렸습니다!",
+      "successMessage": "PDF가 잘렸습니다",
       "zoomIn": "확대",
       "zoomOut": "축소",
       "resetZoom": "줌 재설정",
@@ -1934,7 +1935,7 @@
       "reorderHint": "페이지를 드래그 앤 드롭하여 재정렬하세요. 페이지를 위나 아래로 이동하려면 화살표를 사용하세요.",
       "orderChanged": "페이지 순서가 변경되었습니다. 저장하려면 \"변경 사항 적용\"을 클릭하세요.",
       "applyButton": "변경 사항 적용",
-      "successMessage": "PDF 페이지가 성공적으로 재구성되었습니다! 다운로드 버튼을 클릭하여 파일을 저장하세요.",
+      "successMessage": "PDF 페이지가 성공적으로 재구성되었습니다. 다운로드 버튼을 클릭하여 파일을 저장하세요.",
       "duplicatePage": "복제하다",
       "deletePage": "삭제",
       "cannotDeleteLast": "마지막 페이지를 삭제할 수 없습니다"
@@ -1944,7 +1945,7 @@
       "uploadDescription": "PDF 파일을 끌어서 놓아 복구하세요.",
       "filesTitle": "복구할 파일",
       "repairButton": "PDF 복구",
-      "successMessage": "PDF가 성공적으로 복구되었습니다!"
+      "successMessage": "PDF가 성공적으로 복구되었습니다"
     },
     "dividePages": {
       "uploadLabel": "PDF 파일 업로드",
@@ -1957,7 +1958,7 @@
       "grid3x3": "3×3 그리드",
       "previewInfo": "선택한 옵션에 따라 각 페이지가 나누어집니다.",
       "divideButton": "페이지 나누기",
-      "successMessage": "페이지가 성공적으로 분할되었습니다!"
+      "successMessage": "페이지가 성공적으로 분할되었습니다"
     },
     "extractAttachments": {
       "uploadLabel": "PDF 파일 업로드",
@@ -1966,7 +1967,7 @@
       "extractButton": "첨부파일 추출",
       "extractedTitle": "추출된 첨부파일",
       "downloadAll": "모두 다운로드",
-      "successMessage": "첨부파일이 성공적으로 추출되었습니다!"
+      "successMessage": "첨부파일이 성공적으로 추출되었습니다"
     },
     "extractImages": {
       "uploadLabel": "PDF 파일 업로드",
@@ -1982,7 +1983,7 @@
       "downloadAll": "모두 다운로드",
       "downloadZip": "ZIP으로 다운로드",
       "page": "페이지",
-      "successMessage": "이미지가 성공적으로 추출되었습니다! 개별 이미지를 다운로드하려면 클릭하거나 \"ZIP으로 다운로드\"를 사용하세요.",
+      "successMessage": "이미지가 성공적으로 추출되었습니다. 개별 이미지를 다운로드하려면 클릭하거나 \"ZIP으로 다운로드\"를 사용하세요.",
       "optionsTitle": "설정",
       "format": "출력 형식",
       "minSize": "최소 크기(px)"
@@ -1991,7 +1992,7 @@
       "uploadLabel": "PDF 파일 업로드",
       "uploadDescription": "PDF 파일을 여기에 드래그 앤 드롭하거나 클릭하여 선택하십시오.",
       "passwordTitle": "비밀번호 설정",
-      "privacyNotice": "🔒 귀하의 비밀번호는 로컬에서 처리되며 서버로 전송되지 않습니다.",
+      "privacyNotice": "귀하의 비밀번호는 로컬에서 처리되며 서버로 전송되지 않습니다.",
       "userPasswordLabel": "사용자 비밀번호(문서 열기용)",
       "userPasswordPlaceholder": "PDF를 열려면 비밀번호를 입력하세요",
       "userPasswordHint": "PDF를 열고 보는 데 필요합니다.",
@@ -2007,19 +2008,19 @@
       "permAccessibility": "접근성 허용",
       "permAssembly": "조립 허용",
       "encryptButton": "PDF 암호화",
-      "successMessage": "PDF가 성공적으로 암호화되었습니다!",
+      "successMessage": "PDF가 성공적으로 암호화되었습니다",
       "successHint": "비밀번호를 안전하게 저장하세요."
     },
     "decryptPdf": {
       "uploadLabel": "PDF 파일 업로드",
       "uploadDescription": "암호화된 PDF 파일을 끌어다 놓습니다.",
       "passwordTitle": "비밀번호 입력",
-      "privacyNotice": "🔒 귀하의 비밀번호는 로컬에서 처리되며 서버로 전송되지 않습니다.",
+      "privacyNotice": "귀하의 비밀번호는 로컬에서 처리되며 서버로 전송되지 않습니다.",
       "passwordLabel": "PDF 비밀번호",
       "passwordPlaceholder": "PDF 비밀번호를 입력하세요",
       "passwordHint": "PDF에 소유자 비밀번호 제한만 있는 경우 비워 두십시오.",
       "decryptButton": "PDF 해독",
-      "successMessage": "PDF가 성공적으로 해독되었습니다!",
+      "successMessage": "PDF가 성공적으로 해독되었습니다",
       "successHint": "이제 PDF의 잠금이 해제되어 비밀번호 없이 열 수 있습니다.",
       "invalidPassword": "입력한 비밀번호가 올바르지 않습니다. 확인하신 후 다시 시도해 주세요."
     },
@@ -2031,7 +2032,7 @@
       "hint": "각 페이지의 회전 버튼을 클릭하여 개별적으로 회전하거나 위의 버튼을 사용하여 모든 페이지를 회전할 수 있습니다.",
       "rotateAll": "모든 페이지 회전",
       "rotateButton": "PDF 회전",
-      "successMessage": "PDF 페이지가 성공적으로 회전되었습니다! 다운로드 버튼을 클릭하여 파일을 저장하세요.",
+      "successMessage": "PDF 페이지가 성공적으로 회전되었습니다. 다운로드 버튼을 클릭하여 파일을 저장하세요.",
       "angle": "회전 각도",
       "rotateRight": "오른쪽으로 90° 회전",
       "rotateLeft": "왼쪽으로 90° 회전",
@@ -2049,7 +2050,7 @@
       "applyToAll": "모두에게 적용",
       "rotateButton": "PDF 회전",
       "rotatedCount": "({count} 페이지 세트)",
-      "successMessage": "순환이 성공적으로 완료되었습니다! 다운로드 버튼을 클릭하여 파일을 저장하세요."
+      "successMessage": "순환이 성공적으로 완료되었습니다. 다운로드 버튼을 클릭하여 파일을 저장하세요."
     },
     "addBlankPage": {
       "uploadLabel": "PDF 파일 업로드",
@@ -2065,7 +2066,7 @@
       "pageSize": "페이지 크기",
       "matchSource": "소스 파일 일치",
       "addButton": "빈 페이지 추가",
-      "successMessage": "빈 페이지가 성공적으로 추가되었습니다! 다운로드 버튼을 클릭하여 파일을 저장하세요."
+      "successMessage": "빈 페이지가 성공적으로 추가되었습니다. 다운로드 버튼을 클릭하여 파일을 저장하세요."
     },
     "reversePages": {
       "uploadLabel": "PDF 파일 업로드",
@@ -2073,7 +2074,7 @@
       "infoTitle": "역방향 페이지 순서",
       "infoDescription": "이렇게 하면 PDF의 모든 페이지 순서가 반전됩니다. 마지막 페이지가 첫 번째 페이지가 됩니다.",
       "reverseButton": "역방향 페이지",
-      "successMessage": "페이지 순서가 바뀌었습니다! 다운로드 버튼을 클릭하여 파일을 저장하세요."
+      "successMessage": "페이지 순서가 바뀌었습니다. 다운로드 버튼을 클릭하여 파일을 저장하세요."
     },
     "alternateMerge": {
       "uploadLabel": "PDF 파일 업로드",
@@ -2086,7 +2087,7 @@
       "howItWorks": "작동 방식:",
       "howItWorksDescription": "페이지는 파일 1의 1페이지, 파일 2의 1페이지, 파일 1의 2페이지, 파일 2의 2페이지 등으로 번갈아 인터리브됩니다. 문서의 페이지 수가 다른 경우 끝에 추가 페이지가 추가됩니다.",
       "mergeButton": "PDF 인터리브",
-      "successMessage": "PDF가 성공적으로 인터리브되었습니다! 다운로드 버튼을 클릭하여 파일을 저장하세요."
+      "successMessage": "PDF가 성공적으로 인터리브되었습니다. 다운로드 버튼을 클릭하여 파일을 저장하세요."
     },
     "combineSinglePage": {
       "uploadLabel": "PDF 파일 업로드",
@@ -2102,7 +2103,7 @@
       "separatorColor": "구분자 색상",
       "previewInfo": "{pages} 페이지가 1개의 연속된 {orientation} 페이지로 결합됩니다.",
       "combineButton": "페이지 결합",
-      "successMessage": "페이지가 성공적으로 결합되었습니다! 다운로드 버튼을 클릭하여 파일을 저장하세요."
+      "successMessage": "페이지가 성공적으로 결합되었습니다. 다운로드 버튼을 클릭하여 파일을 저장하세요."
     },
     "addAttachments": {
       "pdfFileTitle": "1. PDF 파일을 선택하세요",
@@ -2118,7 +2119,7 @@
       "pageRange": "페이지 범위",
       "pageRangeHint": "파일을 첨부할 페이지를 지정합니다.",
       "addButton": "첨부파일 추가",
-      "successMessage": "첨부파일이 성공적으로 추가되었습니다! 다운로드 버튼을 클릭하여 파일을 저장하세요."
+      "successMessage": "첨부파일이 성공적으로 추가되었습니다. 다운로드 버튼을 클릭하여 파일을 저장하세요."
     },
     "editAttachments": {
       "uploadLabel": "PDF 파일 업로드",
@@ -2133,7 +2134,7 @@
       "selectAtLeastOne": "제거할 첨부 파일을 하나 이상 선택하십시오.",
       "attachmentCount": "첨부 파일",
       "saveButton": "변경 사항 저장",
-      "successMessage": "첨부 파일이 성공적으로 제거되었습니다! 다운로드 버튼을 클릭하여 파일을 저장하세요."
+      "successMessage": "첨부 파일이 성공적으로 제거되었습니다. 다운로드 버튼을 클릭하여 파일을 저장하세요."
     },
     "comparePdfs": {
       "file1Label": "첫 번째 PDF(원본)",
@@ -2153,7 +2154,7 @@
       "pageOverview": "페이지 개요",
       "fullscreen": "전체 화면",
       "exitFullscreen": "전체 화면 종료",
-      "successMessage": "비교 완료! 보기 모드와 페이지 탐색을 사용하여 차이점을 살펴보세요."
+      "successMessage": "비교 완료. 보기 모드와 페이지 탐색을 사용하여 차이점을 살펴보세요."
     },
     "pdfToZip": {
       "uploadLabel": "PDF 파일 업로드",
@@ -2187,7 +2188,7 @@
       "preserveLineBreaks": "줄바꿈 유지",
       "wrapLines": "긴 줄 감싸기",
       "convertButton": "PDF로 변환",
-      "successMessage": "텍스트가 PDF로 성공적으로 변환되었습니다! 다운로드 버튼을 클릭하여 파일을 저장하세요."
+      "successMessage": "텍스트가 PDF로 성공적으로 변환되었습니다. 다운로드 버튼을 클릭하여 파일을 저장하세요."
     },
     "txtToPdf": {
       "uploadLabel": "텍스트 파일 업로드",
@@ -2202,7 +2203,7 @@
       "preserveLineBreaks": "줄바꿈 유지",
       "wrapLines": "긴 줄 감싸기",
       "convertButton": "PDF로 변환",
-      "successMessage": "텍스트가 PDF로 성공적으로 변환되었습니다! 다운로드 버튼을 클릭하여 파일을 저장하세요.",
+      "successMessage": "텍스트가 PDF로 성공적으로 변환되었습니다. 다운로드 버튼을 클릭하여 파일을 저장하세요.",
       "modeUpload": "파일 업로드",
       "modeText": "텍스트 입력",
       "enterText": "텍스트 입력",
@@ -2228,7 +2229,7 @@
       "uploadLabel": "JSON 파일 업로드",
       "uploadDescription": "JSON 파일을 끌어다 놓습니다.",
       "convertButton": "PDF로 변환",
-      "successMessage": "JSON이 PDF로 성공적으로 변환되었습니다!"
+      "successMessage": "JSON이 PDF로 성공적으로 변환되었습니다"
     },
     "pdfToImage": {
       "uploadLabel": "PDF 파일 업로드",
@@ -2253,7 +2254,7 @@
       "convertButton": "이미지로 변환",
       "downloadZip": "모두 ZIP으로 다운로드",
       "previewTitle": "변환된 이미지",
-      "successMessage": "PDF가 이미지로 변환되었습니다!"
+      "successMessage": "PDF가 이미지로 변환되었습니다"
     },
     "pdfToSvg": {
       "uploadLabel": "PDF 파일 업로드",
@@ -2268,7 +2269,7 @@
       "downloadZip": "모두 ZIP으로 다운로드",
       "previewTitle": "변환된 SVG",
       "previewPage": "해당 페이지",
-      "successMessage": "PDF가 SVG로 성공적으로 변환되었습니다! 개별 파일을 미리 보거나 다운로드하려면 축소판을 클릭하세요."
+      "successMessage": "PDF가 SVG로 성공적으로 변환되었습니다. 개별 파일을 미리 보거나 다운로드하려면 축소판을 클릭하세요."
     },
     "pdfToGreyscale": {
       "uploadLabel": "PDF 파일 업로드",
@@ -2286,7 +2287,7 @@
       "pageRangePlaceholder": "예: 1-3, 5, 7",
       "pageRangeHint": "모든 페이지를 선택하려면 공란으로 둡니다",
       "convertButton": "그레이스케일로 변환",
-      "successMessage": "PDF가 그레이스케일로 성공적으로 변환되었습니다!"
+      "successMessage": "PDF가 그레이스케일로 성공적으로 변환되었습니다"
     },
     "pdfToJson": {
       "uploadLabel": "PDF 파일 업로드",
@@ -2302,7 +2303,7 @@
       "pageRangeHint": "모든 페이지를 선택하려면 공란으로 둡니다",
       "previewTitle": "JSON 미리보기",
       "convertButton": "JSON으로 추출",
-      "successMessage": "PDF가 JSON으로 추출되었습니다! 다운로드 버튼을 클릭하여 파일을 저장하세요."
+      "successMessage": "PDF가 JSON으로 추출되었습니다. 다운로드 버튼을 클릭하여 파일을 저장하세요."
     },
     "ocrPdf": {
       "uploadLabel": "PDF 파일 업로드",
@@ -2322,7 +2323,7 @@
       "pageRangeHint": "모든 페이지를 선택하려면 공란으로 둡니다",
       "processButton": "OCR 시작",
       "previewTitle": "추출된 텍스트 미리보기",
-      "successMessage": "OCR이 성공적으로 완료되었습니다! 다운로드 버튼을 클릭하여 파일을 저장하세요.",
+      "successMessage": "OCR이 성공적으로 완료되었습니다. 다운로드 버튼을 클릭하여 파일을 저장하세요.",
       "infoTitle": "OCR 소개",
       "infoText": "OCR(광학 문자 인식)은 스캔된 문서와 이미지에서 텍스트를 추출합니다. 최상의 결과를 얻으려면 고품질 스캔본을 사용하고 올바른 언어를 선택하십시오."
     },
@@ -2335,7 +2336,7 @@
       "useObjectStreams": "더 나은 압축률을 위해 객체 스트림 사용",
       "useObjectStreamsDesc": "파일 크기를 줄이는 데 권장됩니다. 이전 버전의 PDF 리더와 호환성을 극대화하려면 이 옵션을 비활성화하십시오.",
       "linearizeButton": "PDF 선형화 실행",
-      "successMessage": "PDF 선형화가 성공적으로 완료되었습니다!",
+      "successMessage": "PDF 선형화가 성공적으로 완료되었습니다",
       "filesProcessed": "파일:",
       "pages": "페이지 수:",
       "originalSize": "원본 크기:",
@@ -2364,7 +2365,7 @@
       "orientation": "방향",
       "standardSize": "표준 크기",
       "showingFirst50": "처음 50페이지만 표시됩니다. 전체 데이터를 확인하려면 JSON을 다운로드하십시오.",
-      "successMessage": "크기 분석이 성공적으로 완료되었습니다!"
+      "successMessage": "크기 분석이 성공적으로 완료되었습니다"
     },
     "removeRestrictions": {
       "uploadLabel": "PDF 파일 업로드",
@@ -2376,7 +2377,7 @@
       "info": "이 도구는 인쇄, 복사 및 편집을 방지하는 권한 비밀번호(소유자 비밀번호) 제한을 제거합니다. 권한 제한이 있는 PDF에 작동하지만, 문서를 열기 위해 입력해야 하는 사용자 비밀번호는 제거할 수 없습니다.",
       "warning": "소유하고 있거나 수정 권한이 있는 PDF에만 이 도구를 사용하십시오. 권한 없이 저작권이 있는 자료의 제한을 제거하는 것은 저작권법을 위반할 수 있습니다.",
       "removeButton": "제한 제거",
-      "successMessage": "제한이 성공적으로 제거되었습니다!",
+      "successMessage": "제한이 성공적으로 제거되었습니다",
       "originalSize": "원본 크기:",
       "newSize": "새 크기:",
       "successHint": "이제 PDF를 제한 없이 인쇄, 복사 및 편집할 수 있습니다.",
@@ -2394,7 +2395,7 @@
       "removeMetadata": "메타데이터 제거",
       "removeAnnotations": "주석 제거",
       "sanitizeButton": "PDF 새니타이징 실행",
-      "successMessage": "PDF 새니타이징이 성공적으로 완료되었습니다!",
+      "successMessage": "PDF 새니타이징이 성공적으로 완료되었습니다",
       "removedItems": "제거된 항목:"
     },
     "flattenPdf": {
@@ -2404,7 +2405,7 @@
       "flattenForms": "양식 필드 병합",
       "flattenAnnotations": "주석 편평화",
       "flattenButton": "PDF 플랫화 실행",
-      "successMessage": "PDF 플랫화가 성공적으로 완료되었습니다!"
+      "successMessage": "PDF 플랫화가 성공적으로 완료되었습니다"
     },
     "removeMetadata": {
       "uploadLabel": "PDF 파일 업로드",
@@ -2422,7 +2423,7 @@
       "creationDate": "생성 일자",
       "modificationDate": "수정 일자",
       "removeButton": "메타데이터 제거",
-      "successMessage": "메타데이터가 성공적으로 제거되었습니다!",
+      "successMessage": "메타데이터가 성공적으로 제거되었습니다",
       "removedFields": "제거된 필드:"
     },
     "changePermissions": {
@@ -2430,7 +2431,7 @@
       "uploadDescription": "PDF 파일을 여기에 드래그 앤 드롭하거나 클릭하여 선택하십시오.",
       "optionsTitle": "문서 권한",
       "passwordTitle": "비밀번호 설정",
-      "privacyNotice": "🔒 비밀번호는 안전하게 사용자 로컬에서만 처리되며, 서버로 전송되지 않습니다.",
+      "privacyNotice": "비밀번호는 안전하게 사용자 로컬에서만 처리되며, 서버로 전송되지 않습니다.",
       "currentPasswordLabel": "현재 비밀번호 (PDF가 암호화된 경우)",
       "currentPasswordPlaceholder": "현재 비밀번호를 입력하십시오",
       "currentPasswordHint": "PDF가 이미 비밀번호로 보호되어 있는 경우 필수 입력 항목입니다.",
@@ -2460,7 +2461,7 @@
       "allowAssembly": "페이지 구성 허용",
       "allowAssemblyDesc": "사용자가 페이지를 삽입, 삭제 또는 회전할 수 있습니다",
       "applyButton": "권한 적용",
-      "successMessage": "권한이 성공적으로 업데이트되었습니다!",
+      "successMessage": "권한이 성공적으로 업데이트되었습니다",
       "successHint": "전체 권한 제한을 적용하려면 소유자 비밀번호로 PDF를 암호화하십시오.",
       "invalidPassword": "입력한 현재 비밀번호가 올바르지 않습니다. 다시 확인 후 시도하십시오.",
       "passwordRequired": "이 PDF는 비밀번호로 보호되어 있습니다. 진행하려면 현재 비밀번호를 입력하십시오."
@@ -2488,7 +2489,7 @@
       "orientLandscape": "가로 방향",
       "maintainAspectRatio": "종횡비 유지",
       "applyButton": "페이지 크기 수정",
-      "successMessage": "페이지 크기가 성공적으로 수정되었습니다!"
+      "successMessage": "페이지 크기가 성공적으로 수정되었습니다"
     },
     "bookmark": {
       "uploadLabel": "PDF 파일 업로드",
@@ -2499,7 +2500,7 @@
       "noBookmarks": "아직 북마크가 없습니다. 북마크를 생성하려면 '북마크 추가'를 클릭하세요.",
       "hint": "페이지를 미리 보려면 북마크를 클릭하세요. +/✎/×를 사용하여 하위 항목을 추가하거나 편집하거나 삭제할 수 있습니다.",
       "saveButton": "북마크 저장",
-      "successMessage": "북마크가 성공적으로 저장되었습니다!",
+      "successMessage": "북마크가 성공적으로 저장되었습니다",
       "sort": "종류",
       "sortByPage": "페이지 번호로 정렬",
       "extractExisting": "기존 북마크 추출",
@@ -2543,7 +2544,7 @@
       "firstPageSkipped": "첫 번째 페이지를 건너뜁니다.",
       "previewText": "미리보기: \"{text}\"",
       "addButton": "페이지 번호 추가",
-      "successMessage": "페이지 번호가 추가되었습니다!",
+      "successMessage": "페이지 번호가 추가되었습니다",
       "zoomIn": "확대",
       "zoomOut": "축소",
       "zoomReset": "줌 재설정",
@@ -2591,7 +2592,7 @@
       "unsupportedImage": "지원되지 않는 이미지 형식입니다. PNG 또는 JPG를 사용하십시오.",
       "failed": "워터마크 추가에 실패했습니다.",
       "addButton": "워터마크 추가",
-      "successMessage": "워터마크가 성공적으로 추가되었습니다!",
+      "successMessage": "워터마크가 성공적으로 추가되었습니다",
       "repeatTitle": "워터마크 반복",
       "repeatEnable": "전체 페이지에 걸쳐 타일 워터마크",
       "repeatSpacingX": "수평 간격",
@@ -2634,20 +2635,20 @@
       "preview": "미리보기",
       "previewHint": "미리보기를 보려면 머리글 또는 바닥글 텍스트를 입력하십시오",
       "addButton": "머리글 및 바닥글 추가",
-      "successMessage": "머리글과 바닥글이 성공적으로 추가되었습니다!"
+      "successMessage": "머리글과 바닥글이 성공적으로 추가되었습니다"
     },
     "invertColors": {
       "uploadLabel": "PDF 파일 업로드",
       "uploadDescription": "PDF 파일을 드래그 앤 드롭하십시오.",
       "invertButton": "색상 반전",
-      "successMessage": "색상이 성공적으로 반전되었습니다!"
+      "successMessage": "색상이 성공적으로 반전되었습니다"
     },
     "backgroundColor": {
       "uploadLabel": "PDF 파일 업로드",
       "uploadDescription": "PDF 파일을 드래그 앤 드롭하십시오.",
       "colorLabel": "배경 색상",
       "applyButton": "배경색 적용",
-      "successMessage": "배경색이 성공적으로 적용되었습니다!"
+      "successMessage": "배경색이 성공적으로 적용되었습니다"
     },
     "textColor": {
       "uploadLabel": "PDF 파일 업로드",
@@ -2659,7 +2660,7 @@
       "thresholdLabel": "밝기 임계값",
       "thresholdHint": "적용할 픽셀 범위를 조절하기 위해 조절합니다",
       "applyButton": "텍스트 색상 적용",
-      "successMessage": "텍스트 색상이 성공적으로 적용되었습니다!"
+      "successMessage": "텍스트 색상이 성공적으로 적용되었습니다"
     },
     "stamps": {
       "uploadLabel": "PDF 파일 업로드",
@@ -2673,7 +2674,7 @@
       "saveButton": "스탬프 적용된 PDF 저장",
       "viewerNotReady": "뷰어가 준비되지 않았습니다. PDF가 로드될 때까지 기다려주십시오.",
       "saveFailed": "스탬프가 적용된 PDF 저장에 실패했습니다. 다시 시도하십시오.",
-      "successMessage": "스탬프가 성공적으로 추가되었습니다!"
+      "successMessage": "스탬프가 성공적으로 추가되었습니다"
     },
     "removeAnnotations": {
       "uploadLabel": "PDF 파일 업로드",
@@ -2681,7 +2682,7 @@
       "optionsTitle": "제거 옵션",
       "removeAllLabel": "모든 주석 제거 (댓글, 강조 표시, 링크 등)",
       "processButton": "주석 제거",
-      "successMessage": "주석이 성공적으로 제거되었습니다!",
+      "successMessage": "주석이 성공적으로 제거되었습니다",
       "removeComments": "댓글 제거",
       "removeHighlights": "하이라이트 제거",
       "removeLinks": "링크 제거"
@@ -2690,7 +2691,7 @@
       "uploadLabel": "PDF 파일 업로드",
       "uploadDescription": "여기에 PDF 양식 파일을 드래그 앤 드롭하십시오.",
       "saveButton": "양식 저장",
-      "successMessage": "양식이 성공적으로 저장되었습니다!"
+      "successMessage": "양식이 성공적으로 저장되었습니다"
     },
     "formCreator": {
       "uploadLabel": "PDF 파일 업로드",
@@ -2720,7 +2721,7 @@
       "noFieldsYet": "아직 추가된 필드가 없습니다. 양식 필드를 추가하려면 PDF를 클릭하세요.",
       "page": "페이지 {number}",
       "createButton": "양식 만들기",
-      "successMessage": "양식이 성공적으로 생성되었습니다!",
+      "successMessage": "양식이 성공적으로 생성되었습니다",
       "formOptions": "양식 옵션",
       "flattenForm": "양식을 편평화",
       "flattenFormHint": "양식 필드를 편집할 수 없도록 설정(정적 콘텐츠로 변환)",
@@ -2805,7 +2806,7 @@
       "uploadDescription": "PDF 파일을 드래그 앤 드롭하십시오.",
       "optionsTitle": "감지 옵션",
       "removeButton": "빈 페이지 적용 및 제거",
-      "successMessage": "빈 페이지가 성공적으로 제거되었습니다!",
+      "successMessage": "빈 페이지가 성공적으로 제거되었습니다",
       "analyzingPages": "페이지를 읽고 정보 엔트로피를 계산하는 중...",
       "sensitivity": "민감도 임계값 (0-100)",
       "sensitivityHint": "민감도가 높을수록 기준이 완화되어 스캔 시 발생하는 미세한 노이즈나 워터마크가 있는 페이지도 빈 페이지로 더 쉽게 감지됩니다. 권장 빈 페이지는 빨간색 사선이 있는 회색 카드로 표시됩니다. 각 카드를 직접 클릭하여 강제 유지(Force Keep) 또는 강제 삭제(Force Delete)로 설정을 변경할 수 있습니다.",
@@ -2821,7 +2822,7 @@
       "uploadDescription": "PDF 파일을 드래그 앤 드롭하십시오.",
       "optionsTitle": "목차 옵션",
       "generateButton": "목차 생성",
-      "successMessage": "목차가 성공적으로 생성되었습니다!",
+      "successMessage": "목차가 성공적으로 생성되었습니다",
       "options": "목차 옵션",
       "tocTitle": "목차 제목",
       "tocTitlePlaceholder": "목차 제목을 입력하세요...",
@@ -2830,7 +2831,7 @@
       "addBookmark": "목차 항목을 북마크에 추가",
       "bookmarkRequired": "이 도구는 기존 PDF 북마크에서 클릭 가능한 목차를 생성합니다. 이 도구를 사용하기 전에 PDF에 북마크가 있는지 확인하십시오. 「북마크 편집」 도구를 사용하여 북마크를 추가할 수 있습니다.",
       "generate": "목차 생성",
-      "success": "목차가 성공적으로 생성되었습니다!"
+      "success": "목차가 성공적으로 생성되었습니다"
     },
     "markdownToPdf": {
       "uploadLabel": "마크다운 파일 업로드",
@@ -2848,7 +2849,7 @@
       "gfmLabel": "GitHub Flavored Markdown 활성화(테이블, 작업 목록 등)",
       "syntaxHighlightLabel": "코드 블록에 대한 구문 강조 활성화",
       "convertButton": "PDF로 변환",
-      "successMessage": "PDF가 성공적으로 생성되었습니다! 다운로드를 클릭하여 저장하세요."
+      "successMessage": "PDF가 성공적으로 생성되었습니다. 다운로드를 클릭하여 저장하세요."
     },
     "pdfToDocx": {
       "uploadLabel": "PDF 파일 업로드",
@@ -2857,7 +2858,7 @@
       "preserveFormatting": "서식 유지",
       "extractImages": "이미지 추출",
       "convertButton": "DOCX로 변환",
-      "successMessage": "귀하의 PDF가 DOCX로 성공적으로 변환되었습니다! 다운로드 버튼을 클릭하여 파일을 저장하세요."
+      "successMessage": "귀하의 PDF가 DOCX로 성공적으로 변환되었습니다. 다운로드 버튼을 클릭하여 파일을 저장하세요."
     },
     "pdfToMarkdown": {
       "uploadLabel": "PDF 파일 업로드",
@@ -2871,7 +2872,7 @@
       "convertButton": "마크다운으로 변환",
       "previewTab": "미리보기",
       "sourceTab": "마크다운 소스",
-      "successMessage": "귀하의 PDF가 Markdown으로 성공적으로 변환되었습니다! 다운로드 버튼을 클릭하여 파일을 저장하세요.",
+      "successMessage": "귀하의 PDF가 Markdown으로 성공적으로 변환되었습니다. 다운로드 버튼을 클릭하여 파일을 저장하세요.",
       "failed": "PDF를 마크다운으로 변환하지 못했습니다."
     },
     "pdfToExcel": {
@@ -2881,7 +2882,7 @@
       "detectTables": "표 자동 감지",
       "extractNote": "각 페이지의 테이블은 Excel 파일의 별도 시트로 추출됩니다.",
       "convertButton": "엑셀로 변환",
-      "successTitle": "변환 성공!",
+      "successTitle": "변환 성공",
       "successMessage": "PDF 테이블이 Excel로 추출되었습니다."
     },
     "pdfToPptx": {
@@ -2895,62 +2896,62 @@
       "highSet": "높음(200DPI - 더 나은 품질)",
       "veryHighSet": "매우 높음(300DPI - 최고 품질)",
       "convertButton": "파워포인트로 변환",
-      "successTitle": "변환 성공!",
+      "successTitle": "변환 성공",
       "successMessage": "귀하의 PDF가 PowerPoint로 변환되었습니다. 이제 각 페이지는 최고 품질의 이미지가 포함된 슬라이드입니다."
     },
     "wordToPdf": {
       "uploadLabel": "Word 문서 업로드",
       "uploadDescription": "Word 문서(.docx)를 여기에 끌어다 놓거나 클릭하여 찾아보세요.",
       "convertButton": "PDF로 변환",
-      "successMessage": "귀하의 Word 문서가 성공적으로 PDF로 변환되었습니다!"
+      "successMessage": "귀하의 Word 문서가 성공적으로 PDF로 변환되었습니다"
     },
     "psdToPdf": {
       "uploadLabel": "PSD 파일 업로드",
       "uploadDescription": "여기에 PSD(Photoshop) 파일을 끌어다 놓거나 클릭하여 찾아보세요.",
       "convertButton": "PDF로 변환",
-      "successMessage": "PSD가 PDF로 성공적으로 변환되었습니다! 다운로드 버튼을 클릭하여 파일을 저장하세요."
+      "successMessage": "PSD가 PDF로 성공적으로 변환되었습니다. 다운로드 버튼을 클릭하여 파일을 저장하세요."
     },
     "excelToPdf": {
       "uploadLabel": "엑셀 파일 업로드",
       "uploadDescription": "Excel 파일(.xlsx)을 여기에 끌어다 놓거나 클릭하여 찾아보세요.",
       "convertButton": "PDF로 변환",
-      "successMessage": "귀하의 Excel 파일이 성공적으로 PDF로 변환되었습니다!"
+      "successMessage": "귀하의 Excel 파일이 성공적으로 PDF로 변환되었습니다"
     },
     "pptxToPdf": {
       "uploadLabel": "파워포인트 파일 업로드",
       "uploadDescription": "PowerPoint 파일(.pptx)을 여기에 끌어다 놓거나 클릭하여 찾아보세요.",
       "convertButton": "PDF로 변환",
-      "successMessage": "PowerPoint 파일이 성공적으로 PDF로 변환되었습니다!"
+      "successMessage": "PowerPoint 파일이 성공적으로 PDF로 변환되었습니다"
     },
     "xpsToPdf": {
       "uploadLabel": "XPS 파일 업로드",
       "uploadDescription": "XPS 파일을 여기에 끌어다 놓거나 클릭하여 찾아보세요.",
       "convertButton": "PDF로 변환",
-      "successMessage": "XPS 파일이 성공적으로 PDF로 변환되었습니다!"
+      "successMessage": "XPS 파일이 성공적으로 PDF로 변환되었습니다"
     },
     "rtfToPdf": {
       "uploadLabel": "RTF 파일 업로드",
       "uploadDescription": "여기에 RTF 파일을 끌어다 놓거나 클릭하여 찾아보세요.",
       "convertButton": "PDF로 변환",
-      "successMessage": "RTF 파일이 성공적으로 PDF로 변환되었습니다!"
+      "successMessage": "RTF 파일이 성공적으로 PDF로 변환되었습니다"
     },
     "epubToPdf": {
       "uploadLabel": "EPUB 파일 업로드",
       "uploadDescription": "EPUB 전자책 파일을 여기에 끌어다 놓거나 클릭하여 찾아보세요.",
       "convertButton": "PDF로 변환",
-      "successMessage": "EPUB 파일이 성공적으로 PDF로 변환되었습니다!"
+      "successMessage": "EPUB 파일이 성공적으로 PDF로 변환되었습니다"
     },
     "mobiToPdf": {
       "uploadLabel": "MOBI 파일 업로드",
       "uploadDescription": "MOBI/AZW 전자책 파일을 여기에 끌어다 놓거나 클릭하여 찾아보세요.",
       "convertButton": "PDF로 변환",
-      "successMessage": "MOBI 파일이 성공적으로 PDF로 변환되었습니다!"
+      "successMessage": "MOBI 파일이 성공적으로 PDF로 변환되었습니다"
     },
     "fb2ToPdf": {
       "uploadLabel": "FB2 파일 업로드",
       "uploadDescription": "FB2 전자책 파일을 여기에 끌어다 놓거나 클릭하여 찾아보세요. 여러 파일을 지원합니다.",
       "convertButton": "PDF로 변환",
-      "successMessage": "FB2 파일이 성공적으로 PDF로 변환되었습니다!"
+      "successMessage": "FB2 파일이 성공적으로 PDF로 변환되었습니다"
     },
     "djvuToPdf": {
       "uploadLabel": "DJVU 파일 업로드",
@@ -2961,8 +2962,8 @@
       "qualityLabel": "이미지 품질",
       "qualityHint": "페이지의 JPEG 압축 품질",
       "convertButton": "PDF로 변환",
-      "successTitle": "변환 성공!",
-      "successMessage": "DJVU 파일이 성공적으로 PDF로 변환되었습니다!"
+      "successTitle": "변환 성공",
+      "successMessage": "DJVU 파일이 성공적으로 PDF로 변환되었습니다"
     },
     "deskewPdf": {
       "uploadLabel": "스캔한 PDF 파일 업로드",
@@ -2975,7 +2976,7 @@
       "dpiDesc": "DPI가 높을수록 더 정확한 감지가 가능하지만 시간이 더 오래 걸립니다.",
       "processButton": "PDF 다운로드",
       "downloadAllZip": "모두 ZIP으로 다운로드",
-      "successMessage": "PDF 파일의 기울기를 성공적으로 조정했습니다!"
+      "successMessage": "PDF 파일의 기울기를 성공적으로 조정했습니다"
     },
     "pdfBooklet": {
       "uploadLabel": "PDF 파일 업로드",
@@ -2993,7 +2994,7 @@
       "previewLabel": "레이아웃 미리보기",
       "previewDesc": "이 미리보기는 각 시트에서 페이지가 어떻게 배열되는지 보여줍니다.",
       "createButton": "소책자 만들기",
-      "successMessage": "소책자가 성공적으로 생성되었습니다! 다운로드를 클릭하여 저장하세요."
+      "successMessage": "소책자가 성공적으로 생성되었습니다. 다운로드를 클릭하여 저장하세요."
     },
     "rasterizePdf": {
       "uploadLabel": "PDF 파일 업로드",
@@ -3006,7 +3007,7 @@
       "pageRangeDesc": "모든 페이지를 변환하려면 비워 두세요.",
       "bgColorLabel": "배경색",
       "convertButton": "래스터화",
-      "successMessage": "래스터화 완료! 다운로드를 클릭하여 파일을 저장하세요."
+      "successMessage": "래스터화 완료. 다운로드를 클릭하여 파일을 저장하세요."
     },
     "emailToPdf": {
       "uploadLabel": "이메일 파일 업로드",
@@ -3018,7 +3019,7 @@
       "includeAttachmentsLabel": "첨부파일 목록 포함",
       "timezoneLabel": "시간대",
       "convertButton": "PDF로 변환",
-      "successMessage": "이메일이 성공적으로 변환되었습니다!"
+      "successMessage": "이메일이 성공적으로 변환되었습니다"
     },
     "cbzToPdf": {
       "uploadLabel": "CBZ 파일 업로드",
@@ -3028,7 +3029,7 @@
       "qualityLabel": "이미지 품질",
       "preserveAspectLabel": "종횡비 유지",
       "convertButton": "PDF로 변환",
-      "successMessage": "만화가 성공적으로 변환되었습니다!"
+      "successMessage": "만화가 성공적으로 변환되었습니다"
     },
     "pdfToPdfa": {
       "uploadLabel": "PDF 파일 업로드",
@@ -3040,7 +3041,7 @@
       "flattenTransparencyLabel": "투명도 병합(PDF/A-1b에 필요)",
       "convertButton": "PDF/A로 변환",
       "downloadAllZip": "모두 ZIP으로 다운로드",
-      "successMessage": "파일을 PDF/A로 성공적으로 변환했습니다!"
+      "successMessage": "파일을 PDF/A로 성공적으로 변환했습니다"
     },
     "fontToOutline": {
       "uploadLabel": "PDF 파일 업로드",
@@ -3052,7 +3053,7 @@
       "pageRange": "페이지 범위",
       "convertButton": "글꼴을 윤곽선으로 변환",
       "downloadAllZip": "모두 ZIP으로 다운로드",
-      "successMessage": "파일이 성공적으로 변환되었습니다!"
+      "successMessage": "파일이 성공적으로 변환되었습니다"
     },
     "extractTables": {
       "uploadLabel": "PDF 파일 업로드",
@@ -3064,7 +3065,7 @@
       "minRowsLabel": "최소 행",
       "includePageNumbersLabel": "출력에 페이지 번호 포함",
       "extractButton": "테이블 추출",
-      "successMessage": "테이블이 성공적으로 추출되었습니다! 다운로드를 클릭하여 저장하세요."
+      "successMessage": "테이블이 성공적으로 추출되었습니다. 다운로드를 클릭하여 저장하세요."
     },
     "ocgManager": {
       "uploadLabel": "PDF 파일 업로드",
@@ -3072,7 +3073,7 @@
       "layersTitle": "PDF 레이어",
       "noLayers": "이 PDF에는 레이어(OCG)가 없습니다.",
       "addLayerLabel": "새 레이어 추가",
-      "successMessage": "레이어 변경 사항이 성공적으로 저장되었습니다!"
+      "successMessage": "레이어 변경 사항이 성공적으로 저장되었습니다"
     },
     "pdfReader": {
       "uploadLabel": "PDF 파일 열기",
@@ -3123,7 +3124,7 @@
       "uploadDescription": "3D 접지 시뮬레이션을 진행할 PDF 파일을 여기에 드래그 앤 드롭하십시오.",
       "optionsTitle": "터잡기(임포지션) 및 접지 옵션",
       "processButton": "터잡기 적용",
-      "successMessage": "터잡기가 적용된 접지 시뮬레이션용 PDF가 성공적으로 생성되었습니다!",
+      "successMessage": "터잡기가 적용된 접지 시뮬레이션용 PDF가 성공적으로 생성되었습니다",
       "foldingMode": "접지 형태",
       "simulate3D": "3D 접지 시뮬레이션",
       "sheetProgress": "인쇄용지 {current} / {total}"
@@ -3133,7 +3134,7 @@
       "uploadDescription": "여기에 PDF를 드래그 앤 드롭하여 슬라이드 재구성을 위한 아웃라인 및 차트를 추출하십시오.",
       "optionsTitle": "슬라이드 재구성 옵션",
       "processButton": "슬라이드(PPTX)로 재구성",
-      "successMessage": "슬라이드 재구성이 성공했습니다! 클릭하여 PPTX 파일을 다운로드하십시오.",
+      "successMessage": "슬라이드 재구성이 성공했습니다. 클릭하여 PPTX 파일을 다운로드하십시오.",
       "outlineExtracting": "문서 구조 분석 및 아웃라인 추출 중...",
       "chartExtracting": "벡터 차트와 표를 스캔하여 이미지로 분리하는 중..."
     },
@@ -3142,7 +3143,7 @@
       "uploadDescription": "AcroForm이 포함된 PDF를 드래그 앤 드롭하여 필드 종속성 규칙을 설계하십시오.",
       "optionsTitle": "폼 로직 구성",
       "processButton": "로직 주입 및 저장",
-      "successMessage": "AcroJS 로직 주입 성공! 스마트 폼이 생성되었습니다.",
+      "successMessage": "AcroJS 로직 주입 성공. 스마트 폼이 생성되었습니다.",
       "canvasTitle": "글래스모피즘 노드 로직 디자이너",
       "compileError": "AcroJS 로직 컴파일 실패. 연결 흐름 노드를 검사하십시오."
     },
@@ -3151,7 +3152,7 @@
       "uploadDescription": "전자잉크(e-Ink) 화면 대비 최적화를 위해 PDF 전자책을 여기에 드래그 앤 드롭하십시오.",
       "optionsTitle": "e-Ink 대비 최적화",
       "processButton": "최적화 및 텍스트 굵게",
-      "successMessage": "e-Ink PDF 최적화가 완료되었습니다! 파일 크기가 성공적으로 줄어들었습니다.",
+      "successMessage": "e-Ink PDF 최적화가 완료되었습니다. 파일 크기가 성공적으로 줄어들었습니다.",
       "binarizationThreshold": "오츠 이진화 임계값",
       "dilationAmount": "글씨 굵기 확장(팽창) 반경"
     },
@@ -3160,7 +3161,7 @@
       "uploadDescription": "여기에 PDF 파일을 드래그 앤 드롭하여 3D 실링 왁스 서명 및 인증서 잠금을 적용하십시오.",
       "optionsTitle": "실링 왁스 서명 및 인증서 보안",
       "processButton": "실링 왁스 서명 실행",
-      "successMessage": "3D 실링 왁스 씰 적용 및 인증서 기반 암호화가 성공적으로 적용되었습니다!",
+      "successMessage": "3D 실링 왁스 씰 적용 및 인증서 기반 암호화가 성공적으로 적용되었습니다",
       "waxColor": "실링 왁스 스타일(색상)",
       "signCoordinates": "서명 배치 위치"
     },
@@ -3169,70 +3170,70 @@
       "uploadDescription": "A4 복사본(터잡기)을 생성하려면 여권 또는 신분증의 앞면과 뒷면 이미지를 여기에 드래그 앤 드롭하십시오.",
       "optionsTitle": "신분증 터잡기 옵션",
       "processButton": "A4 레이아웃 합성",
-      "successMessage": "여권/신분증이 성공적으로 합성되었습니다!"
+      "successMessage": "여권/신분증이 성공적으로 합성되었습니다"
     },
     "annotationExporter": {
       "uploadLabel": "주석이 포함된 PDF 업로드",
       "uploadDescription": "여기에 PDF를 드래그 앤 드롭하여 하이라이트, 코멘트 및 아웃라인 노트를 추출하십시오.",
       "optionsTitle": "주석 추출 옵션",
       "processButton": "노트 추출",
-      "successMessage": "PDF 주석이 성공적으로 추출되었습니다!"
+      "successMessage": "PDF 주석이 성공적으로 추출되었습니다"
     },
     "batchWatermarkRemover": {
       "uploadLabel": "워터마크가 포함된 PDF 업로드",
       "uploadDescription": "여기에 PDF를 드래그 앤 드롭하여 배경 워터마크를 물리적으로 일괄 지우십시오.",
       "optionsTitle": "워터마크 제거 옵션",
       "processButton": "워터마크 일괄 삭제",
-      "successMessage": "배경 워터마크가 성공적으로 물리적 일괄 삭제되었습니다!"
+      "successMessage": "배경 워터마크가 성공적으로 물리적 일괄 삭제되었습니다"
     },
     "smartDataRedactor": {
       "uploadLabel": "개인정보를 삭제할 PDF 업로드",
       "uploadDescription": "여기에 PDF를 드래그 앤 드롭하여 개인정보 및 민감 데이터를 자동으로 스캔하고 비식별화(마스킹) 처리하십시오.",
       "optionsTitle": "스마트 비식별화 규칙",
       "processButton": "민감 데이터 마스킹 처리",
-      "successMessage": "PDF 개인정보 및 민감 데이터가 성공적으로 마스킹 처리되었습니다!"
+      "successMessage": "PDF 개인정보 및 민감 데이터가 성공적으로 마스킹 처리되었습니다"
     },
     "bookmarksAutoGenerator": {
       "uploadLabel": "PDF 업로드",
       "uploadDescription": "여기에 PDF를 드래그 앤 드롭하여 문서 구조에 맞춰 북마크를 자동으로 생성하십시오.",
       "optionsTitle": "북마크 자동 생성 옵션",
       "processButton": "북마크 유추 및 삽입",
-      "successMessage": "북마크 구조가 PDF 아웃라인에 성공적으로 삽입되었습니다!"
+      "successMessage": "북마크 구조가 PDF 아웃라인에 성공적으로 삽입되었습니다"
     },
     "batchBarcodeInjector": {
       "uploadLabel": "PDF 업로드",
       "uploadDescription": "QR 코드 또는 바코드를 일괄 배치로 추가하려면 여기에 PDF 파일을 드래그 앤 드롭하십시오.",
       "optionsTitle": "바코드 고정밀 배치 주입 옵션",
       "processButton": "바코드 일괄 주입 실행",
-      "successMessage": "자산용 바코드/QR 코드가 성공적으로 일괄 추가되었습니다!"
+      "successMessage": "자산용 바코드/QR 코드가 성공적으로 일괄 추가되었습니다"
     },
     "signatureInkOptimizer": {
       "uploadLabel": "서명/도장 사진 업로드",
       "uploadDescription": "서명 사진을 끌어다 놓아 노이즈를 제거하고 투명한 PNG 서명 레이어로 정화합니다.",
       "optionsTitle": "필적 필터 및 정화 설정",
       "processButton": "순수 투명 서명/인장 이미지로 변환",
-      "successMessage": "손글씨 서명/도장 사진의 배경 투명 처리가 완벽히 완료되었습니다!"
+      "successMessage": "손글씨 서명/도장 사진의 배경 투명 처리가 완벽히 완료되었습니다"
     },
     "deadLinkDebugger": {
       "uploadLabel": "링크 검출용 PDF 업로드",
       "uploadDescription": "PDF를 드래그 앤 드롭하여 내부 및 외부 하이퍼링크를 분석하고 테스트하십시오.",
       "optionsTitle": "하이퍼링크 상태 검사 및 리디렉션 옵션",
       "processButton": "전체 하이퍼링크 분석 시작",
-      "successMessage": "하이퍼링크 검사 및 복원이 성공적으로 완료되었습니다!"
+      "successMessage": "하이퍼링크 검사 및 복원이 성공적으로 완료되었습니다"
     },
     "interactiveTocGenerator": {
       "uploadLabel": "PDF 업로드",
       "uploadDescription": "대화형(클릭 가능한) 목차 페이지를 자동으로 구성하고 삽입하려면 여기에 PDF를 드래그 앤 드롭하십시오.",
       "optionsTitle": "상호 작용형 목차 삽입 매개변수",
       "processButton": "상호 작용형 목차 자동 생성",
-      "successMessage": "클릭 시 해당 페이지로 바로 이동하는 목차와 양방향 앵커 링크가 성공적으로 주입되었습니다!"
+      "successMessage": "클릭 시 해당 페이지로 바로 이동하는 목차와 양방향 앵커 링크가 성공적으로 주입되었습니다"
     },
     "globalInvoiceParser": {
       "uploadLabel": "외화 송장(인보이스) PDF 업로드",
       "uploadDescription": "외화 송장 PDF를 여기에 드래그 앤 드롭하여 자동으로 환율 변환 및 로컬 장부 카드를 생성하십시오.",
       "optionsTitle": "글로벌 송장 외환 변환 옵션",
       "processButton": "송장 자동 번역 및 환산 실행",
-      "successMessage": "외화 송장의 번역 및 로컬 통화 환산 장부 스탬프 적용이 성공적으로 완료되었습니다!"
+      "successMessage": "외화 송장의 번역 및 로컬 통화 환산 장부 스탬프 적용이 성공적으로 완료되었습니다"
     }
   }
 }

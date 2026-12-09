@@ -11,6 +11,7 @@ import {
   type TextFitMode,
 } from '@/lib/pdf/processors/replace-existing-text';
 import { withBasePath } from '@/lib/utils/path';
+import { Redo2, Undo2 } from 'lucide-react';
 
 export interface LegacyAnnotatorToolProps {
   className?: string;
@@ -222,7 +223,7 @@ export function LegacyAnnotatorTool({
                 item.title = labels.tool;
                 item.innerHTML =
                   '<div class="icon"><span role="img" aria-label="' + labels.tool + '"' +
-                  ' style="font-size:18px;font-weight:700;line-height:1">T✎</span></div>' +
+                  ' style="display:inline-flex;line-height:1"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 7 4 4 20 4 20 7"/><line x1="9" x2="15" y1="20" y2="20"/><line x1="12" x2="12" y1="4" y2="20"/></svg></span></div>' +
                   '<div class="name">' + labels.tool + '</div>';
 
                 const selectItem = toolbar.querySelector('li[title="Select"]');
@@ -1259,7 +1260,7 @@ export function LegacyAnnotatorTool({
       )}
 
       {error && (
-        <div className="p-4 rounded-[var(--radius-md)] bg-red-50 border border-red-200 text-red-700" role="alert">
+        <div className="p-4 rounded-[var(--radius-md)] bg-red-500/10 border border-red-500/20 text-red-700 dark:text-red-400" role="alert">
           <p className="text-sm">{error}</p>
         </div>
       )}
@@ -1276,7 +1277,7 @@ export function LegacyAnnotatorTool({
                   </svg>
                   <div>
                     <p className="text-sm font-medium text-[hsl(var(--color-foreground))]">{file.name}</p>
-                    <p className="text-xs text-[hsl(var(--color-muted-foreground))]">
+                    <p className="slug">
                       {(file.size / (1024 * 1024)).toFixed(2)} MB
                     </p>
                   </div>
@@ -1289,13 +1290,13 @@ export function LegacyAnnotatorTool({
           )}
 
           {replacementNotice && (
-            <div className="rounded-md border border-green-200 bg-green-50 p-3">
-              <p className="text-sm text-green-800">{replacementNotice}</p>
+            <div className="rounded-[var(--radius-md)] border border-green-500/20 bg-green-500/10 p-3">
+              <p className="text-sm text-green-700 dark:text-green-400">{replacementNotice}</p>
             </div>
           )}
 
           <div
-            className="flex flex-wrap items-center gap-2 rounded-md border border-[hsl(var(--color-border))] bg-white p-2"
+            className="flex flex-wrap items-center gap-2 rounded-[var(--radius-md)] border border-[hsl(var(--color-border))] bg-[hsl(var(--color-card))] p-2"
             aria-label={tTools('textHistory')}
           >
             <span className="mr-1 text-xs font-medium text-[hsl(var(--color-muted-foreground))]">
@@ -1307,7 +1308,8 @@ export function LegacyAnnotatorTool({
               onClick={handleTextUndo}
               disabled={textUndoCount === 0 || isTextReplacing}
             >
-              ↩ {tTools('textUndo')}
+              <Undo2 className="w-4 h-4" />
+              {tTools('textUndo')}
             </Button>
             <Button
               variant="ghost"
@@ -1315,30 +1317,31 @@ export function LegacyAnnotatorTool({
               onClick={handleTextRedo}
               disabled={textRedoCount === 0 || isTextReplacing}
             >
-              ↪ {tTools('textRedo')}
+              <Redo2 className="w-4 h-4" />
+              {tTools('textRedo')}
             </Button>
           </div>
 
           {replacementDiagnostics?.overflowDetected && (
-            <div className="rounded-md border border-amber-200 bg-amber-50 p-3" role="status">
-              <p className="text-sm text-amber-900">{tTools('overflowAppliedWarning')}</p>
+            <div className="rounded-[var(--radius-md)] border border-amber-500/20 bg-amber-500/10 p-3" role="status">
+              <p className="text-sm text-amber-800 dark:text-amber-300">{tTools('overflowAppliedWarning')}</p>
             </div>
           )}
 
           {replacementDiagnostics?.usedFallbackFont && (
-            <div className="rounded-md border border-amber-200 bg-amber-50 p-3" role="status">
-              <p className="text-sm text-amber-900">{tTools('fallbackFontWarning')}</p>
+            <div className="rounded-[var(--radius-md)] border border-amber-500/20 bg-amber-500/10 p-3" role="status">
+              <p className="text-sm text-amber-800 dark:text-amber-300">{tTools('fallbackFontWarning')}</p>
             </div>
           )}
 
           {replacementDiagnostics?.hasDigitalSignatures && (
-            <div className="rounded-md border border-red-200 bg-red-50 p-3" role="alert">
-              <p className="text-sm font-medium text-red-800">{tTools('signatureInvalidatedWarning')}</p>
+            <div className="rounded-[var(--radius-md)] border border-red-500/20 bg-red-500/10 p-3" role="alert">
+              <p className="text-sm font-medium text-red-700 dark:text-red-400">{tTools('signatureInvalidatedWarning')}</p>
             </div>
           )}
 
           {/* PDF Viewer iframe */}
-          <div className="relative border border-[hsl(var(--color-border))] rounded-[var(--radius-md)] overflow-hidden bg-gray-100">
+          <div className="relative border border-[hsl(var(--color-border))] rounded-[var(--radius-md)] overflow-hidden bg-[hsl(var(--color-muted))]">
             <iframe
               ref={iframeRef}
               src={withBasePath(`/pdfjs-annotation-viewer/web/viewer.html?file=${encodeURIComponent(pdfUrl)}`)}
@@ -1348,7 +1351,7 @@ export function LegacyAnnotatorTool({
               onLoad={handleIframeLoad}
             />
             {!isEditorReady && (
-              <div className="absolute inset-0 flex items-center justify-center bg-white/80">
+              <div className="absolute inset-0 flex items-center justify-center bg-[hsl(var(--color-background)/0.8)]">
                 <div className="text-center">
                   <div className="animate-spin rounded-full h-8 w-8 border-b-2 border-[hsl(var(--color-primary))] mx-auto mb-2"></div>
                   <p className="text-sm text-[hsl(var(--color-muted-foreground))]">{t('status.loading') || 'Loading...'}</p>
@@ -1356,8 +1359,8 @@ export function LegacyAnnotatorTool({
               </div>
             )}
             {isTextReplacing && (
-              <div className="absolute inset-0 z-20 flex items-center justify-center bg-white/70">
-                <div className="rounded-lg bg-white px-5 py-4 text-center shadow-lg">
+              <div className="absolute inset-0 z-20 flex items-center justify-center bg-[hsl(var(--color-background)/0.7)]">
+                <div className="rounded-lg bg-[hsl(var(--color-card))] border border-[hsl(var(--color-border))] px-5 py-4 text-center shadow-sm">
                   <div className="mx-auto mb-2 h-8 w-8 animate-spin rounded-full border-b-2 border-[hsl(var(--color-primary))]" />
                   <p className="text-sm font-medium">Updating PDF text…</p>
                 </div>

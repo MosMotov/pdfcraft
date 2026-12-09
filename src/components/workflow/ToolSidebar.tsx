@@ -45,6 +45,7 @@ export function ToolSidebar({
     onToggleCollapse,
 }: ToolSidebarProps) {
     const tWorkflow = useTranslations('workflow');
+    const tHome = useTranslations('home.categories');
     const locale = useLocale() as Locale;
 
     const [searchQuery, setSearchQuery] = useState('');
@@ -220,15 +221,15 @@ export function ToolSidebar({
         ];
 
         const categoryNames: Record<string, string> = {
-            'input': tWorkflow('inputCategory') || (locale === 'zh' ? '输入源' : 'Input Sources'),
-            'flow-control': tWorkflow('flowControl') || (locale === 'zh' ? '流程控制' : 'Flow Control'),
-            'organize-manage': locale === 'zh' ? '文档组织' : 'Organize & Manage',
-            'edit-annotate': locale === 'zh' ? '编辑与标注' : 'Edit & Annotate',
-            'convert-to-pdf': locale === 'zh' ? '转换为 PDF' : 'Convert to PDF',
-            'convert-from-pdf': locale === 'zh' ? '从 PDF 导出' : 'Convert from PDF',
-            'optimize-repair': locale === 'zh' ? '压缩与优化' : 'Optimize & Repair',
-            'secure-pdf': locale === 'zh' ? '安全与隐私' : 'Security & Privacy',
-            'output': tWorkflow('outputCategory') || (locale === 'zh' ? '输出与交付' : 'Output & Export'),
+            'input': tWorkflow('inputCategory') || (locale === 'zh' ? '输入源' : 'Input sources'),
+            'flow-control': tWorkflow('flowControl') || (locale === 'zh' ? '流程控制' : 'Flow control'),
+            'organize-manage': tHome('organizeManage'),
+            'edit-annotate': tHome('editAnnotate'),
+            'convert-to-pdf': tHome('convertToPdf'),
+            'convert-from-pdf': tHome('convertFromPdf'),
+            'optimize-repair': tHome('optimizeRepair'),
+            'secure-pdf': tHome('securePdf'),
+            'output': tWorkflow('outputCategory') || (locale === 'zh' ? '输出与交付' : 'Output & export'),
         };
 
         const categoryIcons: Record<string, string> = {
@@ -432,7 +433,7 @@ export function ToolSidebar({
                     className="p-2 rounded-lg hover:bg-[hsl(var(--color-muted))] transition-colors mb-2"
                     title={tWorkflow('toolbox') || 'Toolbox'}
                 >
-                    <PanelLeftOpen className="w-5 h-5 text-[hsl(var(--color-primary))]" />
+                    <PanelLeftOpen className="w-4 h-4 text-[hsl(var(--color-muted-foreground))]" />
                 </button>
                 <div className="w-8 h-px bg-[hsl(var(--color-border))] mb-2" />
                 {/* Show category icons when collapsed */}
@@ -458,7 +459,7 @@ export function ToolSidebar({
             {/* Header */}
             <div className="p-4 border-b border-[hsl(var(--color-border))] flex items-center justify-between">
                 <div>
-                    <h2 className="text-lg font-semibold text-[hsl(var(--color-foreground))]">
+                    <h2 className="text-lg font-medium text-[hsl(var(--color-foreground))]">
                         {tWorkflow('toolbox') || 'Tool Box'}
                     </h2>
                     <p className="text-xs text-[hsl(var(--color-muted-foreground))] mt-1">
@@ -499,18 +500,18 @@ export function ToolSidebar({
                             {/* Category Header */}
                             <button
                                 onClick={() => toggleCategory(category.id)}
-                                className="w-full flex items-center gap-2 px-4 py-3 text-left hover:bg-[hsl(var(--color-muted)/0.5)] transition-colors"
+                                className="w-full h-10 flex items-center gap-2 px-4 text-left hover:bg-[hsl(var(--color-muted))] transition-colors"
                             >
                                 {isExpanded ? (
                                     <ChevronDown className="w-4 h-4 text-[hsl(var(--color-muted-foreground))]" />
                                 ) : (
                                     <ChevronRight className="w-4 h-4 text-[hsl(var(--color-muted-foreground))]" />
                                 )}
-                                <CategoryIcon className="w-4 h-4 text-[hsl(var(--color-primary))]" />
+                                <CategoryIcon className="w-4 h-4 text-[hsl(var(--color-muted-foreground))]" />
                                 <span className="text-sm font-medium text-[hsl(var(--color-foreground))]">
                                     {category.name}
                                 </span>
-                                <span className="ml-auto text-xs text-[hsl(var(--color-muted-foreground))]">
+                                <span className="ml-auto text-xs font-mono tabular-nums text-[hsl(var(--color-muted-foreground))]">
                                     {category.tools.length}
                                 </span>
                             </button>
@@ -533,9 +534,9 @@ export function ToolSidebar({
                                                 onPointerDown={(e) => handlePointerDown(e, tool)}
                                                 onDoubleClick={() => handleDoubleClick(tool)}
                                                 title={`${toolName} \u2014 ${hint}`}
-                                                className="flex items-center gap-2 px-4 py-2 mx-2 rounded-md cursor-grab hover:bg-[hsl(var(--color-muted))] active:cursor-grabbing transition-colors group select-none"
+                                                className="flex items-center gap-2 h-8 px-2 mx-2 rounded-lg cursor-grab hover:bg-[hsl(var(--color-muted))] active:cursor-grabbing transition-colors group select-none"
                                             >
-                                                <GripVertical className="w-3 h-3 text-[hsl(var(--color-muted-foreground))] opacity-0 group-hover:opacity-100 transition-opacity" />
+                                                <GripVertical className="w-4 h-4 text-[hsl(var(--color-muted-foreground))] opacity-0 group-hover:opacity-100 transition-opacity" />
                                                 <ToolIcon className="w-4 h-4 text-[hsl(var(--color-muted-foreground))]" />
                                                 <span className="text-sm text-[hsl(var(--color-foreground))] truncate flex-1">
                                                     {toolName}

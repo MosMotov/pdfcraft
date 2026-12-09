@@ -6,6 +6,7 @@ import { FileUploader } from '../FileUploader';
 import { Button } from '@/components/ui/Button';
 import { Card } from '@/components/ui/Card';
 import { LegacyAnnotatorTool } from './LegacyAnnotatorTool';
+import { PenLine, Type } from 'lucide-react';
 
 export interface EditPDFToolProps {
   className?: string;
@@ -179,29 +180,29 @@ export function EditPDFTool({ className = '' }: EditPDFToolProps) {
       {!file && (
         <div className="space-y-4">
           <div className="flex items-center justify-center">
-            <div className="flex items-center rounded-lg bg-gray-100 dark:bg-gray-700/60 p-1 border border-gray-200 dark:border-gray-600 text-xs font-medium">
+            <div className="flex items-center rounded-lg bg-[hsl(var(--color-muted))] p-1 border border-[hsl(var(--color-border))] text-xs font-medium">
               <button
                 type="button"
                 onClick={() => setEditMode('direct')}
-                className={`flex items-center gap-1.5 px-3 py-1.5 rounded-md transition-all ${
+                className={`flex items-center gap-1.5 px-3 py-1.5 rounded-md transition-colors ${
                   editMode === 'direct'
-                    ? 'bg-blue-600 text-white shadow-sm font-semibold'
-                    : 'text-gray-600 dark:text-gray-300 hover:text-blue-600'
+                    ? 'bg-[hsl(var(--color-card))] text-[hsl(var(--color-foreground))] shadow-sm'
+                    : 'text-[hsl(var(--color-muted-foreground))] hover:text-[hsl(var(--color-foreground))]'
                 }`}
               >
-                <span>✦</span>
+                <Type className="w-4 h-4" />
                 <span>{locale === 'zh' ? '直接编辑正文与图片' : 'Direct Content Edit'}</span>
               </button>
               <button
                 type="button"
                 onClick={() => setEditMode('annotator')}
-                className={`flex items-center gap-1.5 px-3 py-1.5 rounded-md transition-all ${
+                className={`flex items-center gap-1.5 px-3 py-1.5 rounded-md transition-colors ${
                   editMode === 'annotator'
-                    ? 'bg-blue-600 text-white shadow-sm font-semibold'
-                    : 'text-gray-600 dark:text-gray-300 hover:text-blue-600'
+                    ? 'bg-[hsl(var(--color-card))] text-[hsl(var(--color-foreground))] shadow-sm'
+                    : 'text-[hsl(var(--color-muted-foreground))] hover:text-[hsl(var(--color-foreground))]'
                 }`}
               >
-                <span>✎</span>
+                <PenLine className="w-4 h-4" />
                 <span>{locale === 'zh' ? '经典批注与涂鸦' : 'Classic Annotator'}</span>
               </button>
             </div>
@@ -221,7 +222,7 @@ export function EditPDFTool({ className = '' }: EditPDFToolProps) {
 
       {error && (
         <div
-          className="p-4 rounded-[var(--radius-md)] bg-red-50 border border-red-200 text-red-700"
+          className="p-4 rounded-[var(--radius-md)] bg-red-500/10 border border-red-500/20 text-red-700 dark:text-red-400"
           role="alert"
         >
           <p className="text-sm">{error}</p>
@@ -231,7 +232,7 @@ export function EditPDFTool({ className = '' }: EditPDFToolProps) {
       {file && (
         <div className="space-y-4">
           {/* File summary & mode switcher */}
-          <Card variant="outlined" size="sm" className="bg-white/80 dark:bg-gray-800/80 backdrop-blur">
+          <Card variant="outlined" size="sm">
             <div className="flex flex-wrap items-center justify-between gap-3">
               <div className="flex items-center gap-3">
                 <svg className="w-8 h-8 text-red-500 flex-shrink-0" viewBox="0 0 24 24" fill="currentColor">
@@ -242,36 +243,36 @@ export function EditPDFTool({ className = '' }: EditPDFToolProps) {
                   <p className="text-sm font-medium text-[hsl(var(--color-foreground))] truncate max-w-[240px] sm:max-w-md">
                     {file.name}
                   </p>
-                  <p className="text-xs text-[hsl(var(--color-muted-foreground))]">
+                  <p className="slug">
                     {(file.size / (1024 * 1024)).toFixed(2)} MB
                   </p>
                 </div>
               </div>
 
               {/* Mode switch pills */}
-              <div className="flex items-center rounded-lg bg-gray-100 dark:bg-gray-700/60 p-1 border border-gray-200 dark:border-gray-600 text-xs font-medium">
+              <div className="flex items-center rounded-lg bg-[hsl(var(--color-muted))] p-1 border border-[hsl(var(--color-border))] text-xs font-medium">
                 <button
                   type="button"
                   onClick={() => setEditMode('direct')}
-                  className={`flex items-center gap-1.5 px-3 py-1.5 rounded-md transition-all ${
+                  className={`flex items-center gap-1.5 px-3 py-1.5 rounded-md transition-colors ${
                     editMode === 'direct'
-                      ? 'bg-blue-600 text-white shadow-sm font-semibold'
-                      : 'text-gray-600 dark:text-gray-300 hover:text-blue-600'
+                      ? 'bg-[hsl(var(--color-card))] text-[hsl(var(--color-foreground))] shadow-sm'
+                      : 'text-[hsl(var(--color-muted-foreground))] hover:text-[hsl(var(--color-foreground))]'
                   }`}
                 >
-                  <span>✦</span>
+                  <Type className="w-4 h-4" />
                   <span>{locale === 'zh' ? '直接编辑正文与图片' : 'Direct Content Edit'}</span>
                 </button>
                 <button
                   type="button"
                   onClick={() => setEditMode('annotator')}
-                  className={`flex items-center gap-1.5 px-3 py-1.5 rounded-md transition-all ${
+                  className={`flex items-center gap-1.5 px-3 py-1.5 rounded-md transition-colors ${
                     editMode === 'annotator'
-                      ? 'bg-blue-600 text-white shadow-sm font-semibold'
-                      : 'text-gray-600 dark:text-gray-300 hover:text-blue-600'
+                      ? 'bg-[hsl(var(--color-card))] text-[hsl(var(--color-foreground))] shadow-sm'
+                      : 'text-[hsl(var(--color-muted-foreground))] hover:text-[hsl(var(--color-foreground))]'
                   }`}
                 >
-                  <span>✎</span>
+                  <PenLine className="w-4 h-4" />
                   <span>{locale === 'zh' ? '经典批注与涂鸦' : 'Classic Annotator'}</span>
                 </button>
               </div>
@@ -283,8 +284,8 @@ export function EditPDFTool({ className = '' }: EditPDFToolProps) {
           </Card>
 
           {savedNotice && (
-            <div className="rounded-md border border-green-200 bg-green-50 dark:bg-green-950/30 dark:border-green-800 p-3">
-              <p className="text-sm text-green-800 dark:text-green-300 font-medium">{savedNotice}</p>
+            <div className="rounded-[var(--radius-md)] border border-green-500/20 bg-green-500/10 p-3">
+              <p className="text-sm text-green-700 dark:text-green-400 font-medium">{savedNotice}</p>
             </div>
           )}
 
@@ -301,10 +302,10 @@ export function EditPDFTool({ className = '' }: EditPDFToolProps) {
                 onLoad={handleIframeLoad}
               />
               {!isEditorReady && (
-                <div className="absolute inset-0 flex items-center justify-center bg-white/80 dark:bg-gray-950/80 z-10 backdrop-blur-md">
-                  <div className="text-center p-6 rounded-2xl bg-white dark:bg-gray-900 border border-[hsl(var(--color-border))] shadow-lg">
-                    <div className="animate-spin rounded-full h-9 w-9 border-2 border-blue-600 border-t-transparent mx-auto mb-3"></div>
-                    <p className="text-sm font-semibold text-[hsl(var(--color-foreground))]">
+                <div className="absolute inset-0 flex items-center justify-center bg-[hsl(var(--color-background)/0.8)] z-10">
+                  <div className="text-center p-6 rounded-xl bg-[hsl(var(--color-card))] border border-[hsl(var(--color-border))] shadow-sm">
+                    <div className="animate-spin rounded-full h-8 w-8 border-2 border-[hsl(var(--color-primary))] border-t-transparent mx-auto mb-3"></div>
+                    <p className="text-sm font-medium text-[hsl(var(--color-foreground))]">
                       {t('status.loading') || 'Loading...'}
                     </p>
                   </div>

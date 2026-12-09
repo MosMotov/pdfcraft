@@ -101,10 +101,10 @@ export default function FAQPageClient({ locale }: FAQPageClientProps) {
 
       <main className="flex-1">
         {/* Hero Section */}
-        <section className="bg-[hsl(var(--color-muted)/0.3)] pt-20 pb-12">
+        <section className="pt-28 pb-8 md:pt-36">
           <div className="container mx-auto px-4">
-            <div className="max-w-3xl mx-auto text-center">
-              <h1 className="text-3xl md:text-4xl font-bold text-[hsl(var(--color-foreground))] mb-4">
+            <div className="max-w-3xl mx-auto">
+              <h1 className="font-display text-[40px] md:text-[52px] leading-[1.08] text-[hsl(var(--color-foreground))] mb-4">
                 {t('title')}
               </h1>
               <p className="text-[hsl(var(--color-muted-foreground))] mb-8">
@@ -166,7 +166,7 @@ export default function FAQPageClient({ locale }: FAQPageClientProps) {
                         aria-expanded={expandedItems.has(index)}
                       >
                         <div className="flex-1">
-                          <span className="text-xs text-[hsl(var(--color-primary))] font-medium mb-1 block">
+                          <span className="slug mb-1 block">
                             {faq.categoryLabel}
                           </span>
                           <span className="font-medium text-[hsl(var(--color-foreground))]">
@@ -201,10 +201,10 @@ export default function FAQPageClient({ locale }: FAQPageClientProps) {
         </section>
 
         {/* Contact CTA */}
-        <section className="py-12 bg-[hsl(var(--color-muted)/0.3)]">
+        <section className="py-12 border-t border-[hsl(var(--color-border))]">
           <div className="container mx-auto px-4">
-            <div className="max-w-2xl mx-auto text-center">
-              <h2 className="text-2xl font-bold text-[hsl(var(--color-foreground))] mb-4">
+            <div className="max-w-3xl mx-auto">
+              <h2 className="text-2xl font-medium text-[hsl(var(--color-foreground))] mb-4">
                 {t('cta.title')}
               </h2>
               <p className="text-[hsl(var(--color-muted-foreground))] mb-6">
@@ -213,7 +213,7 @@ export default function FAQPageClient({ locale }: FAQPageClientProps) {
               <Link href={`/${locale}/contact`}>
                 <Button variant="primary">
                   {t('cta.button')}
-                  <ArrowRight className="ml-2 h-4 w-4" />
+                  <ArrowRight className="h-4 w-4 rtl:-scale-x-100" />
                 </Button>
               </Link>
             </div>

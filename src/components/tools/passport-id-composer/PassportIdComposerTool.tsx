@@ -9,7 +9,7 @@ import { Button } from '@/components/ui/Button';
 import { Card } from '@/components/ui/Card';
 import { composePassportId, type PassportIdOptions } from '@/lib/pdf/processors/passport-id-composer';
 import type { ProcessOutput } from '@/types/pdf';
-import { Shield, Sparkles, Layers, Sliders } from 'lucide-react';
+import { Shield, Loader2, Layers, Sliders } from 'lucide-react';
 
 export interface PassportIdComposerToolProps {
   className?: string;
@@ -109,10 +109,10 @@ export function PassportIdComposerTool({ className = '' }: PassportIdComposerToo
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8">
           {/* Files display & visual effect */}
           <div className="lg:col-span-8 space-y-4">
-            <Card variant="outlined" className="p-6 bg-zinc-50 dark:bg-zinc-950/40 relative overflow-hidden rounded-[2rem] min-h-[380px] flex flex-col justify-between border-2 border-dashed">
-              <div className="flex items-center justify-between pb-3 border-b border-zinc-200 dark:border-zinc-800">
-                <span className="text-xs font-bold text-zinc-500 flex items-center gap-1.5">
-                  <Layers className="w-4 h-4 text-primary" />
+            <Card variant="outlined" className="p-6 bg-[hsl(var(--color-muted))] relative overflow-hidden rounded-2xl min-h-[380px] flex flex-col justify-between">
+              <div className="flex items-center justify-between pb-3 border-b border-[hsl(var(--color-border))]">
+                <span className="text-xs font-medium text-[hsl(var(--color-muted-foreground))] flex items-center gap-1.5">
+                  <Layers className="w-4 h-4" />
                   {t('passportIdComposer.layersCountLabel', { count: files.length })}
                 </span>
                 <Button variant="ghost" size="sm" onClick={handleClear} disabled={status === 'processing'}>
@@ -120,24 +120,23 @@ export function PassportIdComposerTool({ className = '' }: PassportIdComposerToo
                 </Button>
               </div>
 
-              {/* Replica scan animation effect */}
+              {/* Front and back cards */}
               <div className="flex-1 flex flex-col md:flex-row gap-6 items-center justify-center p-6 relative">
                 {status === 'processing' && (
-                  <div className="absolute inset-0 bg-primary/5 pointer-events-none flex flex-col items-center justify-center animate-pulse">
-                    <div className="w-full h-1.5 bg-gradient-to-r from-transparent via-primary to-transparent absolute top-0 animate-[bounce_3s_infinite]" />
-                    <Sparkles className="w-12 h-12 text-primary animate-spin" />
+                  <div className="absolute inset-0 bg-[hsl(var(--color-muted)/0.6)] pointer-events-none flex flex-col items-center justify-center">
+                    <Loader2 className="w-6 h-6 text-[hsl(var(--color-muted-foreground))] animate-spin" />
                   </div>
                 )}
 
                 {files.map((f, idx) => (
-                  <div key={idx} className="w-48 h-32 bg-white dark:bg-zinc-900 border-2 border-zinc-200 dark:border-zinc-800 rounded-xl shadow-lg flex flex-col items-center justify-center p-4 relative group overflow-hidden">
-                    <div className="absolute top-2 left-2 text-[10px] font-black text-zinc-400 bg-zinc-100 dark:bg-zinc-800 px-1.5 py-0.5 rounded">
+                  <div key={idx} className="w-48 h-32 bg-[hsl(var(--color-card))] border-2 border-[hsl(var(--color-border))] rounded-xl shadow-sm flex flex-col items-center justify-center p-4 relative group overflow-hidden">
+                    <div className="absolute top-2 left-2 text-[10px] font-medium text-[hsl(var(--color-muted-foreground))] bg-[hsl(var(--color-muted))] px-1.5 py-0.5 rounded">
                       {idx === 0 ? t('passportIdComposer.frontLabel') : t('passportIdComposer.backLabel')}
                     </div>
-                    <span className="text-xs font-semibold truncate max-w-full text-center mt-4">
+                    <span className="text-xs font-medium truncate max-w-full text-center mt-4">
                       {f.name}
                     </span>
-                    <span className="text-[10px] text-zinc-400 mt-1">
+                    <span className="slug mt-1">
                       {(f.size / 1024).toFixed(1)} KB
                     </span>
                   </div>
@@ -148,17 +147,17 @@ export function PassportIdComposerTool({ className = '' }: PassportIdComposerToo
 
           {/* Options side panel */}
           <div className="lg:col-span-4 space-y-6">
-            <Card variant="default" className="p-6 bg-white/40 dark:bg-black/30 backdrop-blur-md border border-zinc-200/50 dark:border-zinc-850 rounded-[2rem] shadow-xl flex flex-col justify-between min-h-[380px]">
+            <Card variant="default" className="p-6 rounded-2xl flex flex-col justify-between min-h-[380px]">
               <div className="space-y-6">
-                <div className="border-b border-zinc-150 dark:border-zinc-800 pb-3 flex items-center gap-2">
-                  <Sliders className="w-5 h-5 text-primary" />
-                  <h3 className="text-sm font-black text-zinc-800 dark:text-zinc-200">{t('passportIdComposer.optionsTitle')}</h3>
+                <div className="border-b border-[hsl(var(--color-border))] pb-3 flex items-center gap-2">
+                  <Sliders className="w-4 h-4 text-[hsl(var(--color-muted-foreground))]" />
+                  <h3 className="text-sm font-medium text-[hsl(var(--color-foreground))]">{t('passportIdComposer.optionsTitle')}</h3>
                 </div>
 
                 <div className="space-y-4">
                   <div className="space-y-1.5">
-                    <label className="text-xs font-bold text-zinc-500 flex items-center gap-1.5">
-                      <Shield className="w-4 h-4 text-primary" />
+                    <label className="text-xs font-medium text-[hsl(var(--color-muted-foreground))] flex items-center gap-1.5">
+                      <Shield className="w-4 h-4" />
                       {t('passportIdComposer.watermarkLabel')}
                     </label>
                     <input
@@ -166,37 +165,37 @@ export function PassportIdComposerTool({ className = '' }: PassportIdComposerToo
                       value={watermark}
                       onChange={(e) => setWatermark(e.target.value)}
                       placeholder={t('passportIdComposer.watermarkPlaceholder')}
-                      className="w-full text-xs bg-white dark:bg-zinc-950 border border-zinc-200 dark:border-zinc-800 rounded-xl p-3 focus:outline-none focus:ring-1 focus:ring-primary"
+                      className="w-full text-xs bg-[hsl(var(--color-background))] border border-[hsl(var(--color-border))] rounded-lg p-3 focus:outline-none focus:ring-1 focus:ring-primary"
                     />
                   </div>
 
                   <div className="space-y-1.5">
-                    <label className="text-xs font-bold text-zinc-500">{t('passportIdComposer.idCardHeightLabel')}</label>
+                    <label className="text-xs font-medium text-[hsl(var(--color-muted-foreground))]">{t('passportIdComposer.idCardHeightLabel')}</label>
                     <input
                       type="number"
                       value={idCardHeight}
                       onChange={(e) => setIdCardHeight(parseFloat(e.target.value) || 153)}
-                      className="w-full text-xs bg-white dark:bg-zinc-950 border border-zinc-200 dark:border-zinc-800 rounded-xl p-3"
+                      className="w-full text-xs bg-[hsl(var(--color-background))] border border-[hsl(var(--color-border))] rounded-lg p-3"
                     />
                   </div>
                 </div>
               </div>
 
-              <div className="pt-6 border-t border-zinc-150 dark:border-zinc-800 mt-6">
+              <div className="pt-6 border-t border-[hsl(var(--color-border))] mt-6">
                 {status === 'complete' && resultBlob ? (
                   <DownloadButton
                     file={resultBlob}
                     filename="passport_id_composite.pdf"
                     variant="primary"
                     size="lg"
-                    className="w-full py-4 font-bold shadow-lg shadow-primary/25 rounded-2xl"
+                    className="w-full py-4 font-medium"
                     showFileSize
                   />
                 ) : (
                   <Button
                     variant="primary"
                     size="lg"
-                    className="w-full py-4 font-bold rounded-2xl"
+                    className="w-full py-4 font-medium"
                     onClick={handleCompose}
                     disabled={status === 'processing'}
                   >

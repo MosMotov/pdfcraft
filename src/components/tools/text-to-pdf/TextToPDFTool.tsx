@@ -7,6 +7,7 @@ import { ProcessingProgress, ProcessingStatus } from '../ProcessingProgress';
 import { DownloadButton } from '../DownloadButton';
 import { Button } from '@/components/ui/Button';
 import { Card } from '@/components/ui/Card';
+import { FileText } from 'lucide-react';
 import { 
   textToPDF, 
   AVAILABLE_FONTS,
@@ -166,11 +167,11 @@ export function TextToPDFTool({ className = '' }: TextToPDFToolProps) {
       {/* Mode Selector */}
       <div className="flex gap-2">
         <button type="button" onClick={() => setInputMode('upload')}
-          className={`px-4 py-2 rounded-[var(--radius-md)] text-sm font-medium transition-colors ${inputMode === 'upload' ? 'bg-[hsl(var(--color-primary))] text-white' : 'bg-[hsl(var(--color-muted))] text-[hsl(var(--color-muted-foreground))] hover:bg-[hsl(var(--color-muted)/0.8)]'}`}>
+          className={`px-4 py-2 rounded-[var(--radius-md)] text-sm font-medium transition-colors ${inputMode === 'upload' ? 'bg-[hsl(var(--color-primary))] text-[hsl(var(--color-primary-foreground))]' : 'bg-[hsl(var(--color-muted))] text-[hsl(var(--color-muted-foreground))] hover:bg-[hsl(var(--color-muted)/0.8)]'}`}>
           {tTools('txtToPdf.modeUpload') || 'Upload Files'}
         </button>
         <button type="button" onClick={() => setInputMode('text')}
-          className={`px-4 py-2 rounded-[var(--radius-md)] text-sm font-medium transition-colors ${inputMode === 'text' ? 'bg-[hsl(var(--color-primary))] text-white' : 'bg-[hsl(var(--color-muted))] text-[hsl(var(--color-muted-foreground))] hover:bg-[hsl(var(--color-muted)/0.8)]'}`}>
+          className={`px-4 py-2 rounded-[var(--radius-md)] text-sm font-medium transition-colors ${inputMode === 'text' ? 'bg-[hsl(var(--color-primary))] text-[hsl(var(--color-primary-foreground))]' : 'bg-[hsl(var(--color-muted))] text-[hsl(var(--color-muted-foreground))] hover:bg-[hsl(var(--color-muted)/0.8)]'}`}>
           {tTools('txtToPdf.modeText') || 'Enter Text'}
         </button>
       </div>
@@ -191,13 +192,10 @@ export function TextToPDFTool({ className = '' }: TextToPDFToolProps) {
               <ul className="space-y-2" role="list">
                 {files.map((file) => (
                   <li key={file.id} className="flex items-center gap-3 p-3 rounded-[var(--radius-md)] border border-[hsl(var(--color-border))] bg-[hsl(var(--color-card))]">
-                    <svg className="w-8 h-8 text-blue-500 flex-shrink-0" viewBox="0 0 24 24" fill="currentColor">
-                      <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6z" />
-                      <path d="M14 2v6h6" fill="white" />
-                    </svg>
+                    <FileText className="w-4 h-4 text-[hsl(var(--color-muted-foreground))] flex-shrink-0" />
                     <div className="flex-1 min-w-0">
                       <p className="text-sm font-medium truncate">{file.file.name}</p>
-                      <p className="text-xs text-[hsl(var(--color-muted-foreground))]">{formatSize(file.file.size)}</p>
+                      <p className="slug">{formatSize(file.file.size)}</p>
                     </div>
                     <button type="button" onClick={() => handleRemoveFile(file.id)} disabled={isProcessing}
                       className="flex-shrink-0 p-1 rounded hover:bg-red-100 text-[hsl(var(--color-muted-foreground))] hover:text-red-600 disabled:opacity-30">
@@ -324,7 +322,7 @@ export function TextToPDFTool({ className = '' }: TextToPDFToolProps) {
 
       {status === 'complete' && result && (
         <div className="p-4 rounded-[var(--radius-md)] bg-green-50 border border-green-200 text-green-700" role="status">
-          <p className="text-sm font-medium">{tTools('txtToPdf.successMessage') || 'Text converted to PDF successfully!'}</p>
+          <p className="text-sm font-medium">{tTools('txtToPdf.successMessage') || 'Text converted to PDF'}</p>
         </div>
       )}
     </div>

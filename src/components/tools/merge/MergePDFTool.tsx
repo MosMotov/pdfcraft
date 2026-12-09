@@ -53,7 +53,7 @@ function FileThumbnail({ file }: { file: File }) {
 
   if (category === 'image') {
     return (
-      <div className="flex-shrink-0 w-8 h-8 rounded bg-blue-50 dark:bg-blue-950/40 border border-blue-200 dark:border-blue-800 text-blue-600 dark:text-blue-400 flex items-center justify-center">
+      <div className="flex-shrink-0 w-8 h-8 rounded bg-[hsl(var(--color-muted))] border border-[hsl(var(--color-border))] text-[hsl(var(--color-muted-foreground))] flex items-center justify-center">
         <ImageIcon className="w-4 h-4" />
       </div>
     );
@@ -61,7 +61,7 @@ function FileThumbnail({ file }: { file: File }) {
 
   if (category === 'text') {
     return (
-      <div className="flex-shrink-0 w-8 h-8 rounded bg-emerald-50 dark:bg-emerald-950/40 border border-emerald-200 dark:border-emerald-800 text-emerald-600 dark:text-emerald-400 flex items-center justify-center">
+      <div className="flex-shrink-0 w-8 h-8 rounded bg-[hsl(var(--color-muted))] border border-[hsl(var(--color-border))] text-[hsl(var(--color-muted-foreground))] flex items-center justify-center">
         <FileText className="w-4 h-4" />
       </div>
     );
@@ -69,7 +69,7 @@ function FileThumbnail({ file }: { file: File }) {
 
   if (category === 'word') {
     return (
-      <div className="flex-shrink-0 w-8 h-8 rounded bg-indigo-50 dark:bg-indigo-950/40 border border-indigo-200 dark:border-indigo-800 text-indigo-600 dark:text-indigo-400 flex items-center justify-center">
+      <div className="flex-shrink-0 w-8 h-8 rounded bg-[hsl(var(--color-muted))] border border-[hsl(var(--color-border))] text-[hsl(var(--color-muted-foreground))] flex items-center justify-center">
         <FileText className="w-4 h-4" />
       </div>
     );
@@ -77,7 +77,7 @@ function FileThumbnail({ file }: { file: File }) {
 
   if (category === 'excel') {
     return (
-      <div className="flex-shrink-0 w-8 h-8 rounded bg-teal-50 dark:bg-teal-950/40 border border-teal-200 dark:border-teal-800 text-teal-600 dark:text-teal-400 flex items-center justify-center">
+      <div className="flex-shrink-0 w-8 h-8 rounded bg-[hsl(var(--color-muted))] border border-[hsl(var(--color-border))] text-[hsl(var(--color-muted-foreground))] flex items-center justify-center">
         <FileSpreadsheet className="w-4 h-4" />
       </div>
     );
@@ -85,7 +85,7 @@ function FileThumbnail({ file }: { file: File }) {
 
   if (category === 'powerpoint') {
     return (
-      <div className="flex-shrink-0 w-8 h-8 rounded bg-orange-50 dark:bg-orange-950/40 border border-orange-200 dark:border-orange-800 text-orange-600 dark:text-orange-400 flex items-center justify-center">
+      <div className="flex-shrink-0 w-8 h-8 rounded bg-[hsl(var(--color-muted))] border border-[hsl(var(--color-border))] text-[hsl(var(--color-muted-foreground))] flex items-center justify-center">
         <Presentation className="w-4 h-4" />
       </div>
     );
@@ -412,7 +412,7 @@ export function MergePDFTool({ className = '' }: MergePDFToolProps) {
                 onDragEnd={handleDragEnd}
                 className={`
                   flex items-center gap-3 p-3 rounded-[var(--radius-md)] border
-                  transition-all duration-200
+                  transition duration-200
                   ${draggedIndex === index ? 'opacity-50 border-dashed' : ''}
                   ${dragOverIndex === index ? 'border-[hsl(var(--color-primary))] bg-[hsl(var(--color-primary)/0.05)]' : 'border-[hsl(var(--color-border))]'}
                   ${!isProcessing ? 'cursor-grab hover:bg-[hsl(var(--color-muted)/0.5)]' : ''}
@@ -450,44 +450,16 @@ export function MergePDFTool({ className = '' }: MergePDFToolProps) {
                     {(() => {
                       const cat = getFileTypeCategory(file.file);
                       const fileExt = file.file.name.split('.').pop()?.toUpperCase() || '';
-                      if (cat === 'image') {
-                        return (
-                          <span className="flex-shrink-0 text-[10px] font-semibold px-1.5 py-0.2 rounded bg-blue-100 dark:bg-blue-900/50 text-blue-700 dark:text-blue-300">
-                            IMAGE
-                          </span>
-                        );
-                      }
-                      if (cat === 'text') {
-                        return (
-                          <span className="flex-shrink-0 text-[10px] font-semibold px-1.5 py-0.2 rounded bg-emerald-100 dark:bg-emerald-900/50 text-emerald-700 dark:text-emerald-300">
-                            TEXT
-                          </span>
-                        );
-                      }
-                      if (cat === 'word') {
-                        return (
-                          <span className="flex-shrink-0 text-[10px] font-semibold px-1.5 py-0.2 rounded bg-indigo-100 dark:bg-indigo-900/50 text-indigo-700 dark:text-indigo-300">
-                            {fileExt || 'DOC'}
-                          </span>
-                        );
-                      }
-                      if (cat === 'excel') {
-                        return (
-                          <span className="flex-shrink-0 text-[10px] font-semibold px-1.5 py-0.2 rounded bg-teal-100 dark:bg-teal-900/50 text-teal-700 dark:text-teal-300">
-                            {fileExt || 'XLS'}
-                          </span>
-                        );
-                      }
-                      if (cat === 'powerpoint') {
-                        return (
-                          <span className="flex-shrink-0 text-[10px] font-semibold px-1.5 py-0.2 rounded bg-orange-100 dark:bg-orange-900/50 text-orange-700 dark:text-orange-300">
-                            {fileExt || 'PPT'}
-                          </span>
-                        );
-                      }
+                      const label =
+                        cat === 'image' ? fileExt || 'IMG'
+                        : cat === 'text' ? fileExt || 'TXT'
+                        : cat === 'word' ? fileExt || 'DOC'
+                        : cat === 'excel' ? fileExt || 'XLS'
+                        : cat === 'powerpoint' ? fileExt || 'PPT'
+                        : 'PDF';
                       return (
-                        <span className="flex-shrink-0 text-[10px] font-semibold px-1.5 py-0.2 rounded bg-red-100 dark:bg-red-900/50 text-red-700 dark:text-red-300">
-                          PDF
+                        <span className="flex-shrink-0 text-[10px] font-mono px-1.5 py-0.5 rounded bg-[hsl(var(--color-muted))] text-[hsl(var(--color-muted-foreground))]">
+                          {label}
                         </span>
                       );
                     })()}
@@ -609,7 +581,7 @@ export function MergePDFTool({ className = '' }: MergePDFToolProps) {
           role="status"
         >
           <p className="text-sm font-medium">
-            {tTools('mergePdf.successMessage') || 'PDFs merged successfully! Click the download button to save your file.'}
+            {tTools('mergePdf.successMessage') || 'PDFs merged. Use the download button to save the file.'}
           </p>
         </div>
       )}

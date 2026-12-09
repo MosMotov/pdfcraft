@@ -8,7 +8,6 @@ import {
   PenTool,
   FileX2,
   Trash2,
-  Sparkles,
   BookOpenCheck,
   BookmarkCheck,
 } from 'lucide-react';
@@ -40,7 +39,7 @@ export function EditAnnotateToolOptions({
       return (
         <div className="space-y-4">
           <div className="rounded-xl border border-border/70 bg-card p-4 space-y-3">
-            <label className="text-xs font-semibold text-muted-foreground uppercase tracking-wider block">
+            <label className="text-xs font-medium text-muted-foreground block">
               {isZh ? '文本颜色替换与染色' : 'Text Color Settings'}
             </label>
             <div className="flex items-center justify-between text-xs">
@@ -82,7 +81,7 @@ export function EditAnnotateToolOptions({
               <div className="space-y-1.5 pt-2">
                 <div className="flex justify-between text-xs">
                   <span>{isZh ? '灰度识别阈值' : 'Luminance Threshold'}</span>
-                  <span className="font-semibold text-primary">{threshold}</span>
+                  <span className="font-medium text-primary">{threshold}</span>
                 </div>
                 <input
                   type="range"
@@ -107,7 +106,7 @@ export function EditAnnotateToolOptions({
       return (
         <div className="space-y-4">
           <div className="rounded-xl border border-border/70 bg-card p-4 space-y-3">
-            <label className="text-xs font-semibold text-muted-foreground uppercase tracking-wider block">
+            <label className="text-xs font-medium text-muted-foreground block">
               {isZh ? '背景底色调整' : 'Background Tint'}
             </label>
             <div className="flex items-center justify-between text-xs">
@@ -143,7 +142,7 @@ export function EditAnnotateToolOptions({
             <div className="space-y-1.5 pt-2">
               <div className="flex justify-between text-xs">
                 <span>{isZh ? '底色不透明度' : 'Opacity'}</span>
-                <span className="font-semibold text-primary">{Math.round(opacity * 100)}%</span>
+                <span className="font-medium text-primary">{Math.round(opacity * 100)}%</span>
               </div>
               <input
                 type="range"
@@ -167,7 +166,7 @@ export function EditAnnotateToolOptions({
       return (
         <div className="space-y-4">
           <div className="rounded-xl border border-border/70 bg-card p-4 space-y-3">
-            <label className="text-xs font-semibold text-muted-foreground uppercase tracking-wider block">
+            <label className="text-xs font-medium text-muted-foreground block">
               {isZh ? '交互式带超链接目录生成器' : 'Interactive TOC Generator'}
             </label>
             <div className="space-y-1.5">
@@ -202,7 +201,7 @@ export function EditAnnotateToolOptions({
       return (
         <div className="space-y-4">
           <div className="rounded-xl border border-border/70 bg-card p-4 space-y-3">
-            <label className="text-xs font-semibold text-muted-foreground uppercase tracking-wider block">
+            <label className="text-xs font-medium text-muted-foreground block">
               {isZh ? 'AI 启发式书签大纲自动生成' : 'Automatic Bookmarks Generator'}
             </label>
             <div className="space-y-1.5">
@@ -231,7 +230,7 @@ export function EditAnnotateToolOptions({
             <div className="space-y-1.5 pt-2">
               <div className="flex justify-between text-xs">
                 <span>{isZh ? '最小标题字号判定 (pt)' : 'Min Header Size (pt)'}</span>
-                <span className="font-semibold text-primary">{minFontSize} pt</span>
+                <span className="font-medium text-primary">{minFontSize} pt</span>
               </div>
               <input
                 type="range"
@@ -259,7 +258,7 @@ export function EditAnnotateToolOptions({
       return (
         <div className="space-y-4">
           <div className="rounded-xl border border-border/70 bg-card p-4 space-y-3">
-            <label className="text-xs font-semibold text-muted-foreground uppercase tracking-wider block">
+            <label className="text-xs font-medium text-muted-foreground block">
               {isZh ? '批量条码/二维码注入参数' : 'Barcode Injector'}
             </label>
             <div className="grid grid-cols-3 gap-2">
@@ -331,7 +330,7 @@ export function EditAnnotateToolOptions({
       return (
         <div className="space-y-4">
           <div className="rounded-xl border border-border/70 bg-card p-4 space-y-3">
-            <label className="text-xs font-semibold text-muted-foreground uppercase tracking-wider block">
+            <label className="text-xs font-medium text-muted-foreground block">
               {isZh ? '签名墨迹与印章画质优化' : 'Signature Ink Optimizer'}
             </label>
             <div className="space-y-1.5">
@@ -360,7 +359,7 @@ export function EditAnnotateToolOptions({
             <div className="space-y-1.5 pt-2">
               <div className="flex justify-between text-xs">
                 <span>{isZh ? '背景噪点过滤阈值' : 'Noise Filter Threshold'}</span>
-                <span className="font-semibold text-primary">{threshold}</span>
+                <span className="font-medium text-primary">{threshold}</span>
               </div>
               <input
                 type="range"
@@ -374,7 +373,7 @@ export function EditAnnotateToolOptions({
             <div className="space-y-1.5 pt-2">
               <div className="flex justify-between text-xs">
                 <span>{isZh ? '笔画对比度增益' : 'Contrast Booster'}</span>
-                <span className="font-semibold text-primary">{contrast}x</span>
+                <span className="font-medium text-primary">{contrast}x</span>
               </div>
               <input
                 type="range"
@@ -398,7 +397,7 @@ export function EditAnnotateToolOptions({
       return (
         <div className="space-y-4">
           <div className="rounded-xl border border-border/70 bg-card p-4 space-y-3">
-            <label className="text-xs font-semibold text-muted-foreground uppercase tracking-wider block">
+            <label className="text-xs font-medium text-muted-foreground block">
               {isZh ? '空白页智能检测与移除' : 'Remove Blank Pages'}
             </label>
             <div className="space-y-1.5">
@@ -427,7 +426,7 @@ export function EditAnnotateToolOptions({
             <div className="space-y-1.5 pt-2">
               <div className="flex justify-between text-xs">
                 <span>{isZh ? '空白度敏感度阈值' : 'Blankness Threshold'}</span>
-                <span className="font-semibold text-primary">{threshold}%</span>
+                <span className="font-medium text-primary">{threshold}%</span>
               </div>
               <input
                 type="range"
@@ -453,7 +452,7 @@ export function EditAnnotateToolOptions({
       return (
         <div className="space-y-4">
           <div className="rounded-xl border border-border/70 bg-card p-4 space-y-3">
-            <label className="text-xs font-semibold text-muted-foreground uppercase tracking-wider block">
+            <label className="text-xs font-medium text-muted-foreground block">
               {isZh ? '清除批注与高亮' : 'Remove Annotations'}
             </label>
             <div className="flex items-center justify-between text-xs">
@@ -482,7 +481,7 @@ export function EditAnnotateToolOptions({
       return (
         <div className="space-y-4">
           <div className="rounded-xl border border-border/70 bg-card p-4 space-y-3">
-            <label className="text-xs font-semibold text-muted-foreground uppercase tracking-wider block">
+            <label className="text-xs font-medium text-muted-foreground block">
               {isZh ? 'PDF 编辑与批注选项' : 'PDF Editor & Annotation Settings'}
             </label>
 
@@ -498,9 +497,9 @@ export function EditAnnotateToolOptions({
                     key={m.id}
                     type="button"
                     onClick={() => onChange('editMode', m.id)}
-                    className={`py-2 px-2 rounded-lg border text-center font-medium transition-all ${
+                    className={`py-2 px-2 rounded-lg border text-center font-medium transition ${
                       editMode === m.id
-                        ? 'border-primary bg-primary/10 text-primary font-bold'
+                        ? 'border-primary bg-primary/10 text-primary font-medium'
                         : 'border-border text-muted-foreground hover:bg-muted'
                     }`}
                   >
@@ -524,9 +523,9 @@ export function EditAnnotateToolOptions({
                     key={t.id}
                     type="button"
                     onClick={() => onChange('toolType', t.id)}
-                    className={`py-1.5 rounded-lg border text-center font-medium transition-all ${
+                    className={`py-1.5 rounded-lg border text-center font-medium transition ${
                       toolType === t.id
-                        ? 'border-primary bg-primary/10 text-primary font-bold'
+                        ? 'border-primary bg-primary/10 text-primary font-medium'
                         : 'border-border text-muted-foreground hover:bg-muted'
                     }`}
                   >
@@ -577,7 +576,7 @@ export function EditAnnotateToolOptions({
       return (
         <div className="space-y-4">
           <div className="rounded-xl border border-border/70 bg-card p-4 space-y-3">
-            <label className="text-xs font-semibold text-muted-foreground uppercase tracking-wider block">
+            <label className="text-xs font-medium text-muted-foreground block">
               {isZh ? '电子签名配置参数' : 'Electronic Signature Settings'}
             </label>
 
@@ -595,9 +594,9 @@ export function EditAnnotateToolOptions({
                     key={s.id}
                     type="button"
                     onClick={() => onChange('signType', s.id)}
-                    className={`py-1.5 rounded-lg border text-center font-medium transition-all ${
+                    className={`py-1.5 rounded-lg border text-center font-medium transition ${
                       signType === s.id
-                        ? 'border-primary bg-primary/10 text-primary font-bold'
+                        ? 'border-primary bg-primary/10 text-primary font-medium'
                         : 'border-border text-muted-foreground hover:bg-muted'
                     }`}
                   >
@@ -620,9 +619,9 @@ export function EditAnnotateToolOptions({
                     key={p.id}
                     type="button"
                     onClick={() => onChange('placement', p.id)}
-                    className={`py-1.5 px-1 rounded-lg border text-center font-medium transition-all ${
+                    className={`py-1.5 px-1 rounded-lg border text-center font-medium transition ${
                       placement === p.id
-                        ? 'border-primary bg-primary/10 text-primary font-bold'
+                        ? 'border-primary bg-primary/10 text-primary font-medium'
                         : 'border-border text-muted-foreground hover:bg-muted'
                     }`}
                   >

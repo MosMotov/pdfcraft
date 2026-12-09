@@ -411,16 +411,16 @@ export function ComparePDFsTool({ className = '' }: ComparePDFsToolProps) {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
           {/* File 1 */}
           <div className="space-y-3">
-            <label className="text-sm font-bold text-[hsl(var(--color-foreground))] block">
+            <label className="text-sm font-medium text-[hsl(var(--color-foreground))] block">
               {t('comparePdfs.originalPdfTitle')}
             </label>
             {file1 ? (
-              <Card variant="outlined" className="p-4 flex items-center justify-between border-2 border-[hsl(var(--color-primary)/0.35)] bg-[hsl(var(--color-muted)/0.15)] rounded-2xl">
+              <Card variant="outlined" className="p-4 flex items-center justify-between rounded-2xl">
                 <div className="flex items-center gap-3">
-                  <FileText className="w-10 h-10 text-[hsl(var(--color-primary))]" />
+                  <FileText className="w-8 h-8 text-[hsl(var(--color-muted-foreground))]" strokeWidth={1.5} />
                   <div>
-                    <p className="font-semibold text-sm truncate max-w-[200px]" title={file1.file.name}>{file1.file.name}</p>
-                    <p className="text-xs text-[hsl(var(--color-muted-foreground))]">{file1.pageCount} {t('pdfToCbz.pagesLabel') || 'pages'} • {(file1.file.size / (1024 * 1024)).toFixed(2)} MB</p>
+                    <p className="font-medium text-sm truncate max-w-[200px]" title={file1.file.name}>{file1.file.name}</p>
+                    <p className="slug">{file1.pageCount} {t('pdfToCbz.pagesLabel') || 'pages'} · {(file1.file.size / (1024 * 1024)).toFixed(2)} MB</p>
                   </div>
                 </div>
                 <Button variant="ghost" size="sm" onClick={() => setFile1(null)}>{t('comparePdfs.removeButton')}</Button>
@@ -441,16 +441,16 @@ export function ComparePDFsTool({ className = '' }: ComparePDFsToolProps) {
 
           {/* File 2 */}
           <div className="space-y-3">
-            <label className="text-sm font-bold text-[hsl(var(--color-foreground))] block">
+            <label className="text-sm font-medium text-[hsl(var(--color-foreground))] block">
               {t('comparePdfs.modifiedPdfTitle')}
             </label>
             {file2 ? (
-              <Card variant="outlined" className="p-4 flex items-center justify-between border-2 border-emerald-500/35 bg-emerald-500/5 rounded-2xl">
+              <Card variant="outlined" className="p-4 flex items-center justify-between rounded-2xl">
                 <div className="flex items-center gap-3">
-                  <FileText className="w-10 h-10 text-emerald-500" />
+                  <FileText className="w-8 h-8 text-[hsl(var(--color-muted-foreground))]" strokeWidth={1.5} />
                   <div>
-                    <p className="font-semibold text-sm truncate max-w-[200px]" title={file2.file.name}>{file2.file.name}</p>
-                    <p className="text-xs text-[hsl(var(--color-muted-foreground))]">{file2.pageCount} {t('pdfToCbz.pagesLabel') || 'pages'} • {(file2.file.size / (1024 * 1024)).toFixed(2)} MB</p>
+                    <p className="font-medium text-sm truncate max-w-[200px]" title={file2.file.name}>{file2.file.name}</p>
+                    <p className="slug">{file2.pageCount} {t('pdfToCbz.pagesLabel') || 'pages'} · {(file2.file.size / (1024 * 1024)).toFixed(2)} MB</p>
                   </div>
                 </div>
                 <Button variant="ghost" size="sm" onClick={() => setFile2(null)}>{t('comparePdfs.removeButton')}</Button>
@@ -464,7 +464,7 @@ export function ComparePDFsTool({ className = '' }: ComparePDFsToolProps) {
                 disabled={isProcessing}
                 label={t('comparePdfs.modifiedPdfLabel')}
                 description={t('comparePdfs.modifiedPdfDesc')}
-                className="min-h-[160px] p-6 rounded-2xl border-emerald-500/20 hover:border-emerald-500"
+                className="min-h-[160px] p-6 rounded-2xl"
               />
             )}
           </div>
@@ -478,9 +478,9 @@ export function ComparePDFsTool({ className = '' }: ComparePDFsToolProps) {
             variant="primary"
             size="lg"
             onClick={handleCompare}
-            className="px-12 py-4 font-bold shadow-lg shadow-[hsl(var(--color-primary)/0.15)] flex items-center gap-2"
+            className="px-12 font-medium flex items-center gap-2"
           >
-            <Shuffle className="w-5 h-5 animate-pulse" />
+            <Shuffle className="w-4 h-4" />
             {t('comparePdfs.startCompare')}
           </Button>
         </div>
@@ -504,31 +504,31 @@ export function ComparePDFsTool({ className = '' }: ComparePDFsToolProps) {
           {/* Header Panel */}
           <Card 
             variant="default" 
-            className="p-5 rounded-2xl flex flex-wrap items-center justify-between gap-4 backdrop-blur-md bg-white/40 dark:bg-black/35 border border-white/20 dark:border-zinc-800/40"
+            className="p-5 rounded-2xl flex flex-wrap items-center justify-between gap-4"
           >
             <div>
-              <h3 className="text-md font-bold text-[hsl(var(--color-foreground))]">
+              <h3 className="text-base font-medium text-[hsl(var(--color-foreground))]">
                 {t('comparePdfs.successTitle')}
               </h3>
               <p className="text-xs text-[hsl(var(--color-muted-foreground))] mt-1">
                 {t('comparePdfs.totalAligned', { count: pairedPages.length })} • 
-                {t.rich('comparePdfs.diffSummary', { count: pairedPages.filter(p => p.hasDifference).length, red: (chunks) => <span className="font-bold text-red-500 mx-1">{chunks}</span> })}
+                {t.rich('comparePdfs.diffSummary', { count: pairedPages.filter(p => p.hasDifference).length, red: (chunks) => <span className="font-medium text-red-500 mx-1">{chunks}</span> })}
               </p>
             </div>
             
             {/* Filter pills bar */}
             <div className="flex flex-wrap items-center gap-2">
-              <span className="text-[10px] font-black text-zinc-400 flex items-center gap-1 uppercase tracking-wider mr-2">
-                <Filter className="w-3.5 h-3.5" />
+              <span className="text-xs text-[hsl(var(--color-muted-foreground))] flex items-center gap-1 mr-2">
+                <Filter className="w-4 h-4" />
                 {t('comparePdfs.filterLabel')}
               </span>
               
               <button
                 onClick={() => setFilterPills(p => ({ ...p, text: !p.text }))}
-                className={`px-3 py-1.5 rounded-full text-xs font-bold transition-all ${
+                className={`px-3 py-1 rounded-full text-xs font-medium transition-colors ${
                   filterPills.text 
-                    ? 'bg-amber-500/10 text-amber-500 border border-amber-500/35 shadow-sm shadow-amber-500/5' 
-                    : 'bg-zinc-100 dark:bg-zinc-800/50 text-zinc-400 border border-transparent'
+                    ? 'bg-[hsl(var(--color-primary)/0.1)] text-[hsl(var(--color-primary))] border border-[hsl(var(--color-primary)/0.4)]'
+                    : 'bg-[hsl(var(--color-muted))] text-[hsl(var(--color-muted-foreground))] border border-transparent'
                 }`}
               >
                 {t('comparePdfs.filterText')}
@@ -536,10 +536,10 @@ export function ComparePDFsTool({ className = '' }: ComparePDFsToolProps) {
 
               <button
                 onClick={() => setFilterPills(p => ({ ...p, formatting: !p.formatting }))}
-                className={`px-3 py-1.5 rounded-full text-xs font-bold transition-all ${
+                className={`px-3 py-1 rounded-full text-xs font-medium transition-colors ${
                   filterPills.formatting 
-                    ? 'bg-emerald-500/10 text-emerald-500 border border-emerald-500/35 shadow-sm shadow-emerald-500/5' 
-                    : 'bg-zinc-100 dark:bg-zinc-800/50 text-zinc-400 border border-transparent'
+                    ? 'bg-[hsl(var(--color-primary)/0.1)] text-[hsl(var(--color-primary))] border border-[hsl(var(--color-primary)/0.4)]'
+                    : 'bg-[hsl(var(--color-muted))] text-[hsl(var(--color-muted-foreground))] border border-transparent'
                 }`}
               >
                 {t('comparePdfs.filterFont')}
@@ -547,10 +547,10 @@ export function ComparePDFsTool({ className = '' }: ComparePDFsToolProps) {
 
               <button
                 onClick={() => setFilterPills(p => ({ ...p, headerFooter: !p.headerFooter }))}
-                className={`px-3 py-1.5 rounded-full text-xs font-bold transition-all ${
+                className={`px-3 py-1 rounded-full text-xs font-medium transition-colors ${
                   filterPills.headerFooter 
-                    ? 'bg-blue-500/10 text-blue-500 border border-blue-500/35 shadow-sm shadow-blue-500/5' 
-                    : 'bg-zinc-100 dark:bg-zinc-800/50 text-zinc-400 border border-transparent'
+                    ? 'bg-[hsl(var(--color-primary)/0.1)] text-[hsl(var(--color-primary))] border border-[hsl(var(--color-primary)/0.4)]'
+                    : 'bg-[hsl(var(--color-muted))] text-[hsl(var(--color-muted-foreground))] border border-transparent'
                 }`}
               >
                 {t('comparePdfs.filterHeaderFooter')}
@@ -558,16 +558,16 @@ export function ComparePDFsTool({ className = '' }: ComparePDFsToolProps) {
 
               <button
                 onClick={() => setFilterPills(p => ({ ...p, moved: !p.moved }))}
-                className={`px-3 py-1.5 rounded-full text-xs font-bold transition-all ${
+                className={`px-3 py-1 rounded-full text-xs font-medium transition-colors ${
                   filterPills.moved 
-                    ? 'bg-purple-500/10 text-purple-500 border border-purple-500/35 shadow-sm shadow-purple-500/5' 
-                    : 'bg-zinc-100 dark:bg-zinc-800/50 text-zinc-400 border border-transparent'
+                    ? 'bg-[hsl(var(--color-primary)/0.1)] text-[hsl(var(--color-primary))] border border-[hsl(var(--color-primary)/0.4)]'
+                    : 'bg-[hsl(var(--color-muted))] text-[hsl(var(--color-muted-foreground))] border border-transparent'
                 }`}
               >
                 {t('comparePdfs.filterMoved')}
               </button>
 
-              <Button variant="outline" size="sm" onClick={handleClearAll} className="ml-4 py-2 text-xs">
+              <Button variant="outline" size="sm" onClick={handleClearAll} className="ml-4 text-xs">
                 {t('comparePdfs.resetButton')}
               </Button>
             </div>
@@ -587,14 +587,14 @@ export function ComparePDFsTool({ className = '' }: ComparePDFsToolProps) {
             </Button>
 
             <div className="flex items-center gap-2">
-              <span className="text-xs font-bold text-[hsl(var(--color-foreground))]">
+              <span className="text-xs font-medium text-[hsl(var(--color-foreground))]">
                 {t('comparePdfs.alignSequence', { current: currentPairIdx + 1, total: pairedPages.length })}
               </span>
               {currentPair && (
-                <span className={`text-[10px] font-black px-2.5 py-1 rounded-lg ${
+                <span className={`text-xs font-medium px-2 py-1 rounded-lg tabular-nums ${
                   currentPair.hasDifference
-                    ? 'bg-red-500/15 text-red-500 border border-red-500/25'
-                    : 'bg-green-500/15 text-green-500 border border-green-500/25'
+                    ? 'bg-red-500/10 text-red-700 dark:text-red-400 border border-red-500/20'
+                    : 'bg-green-500/10 text-green-700 dark:text-green-400 border border-green-500/20'
                 }`}>
                   {currentPair.pageIndex1 === -1 && t('comparePdfs.insertedPage')}
                   {currentPair.pageIndex2 === -1 && t('comparePdfs.deletedPage')}
@@ -635,16 +635,16 @@ export function ComparePDFsTool({ className = '' }: ComparePDFsToolProps) {
           <div 
             ref={comparisonContainerRef}
             className={`grid grid-cols-1 md:grid-cols-2 gap-4 ${
-              isFullscreen ? 'fixed inset-0 z-50 p-4 bg-zinc-900 overflow-y-auto' : ''
+              isFullscreen ? 'fixed inset-0 z-50 p-4 bg-[hsl(var(--color-background))] overflow-y-auto' : ''
             }`}
           >
             {/* LEFT Version (Original / Deleted Page) */}
             <div className="flex flex-col space-y-2">
               <div className="flex justify-between items-center px-1">
-                <span className="text-[10px] font-black text-zinc-400 uppercase tracking-widest">
+                <span className="text-xs font-medium text-[hsl(var(--color-muted-foreground))]">
                   {t('comparePdfs.originalVersion')}
                 </span>
-                <span className="text-[10px] font-bold text-zinc-500">
+                <span className="text-xs font-mono tabular-nums text-[hsl(var(--color-muted-foreground))]">
                   {currentPair?.pageIndex1 !== -1 ? t('comparePdfs.pageNumber', { page: currentPair.pageIndex1 + 1 }) : '---'}
                 </span>
               </div>
@@ -652,7 +652,7 @@ export function ComparePDFsTool({ className = '' }: ComparePDFsToolProps) {
               <div 
                 ref={scrollContainer1Ref}
                 onScroll={handleScroll1}
-                className="border border-[hsl(var(--color-border))] rounded-2xl bg-zinc-950 overflow-auto relative flex items-center justify-center p-4 min-h-[500px] max-h-[720px] shadow-inner custom-scrollbar"
+                className="border border-[hsl(var(--color-border))] rounded-2xl bg-[hsl(var(--color-muted))] overflow-auto relative flex items-center justify-center p-4 min-h-[500px] max-h-[720px] custom-scrollbar"
               >
                 {currentPair?.pageIndex1 !== -1 ? (
                   <div className="relative transform-gpu">
@@ -660,7 +660,7 @@ export function ComparePDFsTool({ className = '' }: ComparePDFsToolProps) {
                     <img 
                       src={file1?.pagesImages[currentPair.pageIndex1]} 
                       alt="Original Page" 
-                      className="max-w-none shadow-md rounded-lg"
+                      className="max-w-none shadow-sm rounded-sm"
                       style={{
                         width: `${file1?.pageDimensions[currentPair.pageIndex1].width}px`,
                         height: `${file1?.pageDimensions[currentPair.pageIndex1].height}px`,
@@ -672,7 +672,7 @@ export function ComparePDFsTool({ className = '' }: ComparePDFsToolProps) {
                       {getFilteredHighlights(currentPair.highlights1).map((hl, idx) => (
                         <div
                           key={idx}
-                          className="absolute rounded-sm transition-all duration-300 pointer-events-auto cursor-help group"
+                          className="absolute rounded-sm pointer-events-auto cursor-help group"
                           style={{
                             left: `${hl.x}px`,
                             top: `${hl.y}px`,
@@ -688,21 +688,16 @@ export function ComparePDFsTool({ className = '' }: ComparePDFsToolProps) {
                               : hl.type === 'modified'
                                 ? '1px solid rgba(245, 158, 11, 0.4)'
                                 : '1px dashed rgba(168, 85, 247, 0.6)',
-                            boxShadow: hl.type === 'deleted'
-                              ? '0 0 4px rgba(239, 68, 68, 0.15)'
-                              : hl.type === 'modified'
-                                ? '0 0 4px rgba(245, 158, 11, 0.15)'
-                                : '0 0 4px rgba(168, 85, 247, 0.15)',
                           }}
                         >
                           {/* Tooltip widget */}
-                          <div className="absolute bottom-full left-1/2 transform -translate-x-1/2 mb-1.5 hidden group-hover:block bg-zinc-950 text-white text-[9px] font-bold py-1 px-2.5 rounded-lg border border-zinc-800 shadow-xl z-30 whitespace-nowrap leading-none pointer-events-none">
+                          <div className="absolute bottom-full left-1/2 transform -translate-x-1/2 mb-2 hidden group-hover:block bg-[hsl(var(--color-card))] text-[hsl(var(--color-foreground))] text-[11px] font-medium py-1 px-2 rounded-lg border border-[hsl(var(--color-border))] shadow-md z-30 whitespace-nowrap leading-none pointer-events-none">
                             {hl.type === 'deleted' 
                               ? t('comparePdfs.removedText') 
                               : hl.type === 'modified' 
                                 ? t('comparePdfs.modifiedText') 
                                 : t('comparePdfs.paragraphMovedRight')}
-                            <span className="text-zinc-400 block mt-1">"{hl.text}"</span>
+                            <span className="text-[hsl(var(--color-muted-foreground))] block mt-1">"{hl.text}"</span>
                           </div>
                         </div>
                       ))}
@@ -710,10 +705,10 @@ export function ComparePDFsTool({ className = '' }: ComparePDFsToolProps) {
                   </div>
                 ) : (
                   /* Deleted Page placeholder blank board */
-                  <div className="flex flex-col items-center justify-center p-8 text-center text-zinc-500 w-full min-h-[500px] border border-dashed border-zinc-800 rounded-xl bg-zinc-950/60 backdrop-blur-md">
-                    <AlertCircle className="w-10 h-10 text-emerald-500/70 mb-4 animate-bounce" />
+                  <div className="flex flex-col items-center justify-center p-8 text-center text-[hsl(var(--color-muted-foreground))] w-full min-h-[500px] border border-dashed border-[hsl(var(--color-border))] rounded-xl bg-[hsl(var(--color-card))]">
+                    <AlertCircle className="w-8 h-8 text-green-600 dark:text-green-500 mb-4" />
                     {t('comparePdfs.insertedPageTitle')}
-                    <p className="text-[10px] text-zinc-600 mt-1 max-w-xs">
+                    <p className="text-xs text-[hsl(var(--color-muted-foreground))] mt-1 max-w-xs">
                       {t('comparePdfs.insertedPageDesc')}
                     </p>
                   </div>
@@ -724,10 +719,10 @@ export function ComparePDFsTool({ className = '' }: ComparePDFsToolProps) {
             {/* RIGHT Version (Modified / Inserted Page) */}
             <div className="flex flex-col space-y-2">
               <div className="flex justify-between items-center px-1">
-                <span className="text-[10px] font-black text-emerald-500 uppercase tracking-widest">
+                <span className="text-xs font-medium text-[hsl(var(--color-muted-foreground))]">
                   {t('comparePdfs.modifiedVersion')}
                 </span>
-                <span className="text-[10px] font-bold text-zinc-500">
+                <span className="text-xs font-mono tabular-nums text-[hsl(var(--color-muted-foreground))]">
                   {currentPair?.pageIndex2 !== -1 ? t('comparePdfs.pageNumber', { page: currentPair.pageIndex2 + 1 }) : '---'}
                 </span>
               </div>
@@ -735,7 +730,7 @@ export function ComparePDFsTool({ className = '' }: ComparePDFsToolProps) {
               <div 
                 ref={scrollContainer2Ref}
                 onScroll={handleScroll2}
-                className="border border-[hsl(var(--color-border))] rounded-2xl bg-zinc-950 overflow-auto relative flex items-center justify-center p-4 min-h-[500px] max-h-[720px] shadow-inner custom-scrollbar"
+                className="border border-[hsl(var(--color-border))] rounded-2xl bg-[hsl(var(--color-muted))] overflow-auto relative flex items-center justify-center p-4 min-h-[500px] max-h-[720px] custom-scrollbar"
               >
                 {currentPair?.pageIndex2 !== -1 ? (
                   <div className="relative transform-gpu">
@@ -743,7 +738,7 @@ export function ComparePDFsTool({ className = '' }: ComparePDFsToolProps) {
                     <img 
                       src={file2?.pagesImages[currentPair.pageIndex2]} 
                       alt="Modified Page" 
-                      className="max-w-none shadow-md rounded-lg"
+                      className="max-w-none shadow-sm rounded-sm"
                       style={{
                         width: `${file2?.pageDimensions[currentPair.pageIndex2].width}px`,
                         height: `${file2?.pageDimensions[currentPair.pageIndex2].height}px`,
@@ -755,7 +750,7 @@ export function ComparePDFsTool({ className = '' }: ComparePDFsToolProps) {
                       {getFilteredHighlights(currentPair.highlights2).map((hl, idx) => (
                         <div
                           key={idx}
-                          className="absolute rounded-sm transition-all duration-300 pointer-events-auto cursor-help group"
+                          className="absolute rounded-sm pointer-events-auto cursor-help group"
                           style={{
                             left: `${hl.x}px`,
                             top: `${hl.y}px`,
@@ -771,21 +766,16 @@ export function ComparePDFsTool({ className = '' }: ComparePDFsToolProps) {
                               : hl.type === 'modified'
                                 ? '1px solid rgba(245, 158, 11, 0.4)'
                                 : '1px dashed rgba(168, 85, 247, 0.6)',
-                            boxShadow: hl.type === 'added'
-                              ? '0 0 4px rgba(16, 185, 129, 0.15)'
-                              : hl.type === 'modified'
-                                ? '0 0 4px rgba(245, 158, 11, 0.15)'
-                                : '0 0 4px rgba(168, 85, 247, 0.15)',
                           }}
                         >
                           {/* Tooltip widget */}
-                          <div className="absolute bottom-full left-1/2 transform -translate-x-1/2 mb-1.5 hidden group-hover:block bg-zinc-950 text-white text-[9px] font-bold py-1 px-2.5 rounded-lg border border-zinc-800 shadow-xl z-30 whitespace-nowrap leading-none pointer-events-none">
+                          <div className="absolute bottom-full left-1/2 transform -translate-x-1/2 mb-2 hidden group-hover:block bg-[hsl(var(--color-card))] text-[hsl(var(--color-foreground))] text-[11px] font-medium py-1 px-2 rounded-lg border border-[hsl(var(--color-border))] shadow-md z-30 whitespace-nowrap leading-none pointer-events-none">
                             {hl.type === 'added' 
                               ? t('comparePdfs.addedText') 
                               : hl.type === 'modified' 
                                 ? t('comparePdfs.modifiedText') 
                                 : t('comparePdfs.paragraphMovedLeft')}
-                            <span className="text-zinc-400 block mt-1">"{hl.text}"</span>
+                            <span className="text-[hsl(var(--color-muted-foreground))] block mt-1">"{hl.text}"</span>
                           </div>
                         </div>
                       ))}
@@ -793,10 +783,10 @@ export function ComparePDFsTool({ className = '' }: ComparePDFsToolProps) {
                   </div>
                 ) : (
                   /* Inserted Page placeholder blank board */
-                  <div className="flex flex-col items-center justify-center p-8 text-center text-zinc-500 w-full min-h-[500px] border border-dashed border-zinc-800 rounded-xl bg-zinc-950/60 backdrop-blur-md">
-                    <AlertCircle className="w-10 h-10 text-red-500/70 mb-4 animate-bounce" />
+                  <div className="flex flex-col items-center justify-center p-8 text-center text-[hsl(var(--color-muted-foreground))] w-full min-h-[500px] border border-dashed border-[hsl(var(--color-border))] rounded-xl bg-[hsl(var(--color-card))]">
+                    <AlertCircle className="w-8 h-8 text-red-500 mb-4" />
                     {t('comparePdfs.deletedPageTitle')}
-                    <p className="text-[10px] text-zinc-600 mt-1 max-w-xs">
+                    <p className="text-xs text-[hsl(var(--color-muted-foreground))] mt-1 max-w-xs">
                       {t('comparePdfs.deletedPageDesc')}
                     </p>
                   </div>

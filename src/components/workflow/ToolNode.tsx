@@ -14,43 +14,55 @@ interface ToolNodeProps {
 }
 
 /**
- * Socket color helper inspired by BentoPDF socket types
+ * Socket color helper inspired by BentoPDF socket types.
+ * Muted hues: they only need to tell formats apart at a glance.
  */
 function getSocketColor(format?: string | string[]): { bg: string; border: string; label: string } {
     const fmt = Array.isArray(format) ? format[0]?.toLowerCase() : format?.toLowerCase();
     if (!fmt || fmt === '*' || fmt === 'any') {
-        return { bg: '#8b5cf6', border: '#7c3aed', label: 'Any Format' };
+        return { bg: '#a1a1aa', border: '#71717a', label: 'Any format' };
     }
     if (fmt.includes('pdf')) {
-        return { bg: '#6366f1', border: '#4f46e5', label: 'PDF Document' };
+        return { bg: '#6b8fc9', border: '#5676ad', label: 'PDF document' };
     }
     if (fmt.includes('image') || fmt.includes('jpg') || fmt.includes('png') || fmt.includes('webp') || fmt.includes('svg')) {
-        return { bg: '#10b981', border: '#059669', label: 'Image' };
+        return { bg: '#5fa384', border: '#4b866b', label: 'Image' };
     }
     if (fmt.includes('word') || fmt.includes('excel') || fmt.includes('ppt') || fmt.includes('office') || fmt.includes('docx') || fmt.includes('pptx') || fmt.includes('xlsx')) {
-        return { bg: '#f59e0b', border: '#d97706', label: 'Office Document' };
+        return { bg: '#c49a52', border: '#a68040', label: 'Office document' };
     }
     if (fmt.includes('txt') || fmt.includes('json') || fmt.includes('markdown') || fmt.includes('text') || fmt.includes('csv')) {
-        return { bg: '#06b6d4', border: '#0891b2', label: 'Text / Data' };
+        return { bg: '#5e9ea6', border: '#4a838a', label: 'Text / data' };
     }
     if (fmt.includes('zip') || fmt.includes('archive')) {
-        return { bg: '#ec4899', border: '#db2777', label: 'ZIP Archive' };
+        return { bg: '#b9879f', border: '#9c6e84', label: 'ZIP archive' };
     }
-    return { bg: '#6366f1', border: '#4f46e5', label: fmt };
+    return { bg: '#6b8fc9', border: '#5676ad', label: fmt };
 }
 
 /**
- * Category badge styles
+ * Category coding: a small muted dot next to a plain label
  */
-const categoryBadgeStyles: Record<string, { bg: string; text: string; label: string }> = {
-    'flow-control': { bg: 'bg-purple-100 dark:bg-purple-950/60', text: 'text-purple-700 dark:text-purple-300', label: 'Flow Control' },
-    'organize-manage': { bg: 'bg-blue-100 dark:bg-blue-950/60', text: 'text-blue-700 dark:text-blue-300', label: 'Organize' },
-    'edit-annotate': { bg: 'bg-indigo-100 dark:bg-indigo-950/60', text: 'text-indigo-700 dark:text-indigo-300', label: 'Edit' },
-    'convert-to-pdf': { bg: 'bg-emerald-100 dark:bg-emerald-950/60', text: 'text-emerald-700 dark:text-emerald-300', label: 'Convert to PDF' },
-    'convert-from-pdf': { bg: 'bg-amber-100 dark:bg-amber-950/60', text: 'text-amber-700 dark:text-amber-300', label: 'Convert from PDF' },
-    'optimize-repair': { bg: 'bg-cyan-100 dark:bg-cyan-950/60', text: 'text-cyan-700 dark:text-cyan-300', label: 'Optimize' },
-    'secure-pdf': { bg: 'bg-rose-100 dark:bg-rose-950/60', text: 'text-rose-700 dark:text-rose-300', label: 'Security' },
-    'output': { bg: 'bg-pink-100 dark:bg-pink-950/60', text: 'text-pink-700 dark:text-pink-300', label: 'Output' },
+export const CATEGORY_DOT_COLORS: Record<string, string> = {
+    'flow-control': '#9b8ec4',
+    'organize-manage': '#6b8fc9',
+    'edit-annotate': '#b9879f',
+    'convert-to-pdf': '#5fa384',
+    'convert-from-pdf': '#c49a52',
+    'optimize-repair': '#5e9ea6',
+    'secure-pdf': '#c27a6e',
+    'output': '#a1a1aa',
+};
+
+const categoryLabels: Record<string, string> = {
+    'flow-control': 'Flow control',
+    'organize-manage': 'Organize',
+    'edit-annotate': 'Edit',
+    'convert-to-pdf': 'Convert to PDF',
+    'convert-from-pdf': 'Convert from PDF',
+    'optimize-repair': 'Optimize',
+    'secure-pdf': 'Security',
+    'output': 'Output',
 };
 
 /**
@@ -185,40 +197,27 @@ const ToolNode = memo(({ id, data, selected = false, isConnectable = true }: Too
         deleteElements({ nodes: [{ id }] });
     };
 
-    // Status colors
+    // Status shows in the border only; the card stays one neutral surface
     const statusColors: Record<ToolNodeData['status'], string> = {
-        idle: 'bg-[hsl(var(--color-muted))]',
-        processing: 'bg-blue-50/90 dark:bg-blue-950/40 border-blue-400',
-        complete: 'bg-emerald-50/90 dark:bg-emerald-950/40 border-emerald-400',
-        error: 'bg-rose-50/90 dark:bg-rose-950/40 border-rose-400',
-        skipped: 'bg-gray-100/70 dark:bg-gray-800/40 border-dashed border-gray-300 dark:border-gray-600 opacity-60',
+        idle: 'border-[hsl(var(--color-border))]',
+        processing: 'border-[hsl(var(--color-primary)/0.6)]',
+        complete: 'border-[hsl(var(--color-success)/0.5)]',
+        error: 'border-[hsl(var(--color-destructive)/0.6)]',
+        skipped: 'border-dashed border-[hsl(var(--color-border))] opacity-60',
     };
 
     // Status indicator colors
     const statusIndicatorColors: Record<ToolNodeData['status'], string> = {
-        idle: 'bg-gray-300 dark:bg-gray-600',
-        processing: 'bg-blue-500 animate-ping',
-        complete: 'bg-emerald-500',
-        error: 'bg-rose-500',
-        skipped: 'bg-gray-400',
+        idle: 'bg-[hsl(var(--color-muted-foreground)/0.4)]',
+        processing: 'bg-[hsl(var(--color-primary))]',
+        complete: 'bg-[hsl(var(--color-success))]',
+        error: 'bg-[hsl(var(--color-destructive))]',
+        skipped: 'bg-[hsl(var(--color-muted-foreground)/0.4)]',
     };
 
-    // Category border-left accent
-    const categoryBorders: Record<string, string> = {
-        'flow-control': 'border-l-purple-500',
-        'organize-manage': 'border-l-blue-500',
-        'edit-annotate': 'border-l-indigo-500',
-        'convert-to-pdf': 'border-l-emerald-500',
-        'convert-from-pdf': 'border-l-amber-500',
-        'optimize-repair': 'border-l-cyan-500',
-        'secure-pdf': 'border-l-rose-500',
-        'output': 'border-l-pink-500',
-    };
-
-    const badge = categoryBadgeStyles[data.category] || {
-        bg: 'bg-gray-100 dark:bg-gray-800',
-        text: 'text-gray-700 dark:text-gray-300',
-        label: data.category,
+    const badge = {
+        dot: CATEGORY_DOT_COLORS[data.category] || '#a1a1aa',
+        label: categoryLabels[data.category] || data.category,
     };
 
     const inputSocket = getSocketColor(data.acceptedFormats);
@@ -228,13 +227,10 @@ const ToolNode = memo(({ id, data, selected = false, isConnectable = true }: Too
     return (
         <div
             className={`
-        relative px-3.5 py-3 rounded-xl shadow-md border-2 border-l-4 transition-all duration-200
+        relative p-3 rounded-xl border bg-[hsl(var(--color-card))] shadow-sm transition-colors
         w-[240px]
         ${statusColors[data.status]}
-        ${categoryBorders[data.category] || 'border-l-gray-400'}
-        ${selected ? 'ring-2 ring-[hsl(var(--color-primary))] ring-offset-2' : ''}
-        ${isHovered ? 'shadow-xl scale-[1.02]' : ''}
-        ${data.status === 'processing' ? 'ring-2 ring-blue-500 shadow-[0_0_15px_rgba(59,130,246,0.5)]' : ''}
+        ${selected ? 'ring-2 ring-[hsl(var(--color-primary))]' : ''}
       `}
             onMouseEnter={() => setIsHovered(true)}
             onMouseLeave={() => setIsHovered(false)}
@@ -243,10 +239,10 @@ const ToolNode = memo(({ id, data, selected = false, isConnectable = true }: Too
             {isHovered && (
                 <button
                     onClick={handleDelete}
-                    className="absolute -top-2 -right-2 w-5 h-5 bg-rose-500 hover:bg-rose-600 rounded-full flex items-center justify-center shadow-md transition-colors z-10"
+                    className="absolute -top-2 -right-2 w-5 h-5 rounded-md border border-[hsl(var(--color-border))] bg-[hsl(var(--color-card))] text-[hsl(var(--color-muted-foreground))] hover:text-[hsl(var(--color-destructive))] flex items-center justify-center shadow-sm transition-colors z-10"
                     title="Delete node"
                 >
-                    <X className="w-3 h-3 text-white" />
+                    <X className="w-3.5 h-3.5" />
                 </button>
             )}
 
@@ -257,42 +253,40 @@ const ToolNode = memo(({ id, data, selected = false, isConnectable = true }: Too
                 isConnectable={isConnectable}
                 style={{
                     backgroundColor: inputSocket.bg,
-                    borderColor: '#ffffff',
+                    borderColor: 'hsl(var(--color-card))',
                 }}
-                className="!w-3.5 !h-3.5 !border-2 shadow-sm transition-transform hover:scale-125"
+                className="!w-3.5 !h-3.5 !border-2"
                 title={`输入类型: ${inputSocket.label}`}
             />
 
             {/* Top Category Badge */}
             <div className="flex items-center justify-between mb-2">
-                <span className={`text-[10px] font-semibold px-2 py-0.5 rounded-full ${badge.bg} ${badge.text}`}>
+                <span className="flex items-center gap-1.5 text-[11px] text-[hsl(var(--color-muted-foreground))]">
+                    <span className="w-1.5 h-1.5 rounded-full shrink-0" style={{ backgroundColor: badge.dot }} />
                     {badge.label}
                 </span>
                 <div className="flex items-center gap-1.5">
-                    <div className={`w-2 h-2 rounded-full ${statusIndicatorColors[data.status]}`} />
-                    <span className="text-[11px] text-[hsl(var(--color-muted-foreground))] capitalize font-medium">
+                    <div className={`w-1.5 h-1.5 rounded-full ${statusIndicatorColors[data.status]}`} />
+                    <span className="text-[11px] text-[hsl(var(--color-muted-foreground))] capitalize">
                         {data.status}
                     </span>
                 </div>
             </div>
 
             {/* Main Content */}
-            <div className="flex items-center gap-2.5">
+            <div className="flex items-center gap-2">
                 {/* Icon */}
-                <div className={`
-                    p-2 rounded-lg shrink-0 shadow-xs
-                    ${data.status === 'processing' ? 'bg-blue-200 dark:bg-blue-900/60' : 'bg-white dark:bg-gray-800/80'}
-                `}>
-                    <IconComponent className="w-4 h-4 text-[hsl(var(--color-foreground))]" />
+                <div className="p-2 rounded-lg shrink-0 bg-[hsl(var(--color-muted))]">
+                    <IconComponent className="w-4 h-4 text-[hsl(var(--color-muted-foreground))]" />
                 </div>
 
                 {/* Label */}
                 <div className="flex-1 min-w-0">
-                    <p className="text-sm font-semibold text-[hsl(var(--color-foreground))] truncate leading-tight">
+                    <p className="text-sm font-medium text-[hsl(var(--color-foreground))] truncate leading-tight">
                         {data.label}
                     </p>
                     {data.toolId && (
-                        <p className="text-[10px] text-[hsl(var(--color-muted-foreground))] truncate mt-0.5 font-mono opacity-80">
+                        <p className="text-[10px] text-[hsl(var(--color-muted-foreground))] truncate mt-0.5 font-mono">
                             {data.toolId}
                         </p>
                     )}
@@ -301,17 +295,17 @@ const ToolNode = memo(({ id, data, selected = false, isConnectable = true }: Too
 
             {/* Inline Parameter Summary Badge */}
             {settingsSummary && (
-                <div className="mt-2 flex items-center gap-1.5 px-2 py-1 rounded-md bg-[hsl(var(--color-muted)/0.7)] dark:bg-gray-800/60 border border-[hsl(var(--color-border)/0.6)] text-[11px] text-[hsl(var(--color-foreground))] font-medium truncate" title={`参数: ${settingsSummary}`}>
-                    <LucideIcons.Sliders className="w-3 h-3 text-[hsl(var(--color-primary))] shrink-0" />
+                <div className="mt-2 flex items-center gap-1.5 px-2 py-1 rounded-md bg-[hsl(var(--color-muted))] text-[11px] text-[hsl(var(--color-foreground))] truncate" title={`参数: ${settingsSummary}`}>
+                    <LucideIcons.Sliders className="w-4 h-4 text-[hsl(var(--color-muted-foreground))] shrink-0" />
                     <span className="truncate">{settingsSummary}</span>
                 </div>
             )}
 
             {/* Progress bar */}
             {data.status === 'processing' && (
-                <div className="mt-2.5 w-full h-1.5 bg-gray-200 dark:bg-gray-700 rounded-full overflow-hidden">
+                <div className="mt-3 w-full h-1 bg-[hsl(var(--color-muted))] rounded-full overflow-hidden">
                     <div
-                        className="h-full bg-blue-500 rounded-full transition-all duration-300"
+                        className="h-full bg-[hsl(var(--color-primary))] rounded-full"
                         style={{ width: `${data.progress}%` }}
                     />
                 </div>
@@ -319,14 +313,14 @@ const ToolNode = memo(({ id, data, selected = false, isConnectable = true }: Too
 
             {/* Error message */}
             {data.status === 'error' && data.error && (
-                <p className="mt-2 text-xs text-rose-600 dark:text-rose-400 truncate">
+                <p className="mt-2 text-xs text-[hsl(var(--color-destructive))] truncate">
                     {data.error}
                 </p>
             )}
 
             {/* Download Action Area for download-pdf & download-zip nodes */}
             {data.toolId && (data.toolId === 'download-pdf' || data.toolId === 'download-zip') && data.status === 'complete' && data.outputFiles && data.outputFiles.length > 0 && (
-                <div className="mt-2.5">
+                <div className="mt-3">
                     <button
                         type="button"
                         onClick={(e) => {
@@ -346,9 +340,9 @@ const ToolNode = memo(({ id, data, selected = false, isConnectable = true }: Too
                                 setTimeout(() => URL.revokeObjectURL(url), 5000);
                             });
                         }}
-                        className="w-full flex items-center justify-center gap-1.5 px-3 py-1.5 rounded-lg bg-emerald-600 hover:bg-emerald-700 active:scale-98 text-white text-xs font-semibold shadow-sm transition-all"
+                        className="w-full h-8 flex items-center justify-center gap-1.5 px-3 rounded-lg bg-[hsl(var(--color-primary))] hover:bg-[hsl(var(--color-primary-hover))] active:scale-[0.98] text-[hsl(var(--color-primary-foreground))] text-xs font-medium transition-[background-color,transform]"
                     >
-                        <LucideIcons.Download className="w-3.5 h-3.5" />
+                        <LucideIcons.Download className="w-4 h-4" />
                         <span>立即下载产物</span>
                     </button>
                 </div>
@@ -356,10 +350,10 @@ const ToolNode = memo(({ id, data, selected = false, isConnectable = true }: Too
 
             {/* Output file count indicator & Quick Preview Button */}
             {data.status === 'complete' && data.outputFiles && data.outputFiles.length > 0 && (
-                <div className="mt-2 flex items-center justify-between gap-1.5 pt-1 border-t border-[hsl(var(--color-border)/0.4)]">
+                <div className="mt-2 flex items-center justify-between gap-1.5 pt-2 border-t border-[hsl(var(--color-border))]">
                     <div className="flex items-center gap-1.5">
-                        <LucideIcons.CheckCircle className="w-3 h-3 text-emerald-600 dark:text-emerald-400 shrink-0" />
-                        <span className="text-[10px] text-emerald-600 dark:text-emerald-400 font-medium">
+                        <LucideIcons.CheckCircle className="w-4 h-4 text-[hsl(var(--color-success))] shrink-0" />
+                        <span className="text-[11px] text-[hsl(var(--color-muted-foreground))]">
                             {data.outputFiles.length} 个生成文件
                         </span>
                     </div>
@@ -376,22 +370,22 @@ const ToolNode = memo(({ id, data, selected = false, isConnectable = true }: Too
                                 setTimeout(() => URL.revokeObjectURL(url), 60000);
                             }
                         }}
-                        className="flex items-center gap-1 px-1.5 py-0.5 rounded text-[10px] text-indigo-600 dark:text-indigo-400 bg-indigo-50 dark:bg-indigo-950/60 hover:bg-indigo-100 dark:hover:bg-indigo-900/80 transition-colors"
+                        className="flex items-center gap-1 px-1.5 py-0.5 rounded-md text-[11px] text-[hsl(var(--color-muted-foreground))] hover:text-[hsl(var(--color-foreground))] hover:bg-[hsl(var(--color-muted))] transition-colors"
                         title="在新标签页中快速预览当前步骤输出"
                     >
-                        <LucideIcons.Eye className="w-3 h-3" />
+                        <LucideIcons.Eye className="w-4 h-4" />
                         <span>预览步骤</span>
                     </button>
                 </div>
             )}
 
             {/* Format tags with socket color dots */}
-            <div className="flex items-center justify-between gap-1 mt-2.5 pt-2 border-t border-[hsl(var(--color-border)/0.5)]">
+            <div className="flex items-center justify-between gap-1 mt-3 pt-2 border-t border-[hsl(var(--color-border))]">
                 <div className="flex items-center gap-1 text-[10px] text-[hsl(var(--color-muted-foreground))] truncate max-w-[100px]" title={data.acceptedFormats.join(', ')}>
                     <span className="w-1.5 h-1.5 rounded-full shrink-0" style={{ backgroundColor: inputSocket.bg }} />
                     <span className="truncate">{data.acceptedFormats.slice(0, 1).join(', ') || '*'}</span>
                 </div>
-                <LucideIcons.ArrowRight className="w-2.5 h-2.5 text-[hsl(var(--color-muted-foreground))] shrink-0 opacity-50" />
+                <LucideIcons.ArrowRight className="w-3 h-3 text-[hsl(var(--color-muted-foreground))] shrink-0" />
                 <div className="flex items-center gap-1 text-[10px] text-[hsl(var(--color-muted-foreground))] truncate max-w-[90px]" title={data.outputFormat}>
                     <span className="truncate">{data.outputFormat || '*'}</span>
                     <span className="w-1.5 h-1.5 rounded-full shrink-0" style={{ backgroundColor: outputSocket.bg }} />
@@ -405,9 +399,9 @@ const ToolNode = memo(({ id, data, selected = false, isConnectable = true }: Too
                 isConnectable={isConnectable}
                 style={{
                     backgroundColor: outputSocket.bg,
-                    borderColor: '#ffffff',
+                    borderColor: 'hsl(var(--color-card))',
                 }}
-                className="!w-3.5 !h-3.5 !border-2 shadow-sm transition-transform hover:scale-125"
+                className="!w-3.5 !h-3.5 !border-2"
                 title={`输出类型: ${outputSocket.label}`}
             />
         </div>

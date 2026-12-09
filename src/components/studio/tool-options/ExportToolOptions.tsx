@@ -43,7 +43,7 @@ export function ExportToolOptions({
       return (
         <div className="space-y-4">
           <div className="rounded-xl border border-border/70 bg-card p-4 space-y-3">
-            <label className="text-xs font-semibold text-muted-foreground uppercase tracking-wider block">
+            <label className="text-xs font-medium text-muted-foreground block">
               {isZh ? '导出 Markdown 结构化选项' : 'Markdown Export Options'}
             </label>
             <div className="space-y-2 text-xs">
@@ -91,7 +91,7 @@ export function ExportToolOptions({
       return (
         <div className="space-y-4">
           <div className="rounded-xl border border-border/70 bg-card p-4 space-y-3">
-            <label className="text-xs font-semibold text-muted-foreground uppercase tracking-wider block">
+            <label className="text-xs font-medium text-muted-foreground block">
               {isZh ? '导出 JSON 字段选择' : 'JSON Export Fields'}
             </label>
             <div className="space-y-2 text-xs">
@@ -126,7 +126,7 @@ export function ExportToolOptions({
       return (
         <div className="space-y-4">
           <div className="rounded-xl border border-border/70 bg-card p-4 space-y-3">
-            <label className="text-xs font-semibold text-muted-foreground uppercase tracking-wider block">
+            <label className="text-xs font-medium text-muted-foreground block">
               {isZh ? '导出 TIFF 传真/印刷参数' : 'TIFF Export Settings'}
             </label>
             <div className="space-y-1.5">
@@ -190,13 +190,13 @@ export function ExportToolOptions({
       return (
         <div className="space-y-4">
           <div className="rounded-xl border border-border/70 bg-card p-4 space-y-3">
-            <label className="text-xs font-semibold text-muted-foreground uppercase tracking-wider block">
+            <label className="text-xs font-medium text-muted-foreground block">
               {isZh ? '导出矢量 SVG 选项' : 'Vector SVG Options'}
             </label>
             <div className="space-y-1.5">
               <div className="flex justify-between text-xs">
                 <span>{isZh ? '矢量渲染缩放倍率' : 'Scale Factor'}</span>
-                <span className="font-semibold text-primary">{scale}x</span>
+                <span className="font-medium text-primary">{scale}x</span>
               </div>
               <input
                 type="range"
@@ -233,7 +233,7 @@ export function ExportToolOptions({
       return (
         <div className="space-y-4">
           <div className="rounded-xl border border-border/70 bg-card p-4 space-y-3">
-            <label className="text-xs font-semibold text-muted-foreground uppercase tracking-wider block">
+            <label className="text-xs font-medium text-muted-foreground block">
               {isZh ? '导出漫画电子书 (CBZ)' : 'CBZ Comic Archive'}
             </label>
             <div className="grid grid-cols-2 gap-3 text-xs">
@@ -292,7 +292,7 @@ export function ExportToolOptions({
       return (
         <div className="space-y-4">
           <div className="rounded-xl border border-border/70 bg-card p-4 space-y-3">
-            <label className="text-xs font-semibold text-muted-foreground uppercase tracking-wider block">
+            <label className="text-xs font-medium text-muted-foreground block">
               {isZh ? '转换为 PowerPoint (PPTX) 参数' : 'PPTX Conversion Settings'}
             </label>
             <div className="space-y-1.5">
@@ -331,7 +331,7 @@ export function ExportToolOptions({
       return (
         <div className="space-y-4">
           <div className="rounded-xl border border-border/70 bg-card p-4 space-y-3">
-            <label className="text-xs font-semibold text-muted-foreground uppercase tracking-wider block">
+            <label className="text-xs font-medium text-muted-foreground block">
               {isZh ? '图片提取过滤规则' : 'Image Extraction Filter'}
             </label>
             <div className="grid grid-cols-2 gap-3 text-xs">
@@ -375,7 +375,7 @@ export function ExportToolOptions({
       return (
         <div className="space-y-4">
           <div className="rounded-xl border border-border/70 bg-card p-4 space-y-3">
-            <label className="text-xs font-semibold text-muted-foreground uppercase tracking-wider block">
+            <label className="text-xs font-medium text-muted-foreground block">
               {isZh ? '表格提取参数' : 'Table Extraction Settings'}
             </label>
             <div className="space-y-1.5">
@@ -438,7 +438,7 @@ export function ExportToolOptions({
       return (
         <div className="space-y-4">
           <div className="rounded-xl border border-border/70 bg-card p-4 space-y-3">
-            <label className="text-xs font-semibold text-muted-foreground uppercase tracking-wider block">
+            <label className="text-xs font-medium text-muted-foreground block">
               {isZh ? '批注与笔记导出选项' : 'Annotation Exporter'}
             </label>
             <div className="space-y-1.5">
@@ -492,7 +492,7 @@ export function ExportToolOptions({
       return (
         <div className="space-y-4">
           <div className="rounded-xl border border-border/70 bg-card p-4 space-y-3">
-            <label className="text-xs font-semibold text-muted-foreground uppercase tracking-wider block">
+            <label className="text-xs font-medium text-muted-foreground block">
               {isZh ? '全球发票智能解析与汇率转换' : 'Invoice Parser'}
             </label>
             <div className="space-y-1.5">
@@ -520,7 +520,7 @@ export function ExportToolOptions({
       return (
         <div className="space-y-4">
           <div className="rounded-xl border border-border/70 bg-card p-4 space-y-3">
-            <label className="text-xs font-semibold text-muted-foreground uppercase tracking-wider block">
+            <label className="text-xs font-medium text-muted-foreground block">
               {isZh ? '网页全屏幻灯片放映模式' : 'Web Slide Show Presentation'}
             </label>
             <div className="flex items-center justify-between text-xs">
@@ -546,13 +546,13 @@ export function ExportToolOptions({
       return (
         <div className="space-y-4">
           <div className="rounded-xl border border-border/70 bg-card p-4 space-y-3">
-            <label className="text-xs font-semibold text-muted-foreground uppercase tracking-wider block">
+            <label className="text-xs font-medium text-muted-foreground block">
               {isZh ? '打包为 ZIP 归档' : 'ZIP Compression'}
             </label>
             <div className="space-y-1.5">
               <div className="flex justify-between text-xs">
                 <span>{isZh ? '压缩等级' : 'Compression Level'}</span>
-                <span className="font-semibold text-primary">{compressionLevel}</span>
+                <span className="font-medium text-primary">{compressionLevel}</span>
               </div>
               <input
                 type="range"
@@ -579,7 +579,7 @@ export function ExportToolOptions({
       return (
         <div className="space-y-4">
           <div className="rounded-xl border border-border/70 bg-card p-4 space-y-3">
-            <label className="text-xs font-semibold text-muted-foreground uppercase tracking-wider block">
+            <label className="text-xs font-medium text-muted-foreground block">
               {isZh ? 'OCR 光学字符识别参数' : 'OCR Optical Character Recognition'}
             </label>
 
@@ -620,9 +620,9 @@ export function ExportToolOptions({
                     key={f.id}
                     type="button"
                     onClick={() => onChange('outputFormat', f.id)}
-                    className={`py-1.5 px-2 rounded-lg border text-center font-medium transition-all ${
+                    className={`py-1.5 px-2 rounded-lg border text-center font-medium transition ${
                       outputFormat === f.id
-                        ? 'border-primary bg-primary/10 text-primary font-bold'
+                        ? 'border-primary bg-primary/10 text-primary font-medium'
                         : 'border-border text-muted-foreground hover:bg-muted'
                     }`}
                   >
@@ -644,9 +644,9 @@ export function ExportToolOptions({
                     key={s.id}
                     type="button"
                     onClick={() => onChange('pageScope', s.id)}
-                    className={`py-1.5 px-2 rounded-lg border text-center font-medium transition-all ${
+                    className={`py-1.5 px-2 rounded-lg border text-center font-medium transition ${
                       pageScope === s.id
-                        ? 'border-primary bg-primary/10 text-primary font-bold'
+                        ? 'border-primary bg-primary/10 text-primary font-medium'
                         : 'border-border text-muted-foreground hover:bg-muted'
                     }`}
                   >
@@ -700,7 +700,7 @@ export function ExportToolOptions({
       return (
         <div className="space-y-4">
           <div className="rounded-xl border border-border/70 bg-card p-4 space-y-3">
-            <label className="text-xs font-semibold text-muted-foreground uppercase tracking-wider block">
+            <label className="text-xs font-medium text-muted-foreground block">
               {isZh ? '提取内嵌附件参数' : 'Extract Attachments Settings'}
             </label>
             <div className="space-y-2 text-xs">
@@ -727,9 +727,9 @@ export function ExportToolOptions({
                       key={f.id}
                       type="button"
                       onClick={() => onChange('format', f.id)}
-                      className={`py-1.5 px-2 rounded-lg border text-center font-medium transition-all ${
+                      className={`py-1.5 px-2 rounded-lg border text-center font-medium transition ${
                         format === f.id
-                          ? 'border-primary bg-primary/10 text-primary font-bold'
+                          ? 'border-primary bg-primary/10 text-primary font-medium'
                           : 'border-border text-muted-foreground hover:bg-muted'
                       }`}
                     >
@@ -750,22 +750,22 @@ export function ExportToolOptions({
       return (
         <div className="space-y-4">
           <div className="rounded-xl border border-border/70 bg-card p-4 space-y-3">
-            <label className="text-xs font-semibold text-muted-foreground uppercase tracking-wider block">
+            <label className="text-xs font-medium text-muted-foreground block">
               {isZh ? 'PDF 元数据与文档信息' : 'Document Metadata & Properties'}
             </label>
             <div className="space-y-2 text-xs">
               <div className="p-3 rounded-lg bg-muted/40 border border-border/50 space-y-1.5 text-[11px]">
                 <div className="flex justify-between">
                   <span className="text-muted-foreground">{isZh ? '总页数:' : 'Pages:'}</span>
-                  <span className="font-semibold text-foreground">{totalPages} {isZh ? '页' : 'pages'}</span>
+                  <span className="font-medium text-foreground">{totalPages} {isZh ? '页' : 'pages'}</span>
                 </div>
                 <div className="flex justify-between">
                   <span className="text-muted-foreground">{isZh ? '安全加密状态:' : 'Encryption:'}</span>
-                  <span className="font-semibold text-foreground">{isZh ? '未加密 / 正常' : 'None / Normal'}</span>
+                  <span className="font-medium text-foreground">{isZh ? '未加密 / 正常' : 'None / Normal'}</span>
                 </div>
                 <div className="flex justify-between">
                   <span className="text-muted-foreground">{isZh ? '快速 Web 查看 (线性化):' : 'Fast Web View:'}</span>
-                  <span className="font-semibold text-foreground">{isZh ? '已优化' : 'Supported'}</span>
+                  <span className="font-medium text-foreground">{isZh ? '已优化' : 'Supported'}</span>
                 </div>
               </div>
 
@@ -780,9 +780,9 @@ export function ExportToolOptions({
                       key={ef.id}
                       type="button"
                       onClick={() => onChange('exportFormat', ef.id)}
-                      className={`py-1.5 px-2 rounded-lg border text-center font-medium transition-all ${
+                      className={`py-1.5 px-2 rounded-lg border text-center font-medium transition ${
                         exportFormat === ef.id
-                          ? 'border-primary bg-primary/10 text-primary font-bold'
+                          ? 'border-primary bg-primary/10 text-primary font-medium'
                           : 'border-border text-muted-foreground hover:bg-muted'
                       }`}
                     >

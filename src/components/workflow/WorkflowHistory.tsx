@@ -88,13 +88,13 @@ export function WorkflowHistory({ onLoadFromHistory }: WorkflowHistoryProps) {
     const getStatusIcon = (status: string) => {
         switch (status) {
             case 'completed':
-                return <CheckCircle className="w-5 h-5 text-green-500" />;
+                return <CheckCircle className="w-4 h-4 mt-0.5 shrink-0 text-[hsl(var(--color-success))]" />;
             case 'failed':
-                return <XCircle className="w-5 h-5 text-red-500" />;
+                return <XCircle className="w-4 h-4 mt-0.5 shrink-0 text-[hsl(var(--color-destructive))]" />;
             case 'running':
-                return <Clock className="w-5 h-5 text-blue-500 animate-spin" />;
+                return <Clock className="w-4 h-4 mt-0.5 shrink-0 text-[hsl(var(--color-primary))] animate-spin" />;
             default:
-                return <Clock className="w-5 h-5 text-gray-400" />;
+                return <Clock className="w-4 h-4 mt-0.5 shrink-0 text-[hsl(var(--color-muted-foreground))]" />;
         }
     };
 
@@ -115,30 +115,30 @@ export function WorkflowHistory({ onLoadFromHistory }: WorkflowHistoryProps) {
         <div className="flex flex-col h-full">
             {/* Statistics Panel */}
             {statistics && (
-                <div className="p-4 bg-gradient-to-r from-blue-50 to-indigo-50 border-b border-gray-200">
-                    <div className="grid grid-cols-3 gap-4 text-center">
+                <div className="p-4 border-b border-[hsl(var(--color-border))]">
+                    <div className="grid grid-cols-3 gap-4">
                         <div>
-                            <div className="text-2xl font-bold text-blue-600">
-                                {statistics.total}
-                            </div>
-                            <div className="text-xs text-gray-600">
+                            <div className="text-xs text-[hsl(var(--color-muted-foreground))]">
                                 {tWorkflow('totalExecutions') || 'Total Runs'}
                             </div>
+                            <div className="text-xl font-medium tabular-nums text-[hsl(var(--color-foreground))]">
+                                {statistics.total}
+                            </div>
                         </div>
                         <div>
-                            <div className="text-2xl font-bold text-green-600">
-                                {statistics.successRate.toFixed(0)}%
-                            </div>
-                            <div className="text-xs text-gray-600">
+                            <div className="text-xs text-[hsl(var(--color-muted-foreground))]">
                                 {tWorkflow('successRate') || 'Success Rate'}
                             </div>
+                            <div className="text-xl font-medium tabular-nums text-[hsl(var(--color-foreground))]">
+                                {statistics.successRate.toFixed(0)}%
+                            </div>
                         </div>
                         <div>
-                            <div className="text-2xl font-bold text-purple-600">
-                                {formatDuration(statistics.avgDuration)}
-                            </div>
-                            <div className="text-xs text-gray-600">
+                            <div className="text-xs text-[hsl(var(--color-muted-foreground))]">
                                 {tWorkflow('avgDuration') || 'Avg Duration'}
+                            </div>
+                            <div className="text-xl font-medium tabular-nums text-[hsl(var(--color-foreground))]">
+                                {formatDuration(statistics.avgDuration)}
                             </div>
                         </div>
                     </div>
@@ -146,23 +146,23 @@ export function WorkflowHistory({ onLoadFromHistory }: WorkflowHistoryProps) {
             )}
 
             {/* Header */}
-            <div className="p-4 border-b border-gray-200 bg-white">
+            <div className="p-4 border-b border-[hsl(var(--color-border))] bg-[hsl(var(--color-card))]">
                 <div className="flex items-center justify-between">
                     <div className="flex items-center gap-2">
-                        <Clock className="w-5 h-5 text-gray-600" />
-                        <h3 className="font-semibold text-gray-900">
+                        <Clock className="w-4 h-4 text-[hsl(var(--color-muted-foreground))]" />
+                        <h3 className="font-medium text-[hsl(var(--color-foreground))]">
                             {tWorkflow('executionHistory') || 'Execution History'}
                         </h3>
-                        <span className="px-2 py-0.5 text-xs bg-gray-100 text-gray-600 rounded-full">
+                        <span className="text-xs font-mono tabular-nums text-[hsl(var(--color-muted-foreground))]">
                             {records.length}
                         </span>
                     </div>
                     {records.length > 0 && (
                         <button
                             onClick={handleClearAll}
-                            className="text-xs text-red-600 hover:text-red-700 flex items-center gap-1"
+                            className="text-xs text-[hsl(var(--color-muted-foreground))] hover:text-[hsl(var(--color-destructive))] transition-colors flex items-center gap-1"
                         >
-                            <Trash2 className="w-3 h-3" />
+                            <Trash2 className="w-4 h-4" />
                             {tWorkflow('clearAll') || 'Clear All'}
                         </button>
                     )}
@@ -173,21 +173,21 @@ export function WorkflowHistory({ onLoadFromHistory }: WorkflowHistoryProps) {
             <div className="flex-1 overflow-y-auto">
                 {records.length === 0 ? (
                     <div className="flex flex-col items-center justify-center h-full p-8 text-center">
-                        <Clock className="w-16 h-16 text-gray-300 mb-4" />
-                        <p className="text-gray-500 mb-2">
+                        <Clock className="w-8 h-8 text-[hsl(var(--color-muted-foreground))] mb-4" />
+                        <p className="text-[hsl(var(--color-foreground))] mb-2">
                             {tWorkflow('noHistory') || 'No execution history yet'}
                         </p>
-                        <p className="text-sm text-gray-400">
+                        <p className="text-sm text-[hsl(var(--color-muted-foreground))]">
                             {tWorkflow('noHistoryHint') || 'Run a workflow to see history here'}
                         </p>
                     </div>
                 ) : (
-                    <div className="divide-y divide-gray-100">
+                    <div className="divide-y divide-[hsl(var(--color-border))]">
                         {records.map((record) => (
                             <div
                                 key={record.id}
-                                className={`p-4 hover:bg-gray-50 cursor-pointer transition-colors ${
-                                    selectedRecord?.id === record.id ? 'bg-blue-50' : ''
+                                className={`p-4 hover:bg-[hsl(var(--color-muted))] cursor-pointer transition-colors ${
+                                    selectedRecord?.id === record.id ? 'bg-[hsl(var(--color-muted))]' : ''
                                 }`}
                                 onClick={() => setSelectedRecord(selectedRecord?.id === record.id ? null : record)}
                             >
@@ -197,34 +197,28 @@ export function WorkflowHistory({ onLoadFromHistory }: WorkflowHistoryProps) {
                                         {getStatusIcon(record.status)}
                                         <div className="flex-1 min-w-0">
                                             <div className="flex items-center gap-2 mb-1">
-                                                <h4 className="font-medium text-gray-900 truncate">
+                                                <h4 className="font-medium text-[hsl(var(--color-foreground))] truncate">
                                                     {record.workflowName || tWorkflow('unnamedWorkflow') || 'Unnamed Workflow'}
                                                 </h4>
-                                                <span className={`px-2 py-0.5 text-xs rounded-full ${
-                                                    record.status === 'completed' 
-                                                        ? 'bg-green-100 text-green-700'
-                                                        : record.status === 'failed'
-                                                        ? 'bg-red-100 text-red-700'
-                                                        : 'bg-blue-100 text-blue-700'
-                                                }`}>
+                                                <span className="text-xs text-[hsl(var(--color-muted-foreground))]">
                                                     {getStatusText(record.status)}
                                                 </span>
                                             </div>
-                                            <div className="flex items-center gap-4 text-xs text-gray-500">
+                                            <div className="flex items-center gap-4 text-xs tabular-nums text-[hsl(var(--color-muted-foreground))]">
                                                 <span className="flex items-center gap-1">
-                                                    <Calendar className="w-3 h-3" />
+                                                    <Calendar className="w-4 h-4" />
                                                     {formatDate(record.startTime)}
                                                 </span>
                                                 <span className="flex items-center gap-1">
-                                                    <Timer className="w-3 h-3" />
+                                                    <Timer className="w-4 h-4" />
                                                     {formatDuration(record.duration)}
                                                 </span>
                                                 <span className="flex items-center gap-1">
-                                                    <Layers className="w-3 h-3" />
+                                                    <Layers className="w-4 h-4" />
                                                     {record.nodes?.length || 0} {tWorkflow('nodes') || 'nodes'}
                                                 </span>
                                                 <span className="flex items-center gap-1">
-                                                    <FileText className="w-3 h-3" />
+                                                    <FileText className="w-4 h-4" />
                                                     {record.fileCount || 0} {tWorkflow('filesCount') || 'files'}
                                                 </span>
                                             </div>
@@ -235,7 +229,7 @@ export function WorkflowHistory({ onLoadFromHistory }: WorkflowHistoryProps) {
                                             e.stopPropagation();
                                             handleDelete(record.id);
                                         }}
-                                        className="text-gray-400 hover:text-red-500 transition-colors"
+                                        className="text-[hsl(var(--color-muted-foreground))] hover:text-[hsl(var(--color-destructive))] transition-colors"
                                     >
                                         <Trash2 className="w-4 h-4" />
                                     </button>
@@ -243,22 +237,24 @@ export function WorkflowHistory({ onLoadFromHistory }: WorkflowHistoryProps) {
 
                                 {/* Expanded Details */}
                                 {selectedRecord?.id === record.id && (
-                                    <div className="mt-3 pt-3 border-t border-gray-200">
+                                    <div className="mt-3 pt-3 border-t border-[hsl(var(--color-border))]">
                                         {/* Node Statistics */}
-                                        <div className="flex items-center gap-4 text-sm mb-3">
-                                            <span className="text-green-600">
-                                                ✓ {record.successfulNodes || 0}/{record.totalNodes || 0} {tWorkflow('nodesSuccess') || 'nodes succeeded'}
+                                        <div className="flex items-center gap-4 text-sm tabular-nums text-[hsl(var(--color-foreground))] mb-3">
+                                            <span className="flex items-center gap-1.5">
+                                                <CheckCircle className="w-4 h-4 text-[hsl(var(--color-success))]" />
+                                                {record.successfulNodes || 0}/{record.totalNodes || 0} {tWorkflow('nodesSuccess') || 'nodes succeeded'}
                                             </span>
                                             {(record.totalNodes || 0) - (record.successfulNodes || 0) > 0 && (
-                                                <span className="text-red-600">
-                                                    ✗ {(record.totalNodes || 0) - (record.successfulNodes || 0)} {tWorkflow('nodesFailed') || 'failed'}
+                                                <span className="flex items-center gap-1.5">
+                                                    <XCircle className="w-4 h-4 text-[hsl(var(--color-destructive))]" />
+                                                    {(record.totalNodes || 0) - (record.successfulNodes || 0)} {tWorkflow('nodesFailed') || 'failed'}
                                                 </span>
                                             )}
                                         </div>
 
                                         {/* Error Message */}
                                         {record.errorMessage && (
-                                            <div className="p-2 bg-red-50 border border-red-200 rounded text-sm text-red-700 mb-3">
+                                            <div className="p-2 bg-[hsl(var(--color-destructive)/0.08)] border border-[hsl(var(--color-destructive)/0.3)] rounded-lg text-sm text-[hsl(var(--color-destructive))] mb-3">
                                                 <span className="font-medium">{tWorkflow('error') || 'Error'}:</span> {record.errorMessage}
                                             </div>
                                         )}
@@ -271,7 +267,7 @@ export function WorkflowHistory({ onLoadFromHistory }: WorkflowHistoryProps) {
                                                         e.stopPropagation();
                                                         onLoadFromHistory(record);
                                                     }}
-                                                    className="flex-1 px-3 py-1.5 text-sm bg-blue-500 text-white rounded hover:bg-blue-600 transition-colors flex items-center justify-center gap-2"
+                                                    className="flex-1 h-8 px-3 text-sm bg-[hsl(var(--color-primary))] text-[hsl(var(--color-primary-foreground))] rounded-lg hover:bg-[hsl(var(--color-primary-hover))] transition-colors flex items-center justify-center gap-2"
                                                 >
                                                     <RotateCcw className="w-4 h-4" />
                                                     {tWorkflow('loadWorkflow') || 'Load Workflow'}
@@ -287,7 +283,7 @@ export function WorkflowHistory({ onLoadFromHistory }: WorkflowHistoryProps) {
                                                     });
                                                     alert(tWorkflow('detailsInConsole') || 'Details logged to console (F12)');
                                                 }}
-                                                className="px-3 py-1.5 text-sm bg-gray-100 text-gray-700 rounded hover:bg-gray-200 transition-colors flex items-center gap-2"
+                                                className="h-8 px-3 text-sm border border-[hsl(var(--color-border))] text-[hsl(var(--color-foreground))] rounded-lg hover:bg-[hsl(var(--color-muted))] transition-colors flex items-center gap-2"
                                             >
                                                 <TrendingUp className="w-4 h-4" />
                                                 {tWorkflow('viewDetails') || 'View Details'}

@@ -105,6 +105,6 @@ describe('FormFillerTool', () => {
       flatten: false,
     });
 
-    expect(await screen.findByText('Form filled successfully!')).toBeInTheDocument();
+    expect(await screen.findByText('Form filled')).toBeInTheDocument();
   });
 });

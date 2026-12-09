@@ -8,7 +8,7 @@ import {
   CheckCircle2,
   AlertCircle,
   RefreshCw,
-  Sparkles,
+  ArrowUpCircle,
   Package,
   ChevronDown,
   ChevronUp,
@@ -111,7 +111,7 @@ export const UpdateModal: React.FC<UpdateModalProps> = ({
         status: 'success',
         text: getMsg(
           'downloadStartedNotice',
-          '已唤起浏览器开始下载！若未自动弹出，可点击右侧按钮复制直链并在浏览器中粘贴。'
+          '已唤起浏览器开始下载。若未自动弹出，可点击右侧按钮复制直链并在浏览器中粘贴。'
         ),
       });
     } else {
@@ -143,7 +143,7 @@ export const UpdateModal: React.FC<UpdateModalProps> = ({
       setTimeout(() => setCopiedUrl(null), 2500);
       setDownloadNotice({
         status: 'success',
-        text: getMsg('linkCopied', '下载链接已复制到剪贴板！'),
+        text: getMsg('linkCopied', '下载链接已复制到剪贴板'),
       });
     } catch {
       // fallback
@@ -174,7 +174,7 @@ export const UpdateModal: React.FC<UpdateModalProps> = ({
         {/* State: Loading */}
         {loading && (
           <div className="flex flex-col items-center justify-center py-10 space-y-4">
-            <RefreshCw className="h-9 w-9 animate-spin text-[hsl(var(--color-primary))]" />
+            <RefreshCw className="h-6 w-6 animate-spin text-[hsl(var(--color-primary))]" />
             <p className="text-sm text-[hsl(var(--color-muted-foreground))]">
               {getMsg('checking', '正在检查更新...')}
             </p>
@@ -184,18 +184,18 @@ export const UpdateModal: React.FC<UpdateModalProps> = ({
         {/* State: Error */}
         {!loading && result?.error && (
           <div className="flex flex-col items-center justify-center py-8 text-center space-y-4">
-            <div className="flex h-12 w-12 items-center justify-center rounded-full bg-red-100 dark:bg-red-950 text-red-600 dark:text-red-400">
+            <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-[hsl(var(--color-muted))] text-[hsl(var(--color-destructive))]">
               <AlertCircle className="h-6 w-6" />
             </div>
             <div className="space-y-1">
-              <h3 className="font-semibold text-[hsl(var(--color-foreground))]">
+              <h3 className="font-medium text-[hsl(var(--color-foreground))]">
                 {getMsg('errorTitle', '无法检查更新')}
               </h3>
               <p className="text-xs text-[hsl(var(--color-muted-foreground))] max-w-sm">
                 {result.error}
               </p>
             </div>
-            <div className="flex flex-wrap items-center justify-center gap-2.5 pt-1">
+            <div className="flex flex-wrap items-center justify-center gap-2 pt-1">
               <Button variant="outline" size="sm" onClick={onRetry} className="gap-2">
                 <RefreshCw className="h-4 w-4" />
                 {getMsg('retry', '重试')}
@@ -206,7 +206,7 @@ export const UpdateModal: React.FC<UpdateModalProps> = ({
                 className="gap-1.5"
                 onClick={handleOpenGitHub}
               >
-                <ExternalLink className="h-3.5 w-3.5" />
+                <ExternalLink className="h-4 w-4" />
                 <span>{getMsg('viewOnGithub', '前往 GitHub 查看')}</span>
               </Button>
             </div>
@@ -216,12 +216,12 @@ export const UpdateModal: React.FC<UpdateModalProps> = ({
         {/* State: Up to date */}
         {!loading && !result?.error && !result?.hasUpdate && (
           <div className="flex flex-col items-center justify-center py-8 text-center space-y-4">
-            <div className="flex h-12 w-12 items-center justify-center rounded-full bg-emerald-100 dark:bg-emerald-950 text-emerald-600 dark:text-emerald-400">
+            <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-[hsl(var(--color-muted))] text-[hsl(var(--color-success))]">
               <CheckCircle2 className="h-6 w-6" />
             </div>
             <div className="space-y-1">
-              <h3 className="text-base font-semibold text-[hsl(var(--color-foreground))]">
-                {getMsg('latest', 'You are up to date!')}
+              <h3 className="text-base font-medium text-[hsl(var(--color-foreground))]">
+                {getMsg('latest', 'You are up to date')}
               </h3>
               <p className="text-sm text-[hsl(var(--color-muted-foreground))]">
                 {getMsg(
@@ -243,20 +243,20 @@ export const UpdateModal: React.FC<UpdateModalProps> = ({
         {!loading && !result?.error && result?.hasUpdate && (
           <div className="space-y-5">
             {/* Version banner */}
-            <div className="flex items-start gap-4 rounded-xl border border-[hsl(var(--color-primary))/0.25] bg-[hsl(var(--color-primary))/0.05] p-4">
-              <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[hsl(var(--color-primary))] text-white shadow-md">
-                <Sparkles className="h-5 w-5" />
+            <div className="flex items-start gap-4 rounded-xl border border-[hsl(var(--color-border))] bg-[hsl(var(--color-muted)/0.5)] p-4">
+              <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-[hsl(var(--color-card))] border border-[hsl(var(--color-border))] text-[hsl(var(--color-muted-foreground))]">
+                <ArrowUpCircle className="h-5 w-5" />
               </div>
               <div className="flex-1 min-w-0">
                 <div className="flex items-center gap-2 flex-wrap">
-                  <h3 className="font-bold text-[hsl(var(--color-foreground))] text-base">
+                  <h3 className="font-medium text-[hsl(var(--color-foreground))] text-base">
                     {getMsg('available', 'New Version Available')}
                   </h3>
-                  <span className="rounded-full bg-emerald-100 dark:bg-emerald-900/50 px-2.5 py-0.5 text-xs font-semibold text-emerald-700 dark:text-emerald-300">
+                  <span className="font-mono text-sm tabular-nums text-[hsl(var(--color-foreground))]">
                     {result.latestVersion}
                   </span>
                   {result.release?.publishedAt && (
-                    <span className="text-[11px] text-[hsl(var(--color-muted-foreground))]">
+                    <span className="text-[11px] tabular-nums text-[hsl(var(--color-muted-foreground))]">
                       ({getMsg('released', 'Released')}:{' '}
                       {new Date(result.release.publishedAt).toLocaleDateString()})
                     </span>
@@ -264,7 +264,7 @@ export const UpdateModal: React.FC<UpdateModalProps> = ({
                 </div>
                 <p className="text-xs text-[hsl(var(--color-muted-foreground))] mt-1">
                   {getMsg('currentVersion', 'Current')}:{' '}
-                  <span className="font-mono">{result.currentVersion}</span>
+                  <span className="font-mono tabular-nums">{result.currentVersion}</span>
                 </p>
               </div>
             </div>
@@ -272,39 +272,40 @@ export const UpdateModal: React.FC<UpdateModalProps> = ({
             {/* Release Notes */}
             {result.release?.body && (
               <div className="space-y-2">
-                <div className="text-xs font-semibold uppercase tracking-wider text-[hsl(var(--color-muted-foreground))]">
+                <div className="text-xs font-medium text-[hsl(var(--color-muted-foreground))]">
                   {getMsg('releaseNotes', 'Release Notes')}
                 </div>
-                <div className="max-h-48 overflow-y-auto rounded-lg border border-[hsl(var(--color-border))] bg-[hsl(var(--color-muted))/0.3] p-3 text-xs text-[hsl(var(--color-foreground))] whitespace-pre-wrap font-sans leading-relaxed">
+                <div className="max-h-48 overflow-y-auto rounded-lg border border-[hsl(var(--color-border))] bg-[hsl(var(--color-muted)/0.5)] p-3 text-xs text-[hsl(var(--color-foreground))] whitespace-pre-wrap font-sans leading-relaxed">
                   {result.release.body}
                 </div>
               </div>
             )}
 
             {/* Download Actions */}
-            <div className="space-y-2.5 pt-1">
+            <div className="space-y-2 pt-1">
               {result.matchedAssets.primary && (
                 <div className="flex items-stretch gap-2">
                   <Button
                     variant="primary"
-                    className="flex-1 justify-center gap-2 py-5 text-sm font-semibold shadow-md shadow-primary/20"
+                    size="lg"
+                    className="flex-1 justify-center gap-2 text-sm font-medium"
                     onClick={() => handleDownload(result.matchedAssets.primary!)}
                   >
                     <Download className="h-4 w-4 shrink-0" />
                     <span>{getAssetLabel(result.matchedAssets.primary)}</span>
-                    <span className="opacity-75 font-normal text-xs">
+                    <span className="opacity-75 font-normal font-mono tabular-nums text-xs">
                       {formatFileSize(result.matchedAssets.primary.size)}
                     </span>
                   </Button>
                   <Button
                     variant="outline"
                     size="sm"
-                    className="px-3 shrink-0 flex items-center justify-center hover:bg-emerald-50 hover:text-emerald-700 hover:border-emerald-300 dark:hover:bg-emerald-950/60 dark:hover:text-emerald-300 transition-colors"
+                    className="h-11 px-3 shrink-0 flex items-center justify-center"
                     title={getMsg('copyLink', '复制链接')}
                     onClick={() => handleCopyLink(result.matchedAssets.primary!.browserDownloadUrl)}
                   >
                     {copiedUrl === result.matchedAssets.primary!.browserDownloadUrl ? (
-                      <Check className="h-4 w-4 text-emerald-600" />
+                      <Check className="h-4 w-4 text-[hsl(var(--color-success))]" />
                     ) : (
                       <Copy className="h-4 w-4 text-[hsl(var(--color-muted-foreground))]" />
                     )}
@@ -316,24 +317,24 @@ export const UpdateModal: React.FC<UpdateModalProps> = ({
                 <div className="flex items-stretch gap-2">
                   <Button
                     variant="outline"
-                    className="flex-1 justify-center gap-2 py-4 text-xs font-medium"
+                    className="flex-1 justify-center gap-2 text-xs font-medium"
                     onClick={() => handleDownload(result.matchedAssets.secondary!)}
                   >
-                    <Package className="h-3.5 w-3.5 shrink-0" />
+                    <Package className="h-4 w-4 shrink-0" />
                     <span>{getAssetLabel(result.matchedAssets.secondary)}</span>
-                    <span className="opacity-75 font-mono text-[11px]">
+                    <span className="font-mono tabular-nums text-[11px] text-[hsl(var(--color-muted-foreground))]">
                       {formatFileSize(result.matchedAssets.secondary.size)}
                     </span>
                   </Button>
                   <Button
                     variant="ghost"
                     size="sm"
-                    className="px-3 shrink-0 border border-[hsl(var(--color-border))] flex items-center justify-center hover:bg-emerald-50 hover:text-emerald-700 transition-colors"
+                    className="px-3 shrink-0 border border-[hsl(var(--color-border))] flex items-center justify-center"
                     title={getMsg('copyLink', '复制链接')}
                     onClick={() => handleCopyLink(result.matchedAssets.secondary!.browserDownloadUrl)}
                   >
                     {copiedUrl === result.matchedAssets.secondary!.browserDownloadUrl ? (
-                      <Check className="h-4 w-4 text-emerald-600" />
+                      <Check className="h-4 w-4 text-[hsl(var(--color-success))]" />
                     ) : (
                       <Copy className="h-4 w-4 text-[hsl(var(--color-muted-foreground))]" />
                     )}
@@ -344,18 +345,18 @@ export const UpdateModal: React.FC<UpdateModalProps> = ({
               {/* Status Notice */}
               {downloadNotice && (
                 <div
-                  className={`p-2.5 rounded-lg text-xs flex items-center gap-2 animate-in fade-in slide-in-from-top-1 duration-200 ${
+                  className={`p-3 rounded-lg text-xs flex items-center gap-2 border animate-in fade-in slide-in-from-top-1 duration-200 ${
                     downloadNotice.status === 'success'
-                      ? 'bg-emerald-50 dark:bg-emerald-950/60 text-emerald-700 dark:text-emerald-300 border border-emerald-200 dark:border-emerald-800'
+                      ? 'bg-[hsl(var(--color-success)/0.08)] border-[hsl(var(--color-success)/0.3)] text-[hsl(var(--color-foreground))]'
                       : downloadNotice.status === 'failed'
-                      ? 'bg-amber-50 dark:bg-amber-950/60 text-amber-800 dark:text-amber-200 border border-amber-200 dark:border-amber-800'
-                      : 'bg-[hsl(var(--color-primary)/0.08)] text-[hsl(var(--color-primary))] border border-[hsl(var(--color-primary)/0.2)]'
+                      ? 'bg-[hsl(var(--color-warning)/0.08)] border-[hsl(var(--color-warning)/0.3)] text-[hsl(var(--color-foreground))]'
+                      : 'bg-[hsl(var(--color-muted))] border-[hsl(var(--color-border))] text-[hsl(var(--color-muted-foreground))]'
                   }`}
                 >
                   {downloadNotice.status === 'success' ? (
-                    <CheckCircle2 className="h-4 w-4 shrink-0 text-emerald-600 dark:text-emerald-400" />
+                    <CheckCircle2 className="h-4 w-4 shrink-0 text-[hsl(var(--color-success))]" />
                   ) : downloadNotice.status === 'failed' ? (
-                    <AlertCircle className="h-4 w-4 shrink-0 text-amber-600 dark:text-amber-400" />
+                    <AlertCircle className="h-4 w-4 shrink-0 text-[hsl(var(--color-warning))]" />
                   ) : (
                     <RefreshCw className="h-4 w-4 shrink-0 animate-spin text-[hsl(var(--color-primary))]" />
                   )}
@@ -365,21 +366,21 @@ export const UpdateModal: React.FC<UpdateModalProps> = ({
 
               {/* Fast mirror option */}
               {result.matchedAssets.primary?.mirrorDownloadUrl && (
-                <div className="flex items-center justify-center gap-3 pt-0.5 text-[11px]">
+                <div className="flex items-center justify-center gap-3 text-[11px]">
                   <button
                     type="button"
                     onClick={() => handleDownload(result.matchedAssets.primary!, true)}
-                    className="text-[hsl(var(--color-primary))] hover:underline inline-flex items-center gap-1 font-medium py-1 px-2 rounded hover:bg-[hsl(var(--color-primary))/0.08] transition-colors"
+                    className="text-[hsl(var(--color-primary))] hover:underline inline-flex items-center gap-1 font-medium py-1 px-2 rounded-md transition-colors"
                   >
-                    <span>{getMsg('mirrorDownload', '⚡ 国内高速镜像通道下载')}</span>
+                    <span>{getMsg('mirrorDownload', '国内高速镜像通道下载')}</span>
                   </button>
                   <span className="text-[hsl(var(--color-border))]">|</span>
                   <button
                     type="button"
                     onClick={() => handleCopyLink(result.matchedAssets.primary!.mirrorDownloadUrl!)}
-                    className="text-[hsl(var(--color-muted-foreground))] hover:text-[hsl(var(--color-foreground))] hover:underline inline-flex items-center gap-1 py-1 px-1.5 transition-colors"
+                    className="text-[hsl(var(--color-muted-foreground))] hover:text-[hsl(var(--color-foreground))] inline-flex items-center gap-1 py-1 px-1.5 transition-colors"
                   >
-                    <Copy className="h-3 w-3" />
+                    <Copy className="h-4 w-4" />
                     <span>{getMsg('copyMirrorLink', '复制镜像直链')}</span>
                   </button>
                 </div>
@@ -395,18 +396,18 @@ export const UpdateModal: React.FC<UpdateModalProps> = ({
                   >
                     <span>{getMsg('allDownloads', '查看所有平台下载')}</span>
                     {showAllAssets ? (
-                      <ChevronUp className="h-3.5 w-3.5" />
+                      <ChevronUp className="h-4 w-4" />
                     ) : (
-                      <ChevronDown className="h-3.5 w-3.5" />
+                      <ChevronDown className="h-4 w-4" />
                     )}
                   </button>
 
                   {showAllAssets && (
-                    <div className="mt-2 space-y-1.5 rounded-lg border border-[hsl(var(--color-border))] p-2 bg-[hsl(var(--color-background))]">
+                    <div className="mt-2 space-y-1 rounded-lg border border-[hsl(var(--color-border))] p-2 bg-[hsl(var(--color-background))]">
                       {result.matchedAssets.all.map((asset) => (
                         <div
                           key={asset.name}
-                          className="flex items-center justify-between py-1 px-2 hover:bg-[hsl(var(--color-muted))/0.5] rounded transition-colors text-xs"
+                          className="flex items-center justify-between py-1 px-2 hover:bg-[hsl(var(--color-muted))] rounded-md transition-colors text-xs"
                         >
                           <span className="font-mono truncate max-w-[220px] text-[hsl(var(--color-foreground))]">
                             {asset.name}
@@ -420,18 +421,18 @@ export const UpdateModal: React.FC<UpdateModalProps> = ({
                               onClick={() => handleCopyLink(asset.browserDownloadUrl)}
                             >
                               {copiedUrl === asset.browserDownloadUrl ? (
-                                <Check className="h-3.5 w-3.5 text-emerald-600" />
+                                <Check className="h-4 w-4 text-[hsl(var(--color-success))]" />
                               ) : (
-                                <Copy className="h-3.5 w-3.5" />
+                                <Copy className="h-4 w-4" />
                               )}
                             </Button>
                             <Button
                               variant="ghost"
                               size="sm"
-                              className="h-7 px-2 gap-1 text-xs"
+                              className="h-7 px-2 gap-1 text-xs font-mono tabular-nums"
                               onClick={() => handleDownload(asset)}
                             >
-                              <Download className="h-3 w-3" />
+                              <Download className="h-4 w-4" />
                               {formatFileSize(asset.size)}
                             </Button>
                           </div>
@@ -451,7 +452,7 @@ export const UpdateModal: React.FC<UpdateModalProps> = ({
                 className="inline-flex items-center gap-1 text-[hsl(var(--color-primary))] hover:underline cursor-pointer bg-transparent border-0 p-0 text-xs"
               >
                 <span>{getMsg('viewOnGithub', '前往 GitHub 查看')}</span>
-                <ExternalLink className="h-3 w-3" />
+                <ExternalLink className="h-4 w-4" />
               </button>
 
               <div className="flex items-center gap-2">
